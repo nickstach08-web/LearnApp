@@ -1,0 +1,406 @@
+namespace lernapp
+
+@derive(Copy, Eq) pub enum Tab { Notes, Cards, Quiz, Match }
+
+@derive(Eq) pub enum Msg {
+    Subject(u64)
+    Open(u64)
+    Show(Tab)
+    Search(str)
+    Flip
+    Grade(bool)
+    Restart
+    Answer(u64)
+    Next
+    PickTerm(u64)
+    PickDefinition(u64)
+}
+
+pub struct State {
+    themes: Vec<Theme>
+    subjects: Vec<str>
+    subject: u64
+    theme: u64
+    tab: Tab
+    search: str
+    rng: std.rand.Rng
+    /// Indexes into the current theme's cards that are still to be learned.
+    deck: Vec<u64>
+    flipped: bool
+    order: Vec<u64>
+    question: u64
+    options: Vec<str>
+    picked: str
+    score: u64
+    terms: Vec<u64>
+    definitions: Vec<u64>
+    term: u64
+    solved: Vec<u64>
+    wrong: u64
+    /// Cards answered with "Knew it", saved between starts.
+    known: Set<str>
+    changed: bool
+}
+
+const NONE: u64 = 999999
+
+fn State.new(move themes: Vec<Theme>, seed: u64, saved: str) -> State {
+    let subjects: Vec<str> = []
+    for t in themes { if !subjects.contains(t.subject) { subjects.push(t.subject.clone()) } }
+    let known: Set<str> = Set.new()
+    for line in saved.lines() { if !line.is_empty() { let _ = known.insert(line.clone()) } }
+    let s = State {
+        themes, subjects, subject: 0, theme: 0, tab: .Notes, search: "",
+        rng: std.rand.seeded(seed), deck: [], flipped: false, order: [], question: 0,
+        options: [], picked: "", score: 0, terms: [], definitions: [], term: NONE,
+        solved: [], wrong: 0, known, changed: false,
+    }
+    if s.themes.len() > 0 { open(mut s, 0) }
+    s
+}
+
+fn card_key(t: Theme, card: u64) -> str {
+    "${t.subject}/${t.name}|${t.cards[card].front}"
+}
+
+fn numbers(mut rng: std.rand.Rng, n: u64) -> Vec<u64> {
+    let out: Vec<u64> = []
+    for i in 0..n { out.push(i) }
+    rng.shuffle(mut out.items.slice_mut(0, n))
+    out
+}
+
+fn new_deck(mut s: State, include_known: bool) {
+    let n = s.themes[s.theme].cards.len()
+    let deck: Vec<u64> = []
+    for i in numbers(mut s.rng, n) {
+        if include_known || !s.known.contains(card_key(s.themes[s.theme], i)) { deck.push(i) }
+    }
+    s.deck = move deck
+    s.flipped = false
+}
+
+fn load_options(mut s: State) {
+    s.picked = ""
+    s.options = []
+    if s.question >= s.order.len() { return }
+    let q = s.order[s.question]
+    let options = s.themes[s.theme].questions[q].options.clone()
+    let n = options.len()
+    s.rng.shuffle(mut options.items.slice_mut(0, n))
+    s.options = move options
+}
+
+fn new_quiz(mut s: State) {
+    let n = s.themes[s.theme].questions.len()
+    s.order = numbers(mut s.rng, n)
+    s.question = 0
+    s.score = 0
+    load_options(mut s)
+}
+
+fn new_matching(mut s: State) {
+    let n = s.themes[s.theme].pairs.len()
+    s.terms = numbers(mut s.rng, n)
+    s.definitions = numbers(mut s.rng, n)
+    s.term = NONE
+    s.solved = []
+    s.wrong = 0
+}
+
+fn open(mut s: State, theme: u64) {
+    s.theme = theme
+    s.tab = .Notes
+    for i in 0..s.subjects.len() {
+        if s.subjects[i] == s.themes[theme].subject { s.subject = i }
+    }
+    new_deck(mut s, false)
+    new_quiz(mut s)
+    new_matching(mut s)
+}
+
+fn on(mut s: State, move msg: Msg) {
+    match move msg {
+        .Subject(i) => { s.subject = i; s.search = "" }
+        .Open(i) => { open(mut s, i); s.search = "" }
+        .Show(tab) => s.tab = tab
+        .Search(text) => s.search = move text
+        .Flip => s.flipped = true
+        .Grade(knew) => {
+            if s.deck.len() == 0 { return }
+            let card = s.deck[0]
+            let key = card_key(s.themes[s.theme], card)
+            let rest: Vec<u64> = []
+            for i in 1..s.deck.len() { rest.push(s.deck[i]) }
+            if knew {
+                let _ = s.known.insert(move key)
+                s.changed = true
+            } else {
+                // Comes back at the end of the round.
+                if s.known.contains(key) {
+                    let _ = s.known.remove(key)
+                    s.changed = true
+                }
+                rest.push(card)
+            }
+            s.deck = move rest
+            s.flipped = false
+        }
+        .Restart => match s.tab {
+            .Cards => new_deck(mut s, true)
+            .Quiz => new_quiz(mut s)
+            .Match => new_matching(mut s)
+            .Notes => {}
+        }
+        .Answer(i) => {
+            if !s.picked.is_empty() || i >= s.options.len() { return }
+            s.picked = s.options[i].clone()
+            let q = s.order[s.question]
+            if s.picked == s.themes[s.theme].questions[q].answer { s.score += 1 }
+        }
+        .Next => { s.question += 1; load_options(mut s) }
+        .PickTerm(i) => s.term = i
+        .PickDefinition(i) => {
+            if s.term == NONE { return }
+            if s.term == i { s.solved.push(i) } else { s.wrong += 1 }
+            s.term = NONE
+        }
+    }
+}
+
+fn nice(name: str) -> str { name.replace("_", " ") }
+
+/// Lower case for searching, German umlauts included.
+fn fold(text: str) -> str {
+    std.text.ascii_lower_str(text).replace("Ä", "ä").replace("Ö", "ö").replace("Ü", "ü")
+}
+
+struct Look {
+    title: ui.StyleId
+    heading: ui.StyleId
+    sub: ui.StyleId
+    muted: ui.StyleId
+    formula: ui.StyleId
+    card: ui.StyleId
+    side: ui.StyleId
+    item: ui.StyleId
+    active: ui.StyleId
+    good: ui.StyleId
+    bad: ui.StyleId
+    note: ui.StyleId
+}
+
+fn tinted(c: ui.Color) -> ui.Style {
+    ui.Style { pad: ui.Insets.xy(12.0, 8.0), radius: 8.0, bg: .Some(ui.Color.over_srgb(ui.Theme.dark().surface, c, 0.45)) }
+}
+
+fn look(mut v: ui.View<Msg>) -> Look {
+    let t = ui.Theme.dark()
+    let choice = ui.Style {
+        pad: ui.Insets.xy(12.0, 8.0), radius: 8.0, bg: .Some(t.surface),
+        hover_bg: .Some(ui.Color.over_srgb(t.surface, t.text, 0.08)),
+    }
+    Look {
+        title: v.style(ui.Style { font: ui.Font.sized(24.0, ui.FACE_SEMIBOLD) }),
+        heading: v.style(ui.Style { font: ui.Font.sized(19.0, ui.FACE_SEMIBOLD) }),
+        sub: v.style(ui.Style { font: ui.Font.sized(15.0, ui.FACE_SEMIBOLD) }),
+        muted: v.style(ui.Style { color: .Some(t.muted) }),
+        formula: v.style(ui.Style { pad: ui.Insets.xy(14.0, 8.0), radius: 6.0, bg: .Some(t.surface) }),
+        card: v.style(ui.Style { pad: ui.Insets.all(24.0), radius: 12.0, bg: .Some(t.surface) }),
+        side: v.style(ui.Style { pad: ui.Insets.all(12.0), bg: .Some(t.surface) }),
+        item: v.style(choice),
+        active: v.style(tinted(ui.Color.from_rgb(0x3B82F6, 1.0))),
+        good: v.style(tinted(ui.Color.from_rgb(0x22C55E, 1.0))),
+        bad: v.style(tinted(ui.Color.from_rgb(0xEF4444, 1.0))),
+        note: v.style(tinted(ui.Color.from_rgb(0xF59E0B, 1.0))),
+    }
+}
+
+fn draw(s: State, mut v: ui.View<Msg>) {
+    let t = ui.Theme.dark()
+    let k = look(mut v)
+    let root = v.style(ui.Style { bg: .Some(t.bg) })
+    v.row("root", ui.Box { h: .Fill, style: root }) { mut v =>
+        sidebar(s, mut v, k)
+        v.col("main", ui.Box { h: .Fill, gap: 12.0, pad: ui.Insets.all(24.0) }) { mut v =>
+            if s.themes.len() == 0 {
+                v.text("empty", "No notes found. Start the app from the folder that contains data/subjects.", k.heading)
+            } else if !s.search.is_empty() {
+                search_page(s, mut v, k)
+            } else {
+                theme_page(s, mut v, k)
+            }
+        }
+    }
+}
+
+fn sidebar(s: State, mut v: ui.View<Msg>, k: Look) {
+    v.col("side", ui.Box { w: .Fixed(270.0), h: .Fill, gap: 8.0, style: k.side }) { mut v =>
+        v.field("search", "Search notes", s.search, ui.FieldSpec {}) { move q => .Search(move q) }
+        v.scroll("tree", ui.Box { h: .Fill, gap: 4.0 }) { mut v =>
+            for i in 0..s.subjects.len() {
+                v.button_styled("s${i}", nice(s.subjects[i]), if i == s.subject { k.sub } else { k.item }, .Subject(i))
+                if i != s.subject { continue }
+                for j in 0..s.themes.len() {
+                    if s.themes[j].subject != s.subjects[i] { continue }
+                    let style = if j == s.theme { k.active } else { k.muted }
+                    v.button_styled("t${j}", "   ${nice(s.themes[j].name)}", style, .Open(j))
+                }
+            }
+        }
+    }
+}
+
+fn search_page(s: State, mut v: ui.View<Msg>, k: Look) {
+    v.text("h", "Results for \"${s.search}\"", k.heading)
+    let needle = fold(s.search)
+    v.scroll("results", ui.Box { h: .Fill, gap: 6.0 }) { mut v =>
+        let hits: u64 = 0
+        for j in 0..s.themes.len() {
+            let text = fold(s.themes[j].content)
+            if !text.contains(needle) && !fold(s.themes[j].name).contains(needle) { continue }
+            hits += 1
+            v.button_styled("r${j}", "${nice(s.themes[j].subject)}  ·  ${nice(s.themes[j].name)}", k.item, .Open(j))
+        }
+        if hits == 0 { v.text("none", "No matches.", k.muted) }
+    }
+}
+
+fn tab_button(s: State, mut v: ui.View<Msg>, k: Look, key: str, label: str, tab: Tab) {
+    v.button_styled(key, label, if s.tab == tab { k.active } else { k.item }, .Show(tab))
+}
+
+fn theme_page(s: State, mut v: ui.View<Msg>, k: Look) {
+    v.text("h", "${nice(s.themes[s.theme].subject)}  ·  ${nice(s.themes[s.theme].name)}", k.title)
+    v.row("tabs", ui.Box { gap: 8.0 }) { mut v =>
+        tab_button(s, mut v, k, "n", "Notes", .Notes)
+        if s.themes[s.theme].cards.len() > 0 { tab_button(s, mut v, k, "c", "Flashcards", .Cards) }
+        if s.themes[s.theme].questions.len() > 0 { tab_button(s, mut v, k, "q", "Quiz", .Quiz) }
+        if s.themes[s.theme].pairs.len() > 0 { tab_button(s, mut v, k, "m", "Matching", .Match) }
+    }
+    if !s.themes[s.theme].problem.is_empty() { v.text("bad", s.themes[s.theme].problem, k.bad) }
+    // One scroll position per theme and tab.
+    let tab: u64 = match s.tab { .Notes => 0, .Cards => 1, .Quiz => 2, .Match => 3 }
+    v.scroll("page${s.theme}-${tab}", ui.Box { h: .Fill, gap: 8.0 }) { mut v =>
+        match s.tab {
+            .Notes => notes_page(s, mut v, k)
+            .Cards => cards_page(s, mut v, k)
+            .Quiz => quiz_page(s, mut v, k)
+            .Match => match_page(s, mut v, k)
+        }
+    }
+}
+
+fn notes_page(s: State, mut v: ui.View<Msg>, k: Look) {
+    let list = blocks(s.themes[s.theme].content)
+    for i in 0..list.len() {
+        let text = list[i].text.clone()
+        let key = "b${i}"
+        match list[i].kind {
+            .Title => v.text(key, text, k.title)
+            .Heading => v.text(key, text, k.heading)
+            .Sub => v.text(key, text, k.sub)
+            .Text => v.text(key, text, ui.StyleId.none())
+            .Bullet => v.text(key, "   •  $text", ui.StyleId.none())
+            .Formula | .Table => v.text(key, text, k.formula)
+            .Note => v.text(key, text, k.note)
+        }
+    }
+}
+
+fn cards_page(s: State, mut v: ui.View<Msg>, k: Look) {
+    let total = s.themes[s.theme].cards.len()
+    let known: u64 = 0
+    for i in 0..total { if s.known.contains(card_key(s.themes[s.theme], i)) { known += 1 } }
+    v.text("count", "$known of $total known  ·  ${s.deck.len()} left this round", k.muted)
+    if s.deck.len() == 0 {
+        v.text("done", "Round finished.", k.heading)
+        v.button_styled("again", "Practise all cards again", k.item, .Restart)
+        return
+    }
+    let card = s.deck[0]
+    v.text("front", inline_text(s.themes[s.theme].cards[card].front), k.card)
+    if !s.flipped {
+        v.button_styled("flip", "Show answer  (Space)", k.active, .Flip)
+        v.key(ui.KeyIn.Char { ch: ' ' }, ui.Mods {}, .Flip)
+        return
+    }
+    v.text("back", inline_text(s.themes[s.theme].cards[card].back), k.good)
+    v.row("grade", ui.Box { gap: 8.0 }) { mut v =>
+        v.button_styled("yes", "Knew it", k.item, .Grade(true))
+        v.button_styled("no", "Didn't know", k.item, .Grade(false))
+    }
+}
+
+fn quiz_page(s: State, mut v: ui.View<Msg>, k: Look) {
+    let total = s.order.len()
+    if s.question >= total {
+        v.text("score", "Quiz finished: ${s.score} of $total correct.", k.heading)
+        v.button_styled("again", "Start again", k.item, .Restart)
+        return
+    }
+    let q = s.order[s.question]
+    v.text("n", "Question ${s.question + 1} of $total", k.muted)
+    v.text("q", inline_text(s.themes[s.theme].questions[q].question), k.card)
+    let answer = s.themes[s.theme].questions[q].answer.clone()
+    for i in 0..s.options.len() {
+        let style = if s.picked.is_empty() { k.item }
+            else if s.options[i] == answer { k.good }
+            else if s.options[i] == s.picked { k.bad }
+            else { k.item }
+        v.button_styled("o${i}", inline_text(s.options[i]), style, .Answer(i))
+    }
+    if s.picked.is_empty() { return }
+    let verdict = if s.picked == answer { "Correct!" } else { "Not quite." }
+    v.text("why", "$verdict ${inline_text(s.themes[s.theme].questions[q].explanation)}", ui.StyleId.none())
+    v.button_styled("next", "Next", k.active, .Next)
+}
+
+fn match_page(s: State, mut v: ui.View<Msg>, k: Look) {
+    let total = s.terms.len()
+    v.text("n", "Pick a term, then its definition.  ${s.solved.len()} of $total solved  ·  ${s.wrong} mistakes", k.muted)
+    if s.solved.len() == total {
+        v.text("done", "All matched!", k.heading)
+        v.button_styled("again", "Play again", k.item, .Restart)
+        return
+    }
+    v.row("cols", ui.Box { gap: 16.0 }) { mut v =>
+        v.col("terms", ui.Box { w: .Fixed(220.0), gap: 6.0 }) { mut v =>
+            for i in s.terms {
+                if s.solved.contains(i) { continue }
+                let style = if s.term == i { k.active } else { k.item }
+                v.button_styled("m${i}", inline_text(s.themes[s.theme].pairs[i].term), style, .PickTerm(i))
+            }
+        }
+        v.col("defs", ui.Box { gap: 6.0 }) { mut v =>
+            for i in s.definitions {
+                if s.solved.contains(i) { continue }
+                v.button_styled("d${i}", inline_text(s.themes[s.theme].pairs[i].definition), k.item, .PickDefinition(i))
+            }
+        }
+    }
+}
+
+fn save(mut s: State) needs { std.sys.Fs, std.sys.Stdio } {
+    if !s.changed { return }
+    let lines: Vec<str> = []
+    for key in s.known.items_view() { lines.push(key.clone()) }
+    try {
+        std.sys.write_text("progress.txt", std.text.join(lines, "\n"))?
+        s.changed = false
+    } catch {
+        std.sys.IoError { .. } => std.sys.Stdio.eprintln("could not save progress.txt")
+    }
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Random, std.sys.Stdio } fails { std.os.Errno } {
+    let themes = load("data/subjects")
+    let saved = read_optional("progress.txt")
+    let state = State.new(move themes, std.rand.below(1000000007)?, saved)
+    provide { ui.WindowHost } {
+        ui.app.run("LernApp", 1100.0, 760.0, move state, draw) { (mut s: State, move msg: Msg, mut _cmds: ui.Cmds<Msg>) -> () =>
+            on(mut s, move msg)
+            save(mut s)
+        }
+    }
+}

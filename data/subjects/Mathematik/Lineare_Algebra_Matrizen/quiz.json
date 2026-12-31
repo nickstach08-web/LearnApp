@@ -1,0 +1,24 @@
+[
+  {
+    "question": "Gilt immer AB = BA?",
+    "options": [
+      "Nein",
+      "Ja",
+      "nur für 3×3",
+      "nur wenn det ≠ 0"
+    ],
+    "answer": "Nein",
+    "explanation": "Matrixprodukt ist nicht kommutativ."
+  },
+  {
+    "question": "Sarrus gilt für …",
+    "options": [
+      "3×3",
+      "2×2",
+      "4×4",
+      "alle Formate"
+    ],
+    "answer": "3×3",
+    "explanation": "Nur für 3×3."
+  }
+]

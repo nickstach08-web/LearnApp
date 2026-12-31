@@ -1,0 +1,46 @@
+[
+  {
+    "question": "Innenwinkelsumme im Fünfeck?",
+    "options": [
+      "540°",
+      "360°",
+      "450°",
+      "720°"
+    ],
+    "answer": "540°",
+    "explanation": "(5 − 2) · 180°."
+  },
+  {
+    "question": "sin 30° = ?",
+    "options": [
+      "1/2",
+      "√3/2",
+      "√2/2",
+      "1"
+    ],
+    "answer": "1/2",
+    "explanation": "Halbes gleichseitiges Dreieck."
+  },
+  {
+    "question": "Kantenlänge verdoppelt: Volumen?",
+    "options": [
+      "achtfach",
+      "doppelt",
+      "vierfach",
+      "sechsfach"
+    ],
+    "answer": "achtfach",
+    "explanation": "2³ = 8."
+  },
+  {
+    "question": "Schnittpunkt der Mittelsenkrechten?",
+    "options": [
+      "Umkreismittelpunkt",
+      "Inkreismittelpunkt",
+      "Schwerpunkt",
+      "Höhenschnittpunkt"
+    ],
+    "answer": "Umkreismittelpunkt",
+    "explanation": "Gleich weit von allen Ecken."
+  }
+]

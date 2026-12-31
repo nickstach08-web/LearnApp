@@ -1,0 +1,34 @@
+[
+  {
+    "front": "Satz des Pythagoras?",
+    "back": "a² + b² = c² im rechtwinkligen Dreieck"
+  },
+  {
+    "front": "Höhensatz?",
+    "back": "h² = p · q"
+  },
+  {
+    "front": "Kosinussatz?",
+    "back": "c² = a² + b² − 2ab · cos γ"
+  },
+  {
+    "front": "Kugelvolumen?",
+    "back": "\\( \\frac{4}{3}\\pi r^3 \\)"
+  },
+  {
+    "front": "Kugeloberfläche?",
+    "back": "4πr²"
+  },
+  {
+    "front": "Satz des Thales?",
+    "back": "Winkel im Halbkreis ist 90°"
+  },
+  {
+    "front": "Wie ändern sich Flächen beim Strecken mit k?",
+    "back": "mit k²"
+  },
+  {
+    "front": "Schwerpunkt: Teilverhältnis der Seitenhalbierenden?",
+    "back": "2 : 1"
+  }
+]

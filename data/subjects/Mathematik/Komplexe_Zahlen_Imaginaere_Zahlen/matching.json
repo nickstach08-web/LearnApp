@@ -1,0 +1,21 @@
+{
+  "title": "Komplexe Zahlen",
+  "pairs": [
+    {
+      "term": "Realteil von 2 − 3i",
+      "definition": "2"
+    },
+    {
+      "term": "Imaginärteil von 2 − 3i",
+      "definition": "−3"
+    },
+    {
+      "term": "Konjugierte von 2 − 3i",
+      "definition": "2 + 3i"
+    },
+    {
+      "term": "Argument von i",
+      "definition": "90°"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "front": "Additionssatz?",
+    "back": "P(A∪B) = P(A) + P(B) − P(A∩B)"
+  },
+  {
+    "front": "Bedingte Wahrscheinlichkeit?",
+    "back": "\\( P_B(A) = \\frac{P(A \\cap B)}{P(B)} \\)"
+  },
+  {
+    "front": "Wann sind A und B unabhängig?",
+    "back": "P(A∩B) = P(A) · P(B)"
+  },
+  {
+    "front": "Formel von Bernoulli?",
+    "back": "\\( \\binom{n}{k} p^k (1-p)^{n-k} \\)"
+  },
+  {
+    "front": "μ und σ der Binomialverteilung?",
+    "back": "μ = np, \\( \\sigma = \\sqrt{np(1-p)} \\)"
+  },
+  {
+    "front": "Fehler 1. Art?",
+    "back": "H₀ wird abgelehnt, obwohl sie wahr ist"
+  },
+  {
+    "front": "Fehler 2. Art?",
+    "back": "H₀ wird nicht abgelehnt, obwohl sie falsch ist"
+  },
+  {
+    "front": "Sigma-Regeln?",
+    "back": "1σ ≈ 68,3 %, 2σ ≈ 95,4 %, 3σ ≈ 99,7 %"
+  },
+  {
+    "front": "Ziehen ohne Zurücklegen: welche Verteilung?",
+    "back": "hypergeometrische Verteilung"
+  }
+]

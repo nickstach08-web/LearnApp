@@ -1,0 +1,24 @@
+[
+  {
+    "question": "Welche Struktur hat eine Pflanzenzelle, eine Tierzelle aber nicht?",
+    "options": [
+      "Zellwand",
+      "Zellkern",
+      "Mitochondrium",
+      "Ribosom"
+    ],
+    "answer": "Zellwand",
+    "explanation": "Die Zellwand besteht vor allem aus Cellulose."
+  },
+  {
+    "question": "Was entsteht bei der Mitose?",
+    "options": [
+      "Zwei genetisch gleiche Zellen",
+      "Vier Keimzellen",
+      "Eine größere Zelle",
+      "Zwei haploide Zellen"
+    ],
+    "answer": "Zwei genetisch gleiche Zellen",
+    "explanation": "Keimzellen entstehen durch Meiose."
+  }
+]

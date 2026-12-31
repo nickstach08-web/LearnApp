@@ -1,0 +1,13 @@
+[
+  {
+    "question": "Ein Atom hat 6 Protonen und 8 Neutronen. Wie groß ist die Massenzahl?",
+    "options": [
+      "14",
+      "6",
+      "8",
+      "2"
+    ],
+    "answer": "14",
+    "explanation": "Massenzahl = Protonen + Neutronen."
+  }
+]

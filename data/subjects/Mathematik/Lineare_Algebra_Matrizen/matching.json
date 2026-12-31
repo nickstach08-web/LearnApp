@@ -1,0 +1,21 @@
+{
+  "title": "Matrizen",
+  "pairs": [
+    {
+      "term": "Einheitsmatrix",
+      "definition": "ändert nichts"
+    },
+    {
+      "term": "Transponieren",
+      "definition": "Zeilen und Spalten tauschen"
+    },
+    {
+      "term": "Inverse",
+      "definition": "A · B = E"
+    },
+    {
+      "term": "Stochastische Matrix",
+      "definition": "Spaltensummen 1"
+    }
+  ]
+}

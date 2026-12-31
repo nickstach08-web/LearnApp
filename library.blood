@@ -1,0 +1,74 @@
+/// Reads `data/subjects/<Subject>/<Theme>/` into memory.
+namespace lernapp
+
+@derive(std.Json) pub struct Card { front: str, back: str }
+@derive(std.Json) pub struct Question { question: str, options: Vec<str>, answer: str, explanation: str }
+@derive(std.Json) pub struct Pair { term: str, definition: str }
+@derive(std.Json) pub struct Matching { title: str, pairs: Vec<Pair> }
+
+pub struct Theme {
+    subject: str
+    name: str
+    content: str
+    cards: Vec<Card>
+    questions: Vec<Question>
+    pairs: Vec<Pair>
+    problem: str
+}
+
+/// Text of an optional file, empty if it is missing or unreadable. Drops a UTF-8 BOM.
+pub fn read_optional(path: str) -> str needs { std.sys.Fs } {
+    let text = std.sys.Fs.read_text(path) catch {
+        std.sys.IoError { .. } => "",
+        std.Malformed { .. } => "",
+    }
+    if text.starts_with("\u{FEFF}") { text[3..text.len()].clone() } else { text }
+}
+
+fn folders(path: str) -> Vec<str> needs { std.sys.Fs } {
+    let out: Vec<str> = []
+    let entries = std.sys.Fs.list(path) catch { std.sys.IoError { .. } => [] }
+    for e in entries {
+        if e.kind == .Dir && !e.name.starts_with(".") { out.push(e.name.clone()) }
+    }
+    out
+}
+
+pub fn load(root: str) -> Vec<Theme> needs { std.sys.Fs } {
+    let out: Vec<Theme> = []
+    for subject in folders(root) {
+        let dir = std.path.join(root, subject)
+        for name in folders(dir) {
+            let base = std.path.join(dir, name)
+            let content = read_optional(std.path.join(base, "content.md"))
+            if content.is_empty() { continue }
+            let problem = ""
+            let cards: Vec<Card> = []
+            let questions: Vec<Question> = []
+            let pairs: Vec<Pair> = []
+            let text = read_optional(std.path.join(base, "flashcards.json"))
+            if !text.is_empty() {
+                cards = std.json.decode<Vec<Card>>(text) catch {
+                    std.json.Bad { .. } => { problem.push("flashcards.json is not valid. "); [] }
+                }
+            }
+            text = read_optional(std.path.join(base, "quiz.json"))
+            if !text.is_empty() {
+                questions = std.json.decode<Vec<Question>>(text) catch {
+                    std.json.Bad { .. } => { problem.push("quiz.json is not valid. "); [] }
+                }
+            }
+            text = read_optional(std.path.join(base, "matching.json"))
+            if !text.is_empty() {
+                try {
+                    let m = std.json.decode<Matching>(text)?
+                    pairs = m.pairs.clone()
+                } catch {
+                    std.json.Bad { .. } => problem.push("matching.json is not valid. ")
+                }
+            }
+            out.push(Theme { subject: subject.clone(), name: name.clone(), content, cards, questions, pairs, problem })
+        }
+    }
+    out
+}

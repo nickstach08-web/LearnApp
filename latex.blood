@@ -1,0 +1,295 @@
+/// Turns the small subset of LaTeX used in the notes into readable Unicode text.
+namespace lernapp
+
+const SYMBOLS: [(str, str); 79] = [
+    ("cdot", "·"), ("times", "×"), ("pm", "±"), ("neq", "≠"), ("approx", "≈"), ("pi", "π"),
+    ("varphi", "φ"), ("Phi", "Φ"), ("lambda", "λ"), ("omega", "ω"), ("alpha", "α"), ("beta", "β"),
+    ("Delta", "Δ"), ("varepsilon", "ε"), ("in", "∈"), ("int", "∫"), ("cap", "∩"), ("to", "→"),
+    ("rightarrow", "→"), ("xrightarrow", "→"), ("Rightarrow", "⇒"), ("Leftrightarrow", "⇔"),
+    ("dots", "…"), ("quad", "   "), ("sin", "sin"), ("cos", "cos"), ("tan", "tan"), ("ln", "ln"),
+    ("log", "log"), ("lg", "lg"), ("lim", "lim"), ("arg", "arg"), ("leq", "≤"), ("geq", "≥"),
+    ("le", "≤"), ("ge", "≥"), ("infty", "∞"), ("sum", "∑"), ("cup", "∪"), ("mid", "|"),
+    ("gamma", "γ"), ("delta", "δ"), ("mu", "μ"), ("sigma", "σ"), ("theta", "θ"), ("rho", "ρ"),
+    ("tau", "τ"), ("eta", "η"), ("chi", "χ"), ("Sigma", "Σ"), ("Omega", "Ω"), ("epsilon", "ε"),
+    ("circ", "°"), ("perp", "⊥"), ("parallel", "∥"), ("angle", "∠"), ("triangle", "△"), ("sim", "∼"),
+    ("cong", "≅"), ("equiv", "≡"), ("notin", "∉"), ("subset", "⊂"), ("subseteq", "⊆"),
+    ("setminus", "∖"), ("emptyset", "∅"), ("forall", "∀"), ("exists", "∃"), ("land", "∧"),
+    ("lor", "∨"), ("neg", "¬"), ("mapsto", "↦"), ("ldots", "…"), ("cdots", "⋯"),
+    ("nearrow", "↗"), ("searrow", "↘"), ("iff", "⇔"), ("implies", "⇒"), ("vert", "|"), ("Vert", "‖"),
+]
+
+const SUPER: [(str, str); 21] = [
+    ("0", "⁰"), ("1", "¹"), ("2", "²"), ("3", "³"), ("4", "⁴"), ("5", "⁵"), ("6", "⁶"),
+    ("7", "⁷"), ("8", "⁸"), ("9", "⁹"), ("+", "⁺"), ("-", "⁻"), ("n", "ⁿ"), ("i", "ⁱ"),
+    ("(", "⁽"), (")", "⁾"), ("k", "ᵏ"), ("x", "ˣ"), ("m", "ᵐ"), ("T", "ᵀ"), ("°", "°"),
+]
+
+const SUB: [(str, str); 19] = [
+    ("0", "₀"), ("1", "₁"), ("2", "₂"), ("3", "₃"), ("4", "₄"), ("5", "₅"), ("6", "₆"),
+    ("7", "₇"), ("8", "₈"), ("9", "₉"), ("+", "₊"), ("-", "₋"), ("n", "ₙ"), (",", ","), ("a", "ₐ"), ("i", "ᵢ"), ("k", "ₖ"), ("x", "ₓ"), ("m", "ₘ"),
+]
+
+fn is_letter(b: u8) -> bool { (b >= 65u8 && b <= 90u8) || (b >= 97u8 && b <= 122u8) }
+
+/// Byte length of the UTF-8 character that starts at `i`.
+fn char_len(s: str, i: u64) -> u64 {
+    let n: u64 = 1
+    while i + n < s.len() && !s.is_char_boundary(i + n) { n += 1 }
+    n
+}
+
+/// The argument at `i`: a `{...}` group, a command, or one character. Returns (text, next).
+fn argument(s: str, start: u64) -> (str, u64) {
+    let i = start
+    while i < s.len() && s.byte(i) == ' ' { i += 1 }
+    if i >= s.len() { return ("", i) }
+    if s.byte(i) == '{' {
+        let depth: u64 = 0
+        let j = i
+        while j < s.len() {
+            if s.byte(j) == '{' { depth += 1 }
+            if s.byte(j) == '}' {
+                depth -= 1
+                if depth == 0 { return (s[i + 1..j].clone(), j + 1) }
+            }
+            j += 1
+        }
+        return (s[i + 1..s.len()].clone(), s.len())
+    }
+    if s.byte(i) == '\\' {
+        let j = i + 1
+        while j < s.len() && is_letter(s.byte(j)) { j += 1 }
+        return (s[i..j].clone(), j)
+    }
+    let n = char_len(s, i)
+    (s[i..i + n].clone(), i + n)
+}
+
+fn lookup(table: [(str, str)], key: str) -> Option<str> {
+    for pair in table { if pair.0 == key { return .Some(pair.1.clone()) } }
+    .None
+}
+
+/// Writes `text` raised or lowered; falls back to `^(..)` / `_(..)` if a character has no glyph.
+fn script(mut out: str, table: [(str, str)], mark: str, text: str) {
+    let mapped = ""
+    let i: u64 = 0
+    while i < text.len() {
+        let n = char_len(text, i)
+        let .Some(g) = lookup(table, text[i..i + n]) else {
+            out.push(mark)
+            if text.len() > 1 { out.push("("); out.push(text); out.push(")") } else { out.push(text) }
+            return
+        }
+        mapped.push(g)
+        i += n
+    }
+    out.push(mapped)
+}
+
+fn wrapped(s: str) -> str {
+    if s.contains(" ") || s.contains("+") || s.contains("-") { "($s)" } else { s.clone() }
+}
+
+/// Puts a combining overline after every character, so the bar spans the whole argument.
+fn overlined(s: str) -> str {
+    let out = ""
+    let i: u64 = 0
+    while i < s.len() {
+        let n = char_len(s, i)
+        out.push(s[i..i + n])
+        out.push("\u{0305}")
+        i += n
+    }
+    out
+}
+
+/// The body of a pmatrix/bmatrix/vmatrix. A single column is a vector `(a | b | c)`;
+/// a matrix is written row by row, `(1  2 ; 3  4)`. Determinants keep their bars.
+fn matrix(body: str, env: str) -> str {
+    let is_vector = !body.contains("&") && env != "vmatrix"
+    let rows = body.split("\\\\")
+    let out = ""
+    for r in 0..rows.len() {
+        if r > 0 { out.push(if is_vector { " | " } else { " ; " }) }
+        let cells = rows[r].split("&")
+        for c in 0..cells.len() {
+            if c > 0 { out.push("  ") }
+            out.push(math(cells[c].trim()))
+        }
+    }
+    if env == "vmatrix" { "det[$out]" } else { "($out)" }
+}
+
+/// A number, or one symbol with optional raised or lowered characters, needs no brackets.
+fn atom(s: str) -> bool {
+    if s.is_empty() { return true }
+    let i = char_len(s, 0)
+    let digits = true
+    for j in 0..s.len() { if !((s.byte(j) >= '0' && s.byte(j) <= '9') || s.byte(j) == ',') { digits = false } }
+    if digits { return true }
+    while i < s.len() {
+        let n = char_len(s, i)
+        let c = s[i..i + n]
+        if !"⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ₀₁₂₃₄₅₆₇₈₉ₙ\u{0305}\u{20D7}'".contains(c) { return false }
+        i += n
+    }
+    true
+}
+
+/// Brackets for denominators and roots: `1/(2a)`, `√(2π)`.
+fn grouped(s: str) -> str {
+    if atom(s) { s.clone() } else { "($s)" }
+}
+
+fn blackboard(s: str) -> str {
+    match s {
+        "N" => "ℕ",
+        "Z" => "ℤ",
+        "Q" => "ℚ",
+        "R" => "ℝ",
+        "C" => "ℂ",
+        _ => s.clone(),
+    }
+}
+
+pub fn math(s: str) -> str {
+    let out = ""
+    let i: u64 = 0
+    while i < s.len() {
+        let b = s.byte(i)
+        if b == '\\' && i + 1 < s.len() {
+            let j = i + 1
+            while j < s.len() && is_letter(s.byte(j)) { j += 1 }
+            if j == i + 1 {
+                let c = s.byte(j)
+                if c == '\\' { out.push("\n") }
+                else if c == ',' || c == ';' { out.push(" ") }
+                else if c == '{' { out.push("{") }
+                else if c == '}' { out.push("}") }
+                i = j + 1
+                continue
+            }
+            let name = s[i + 1..j].clone()
+            i = j
+            match name {
+                "frac" | "dfrac" | "tfrac" => {
+                    let (a, k) = argument(s, i)
+                    let (c, m) = argument(s, k)
+                    out.push(wrapped(math(a)))
+                    out.push("/")
+                    out.push(grouped(math(c)))
+                    i = m
+                }
+                "sqrt" => {
+                    // `\sqrt[3]{x}` is written ³√x.
+                    if i < s.len() && s.byte(i) == '[' {
+                        let j = i + 1
+                        while j < s.len() && s.byte(j) != ']' { j += 1 }
+                        script(mut out, SUPER, "^", math(s[i + 1..j].clone()))
+                        i = if j < s.len() { j + 1 } else { j }
+                    }
+                    let (a, k) = argument(s, i)
+                    out.push("√")
+                    out.push(grouped(math(a)))
+                    i = k
+                }
+                "mathbb" => {
+                    let (a, k) = argument(s, i)
+                    out.push(blackboard(a))
+                    i = k
+                }
+                "text" | "mathrm" | "operatorname" => {
+                    let (a, k) = argument(s, i)
+                    out.push(math(a))
+                    i = k
+                }
+                "vec" => {
+                    let (a, k) = argument(s, i)
+                    out.push(math(a))
+                    out.push("\u{20D7}")
+                    i = k
+                }
+                "binom" => {
+                    let (a, k) = argument(s, i)
+                    let (c, m) = argument(s, k)
+                    out.push("(${math(a)} über ${math(c)})")
+                    i = m
+                }
+                "overline" | "bar" => {
+                    let (a, k) = argument(s, i)
+                    out.push(overlined(math(a)))
+                    i = k
+                }
+                "begin" => {
+                    let (env, k) = argument(s, i)
+                    i = k
+                    if env.ends_with("matrix") {
+                        let close = "\\end{$env}"
+                        let j = i
+                        while j < s.len() && !s[j..s.len()].starts_with(close) { j += char_len(s, j) }
+                        out.push(matrix(s[i..j].clone(), env))
+                        i = if j < s.len() { j + close.len() } else { j }
+                    }
+                }
+                "end" => {
+                    let (_env, k) = argument(s, i)
+                    i = k
+                }
+                "left" | "right" | "big" | "Big" | "bigl" | "bigr" => {}
+                _ => {
+                    if lookup(SYMBOLS, name) is .Some(sym) { out.push(sym) } else { out.push(name) }
+                }
+            }
+            continue
+        }
+        if b == '^' {
+            let (a, k) = argument(s, i + 1)
+            script(mut out, SUPER, "^", math(a))
+            i = k
+            continue
+        }
+        if b == '_' {
+            let (a, k) = argument(s, i + 1)
+            script(mut out, SUB, "_", math(a))
+            i = k
+            continue
+        }
+        if b == '&' { out.push(" "); i += 1; continue }
+        if b == '{' || b == '}' { i += 1; continue }
+        let n = char_len(s, i)
+        out.push(s[i..i + n])
+        i += n
+    }
+    out
+}
+
+/// A line of prose: converts `\( .. \)` spans and drops bold and code markers.
+pub fn inline_text(line: str) -> str {
+    let out = ""
+    let rest = line.replace("**", "").replace("`", "")
+    let parts = rest.split("\\(")
+    for i in 0..parts.len() {
+        if i == 0 { out.push(parts[i]); continue }
+        let inner = parts[i].split("\\)")
+        out.push(math(inner[0].trim()))
+        for k in 1..inner.len() { out.push(inner[k]) }
+    }
+    out
+}
+
+test "formulas become readable" {
+    assert math("x^2 = -1") == "x² = -1"
+    assert math("\\frac{1}{f} = \\frac{1}{b} + \\frac{1}{g}") == "1/f = 1/b + 1/g"
+    assert math("\\sqrt{a^2 + b^2}") == "√(a² + b²)"
+    assert math("p \\in \\mathbb{Z}") == "p ∈ ℤ"
+    assert math("x_{1,2}") == "x₁,₂"
+    assert math("\\frac{1}{2a}") == "1/(2a)"
+    assert math("\\frac{a}{x^2}") == "a/x²"
+    assert math("\\sqrt[3]{x}") == "³√x"
+    assert math("\\binom{n}{k}") == "(n über k)"
+    assert math("\\overline{z_1 + z_2}") == "z\u{0305}₁\u{0305} \u{0305}+\u{0305} \u{0305}z\u{0305}₂\u{0305}"
+    assert math("\\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix}") == "(1 | 2 | 3)"
+    assert math("A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}") == "A = (1  2 ; 3  4)"
+    assert inline_text("**Regel:** \\( a \\cdot b \\) gilt") == "Regel: a · b gilt"
+}

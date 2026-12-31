@@ -1,0 +1,46 @@
+[
+  {
+    "question": "Welche Zahl ist irrational?",
+    "options": [
+      "√2",
+      "0,25",
+      "2/7",
+      "√9"
+    ],
+    "answer": "√2",
+    "explanation": "Siehe Widerspruchsbeweis."
+  },
+  {
+    "question": "ggT von 48 und 18?",
+    "options": [
+      "6",
+      "3",
+      "9",
+      "12"
+    ],
+    "answer": "6",
+    "explanation": "Euklidischer Algorithmus."
+  },
+  {
+    "question": "100 € +10 %, dann −10 %?",
+    "options": [
+      "99 €",
+      "100 €",
+      "101 €",
+      "90 €"
+    ],
+    "answer": "99 €",
+    "explanation": "1,1 · 0,9 = 0,99."
+  },
+  {
+    "question": "Welche Menge ist überabzählbar?",
+    "options": [
+      "ℝ",
+      "ℕ",
+      "ℤ",
+      "ℚ"
+    ],
+    "answer": "ℝ",
+    "explanation": "Cantors Diagonalargument."
+  }
+]

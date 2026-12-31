@@ -1,0 +1,80 @@
+namespace lernapp
+
+fn all_themes() -> Vec<Theme> needs { std.sys.Fs } { load("data/subjects") }
+
+test "every theme loads, and every tab can be used" {
+    provide { std.sys.Host } {
+        let themes = all_themes()
+        assert themes.len() == 34
+        for t in themes { assert t.problem.is_empty() }
+        let s = State.new(move themes, 7, "")
+        for i in 0..s.themes.len() {
+            on(mut s, .Open(i))
+            let _ = blocks(s.themes[i].content)
+            for q in s.themes[i].questions { assert q.options.contains(q.answer) }
+        }
+    }
+}
+
+test "a missed card comes back and a known card is remembered" {
+    provide { std.sys.Host } {
+        let s = State.new(all_themes(), 7, "")
+        for i in 0..s.themes.len() { if s.themes[i].cards.len() > 1 { on(mut s, .Open(i)); break } }
+        let n = s.deck.len()
+        let first = s.deck[0]
+        on(mut s, .Grade(false))
+        assert s.deck.len() == n && s.deck[n - 1] == first
+        on(mut s, .Grade(true))
+        assert s.deck.len() == n - 1
+        assert s.known.len() == 1
+    }
+}
+
+test "quiz counts one answer per question and matching checks pairs" {
+    provide { std.sys.Host } {
+        let s = State.new(all_themes(), 7, "")
+        for i in 0..s.themes.len() { if s.themes[i].questions.len() > 0 { on(mut s, .Open(i)); break } }
+        let q = s.order[0]
+        let right: u64 = 0
+        for i in 0..s.options.len() { if s.options[i] == s.themes[s.theme].questions[q].answer { right = i } }
+        on(mut s, .Answer(right))
+        on(mut s, .Answer(right))
+        assert s.score == 1
+        on(mut s, .PickTerm(0))
+        on(mut s, .PickDefinition(1))
+        assert s.wrong == 1 && s.solved.len() == 0
+        on(mut s, .PickTerm(0))
+        on(mut s, .PickDefinition(0))
+        assert s.solved.len() == 1
+    }
+}
+
+test "every page draws in a window without a screen" {
+    provide { std.sys.Host } {
+        let s = State.new(all_themes(), 7, "")
+        let w = ui.Scene.open<Msg>(4096, 1100.0, 760.0)
+        let sh = ui.FakeShell {}
+        for i in 0..s.themes.len() {
+            on(mut s, .Open(i))
+            let _ = w.step_with(s, mut sh, ui.OutlineText {}, draw)
+            if s.themes[i].cards.len() == 0 { continue }
+            let tabs: [Tab; 3] = [.Cards, .Quiz, .Match]
+            for tab in tabs {
+                on(mut s, .Show(tab))
+                let _ = w.step_with(s, mut sh, ui.OutlineText {}, draw)
+            }
+        }
+        on(mut s, .Search("energie"))
+        let _ = w.step_with(s, mut sh, ui.OutlineText {}, draw)
+    }
+}
+
+test "maths notes leave no raw TeX on screen" {
+    provide { std.sys.Host } {
+        for t in all_themes() {
+            if t.subject != "Mathematik" { continue }
+            for b in blocks(t.content) { assert !b.text.contains("\\") && !b.text.contains("{pmatrix") }
+            for c in t.cards { assert !inline_text(c.front).contains("\\") && !inline_text(c.back).contains("\\") }
+        }
+    }
+}

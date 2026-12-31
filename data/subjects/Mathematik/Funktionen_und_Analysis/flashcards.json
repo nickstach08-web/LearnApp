@@ -1,0 +1,50 @@
+[
+  {
+    "front": "Definition der Ableitung?",
+    "back": "\\( f'(x) = \\lim_{h \\to 0} \\frac{f(x+h)-f(x)}{h} \\)"
+  },
+  {
+    "front": "Produktregel?",
+    "back": "(uv)' = u'v + uv'"
+  },
+  {
+    "front": "Quotientenregel?",
+    "back": "\\( \\frac{u'v - uv'}{v^2} \\)"
+  },
+  {
+    "front": "Kettenregel?",
+    "back": "äußere Ableitung mal innere Ableitung"
+  },
+  {
+    "front": "Ableitung von ln x?",
+    "back": "1/x"
+  },
+  {
+    "front": "Notwendige Bedingung für ein Extremum?",
+    "back": "f'(x) = 0"
+  },
+  {
+    "front": "Hinreichende Bedingung für einen Wendepunkt?",
+    "back": "f''(x) = 0 und f'''(x) ≠ 0 (oder Vorzeichenwechsel von f'')"
+  },
+  {
+    "front": "Hauptsatz der Integralrechnung?",
+    "back": "\\( \\int_a^b f(x) dx = F(b) - F(a) \\)"
+  },
+  {
+    "front": "Partielle Integration?",
+    "back": "\\( \\int u v' = uv - \\int u' v \\)"
+  },
+  {
+    "front": "Rotationsvolumen um die x-Achse?",
+    "back": "\\( V = \\pi \\int_a^b (f(x))^2 dx \\)"
+  },
+  {
+    "front": "Periode von sin(bx)?",
+    "back": "\\( \\frac{2\\pi}{|b|} \\)"
+  },
+  {
+    "front": "Ist jede stetige Funktion differenzierbar?",
+    "back": "Nein, Beispiel |x| bei 0"
+  }
+]

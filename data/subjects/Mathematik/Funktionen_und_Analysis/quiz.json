@@ -1,0 +1,68 @@
+[
+  {
+    "question": "Ableitung von e^(3x)?",
+    "options": [
+      "3e^(3x)",
+      "e^(3x)",
+      "3x·e^(3x−1)",
+      "e^3"
+    ],
+    "answer": "3e^(3x)",
+    "explanation": "Kettenregel."
+  },
+  {
+    "question": "Ableitung von x · sin x?",
+    "options": [
+      "sin x + x · cos x",
+      "cos x",
+      "x · cos x",
+      "sin x − x · cos x"
+    ],
+    "answer": "sin x + x · cos x",
+    "explanation": "Produktregel."
+  },
+  {
+    "question": "Stammfunktion von 1/x?",
+    "options": [
+      "ln|x|",
+      "−1/x²",
+      "x·ln x",
+      "1/x²"
+    ],
+    "answer": "ln|x|",
+    "explanation": "Sonderfall r = −1."
+  },
+  {
+    "question": "f'(2) = 0 und f''(2) > 0. Was liegt vor?",
+    "options": [
+      "Tiefpunkt",
+      "Hochpunkt",
+      "Wendepunkt",
+      "Sattelpunkt"
+    ],
+    "answer": "Tiefpunkt",
+    "explanation": "Linkskurve mit waagerechter Tangente."
+  },
+  {
+    "question": "Integral von 2x von 0 bis 3?",
+    "options": [
+      "9",
+      "6",
+      "3",
+      "18"
+    ],
+    "answer": "9",
+    "explanation": "Stammfunktion x²."
+  },
+  {
+    "question": "Waagerechte Asymptote von (2x+1)/(x−3)?",
+    "options": [
+      "y = 2",
+      "y = 0",
+      "y = 3",
+      "x = 3"
+    ],
+    "answer": "y = 2",
+    "explanation": "Gleiche Grade: Quotient der Leitkoeffizienten."
+  }
+]

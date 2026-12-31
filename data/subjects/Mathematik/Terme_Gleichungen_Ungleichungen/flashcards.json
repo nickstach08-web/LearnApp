@@ -1,0 +1,46 @@
+[
+  {
+    "front": "pq-Formel für x² + px + q = 0?",
+    "back": "\\( x = -\\frac{p}{2} \\pm \\sqrt{(\\frac{p}{2})^2 - q} \\)"
+  },
+  {
+    "front": "abc-Formel?",
+    "back": "\\( x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a} \\)"
+  },
+  {
+    "front": "Satz von Vieta?",
+    "back": "x₁ + x₂ = −p und x₁ · x₂ = q"
+  },
+  {
+    "front": "Was sagt die Diskriminante?",
+    "back": "D > 0: zwei Lösungen, D = 0: eine, D < 0: keine reelle"
+  },
+  {
+    "front": "Reduzierte kubische Gleichung?",
+    "back": "t³ + pt + q = 0"
+  },
+  {
+    "front": "Diskriminante bei Cardano?",
+    "back": "\\( (\\frac{q}{2})^2 + (\\frac{p}{3})^3 \\)"
+  },
+  {
+    "front": "Newtonverfahren?",
+    "back": "\\( x_{n+1} = x_n - \\frac{f(x_n)}{f'(x_n)} \\)"
+  },
+  {
+    "front": "Was passiert bei Ungleichungen beim Teilen durch eine negative Zahl?",
+    "back": "Das Zeichen dreht sich um"
+  },
+  {
+    "front": "Warum Probe bei Wurzelgleichungen?",
+    "back": "Quadrieren kann Scheinlösungen erzeugen"
+  },
+  {
+    "front": "\\( a^3 - b^3 \\) faktorisiert?",
+    "back": "\\( (a-b)(a^2+ab+b^2) \\)"
+  },
+  {
+    "front": "Basiswechsel beim Logarithmus?",
+    "back": "\\( \\log_b u = \\frac{\\ln u}{\\ln b} \\)"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "title": "Zuordnen",
+  "pairs": [
+    {
+      "term": "Zellkern",
+      "definition": "enthält die DNA"
+    },
+    {
+      "term": "Chloroplast",
+      "definition": "Fotosynthese"
+    },
+    {
+      "term": "Mitochondrium",
+      "definition": "Zellatmung"
+    },
+    {
+      "term": "Ribosom",
+      "definition": "Proteine herstellen"
+    }
+  ]
+}

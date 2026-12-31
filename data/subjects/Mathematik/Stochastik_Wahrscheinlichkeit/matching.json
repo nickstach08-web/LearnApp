@@ -1,0 +1,29 @@
+{
+  "title": "Stochastik",
+  "pairs": [
+    {
+      "term": "Erwartungswert",
+      "definition": "langfristiger Durchschnitt"
+    },
+    {
+      "term": "Varianz",
+      "definition": "mittlere quadratische Abweichung"
+    },
+    {
+      "term": "Laplace",
+      "definition": "alle Ergebnisse gleich wahrscheinlich"
+    },
+    {
+      "term": "Bayes",
+      "definition": "Bedingung umkehren"
+    },
+    {
+      "term": "Median",
+      "definition": "mittlerer Wert der sortierten Liste"
+    },
+    {
+      "term": "Verwerfungsbereich",
+      "definition": "Ergebnisse gegen H₀"
+    }
+  ]
+}

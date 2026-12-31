@@ -1,0 +1,21 @@
+{
+  "title": "Zuordnen",
+  "pairs": [
+    {
+      "term": "Kraft",
+      "definition": "Newton"
+    },
+    {
+      "term": "Energie",
+      "definition": "Joule"
+    },
+    {
+      "term": "Leistung",
+      "definition": "Watt"
+    },
+    {
+      "term": "Druck",
+      "definition": "Pascal"
+    }
+  ]
+}

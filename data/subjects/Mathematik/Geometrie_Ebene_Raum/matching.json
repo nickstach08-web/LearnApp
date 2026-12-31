@@ -1,0 +1,29 @@
+{
+  "title": "Geometrie",
+  "pairs": [
+    {
+      "term": "Trapez",
+      "definition": "(a + c)/2 · h"
+    },
+    {
+      "term": "Kreisfläche",
+      "definition": "πr²"
+    },
+    {
+      "term": "Kegelvolumen",
+      "definition": "πr²h/3"
+    },
+    {
+      "term": "Sinus",
+      "definition": "Gegenkathete / Hypotenuse"
+    },
+    {
+      "term": "Kosinus",
+      "definition": "Ankathete / Hypotenuse"
+    },
+    {
+      "term": "Tangens",
+      "definition": "Gegenkathete / Ankathete"
+    }
+  ]
+}

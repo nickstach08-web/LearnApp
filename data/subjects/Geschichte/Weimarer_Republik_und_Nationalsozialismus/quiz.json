@@ -1,0 +1,24 @@
+[
+  {
+    "question": "Welcher Artikel der Weimarer Verfassung erlaubte Notverordnungen?",
+    "options": [
+      "Artikel 48",
+      "Artikel 1",
+      "Artikel 20",
+      "Artikel 146"
+    ],
+    "answer": "Artikel 48",
+    "explanation": "Er gab dem Reichspräsidenten weitreichende Befugnisse."
+  },
+  {
+    "question": "Was bewirkte das Ermächtigungsgesetz von 1933?",
+    "options": [
+      "Die Regierung konnte Gesetze ohne den Reichstag erlassen",
+      "Das Frauenwahlrecht wurde eingeführt",
+      "Deutschland trat dem Völkerbund bei",
+      "Die Monarchie kehrte zurück"
+    ],
+    "answer": "Die Regierung konnte Gesetze ohne den Reichstag erlassen",
+    "explanation": "Damit war die Gewaltenteilung faktisch aufgehoben."
+  }
+]

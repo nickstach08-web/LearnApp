@@ -1,0 +1,57 @@
+[
+  {
+    "question": "Betrag von (2 | 3 | 6)?",
+    "options": [
+      "7",
+      "11",
+      "49",
+      "5"
+    ],
+    "answer": "7",
+    "explanation": "4 + 9 + 36 = 49."
+  },
+  {
+    "question": "(1 | 0 | 0) × (0 | 1 | 0) = ?",
+    "options": [
+      "(0 | 0 | 1)",
+      "(0 | 0 | −1)",
+      "(1 | 1 | 0)",
+      "0"
+    ],
+    "answer": "(0 | 0 | 1)",
+    "explanation": "Rechte-Hand-Regel."
+  },
+  {
+    "question": "Richtungen nicht kollinear, kein gemeinsamer Punkt?",
+    "options": [
+      "windschief",
+      "parallel",
+      "identisch",
+      "schneidend"
+    ],
+    "answer": "windschief",
+    "explanation": "Nur im Raum möglich."
+  },
+  {
+    "question": "Abstand (0|0|5) zur xy-Ebene?",
+    "options": [
+      "5",
+      "0",
+      "25",
+      "√5"
+    ],
+    "answer": "5",
+    "explanation": "Die xy-Ebene ist z = 0."
+  },
+  {
+    "question": "(1 | 2 | 3) · (4 | −5 | 2) = ?",
+    "options": [
+      "0",
+      "12",
+      "−8",
+      "20"
+    ],
+    "answer": "0",
+    "explanation": "4 − 10 + 6 = 0."
+  }
+]

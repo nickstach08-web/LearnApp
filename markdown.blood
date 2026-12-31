@@ -1,0 +1,56 @@
+/// Splits a `content.md` file into the blocks the window can draw.
+namespace lernapp
+
+@derive(Copy, Eq) pub enum Kind { Title, Heading, Sub, Text, Bullet, Formula, Table, Note }
+
+pub struct Block { kind: Kind, text: str }
+
+fn add(mut out: Vec<Block>, kind: Kind, text: str) {
+    if !text.is_empty() { out.push(Block { kind, text: text.clone() }) }
+}
+
+pub fn blocks(source: str) -> Vec<Block> {
+    let out: Vec<Block> = []
+    let formula = ""
+    let in_formula = false
+    let in_code = false
+    for raw in source.lines() {
+        let line = raw.trim()
+        if in_formula {
+            if line.starts_with("\\]") {
+                in_formula = false
+                for part in math(formula).split("\n") { add(mut out, .Formula, part.trim().clone()) }
+            } else if !line.starts_with("\\begin{align") && !line.starts_with("\\end{align") {
+                formula.push(line)
+                formula.push(" ")
+            }
+            continue
+        }
+        if line.starts_with("```") { in_code = !in_code; continue }
+        if in_code { add(mut out, .Formula, raw.clone()); continue }
+        if line == "\\[" { in_formula = true; formula = ""; continue }
+        if line.is_empty() || line == "---" || line.starts_with("|--") { continue }
+        if line.starts_with("### ") { add(mut out, .Sub, inline_text(line[4..line.len()])) }
+        else if line.starts_with("## ") { add(mut out, .Heading, inline_text(line[3..line.len()])) }
+        else if line.starts_with("# ") { add(mut out, .Title, inline_text(line[2..line.len()])) }
+        else if line.starts_with("- ") { add(mut out, .Bullet, inline_text(line[2..line.len()])) }
+        else if line.starts_with("> ") { add(mut out, .Note, inline_text(line[2..line.len()])) }
+        else if line.starts_with("|") {
+            // Cells are split outside formulas, so `|z|` survives.
+            let cells = inline_text(line).replace(" | ", "    ·    ")
+            let end = if cells.len() > 1 && cells.ends_with("|") { cells.len() - 1 } else { cells.len() }
+            let start: u64 = if end > 0 { 1 } else { 0 }
+            add(mut out, .Table, cells[start..end].trim())
+        }
+        else { add(mut out, .Text, inline_text(line)) }
+    }
+    out
+}
+
+test "markdown splits into blocks" {
+    let b = blocks("# T\n\n- **x** ist \\( x^2 \\)\n\\[\na^2\n\\]\n")
+    assert b.len() == 3
+    assert b[0].kind == .Title
+    assert b[1].text == "x ist x²"
+    assert b[2].text == "a²"
+}

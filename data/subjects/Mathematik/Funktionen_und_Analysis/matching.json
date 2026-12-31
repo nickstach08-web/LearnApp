@@ -1,0 +1,29 @@
+{
+  "title": "Analysis",
+  "pairs": [
+    {
+      "term": "Ableitung",
+      "definition": "lokale Änderungsrate"
+    },
+    {
+      "term": "Integral",
+      "definition": "orientierte Fläche"
+    },
+    {
+      "term": "Wendepunkt",
+      "definition": "Krümmung wechselt"
+    },
+    {
+      "term": "Polstelle",
+      "definition": "senkrechte Asymptote"
+    },
+    {
+      "term": "Stammfunktion",
+      "definition": "F' = f"
+    },
+    {
+      "term": "Ortskurve",
+      "definition": "Weg der Extrempunkte einer Schar"
+    }
+  ]
+}

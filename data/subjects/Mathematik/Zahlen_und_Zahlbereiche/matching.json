@@ -1,0 +1,25 @@
+{
+  "title": "Zahlen",
+  "pairs": [
+    {
+      "term": "ℕ",
+      "definition": "natürliche Zahlen"
+    },
+    {
+      "term": "ℤ",
+      "definition": "ganze Zahlen"
+    },
+    {
+      "term": "ℚ",
+      "definition": "rationale Zahlen"
+    },
+    {
+      "term": "ℝ",
+      "definition": "reelle Zahlen"
+    },
+    {
+      "term": "ℂ",
+      "definition": "komplexe Zahlen"
+    }
+  ]
+}

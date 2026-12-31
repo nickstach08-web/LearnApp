@@ -1,0 +1,21 @@
+{
+  "title": "Zuordnen",
+  "pairs": [
+    {
+      "term": "Proton",
+      "definition": "positiv geladen"
+    },
+    {
+      "term": "Elektron",
+      "definition": "negativ geladen"
+    },
+    {
+      "term": "Neutron",
+      "definition": "ungeladen"
+    },
+    {
+      "term": "Atomkern",
+      "definition": "Protonen und Neutronen"
+    }
+  ]
+}

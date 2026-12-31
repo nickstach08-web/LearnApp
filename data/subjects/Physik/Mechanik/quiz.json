@@ -1,0 +1,24 @@
+[
+  {
+    "question": "Die Geschwindigkeit verdoppelt sich. Was passiert mit der kinetischen Energie?",
+    "options": [
+      "Sie vervierfacht sich",
+      "Sie verdoppelt sich",
+      "Sie bleibt gleich",
+      "Sie halbiert sich"
+    ],
+    "answer": "Sie vervierfacht sich",
+    "explanation": "v geht quadratisch ein."
+  },
+  {
+    "question": "Welche Einheit hat die Arbeit?",
+    "options": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+    ],
+    "answer": "Joule",
+    "explanation": "1 J = 1 N·m."
+  }
+]

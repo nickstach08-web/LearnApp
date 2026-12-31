@@ -1,0 +1,38 @@
+[
+  {
+    "front": "Wann sind zwei Vektoren orthogonal?",
+    "back": "Skalarprodukt = 0"
+  },
+  {
+    "front": "Was liefert das Vektorprodukt?",
+    "back": "Einen Vektor senkrecht zu beiden"
+  },
+  {
+    "front": "Fläche eines Dreiecks mit Vektoren a und b?",
+    "back": "halber Betrag von a × b"
+  },
+  {
+    "front": "Volumen einer dreiseitigen Pyramide?",
+    "back": "ein Sechstel des Betrags des Spatprodukts"
+  },
+  {
+    "front": "Winkel zwischen Gerade und Ebene: sin oder cos?",
+    "back": "Sinus"
+  },
+  {
+    "front": "Was heißt windschief?",
+    "back": "nicht parallel und kein Schnittpunkt"
+  },
+  {
+    "front": "Normalenvektor der Ebene ax + by + cz = d?",
+    "back": "(a | b | c)"
+  },
+  {
+    "front": "Schnittkreisradius Ebene–Kugel?",
+    "back": "\\( \\sqrt{r^2 - d^2} \\)"
+  },
+  {
+    "front": "Verbindungsvektor AB?",
+    "back": "b − a (Spitze minus Fuß)"
+  }
+]

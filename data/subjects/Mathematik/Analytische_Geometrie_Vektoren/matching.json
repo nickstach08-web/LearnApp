@@ -1,0 +1,29 @@
+{
+  "title": "Vektoren",
+  "pairs": [
+    {
+      "term": "Stützvektor",
+      "definition": "führt zu einem Punkt der Geraden"
+    },
+    {
+      "term": "Richtungsvektor",
+      "definition": "gibt den Verlauf an"
+    },
+    {
+      "term": "Normalenvektor",
+      "definition": "steht senkrecht auf der Ebene"
+    },
+    {
+      "term": "Skalarprodukt",
+      "definition": "Ergebnis ist eine Zahl"
+    },
+    {
+      "term": "Spatprodukt",
+      "definition": "Volumen"
+    },
+    {
+      "term": "kollinear",
+      "definition": "Vielfache voneinander"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "front": "Wann ist AB definiert?",
+    "back": "Spaltenzahl von A = Zeilenzahl von B"
+  },
+  {
+    "front": "Determinante 2×2?",
+    "back": "ad − bc"
+  },
+  {
+    "front": "Wann ist A invertierbar?",
+    "back": "wenn det A ≠ 0"
+  },
+  {
+    "front": "Eigenwertgleichung?",
+    "back": "Av = λv mit v ≠ 0"
+  },
+  {
+    "front": "Spalten einer Abbildungsmatrix?",
+    "back": "Bilder der Einheitsvektoren"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "question": "Lösungen von x² − 5x + 6 = 0?",
+    "options": [
+      "2 und 3",
+      "−2 und −3",
+      "1 und 6",
+      "−1 und 6"
+    ],
+    "answer": "2 und 3",
+    "explanation": "Vieta: Summe 5, Produkt 6."
+  },
+  {
+    "question": "Wie viele reelle Lösungen hat x² + 2x + 5 = 0?",
+    "options": [
+      "keine",
+      "eine",
+      "zwei",
+      "unendlich viele"
+    ],
+    "answer": "keine",
+    "explanation": "D = 4 − 20 < 0."
+  },
+  {
+    "question": "Lösungen von x³ = 9x?",
+    "options": [
+      "−3, 0 und 3",
+      "nur 3",
+      "−3 und 3",
+      "0 und 9"
+    ],
+    "answer": "−3, 0 und 3",
+    "explanation": "Ausklammern statt durch x teilen."
+  },
+  {
+    "question": "Lösungsmenge von −2x < 6?",
+    "options": [
+      "x > −3",
+      "x < −3",
+      "x > 3",
+      "x < 3"
+    ],
+    "answer": "x > −3",
+    "explanation": "Teilen durch −2 dreht das Zeichen."
+  },
+  {
+    "question": "Ab welchem Grad gibt es keine allgemeine Wurzelformel?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": "5",
+    "explanation": "Satz von Abel-Ruffini."
+  }
+]

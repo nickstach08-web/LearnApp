@@ -1,0 +1,29 @@
+{
+  "title": "Gleichungen",
+  "pairs": [
+    {
+      "term": "Vieta",
+      "definition": "x₁ · x₂ = q"
+    },
+    {
+      "term": "Diskriminante",
+      "definition": "b² − 4ac"
+    },
+    {
+      "term": "Substitution",
+      "definition": "z = x²"
+    },
+    {
+      "term": "Nullprodukt",
+      "definition": "ein Faktor ist 0"
+    },
+    {
+      "term": "Cardano",
+      "definition": "Gleichungen 3. Grades"
+    },
+    {
+      "term": "Gauß",
+      "definition": "Stufenform"
+    }
+  ]
+}
