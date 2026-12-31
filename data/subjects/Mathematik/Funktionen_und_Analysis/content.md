@@ -7,8 +7,8 @@ Lehrplanbezug: Leitideen „Messen“ und „Funktionaler Zusammenhang“. Einf�
 Eine Funktion ordnet jedem \( x \) der Definitionsmenge genau einen Wert \( f(x) \) zu.
 
 - Nullstelle: \( f(x)=0 \). y-Achsenabschnitt: \( f(0) \).
-- Achsensymmetrie zur y-Achse: \( f(-x)=f(x) \)
-- Punktsymmetrie zum Ursprung: \( f(-x)=-f(x) \)
+- Achsensymmetrie zur y-Achse: \( f(-x)=f(x) \) Ausschliesslich gerade Exponenten 
+- Punktsymmetrie zum Ursprung: \( f(-x)=-f(x) \) Ausschliesslich ungerade Exponenten
 - Umkehrbar ist \( f \), wenn jeder Funktionswert nur einmal vorkommt, z. B. bei strenger Monotonie.
 
 ### Transformationen
