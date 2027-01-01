@@ -1,0 +1,134 @@
+[
+  {
+    "question": "Formel für die Stoffmenge?",
+    "options": [
+      "n = m/M",
+      "n = M/m",
+      "n = m·M",
+      "n = V·m"
+    ],
+    "answer": "n = m/M",
+    "explanation": "Einheit mol."
+  },
+  {
+    "question": "Molare Masse von Wasser?",
+    "options": [
+      "18 g/mol",
+      "16 g/mol",
+      "2 g/mol",
+      "20 g/mol"
+    ],
+    "answer": "18 g/mol",
+    "explanation": "2·1 + 16."
+  },
+  {
+    "question": "Ein Katalysator …",
+    "options": [
+      "senkt die Aktivierungsenergie",
+      "wird verbraucht",
+      "erzeugt Energie",
+      "verschiebt die Masse"
+    ],
+    "answer": "senkt die Aktivierungsenergie",
+    "explanation": "Liegt am Ende wieder vor."
+  },
+  {
+    "question": "Exotherm heißt …",
+    "options": [
+      "Energie wird abgegeben",
+      "Energie wird aufgenommen",
+      "kein Umsatz",
+      "nur Licht"
+    ],
+    "answer": "Energie wird abgegeben",
+    "explanation": "Wärme frei."
+  },
+  {
+    "question": "Stoffmengenkonzentration?",
+    "options": [
+      "c = n/V",
+      "c = V/n",
+      "c = m·V",
+      "c = n·V"
+    ],
+    "answer": "c = n/V",
+    "explanation": "mol/l."
+  },
+  {
+    "question": "2 H₂ + O₂ → ?",
+    "options": [
+      "2 H₂O",
+      "H₂O₂",
+      "H₂O",
+      "2 HO"
+    ],
+    "answer": "2 H₂O",
+    "explanation": "Ausgeglichen."
+  },
+  {
+    "question": "Avogadro-Konstante ungefähr?",
+    "options": [
+      "6,022·10²³ pro mol",
+      "3·10⁸ pro mol",
+      "9,81 pro mol",
+      "1,6·10⁻¹⁹ pro mol"
+    ],
+    "answer": "6,022·10²³ pro mol",
+    "explanation": "Teilchen je mol."
+  },
+  {
+    "question": "Bei Redoxreaktionen werden übertragen …",
+    "options": [
+      "Elektronen",
+      "Protonen",
+      "Neutronen",
+      "Kerne"
+    ],
+    "answer": "Elektronen",
+    "explanation": "Oxidation ist Abgabe."
+  },
+  {
+    "question": "Molmasse von CO₂?",
+    "options": [
+      "44 g/mol",
+      "28 g/mol",
+      "32 g/mol",
+      "12 g/mol"
+    ],
+    "answer": "44 g/mol",
+    "explanation": "12 + 2·16."
+  },
+  {
+    "question": "Molares Volumen idealer Gase bei Normbedingungen?",
+    "options": [
+      "22,4 l/mol",
+      "1 l/mol",
+      "100 l/mol",
+      "18 l/mol"
+    ],
+    "answer": "22,4 l/mol",
+    "explanation": "0 °C und 1013 hPa."
+  },
+  {
+    "question": "Stoffmenge von 36 g Wasser?",
+    "options": [
+      "2 mol",
+      "1 mol",
+      "36 mol",
+      "0,5 mol"
+    ],
+    "answer": "2 mol",
+    "explanation": "36 durch 18."
+  },
+  {
+    "question": "Oxidation ist …",
+    "options": [
+      "Elektronenabgabe",
+      "Elektronenaufnahme",
+      "Protonenabgabe",
+      "Neutronenaufnahme"
+    ],
+    "answer": "Elektronenabgabe",
+    "explanation": "Merke: OIL RIG."
+  }
+]

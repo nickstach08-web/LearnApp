@@ -1,0 +1,134 @@
+[
+  {
+    "question": "Alphastrahlung besteht aus …",
+    "options": [
+      "Heliumkernen",
+      "Elektronen",
+      "Photonen",
+      "Neutronen"
+    ],
+    "answer": "Heliumkernen",
+    "explanation": "2 Protonen, 2 Neutronen."
+  },
+  {
+    "question": "Gammastrahlung ist …",
+    "options": [
+      "elektromagnetisch",
+      "ein Elektronenstrom",
+      "ein Heliumkern",
+      "Schall"
+    ],
+    "answer": "elektromagnetisch",
+    "explanation": "Hochenergetische Photonen."
+  },
+  {
+    "question": "Nach zwei Halbwertszeiten bleibt …",
+    "options": [
+      "ein Viertel",
+      "die Hälfte",
+      "nichts",
+      "ein Achtel"
+    ],
+    "answer": "ein Viertel",
+    "explanation": "½ · ½."
+  },
+  {
+    "question": "Wer erklärte den Photoeffekt?",
+    "options": [
+      "Einstein",
+      "Bohr",
+      "Newton",
+      "Curie"
+    ],
+    "answer": "Einstein",
+    "explanation": "Lichtquanten."
+  },
+  {
+    "question": "Uran-235 wird genutzt für …",
+    "options": [
+      "Kernspaltung",
+      "Kernfusion",
+      "Photosynthese",
+      "Elektrolyse"
+    ],
+    "answer": "Kernspaltung",
+    "explanation": "Kettenreaktion."
+  },
+  {
+    "question": "Energiequelle der Sonne?",
+    "options": [
+      "Kernfusion",
+      "Kernspaltung",
+      "Verbrennung",
+      "Radiowellen"
+    ],
+    "answer": "Kernfusion",
+    "explanation": "Wasserstoff zu Helium."
+  },
+  {
+    "question": "Beta-minus-Zerfall: die Ordnungszahl …",
+    "options": [
+      "steigt um 1",
+      "sinkt um 1",
+      "sinkt um 2",
+      "bleibt"
+    ],
+    "answer": "steigt um 1",
+    "explanation": "Neutron wird Proton."
+  },
+  {
+    "question": "Alphazerfall: die Massenzahl …",
+    "options": [
+      "sinkt um 4",
+      "sinkt um 2",
+      "steigt um 4",
+      "bleibt"
+    ],
+    "answer": "sinkt um 4",
+    "explanation": "Heliumkern."
+  },
+  {
+    "question": "Einheit der Aktivität?",
+    "options": [
+      "Becquerel",
+      "Sievert",
+      "Gray",
+      "Tesla"
+    ],
+    "answer": "Becquerel",
+    "explanation": "Zerfälle pro Sekunde."
+  },
+  {
+    "question": "Teilchen ohne Ladung im Kern?",
+    "options": [
+      "Neutron",
+      "Proton",
+      "Elektron",
+      "Positron"
+    ],
+    "answer": "Neutron",
+    "explanation": "Nukleon."
+  },
+  {
+    "question": "E = mc² beschreibt …",
+    "options": [
+      "Äquivalenz von Masse und Energie",
+      "den Photoeffekt",
+      "das Ohmsche Gesetz",
+      "die Fallbewegung"
+    ],
+    "answer": "Äquivalenz von Masse und Energie",
+    "explanation": "Massendefekt."
+  },
+  {
+    "question": "Wodurch wird γ-Strahlung stark geschwächt?",
+    "options": [
+      "dickes Blei",
+      "ein Blatt Papier",
+      "dünne Folie",
+      "Luft allein"
+    ],
+    "answer": "dickes Blei",
+    "explanation": "Hohe Durchdringung."
+  }
+]

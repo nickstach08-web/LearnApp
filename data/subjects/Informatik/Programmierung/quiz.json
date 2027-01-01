@@ -1,0 +1,134 @@
+[
+  {
+    "question": "Ein Objekt ist …",
+    "options": [
+      "eine Instanz einer Klasse",
+      "eine Schleife",
+      "ein Datentyp für Zahlen",
+      "eine Datei"
+    ],
+    "answer": "eine Instanz einer Klasse",
+    "explanation": "OOP."
+  },
+  {
+    "question": "Kapselung bedeutet …",
+    "options": [
+      "Zugriff auf Daten begrenzen",
+      "Code kopieren",
+      "Klassen löschen",
+      "schneller rechnen"
+    ],
+    "answer": "Zugriff auf Daten begrenzen",
+    "explanation": "Über Methoden."
+  },
+  {
+    "question": "Vererbung bedeutet …",
+    "options": [
+      "Klasse übernimmt Eigenschaften",
+      "Objekte werden gelöscht",
+      "Variablen tauschen",
+      "Daten speichern"
+    ],
+    "answer": "Klasse übernimmt Eigenschaften",
+    "explanation": "Unterklasse."
+  },
+  {
+    "question": "Welche Schleife prüft vor jedem Durchlauf?",
+    "options": [
+      "while",
+      "do-while",
+      "if",
+      "switch"
+    ],
+    "answer": "while",
+    "explanation": "Kopfgesteuert."
+  },
+  {
+    "question": "Datentyp für wahr/falsch?",
+    "options": [
+      "boolean",
+      "int",
+      "float",
+      "string"
+    ],
+    "answer": "boolean",
+    "explanation": "Zwei Werte."
+  },
+  {
+    "question": "Ein Konstruktor …",
+    "options": [
+      "erzeugt und initialisiert Objekte",
+      "löscht Objekte",
+      "sortiert",
+      "druckt"
+    ],
+    "answer": "erzeugt und initialisiert Objekte",
+    "explanation": "Beim Anlegen."
+  },
+  {
+    "question": "Ein Parameter ist …",
+    "options": [
+      "eine Eingabe einer Funktion",
+      "ihr Name",
+      "ihr Ergebnis",
+      "ein Kommentar"
+    ],
+    "answer": "eine Eingabe einer Funktion",
+    "explanation": "Übergabewert."
+  },
+  {
+    "question": "Polymorphie: gleicher Aufruf …",
+    "options": [
+      "unterschiedliches Verhalten",
+      "immer Fehler",
+      "gleicher Speicherplatz",
+      "keine Wirkung"
+    ],
+    "answer": "unterschiedliches Verhalten",
+    "explanation": "Je nach Objekttyp."
+  },
+  {
+    "question": "Welche Struktur ist eine Auswahl?",
+    "options": [
+      "if/else",
+      "for",
+      "Variable",
+      "Array"
+    ],
+    "answer": "if/else",
+    "explanation": "Verzweigung."
+  },
+  {
+    "question": "Was liefert 7 modulo 3?",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "answer": "1",
+    "explanation": "Rest der Division."
+  },
+  {
+    "question": "Index des ersten Elements in Python und Java?",
+    "options": [
+      "0",
+      "1",
+      "−1",
+      "2"
+    ],
+    "answer": "0",
+    "explanation": "Nullbasiert."
+  },
+  {
+    "question": "Eine Methode gehört zu …",
+    "options": [
+      "einer Klasse",
+      "einem Kommentar",
+      "einem Zahlentyp allein",
+      "einer Schleife"
+    ],
+    "answer": "einer Klasse",
+    "explanation": "Verhalten von Objekten."
+  }
+]

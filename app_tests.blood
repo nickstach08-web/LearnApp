@@ -58,7 +58,7 @@ test "every page draws in a window without a screen" {
             on(mut s, .Open(i))
             let _ = w.step_with(s, mut sh, ui.OutlineText {}, draw)
             if s.themes[i].cards.len() == 0 { continue }
-            let tabs: [Tab; 3] = [.Cards, .Quiz, .Match]
+            let tabs: [Tab; 4] = [.Cards, .Quiz, .Match, .Practice]
             for tab in tabs {
                 on(mut s, .Show(tab))
                 let _ = w.step_with(s, mut sh, ui.OutlineText {}, draw)
@@ -76,5 +76,22 @@ test "maths notes leave no raw TeX on screen" {
             for b in blocks(t.content) { assert !b.text.contains("\\") && !b.text.contains("{pmatrix") }
             for c in t.cards { assert !inline_text(c.front).contains("\\") && !inline_text(c.back).contains("\\") }
         }
+    }
+}
+
+test "practice tasks and quiz rounds work for many seeds" {
+    provide { std.sys.Host } {
+        let themes = all_themes()
+        for t in themes {
+            assert t.questions.len() >= 10
+            if t.subject != "Mathematik" { continue }
+            let r = std.rand.seeded(1)
+            for _i in 0..500 {
+                let made = task_for(t.name, mut r)
+                assert made.is_some()
+            }
+        }
+        let s = State.new(move themes, 3, "")
+        assert s.order.len() == 10
     }
 }

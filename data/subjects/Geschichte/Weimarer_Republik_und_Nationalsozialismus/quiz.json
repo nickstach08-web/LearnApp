@@ -20,5 +20,115 @@
     ],
     "answer": "Die Regierung konnte Gesetze ohne den Reichstag erlassen",
     "explanation": "Damit war die Gewaltenteilung faktisch aufgehoben."
+  },
+  {
+    "question": "Ausrufung der Republik?",
+    "options": [
+      "9. November 1918",
+      "11. November 1919",
+      "30. Januar 1933",
+      "8. Mai 1945"
+    ],
+    "answer": "9. November 1918",
+    "explanation": "Scheidemann."
+  },
+  {
+    "question": "Artikel für Notverordnungen?",
+    "options": [
+      "Art. 48",
+      "Art. 1",
+      "Art. 20",
+      "Art. 231"
+    ],
+    "answer": "Art. 48",
+    "explanation": "Recht des Reichspräsidenten."
+  },
+  {
+    "question": "Jahr der Hyperinflation?",
+    "options": [
+      "1923",
+      "1929",
+      "1919",
+      "1932"
+    ],
+    "answer": "1923",
+    "explanation": "Ruhrbesetzung."
+  },
+  {
+    "question": "Hitler wird Reichskanzler am …",
+    "options": [
+      "30. Januar 1933",
+      "23. März 1933",
+      "9. November 1923",
+      "1. September 1939"
+    ],
+    "answer": "30. Januar 1933",
+    "explanation": "Ernennung durch Hindenburg."
+  },
+  {
+    "question": "Ermächtigungsgesetz?",
+    "options": [
+      "23. März 1933",
+      "27. Februar 1933",
+      "15. September 1935",
+      "9. November 1938"
+    ],
+    "answer": "23. März 1933",
+    "explanation": "Gesetzgebung an die Regierung."
+  },
+  {
+    "question": "Nürnberger Gesetze?",
+    "options": [
+      "1935",
+      "1933",
+      "1938",
+      "1942"
+    ],
+    "answer": "1935",
+    "explanation": "Entrechtung der Juden."
+  },
+  {
+    "question": "Beginn des Zweiten Weltkriegs in Europa?",
+    "options": [
+      "1. September 1939",
+      "22. Juni 1941",
+      "1. August 1914",
+      "7. Dezember 1941"
+    ],
+    "answer": "1. September 1939",
+    "explanation": "Überfall auf Polen."
+  },
+  {
+    "question": "Wannsee-Konferenz?",
+    "options": [
+      "Januar 1942",
+      "September 1935",
+      "August 1939",
+      "Februar 1945"
+    ],
+    "answer": "Januar 1942",
+    "explanation": "Organisation des Völkermords."
+  },
+  {
+    "question": "Attentat Stauffenbergs?",
+    "options": [
+      "20. Juli 1944",
+      "9. November 1939",
+      "1. Mai 1945",
+      "18. Februar 1943"
+    ],
+    "answer": "20. Juli 1944",
+    "explanation": "Wolfsschanze."
+  },
+  {
+    "question": "Die Weiße Rose war …",
+    "options": [
+      "eine studentische Widerstandsgruppe",
+      "eine Partei",
+      "eine SS-Einheit",
+      "ein Friedensvertrag"
+    ],
+    "answer": "eine studentische Widerstandsgruppe",
+    "explanation": "Geschwister Scholl."
   }
 ]

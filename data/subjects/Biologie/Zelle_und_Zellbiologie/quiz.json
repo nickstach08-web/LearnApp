@@ -20,5 +20,104 @@
     ],
     "answer": "Zwei genetisch gleiche Zellen",
     "explanation": "Keimzellen entstehen durch Meiose."
+  },
+  {
+    "question": "Welche Ribosomen haben Prokaryoten?",
+    "options": [
+      "70S",
+      "80S",
+      "90S",
+      "keine"
+    ],
+    "answer": "70S",
+    "explanation": "80S gehören ins Cytoplasma der Eukaryoten."
+  },
+  {
+    "question": "Wo läuft die Fotosynthese ab?",
+    "options": [
+      "Chloroplasten",
+      "Mitochondrien",
+      "Golgi-Apparat",
+      "Lysosomen"
+    ],
+    "answer": "Chloroplasten",
+    "explanation": "Thylakoide und Stroma."
+  },
+  {
+    "question": "Welches Organell verpackt und sortiert Proteine?",
+    "options": [
+      "Golgi-Apparat",
+      "Zellkern",
+      "Vakuole",
+      "Ribosom"
+    ],
+    "answer": "Golgi-Apparat",
+    "explanation": "Versandstation."
+  },
+  {
+    "question": "Woraus besteht die pflanzliche Zellwand vor allem?",
+    "options": [
+      "Cellulose",
+      "Chitin",
+      "Murein",
+      "Glykogen"
+    ],
+    "answer": "Cellulose",
+    "explanation": "Chitin bei Pilzen."
+  },
+  {
+    "question": "Welcher Transport braucht ATP?",
+    "options": [
+      "aktiver Transport",
+      "Diffusion",
+      "Osmose",
+      "erleichterte Diffusion"
+    ],
+    "answer": "aktiver Transport",
+    "explanation": "Gegen das Gefälle."
+  },
+  {
+    "question": "Ergebnis der Mitose?",
+    "options": [
+      "zwei genetisch gleiche Zellen",
+      "vier haploide Zellen",
+      "eine Zygote",
+      "zwei haploide Zellen"
+    ],
+    "answer": "zwei genetisch gleiche Zellen",
+    "explanation": "Wachstum und Reparatur."
+  },
+  {
+    "question": "Beleg für die Endosymbiontentheorie?",
+    "options": [
+      "eigene ringförmige DNA",
+      "Zellwand",
+      "Zellkern",
+      "Cytoskelett"
+    ],
+    "answer": "eigene ringförmige DNA",
+    "explanation": "Auch 70S-Ribosomen."
+  },
+  {
+    "question": "Was macht das raue ER?",
+    "options": [
+      "Proteinsynthese mit Ribosomen",
+      "Lipidsynthese",
+      "Zellatmung",
+      "Verdauung"
+    ],
+    "answer": "Proteinsynthese mit Ribosomen",
+    "explanation": "Ribosomen machen es rau."
+  },
+  {
+    "question": "Haben Bakterien einen Zellkern?",
+    "options": [
+      "Nein",
+      "Ja",
+      "manchmal zwei",
+      "nur im Alter"
+    ],
+    "answer": "Nein",
+    "explanation": "Nukleoid."
   }
 ]

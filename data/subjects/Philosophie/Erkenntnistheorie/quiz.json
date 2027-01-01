@@ -1,0 +1,134 @@
+[
+  {
+    "question": "Cogito ergo sum stammt von …",
+    "options": [
+      "Descartes",
+      "Hume",
+      "Kant",
+      "Locke"
+    ],
+    "answer": "Descartes",
+    "explanation": "Rationalismus."
+  },
+  {
+    "question": "Tabula rasa verbindet man mit …",
+    "options": [
+      "Locke",
+      "Leibniz",
+      "Platon",
+      "Popper"
+    ],
+    "answer": "Locke",
+    "explanation": "Empirismus."
+  },
+  {
+    "question": "Kausalität als Gewohnheit:",
+    "options": [
+      "Hume",
+      "Descartes",
+      "Spinoza",
+      "Habermas"
+    ],
+    "answer": "Hume",
+    "explanation": "Skepsis."
+  },
+  {
+    "question": "Kant: Gedanken ohne Inhalt sind …",
+    "options": [
+      "leer",
+      "blind",
+      "falsch",
+      "wahr"
+    ],
+    "answer": "leer",
+    "explanation": "Anschauungen ohne Begriffe sind blind."
+  },
+  {
+    "question": "Popper fordert von Theorien …",
+    "options": [
+      "Falsifizierbarkeit",
+      "Beweisbarkeit",
+      "Beliebtheit",
+      "Alter"
+    ],
+    "answer": "Falsifizierbarkeit",
+    "explanation": "Kritischer Rationalismus."
+  },
+  {
+    "question": "Kuhn spricht von …",
+    "options": [
+      "Paradigmenwechseln",
+      "Falsifikation",
+      "Monaden",
+      "Ideenlehre"
+    ],
+    "answer": "Paradigmenwechseln",
+    "explanation": "Wissenschaftsgeschichte."
+  },
+  {
+    "question": "Wahr ist, was mit den Tatsachen übereinstimmt:",
+    "options": [
+      "Korrespondenztheorie",
+      "Kohärenztheorie",
+      "Konsenstheorie",
+      "Pragmatismus"
+    ],
+    "answer": "Korrespondenztheorie",
+    "explanation": "Übereinstimmung."
+  },
+  {
+    "question": "Hauptquelle für den Rationalismus?",
+    "options": [
+      "Vernunft",
+      "Sinne",
+      "Tradition",
+      "Gefühl"
+    ],
+    "answer": "Vernunft",
+    "explanation": "Gegensatz: Empirismus."
+  },
+  {
+    "question": "Das Ding an sich heißt bei Kant auch …",
+    "options": [
+      "Noumenon",
+      "Phänomen",
+      "Kategorie",
+      "Maxime"
+    ],
+    "answer": "Noumenon",
+    "explanation": "Nicht erfahrbar."
+  },
+  {
+    "question": "Autor der Kritik der reinen Vernunft?",
+    "options": [
+      "Kant",
+      "Hume",
+      "Descartes",
+      "Aristoteles"
+    ],
+    "answer": "Kant",
+    "explanation": "1781."
+  },
+  {
+    "question": "Skeptizismus bedeutet …",
+    "options": [
+      "Zweifel an sicherem Wissen",
+      "blinden Glauben",
+      "reine Erfahrung",
+      "Pflichtethik"
+    ],
+    "answer": "Zweifel an sicherem Wissen",
+    "explanation": "Kritische Prüfung."
+  },
+  {
+    "question": "Empirismus: Erkenntnis beginnt mit …",
+    "options": [
+      "Erfahrung",
+      "angeborenen Ideen",
+      "Offenbarung",
+      "Logik allein"
+    ],
+    "answer": "Erfahrung",
+    "explanation": "Sinneswahrnehmung."
+  }
+]

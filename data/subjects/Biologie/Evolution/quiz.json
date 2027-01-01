@@ -1,0 +1,145 @@
+[
+  {
+    "question": "Was liefert neue genetische Variation ursprünglich?",
+    "options": [
+      "Mutation",
+      "Selektion",
+      "Isolation",
+      "Gendrift"
+    ],
+    "answer": "Mutation",
+    "explanation": "Rekombination mischt Vorhandenes."
+  },
+  {
+    "question": "Zufällige Änderung von Allelhäufigkeiten heißt …",
+    "options": [
+      "Gendrift",
+      "Selektion",
+      "Mutation",
+      "Konvergenz"
+    ],
+    "answer": "Gendrift",
+    "explanation": "Wirkt stark in kleinen Populationen."
+  },
+  {
+    "question": "Gleicher Grundbauplan, gleiche Herkunft:",
+    "options": [
+      "Homologie",
+      "Analogie",
+      "Konvergenz",
+      "Mimikry"
+    ],
+    "answer": "Homologie",
+    "explanation": "Wirbeltiergliedmaßen."
+  },
+  {
+    "question": "Ähnliche Funktion, unabhängige Entstehung:",
+    "options": [
+      "Analogie",
+      "Homologie",
+      "Rudiment",
+      "Atavismus"
+    ],
+    "answer": "Analogie",
+    "explanation": "Konvergenz."
+  },
+  {
+    "question": "Artbildung durch geografische Trennung?",
+    "options": [
+      "allopatrisch",
+      "sympatrisch",
+      "künstlich",
+      "parallel"
+    ],
+    "answer": "allopatrisch",
+    "explanation": "Räumliche Isolation."
+  },
+  {
+    "question": "Brückentier zwischen Reptilien und Vögeln?",
+    "options": [
+      "Archaeopteryx",
+      "Wal",
+      "Fledermaus",
+      "Pinguin"
+    ],
+    "answer": "Archaeopteryx",
+    "explanation": "Merkmale beider Gruppen."
+  },
+  {
+    "question": "Lamarck nahm an …",
+    "options": [
+      "Vererbung erworbener Eigenschaften",
+      "natürliche Selektion",
+      "Gendrift",
+      "DNA-Vergleiche"
+    ],
+    "answer": "Vererbung erworbener Eigenschaften",
+    "explanation": "Heute widerlegt."
+  },
+  {
+    "question": "Wer formulierte neben Darwin die Selektionstheorie?",
+    "options": [
+      "Wallace",
+      "Mendel",
+      "Linné",
+      "Watson"
+    ],
+    "answer": "Wallace",
+    "explanation": "Zeitgleich."
+  },
+  {
+    "question": "Ein plötzlich kleiner Bestand nach einer Katastrophe:",
+    "options": [
+      "Flaschenhalseffekt",
+      "Gründereffekt",
+      "Balz",
+      "Anpassung"
+    ],
+    "answer": "Flaschenhalseffekt",
+    "explanation": "Vielfalt geht verloren."
+  },
+  {
+    "question": "Was bedeutet „Fitness“ in der Evolutionsbiologie?",
+    "options": [
+      "Fortpflanzungserfolg",
+      "Muskelkraft",
+      "Lebensalter allein",
+      "Körpergröße"
+    ],
+    "answer": "Fortpflanzungserfolg",
+    "explanation": "Weitergabe eigener Gene."
+  },
+  {
+    "question": "Bakterien werden resistent vor allem durch …",
+    "options": [
+      "Selektion vorhandener Varianten",
+      "Gewöhnung einzelner Zellen",
+      "Willen",
+      "Training"
+    ],
+    "answer": "Selektion vorhandener Varianten",
+    "explanation": "Resistente vermehren sich."
+  },
+  {
+    "question": "Ein funktionslos gewordenes Merkmal heißt …",
+    "options": [
+      "Rudiment",
+      "Homologie",
+      "Analogie",
+      "Brückentier"
+    ],
+    "answer": "Rudiment",
+    "explanation": "Zum Beispiel beim Menschen der Weisheitszahn."
+  },
+  {
+    "question": "Welche Art ist der moderne Mensch?",
+    "options": [
+      "Homo sapiens",
+      "Homo habilis",
+      "Homo erectus",
+      "Australopithecus"
+    ],
+    "answer": "Homo sapiens",
+    "explanation": "Heutige Art."
+  }
+]

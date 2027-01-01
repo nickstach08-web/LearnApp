@@ -1,6 +1,6 @@
 namespace lernapp
 
-@derive(Copy, Eq) pub enum Tab { Notes, Cards, Quiz, Match }
+@derive(Copy, Eq) pub enum Tab { Notes, Cards, Quiz, Match, Practice }
 
 @derive(Eq) pub enum Msg {
     Subject(u64)
@@ -14,6 +14,8 @@ namespace lernapp
     Next
     PickTerm(u64)
     PickDefinition(u64)
+    NewTask
+    Reveal
 }
 
 pub struct State {
@@ -40,9 +42,13 @@ pub struct State {
     /// Cards answered with "Knew it", saved between starts.
     known: Set<str>
     changed: bool
+    task: Option<Task>
+    revealed: bool
 }
 
 const NONE: u64 = 999999
+/// A quiz round asks at most this many questions, drawn at random.
+const ROUND: u64 = 10
 
 fn State.new(move themes: Vec<Theme>, seed: u64, saved: str) -> State {
     let subjects: Vec<str> = []
@@ -53,7 +59,7 @@ fn State.new(move themes: Vec<Theme>, seed: u64, saved: str) -> State {
         themes, subjects, subject: 0, theme: 0, tab: .Notes, search: "",
         rng: std.rand.seeded(seed), deck: [], flipped: false, order: [], question: 0,
         options: [], picked: "", score: 0, terms: [], definitions: [], term: NONE,
-        solved: [], wrong: 0, known, changed: false,
+        solved: [], wrong: 0, known, changed: false, task: .None, revealed: false,
     }
     if s.themes.len() > 0 { open(mut s, 0) }
     s
@@ -93,7 +99,9 @@ fn load_options(mut s: State) {
 
 fn new_quiz(mut s: State) {
     let n = s.themes[s.theme].questions.len()
-    s.order = numbers(mut s.rng, n)
+    let order: Vec<u64> = []
+    for i in numbers(mut s.rng, n) { if order.len() < ROUND { order.push(i) } }
+    s.order = move order
     s.question = 0
     s.score = 0
     load_options(mut s)
@@ -108,6 +116,12 @@ fn new_matching(mut s: State) {
     s.wrong = 0
 }
 
+fn new_task(mut s: State) {
+    let name = s.themes[s.theme].name.clone()
+    s.task = task_for(name, mut s.rng)
+    s.revealed = false
+}
+
 fn open(mut s: State, theme: u64) {
     s.theme = theme
     s.tab = .Notes
@@ -117,6 +131,7 @@ fn open(mut s: State, theme: u64) {
     new_deck(mut s, false)
     new_quiz(mut s)
     new_matching(mut s)
+    new_task(mut s)
 }
 
 fn on(mut s: State, move msg: Msg) {
@@ -151,6 +166,7 @@ fn on(mut s: State, move msg: Msg) {
             .Quiz => new_quiz(mut s)
             .Match => new_matching(mut s)
             .Notes => {}
+            .Practice => new_task(mut s)
         }
         .Answer(i) => {
             if !s.picked.is_empty() || i >= s.options.len() { return }
@@ -165,6 +181,8 @@ fn on(mut s: State, move msg: Msg) {
             if s.term == i { s.solved.push(i) } else { s.wrong += 1 }
             s.term = NONE
         }
+        .NewTask => new_task(mut s)
+        .Reveal => s.revealed = true
     }
 }
 
@@ -277,16 +295,18 @@ fn theme_page(s: State, mut v: ui.View<Msg>, k: Look) {
         if s.themes[s.theme].cards.len() > 0 { tab_button(s, mut v, k, "c", "Flashcards", .Cards) }
         if s.themes[s.theme].questions.len() > 0 { tab_button(s, mut v, k, "q", "Quiz", .Quiz) }
         if s.themes[s.theme].pairs.len() > 0 { tab_button(s, mut v, k, "m", "Matching", .Match) }
+        if s.task.is_some() { tab_button(s, mut v, k, "p", "Practice", .Practice) }
     }
     if !s.themes[s.theme].problem.is_empty() { v.text("bad", s.themes[s.theme].problem, k.bad) }
     // One scroll position per theme and tab.
-    let tab: u64 = match s.tab { .Notes => 0, .Cards => 1, .Quiz => 2, .Match => 3 }
+    let tab: u64 = match s.tab { .Notes => 0, .Cards => 1, .Quiz => 2, .Match => 3, .Practice => 4 }
     v.scroll("page${s.theme}-${tab}", ui.Box { h: .Fill, gap: 8.0 }) { mut v =>
         match s.tab {
             .Notes => notes_page(s, mut v, k)
             .Cards => cards_page(s, mut v, k)
             .Quiz => quiz_page(s, mut v, k)
             .Match => match_page(s, mut v, k)
+            .Practice => practice_page(s, mut v, k)
         }
     }
 }
@@ -379,6 +399,19 @@ fn match_page(s: State, mut v: ui.View<Msg>, k: Look) {
             }
         }
     }
+}
+
+fn practice_page(s: State, mut v: ui.View<Msg>, k: Look) {
+    let .Some(task) = s.task else { return }
+    let lines = task.question.lines()
+    for i in 0..lines.len() { v.text("tq$i", lines[i], k.card) }
+    if s.revealed {
+        let answers = task.solution.lines()
+        for i in 0..answers.len() { v.text("ta$i", answers[i], k.good) }
+    } else {
+        v.button_styled("reveal", "Show solution", k.active, .Reveal)
+    }
+    v.button_styled("newtask", "New task", k.item, .NewTask)
 }
 
 fn save(mut s: State) needs { std.sys.Fs, std.sys.Stdio } {

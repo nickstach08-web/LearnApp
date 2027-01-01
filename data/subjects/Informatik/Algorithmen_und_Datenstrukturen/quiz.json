@@ -1,0 +1,134 @@
+[
+  {
+    "question": "Stack arbeitet nach …",
+    "options": [
+      "LIFO",
+      "FIFO",
+      "Zufall",
+      "Priorität"
+    ],
+    "answer": "LIFO",
+    "explanation": "Zuletzt rein, zuerst raus."
+  },
+  {
+    "question": "Queue arbeitet nach …",
+    "options": [
+      "FIFO",
+      "LIFO",
+      "Zufall",
+      "Größe"
+    ],
+    "answer": "FIFO",
+    "explanation": "Warteschlange."
+  },
+  {
+    "question": "Voraussetzung der binären Suche?",
+    "options": [
+      "sortierte Daten",
+      "Zahlen",
+      "ein Baum",
+      "wenige Daten"
+    ],
+    "answer": "sortierte Daten",
+    "explanation": "Halbiert den Bereich."
+  },
+  {
+    "question": "Laufzeit der binären Suche?",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "answer": "O(log n)",
+    "explanation": "Halbierung."
+  },
+  {
+    "question": "Schlechtester Fall von Quicksort?",
+    "options": [
+      "O(n²)",
+      "O(n log n)",
+      "O(log n)",
+      "O(n)"
+    ],
+    "answer": "O(n²)",
+    "explanation": "Ungünstiges Pivot."
+  },
+  {
+    "question": "Laufzeit von Mergesort?",
+    "options": [
+      "O(n log n)",
+      "O(n²)",
+      "O(n)",
+      "O(log n)"
+    ],
+    "answer": "O(n log n)",
+    "explanation": "In allen Fällen."
+  },
+  {
+    "question": "Rekursion braucht …",
+    "options": [
+      "eine Abbruchbedingung",
+      "eine Schleife",
+      "eine Klasse",
+      "globale Variablen"
+    ],
+    "answer": "eine Abbruchbedingung",
+    "explanation": "Sonst endlos."
+  },
+  {
+    "question": "Lineare Suche im schlechtesten Fall?",
+    "options": [
+      "O(n)",
+      "O(1)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "answer": "O(n)",
+    "explanation": "Alles prüfen."
+  },
+  {
+    "question": "5! = ?",
+    "options": [
+      "120",
+      "25",
+      "60",
+      "24"
+    ],
+    "answer": "120",
+    "explanation": "Fakultät."
+  },
+  {
+    "question": "Bubblesort im schlechtesten Fall?",
+    "options": [
+      "O(n²)",
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "answer": "O(n²)",
+    "explanation": "Zwei verschachtelte Schleifen."
+  },
+  {
+    "question": "Ein binärer Baum hat je Knoten höchstens … Kinder.",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "beliebig viele"
+    ],
+    "answer": "2",
+    "explanation": "Daher binär."
+  },
+  {
+    "question": "Zugriff auf Array-Element per Index?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "answer": "O(1)",
+    "explanation": "Direkte Adresse."
+  }
+]

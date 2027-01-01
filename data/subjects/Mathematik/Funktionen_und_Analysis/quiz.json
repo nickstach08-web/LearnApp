@@ -64,5 +64,115 @@
     ],
     "answer": "y = 2",
     "explanation": "Gleiche Grade: Quotient der Leitkoeffizienten."
+  },
+  {
+    "question": "Ableitung von x⁴?",
+    "options": [
+      "4x³",
+      "x³",
+      "4x⁴",
+      "x⁵/5"
+    ],
+    "answer": "4x³",
+    "explanation": "Potenzregel."
+  },
+  {
+    "question": "Ableitung von cos x?",
+    "options": [
+      "−sin x",
+      "sin x",
+      "−cos x",
+      "tan x"
+    ],
+    "answer": "−sin x",
+    "explanation": "Grundableitung."
+  },
+  {
+    "question": "Ableitung von √x?",
+    "options": [
+      "1/(2√x)",
+      "2√x",
+      "√x/2",
+      "1/√x"
+    ],
+    "answer": "1/(2√x)",
+    "explanation": "Potenz 1/2."
+  },
+  {
+    "question": "Ableitung von (2x + 1)⁵?",
+    "options": [
+      "10(2x + 1)⁴",
+      "5(2x + 1)⁴",
+      "10x⁴",
+      "2(2x + 1)⁵"
+    ],
+    "answer": "10(2x + 1)⁴",
+    "explanation": "Kettenregel."
+  },
+  {
+    "question": "Stammfunktion von cos x?",
+    "options": [
+      "sin x",
+      "−sin x",
+      "cos x",
+      "−cos x"
+    ],
+    "answer": "sin x",
+    "explanation": "Ableitung prüfen."
+  },
+  {
+    "question": "f(x) = x³: Was liegt bei 0 vor?",
+    "options": [
+      "Sattelpunkt",
+      "Hochpunkt",
+      "Tiefpunkt",
+      "Polstelle"
+    ],
+    "answer": "Sattelpunkt",
+    "explanation": "Waagerechte Tangente ohne Vorzeichenwechsel von f'."
+  },
+  {
+    "question": "Integral von eˣ von 0 bis 1?",
+    "options": [
+      "e − 1",
+      "e",
+      "1",
+      "e + 1"
+    ],
+    "answer": "e − 1",
+    "explanation": "e¹ − e⁰."
+  },
+  {
+    "question": "Periode von sin(2x)?",
+    "options": [
+      "π",
+      "2π",
+      "4π",
+      "π/2"
+    ],
+    "answer": "π",
+    "explanation": "2π durch 2."
+  },
+  {
+    "question": "Grenzwert von x · e^(−x) für x → ∞?",
+    "options": [
+      "0",
+      "∞",
+      "1",
+      "−∞"
+    ],
+    "answer": "0",
+    "explanation": "e-Funktion wächst schneller."
+  },
+  {
+    "question": "f(−x) = −f(x) bedeutet …",
+    "options": [
+      "punktsymmetrisch zum Ursprung",
+      "achsensymmetrisch zur y-Achse",
+      "periodisch",
+      "monoton"
+    ],
+    "answer": "punktsymmetrisch zum Ursprung",
+    "explanation": "Ungerade Funktion."
   }
 ]

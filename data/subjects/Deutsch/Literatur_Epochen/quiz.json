@@ -1,0 +1,112 @@
+[
+  {
+    "question": "Autor von Nathan der Weise?",
+    "options": [
+      "Lessing",
+      "Goethe",
+      "Schiller",
+      "Kleist"
+    ],
+    "answer": "Lessing",
+    "explanation": "Aufklärung."
+  },
+  {
+    "question": "Werther gehört zu …",
+    "options": [
+      "Sturm und Drang",
+      "Romantik",
+      "Realismus",
+      "Naturalismus"
+    ],
+    "answer": "Sturm und Drang",
+    "explanation": "1774."
+  },
+  {
+    "question": "Autor von Die Räuber?",
+    "options": [
+      "Schiller",
+      "Goethe",
+      "Büchner",
+      "Heine"
+    ],
+    "answer": "Schiller",
+    "explanation": "Sturm und Drang."
+  },
+  {
+    "question": "Ideal der Weimarer Klassik?",
+    "options": [
+      "Humanität und Maß",
+      "Milieustudie",
+      "Weltschmerz allein",
+      "Provokation"
+    ],
+    "answer": "Humanität und Maß",
+    "explanation": "Harmonie."
+  },
+  {
+    "question": "Autor des Woyzeck?",
+    "options": [
+      "Büchner",
+      "Hauptmann",
+      "Fontane",
+      "Brecht"
+    ],
+    "answer": "Büchner",
+    "explanation": "Vormärz."
+  },
+  {
+    "question": "Autor von Effi Briest?",
+    "options": [
+      "Fontane",
+      "Storm",
+      "Keller",
+      "Mann"
+    ],
+    "answer": "Fontane",
+    "explanation": "Realismus."
+  },
+  {
+    "question": "Die Weber stammen von …",
+    "options": [
+      "Hauptmann",
+      "Heine als Drama",
+      "Rilke",
+      "Kafka"
+    ],
+    "answer": "Hauptmann",
+    "explanation": "Naturalismus."
+  },
+  {
+    "question": "Autor von Die Verwandlung?",
+    "options": [
+      "Kafka",
+      "Thomas Mann",
+      "Hofmannsthal",
+      "Böll"
+    ],
+    "answer": "Kafka",
+    "explanation": "1915 erschienen."
+  },
+  {
+    "question": "Typisches Motiv der Romantik?",
+    "options": [
+      "blaue Blume",
+      "Fabriklärm",
+      "Trümmer",
+      "Vernunftlehre"
+    ],
+    "answer": "blaue Blume",
+    "explanation": "Novalis."
+  },
+  {
+    "question": "Die Gruppe 47 entstand …",
+    "options": [
+      "nach 1945",
+      "vor 1900",
+      "in der Klassik",
+      "im Vormärz"
+    ],
+    "answer": "nach 1945",
+    "explanation": "1947."
+  }
+]

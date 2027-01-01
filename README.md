@@ -21,7 +21,8 @@ Windows needs: Clang 16+ with lld-link (LLVM), and Visual Studio Build Tools wit
 Formulas: write LaTeX as `\\( ... \\)` in a line, or between `\\[` and `\\]` on their own lines.
 Lines starting with `> ` are shown as highlighted "remember" boxes.
 
-Restart the app after changing files. Learned flashcards are stored in progress.txt.
+Restart the app after changing files. Learned flashcards are stored in progress.txt. A quiz round draws 10 random questions.
+Maths themes have a Practice tab with generated tasks (practice.blood).
 
 ## Not carried over from the Python version
 

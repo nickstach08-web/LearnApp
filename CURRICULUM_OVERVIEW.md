@@ -39,8 +39,8 @@ Source: [Fachanforderungen Mathematik Sek I/II](https://fachportal.lernnetz.de/f
 The PDF marks the advanced level (erhöhtes Anforderungsniveau) in bold. That marking has **not** been
 carried into the notes, so check with your course which topics apply to you.
 
-**Beyond the curriculum:** Cardano (cubic equations), complex numbers, determinants, mapping matrices,
-transition matrices, eigenvalues, countability. The quartic (Ferrari) formula is left out on purpose.
+**Beyond the curriculum:** Cardano (cubic equations), Ferrari (quartic equations), complex numbers, determinants, mapping matrices,
+transition matrices, eigenvalues, countability.
 
 ## Not done yet
 

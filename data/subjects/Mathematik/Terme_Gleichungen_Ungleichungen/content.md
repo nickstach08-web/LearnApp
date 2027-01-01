@@ -171,7 +171,58 @@ mit \( k=0,1,2 \).
 
 Beispiel: \( t^3+6t-20=0 \). Hier ist \( \Delta = 100+8 = 108 \) und \( t = \sqrt[3]{10+\sqrt{108}} + \sqrt[3]{10-\sqrt{108}} = 2 \).
 
-Für Grad 4 gibt es ebenfalls eine Lösungsformel (hier bewusst weggelassen). Ab Grad 5 gibt es **keine** allgemeine Formel mit Wurzeln (Satz von Abel-Ruffini).
+
+### Gleichungen 4. Grades: Methode von Ferrari (über dem Lehrplan)
+
+**Schritt 1: Reduzieren.** Aus \( ax^4+bx^3+cx^2+dx+e=0 \) wird mit \( x = y - \frac{b}{4a} \):
+\[
+y^4+py^2+qy+r=0
+\]
+\[
+p = \frac{8ac-3b^2}{8a^2}
+\]
+\[
+q = \frac{b^3-4abc+8a^2d}{8a^3}
+\]
+\[
+r = \frac{-3b^4+256a^3e-64a^2bd+16ab^2c}{256a^4}
+\]
+
+Ist \( q=0 \), ist die Gleichung biquadratisch: \( z=y^2 \) setzen.
+
+**Schritt 2: Quadratisch ergänzen** mit einer noch unbekannten Zahl \( m \):
+\[
+\left(y^2+\frac{p}{2}+m\right)^2 = 2my^2 - qy + m^2+mp+\frac{p^2}{4}-r
+\]
+
+**Schritt 3: Kubische Resolvente.** Die rechte Seite ist ein vollständiges Quadrat, wenn ihre Diskriminante 0 ist:
+\[
+8m^3+8pm^2+(2p^2-8r)m-q^2=0
+\]
+Eine Lösung \( m \neq 0 \) bestimmt man mit Cardano oder durch Probieren.
+
+**Schritt 4: Zwei quadratische Gleichungen.**
+\[
+y^2+\frac{p}{2}+m = \pm\left(\sqrt{2m}\, y - \frac{q}{2\sqrt{2m}}\right)
+\]
+
+**Alle vier Lösungen in einer Formel:**
+\[
+y = \frac{\pm_1\sqrt{2m} \pm_2 \sqrt{-\left(2p+2m \pm_1 \frac{\sqrt{2}\, q}{\sqrt{m}}\right)}}{2}
+\]
+Die beiden Zeichen mit Index 1 sind immer gleich, das Zeichen mit Index 2 ist frei.
+
+**Beispiel:** \( y^4+4y-1=0 \), also \( p=0 \), \( q=4 \), \( r=-1 \). Die Resolvente \( 8m^3+8m-16=0 \) hat die Lösung \( m=1 \). Damit:
+\[
+y^2+1 = \pm(\sqrt{2}\, y - \sqrt{2})
+\]
+Die reellen Lösungen sind
+\[
+y = \frac{-\sqrt{2} \pm \sqrt{4\sqrt{2}-2}}{2}
+\]
+also \( y \approx 0{,}249 \) und \( y \approx -1{,}663 \). Die anderen zwei sind komplex.
+
+Ab Grad 5 gibt es **keine** allgemeine Formel mit Wurzeln (Satz von Abel-Ruffini).
 
 ## 8. Exponential-, Logarithmus- und Wurzelgleichungen
 

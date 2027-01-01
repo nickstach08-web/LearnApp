@@ -53,5 +53,126 @@
     ],
     "answer": "5",
     "explanation": "Satz von Abel-Ruffini."
+  },
+  {
+    "question": "(a − b)² = ?",
+    "options": [
+      "a² − 2ab + b²",
+      "a² − b²",
+      "a² + b²",
+      "a² + 2ab − b²"
+    ],
+    "answer": "a² − 2ab + b²",
+    "explanation": "Zweite binomische Formel."
+  },
+  {
+    "question": "Produkt der Lösungen von x² − 7x + 10 = 0?",
+    "options": [
+      "10",
+      "7",
+      "−10",
+      "−7"
+    ],
+    "answer": "10",
+    "explanation": "Vieta: q."
+  },
+  {
+    "question": "Lösungen von x⁴ − 13x² + 36 = 0?",
+    "options": [
+      "±2 und ±3",
+      "4 und 9",
+      "±4 und ±9",
+      "nur 2 und 3"
+    ],
+    "answer": "±2 und ±3",
+    "explanation": "Substitution z = x²."
+  },
+  {
+    "question": "Lösung von 2ˣ = 32?",
+    "options": [
+      "5",
+      "4",
+      "16",
+      "6"
+    ],
+    "answer": "5",
+    "explanation": "2⁵ = 32."
+  },
+  {
+    "question": "log₁₀ 1000 = ?",
+    "options": [
+      "3",
+      "100",
+      "30",
+      "2"
+    ],
+    "answer": "3",
+    "explanation": "10³ = 1000."
+  },
+  {
+    "question": "|x − 2| < 3 bedeutet …",
+    "options": [
+      "−1 < x < 5",
+      "x < 5",
+      "−3 < x < 3",
+      "x > −1"
+    ],
+    "answer": "−1 < x < 5",
+    "explanation": "Abstand zu 2 kleiner als 3."
+  },
+  {
+    "question": "Lösung von √(x + 2) = x?",
+    "options": [
+      "nur 2",
+      "2 und −1",
+      "nur −1",
+      "keine"
+    ],
+    "answer": "nur 2",
+    "explanation": "Probe schließt −1 aus."
+  },
+  {
+    "question": "Kleinste Ersetzung, die Ferraris Methode nutzt, um den x³-Term zu entfernen?",
+    "options": [
+      "x = y − b/(4a)",
+      "x = y − b/(3a)",
+      "x = y²",
+      "x = y + a"
+    ],
+    "answer": "x = y − b/(4a)",
+    "explanation": "Bei Grad 4 durch 4a teilen."
+  },
+  {
+    "question": "Welche Hilfsgleichung braucht Ferrari?",
+    "options": [
+      "eine kubische Resolvente",
+      "eine quadratische Resolvente",
+      "eine lineare Gleichung",
+      "keine"
+    ],
+    "answer": "eine kubische Resolvente",
+    "explanation": "Grad 3."
+  },
+  {
+    "question": "ln x = 0 gilt für x = ?",
+    "options": [
+      "1",
+      "0",
+      "e",
+      "−1"
+    ],
+    "answer": "1",
+    "explanation": "e⁰ = 1."
+  },
+  {
+    "question": "Welche Ersetzung entfernt bei Ferrari den x³-Term?",
+    "options": [
+      "x = y − b/(4a)",
+      "x = y − b/(3a)",
+      "x = y²",
+      "x = y + a"
+    ],
+    "answer": "x = y − b/(4a)",
+    "explanation": "Bei Grad 4 durch 4a teilen."
   }
 ]

@@ -1,0 +1,134 @@
+[
+  {
+    "question": "Vertreter der Tugendethik?",
+    "options": [
+      "Aristoteles",
+      "Bentham",
+      "Kant",
+      "Rawls"
+    ],
+    "answer": "Aristoteles",
+    "explanation": "Mitte zwischen Extremen."
+  },
+  {
+    "question": "Utilitarismus bewertet nach …",
+    "options": [
+      "den Folgen",
+      "der Gesinnung allein",
+      "der Tradition",
+      "dem Gesetz"
+    ],
+    "answer": "den Folgen",
+    "explanation": "Nutzenprinzip."
+  },
+  {
+    "question": "Kategorischer Imperativ:",
+    "options": [
+      "Kant",
+      "Mill",
+      "Aristoteles",
+      "Epikur"
+    ],
+    "answer": "Kant",
+    "explanation": "Verallgemeinerbarkeit."
+  },
+  {
+    "question": "Diskursethik:",
+    "options": [
+      "Habermas",
+      "Hume",
+      "Nietzsche",
+      "Singer"
+    ],
+    "answer": "Habermas",
+    "explanation": "Zustimmung aller Betroffenen."
+  },
+  {
+    "question": "Metaethik fragt …",
+    "options": [
+      "was moralische Begriffe bedeuten",
+      "was Menschen kaufen",
+      "welches Gesetz gilt",
+      "wie man forscht"
+    ],
+    "answer": "was moralische Begriffe bedeuten",
+    "explanation": "Über Ethik selbst."
+  },
+  {
+    "question": "Deskriptive Ethik …",
+    "options": [
+      "beschreibt Moralvorstellungen",
+      "schreibt Pflichten vor",
+      "misst Nutzen",
+      "ist Recht"
+    ],
+    "answer": "beschreibt Moralvorstellungen",
+    "explanation": "Nicht wertend."
+  },
+  {
+    "question": "Eudaimonia meint …",
+    "options": [
+      "gelungenes Leben",
+      "Pflicht",
+      "Vertrag",
+      "Zweifel"
+    ],
+    "answer": "gelungenes Leben",
+    "explanation": "Ziel bei Aristoteles."
+  },
+  {
+    "question": "Wichtiger Utilitarist neben Mill?",
+    "options": [
+      "Bentham",
+      "Kant",
+      "Platon",
+      "Locke"
+    ],
+    "answer": "Bentham",
+    "explanation": "Größtes Glück."
+  },
+  {
+    "question": "Deontologie ist …",
+    "options": [
+      "Pflichtenethik",
+      "Folgenethik",
+      "Glückslehre",
+      "Naturkunde"
+    ],
+    "answer": "Pflichtenethik",
+    "explanation": "Handlung an sich."
+  },
+  {
+    "question": "Menschheit nie bloß als Mittel:",
+    "options": [
+      "Selbstzweckformel",
+      "Naturrecht",
+      "Nutzenkalkül",
+      "goldene Mitte"
+    ],
+    "answer": "Selbstzweckformel",
+    "explanation": "Kant."
+  },
+  {
+    "question": "Mill unterscheidet bei Freuden …",
+    "options": [
+      "Qualität und nicht nur Menge",
+      "nur Menge",
+      "nur Dauer",
+      "gar nichts"
+    ],
+    "answer": "Qualität und nicht nur Menge",
+    "explanation": "Qualitativer Utilitarismus."
+  },
+  {
+    "question": "Goldene Regel:",
+    "options": [
+      "Behandle andere, wie du behandelt werden willst",
+      "Der Zweck heiligt die Mittel",
+      "Macht ist Recht",
+      "Folge der Mehrheit"
+    ],
+    "answer": "Behandle andere, wie du behandelt werden willst",
+    "explanation": "Alte Faustregel."
+  }
+]

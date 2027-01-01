@@ -1,0 +1,112 @@
+[
+  {
+    "question": "Welche Base paart in der DNA mit Adenin?",
+    "options": [
+      "Thymin",
+      "Guanin",
+      "Cytosin",
+      "Uracil"
+    ],
+    "answer": "Thymin",
+    "explanation": "Uracil nur in RNA."
+  },
+  {
+    "question": "Die Replikation ist …",
+    "options": [
+      "semikonservativ",
+      "konservativ",
+      "zufällig",
+      "dispers"
+    ],
+    "answer": "semikonservativ",
+    "explanation": "Meselson und Stahl."
+  },
+  {
+    "question": "Wo findet die Translation statt?",
+    "options": [
+      "an den Ribosomen",
+      "im Zellkern",
+      "im Golgi",
+      "in der Vakuole"
+    ],
+    "answer": "an den Ribosomen",
+    "explanation": "mRNA wird zu Protein."
+  },
+  {
+    "question": "Wie viele Basen bilden ein Codon?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": "3",
+    "explanation": "Triplett."
+  },
+  {
+    "question": "Was liefert die Transkription?",
+    "options": [
+      "mRNA",
+      "Protein",
+      "DNA",
+      "Lipid"
+    ],
+    "answer": "mRNA",
+    "explanation": "Abschrift des Gens."
+  },
+  {
+    "question": "Trisomie 21 ist eine …",
+    "options": [
+      "Genommutation",
+      "Genmutation",
+      "Chromosomenbruch ohne Zahländerung",
+      "Modifikation"
+    ],
+    "answer": "Genommutation",
+    "explanation": "Chromosomenzahl verändert."
+  },
+  {
+    "question": "Wozu dient die PCR?",
+    "options": [
+      "DNA vervielfältigen",
+      "Proteine färben",
+      "Zellen teilen",
+      "DNA schneiden"
+    ],
+    "answer": "DNA vervielfältigen",
+    "explanation": "Polymerase-Kettenreaktion."
+  },
+  {
+    "question": "Wodurch wird DNA in der Gelelektrophorese getrennt?",
+    "options": [
+      "nach Größe",
+      "nach Farbe",
+      "nach Alter",
+      "nach Temperatur"
+    ],
+    "answer": "nach Größe",
+    "explanation": "Kleine wandern schneller."
+  },
+  {
+    "question": "Zwei Heterozygote (dominant-rezessiv): Phänotypverhältnis?",
+    "options": [
+      "3 : 1",
+      "1 : 1",
+      "1 : 2 : 1",
+      "9 : 3 : 3 : 1"
+    ],
+    "answer": "3 : 1",
+    "explanation": "Spaltungsregel."
+  },
+  {
+    "question": "Wer lieferte wichtige Röntgenaufnahmen der DNA?",
+    "options": [
+      "Rosalind Franklin",
+      "Gregor Mendel",
+      "Charles Darwin",
+      "Louis Pasteur"
+    ],
+    "answer": "Rosalind Franklin",
+    "explanation": "Grundlage für Watson und Crick."
+  }
+]

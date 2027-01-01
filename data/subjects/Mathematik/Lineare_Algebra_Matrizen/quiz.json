@@ -20,5 +20,93 @@
     ],
     "answer": "3×3",
     "explanation": "Nur für 3×3."
+  },
+  {
+    "question": "det der Einheitsmatrix?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "−1"
+    ],
+    "answer": "1",
+    "explanation": "Diagonalprodukt."
+  },
+  {
+    "question": "Format von (2×3) · (3×4)?",
+    "options": [
+      "2×4",
+      "3×3",
+      "4×2",
+      "nicht definiert"
+    ],
+    "answer": "2×4",
+    "explanation": "Äußere Zahlen."
+  },
+  {
+    "question": "(AB)ᵀ = ?",
+    "options": [
+      "BᵀAᵀ",
+      "AᵀBᵀ",
+      "AB",
+      "BA"
+    ],
+    "answer": "BᵀAᵀ",
+    "explanation": "Reihenfolge dreht sich."
+  },
+  {
+    "question": "Gauß: Zeile 0 = 5 bedeutet …",
+    "options": [
+      "keine Lösung",
+      "unendlich viele",
+      "eine Lösung",
+      "x = 5"
+    ],
+    "answer": "keine Lösung",
+    "explanation": "Widerspruch."
+  },
+  {
+    "question": "det (2 1 ; 4 2)?",
+    "options": [
+      "0",
+      "8",
+      "4",
+      "1"
+    ],
+    "answer": "0",
+    "explanation": "2·2 − 1·4."
+  },
+  {
+    "question": "Ist diese Matrix mit det 0 invertierbar?",
+    "options": [
+      "Nein",
+      "Ja",
+      "nur 2×2",
+      "immer"
+    ],
+    "answer": "Nein",
+    "explanation": "det ≠ 0 nötig."
+  },
+  {
+    "question": "Eigenvektor darf nicht sein …",
+    "options": [
+      "der Nullvektor",
+      "negativ",
+      "ein Vielfaches",
+      "normiert"
+    ],
+    "answer": "der Nullvektor",
+    "explanation": "v ≠ 0."
+  },
+  {
+    "question": "Drehung um 90°: Bild von (1|0)?|(0 | 1)|(1 | 0)",
+    "options": [
+      "(−1 ",
+      " 0)",
+      "(0 ",
+      " −1)"
+    ],
+    "answer": "(−1 ",
+    "explanation": "Gegen den Uhrzeigersinn."
   }
 ]

@@ -1,0 +1,145 @@
+[
+  {
+    "question": "Alle Lebewesen eines Lebensraums?",
+    "options": [
+      "Biozönose",
+      "Biotop",
+      "Population",
+      "Biosphäre"
+    ],
+    "answer": "Biozönose",
+    "explanation": "Biotop ist der Raum."
+  },
+  {
+    "question": "Grüne Pflanzen sind …",
+    "options": [
+      "Produzenten",
+      "Konsumenten",
+      "Destruenten",
+      "Parasiten"
+    ],
+    "answer": "Produzenten",
+    "explanation": "Bauen Biomasse auf."
+  },
+  {
+    "question": "Wer zersetzt tote Biomasse?",
+    "options": [
+      "Destruenten",
+      "Produzenten",
+      "Räuber",
+      "Pflanzenfresser"
+    ],
+    "answer": "Destruenten",
+    "explanation": "Bakterien und Pilze."
+  },
+  {
+    "question": "Faustregel Energie zur nächsten Trophieebene?",
+    "options": [
+      "etwa 10 %",
+      "etwa 90 %",
+      "100 %",
+      "1 %"
+    ],
+    "answer": "etwa 10 %",
+    "explanation": "Rest vor allem als Wärme."
+  },
+  {
+    "question": "Wachstum mit Kapazitätsgrenze K?",
+    "options": [
+      "logistisch",
+      "exponentiell",
+      "linear",
+      "periodisch"
+    ],
+    "answer": "logistisch",
+    "explanation": "Nähert sich K."
+  },
+  {
+    "question": "Nährstoffüberschuss im See?",
+    "options": [
+      "Eutrophierung",
+      "Versalzung",
+      "Erosion",
+      "Sukzession"
+    ],
+    "answer": "Eutrophierung",
+    "explanation": "Algenblüte."
+  },
+  {
+    "question": "Welcher ist ein abiotischer Faktor?",
+    "options": [
+      "Temperatur",
+      "Räuber",
+      "Parasit",
+      "Konkurrent"
+    ],
+    "answer": "Temperatur",
+    "explanation": "Unbelebt."
+  },
+  {
+    "question": "Das Minimumgesetz besagt: begrenzend ist …",
+    "options": [
+      "der knappste Faktor",
+      "der häufigste Faktor",
+      "die Größe",
+      "das Alter"
+    ],
+    "answer": "der knappste Faktor",
+    "explanation": "Liebig."
+  },
+  {
+    "question": "Lebensraum ohne die Lebewesen?",
+    "options": [
+      "Biotop",
+      "Biozönose",
+      "Population",
+      "Nische"
+    ],
+    "answer": "Biotop",
+    "explanation": "Unbelebter Raum."
+  },
+  {
+    "question": "Gruppe von Individuen einer Art in einem Gebiet?",
+    "options": [
+      "Population",
+      "Biosphäre",
+      "Biotop",
+      "Trophieebene"
+    ],
+    "answer": "Population",
+    "explanation": "Pflanzen sich untereinander fort."
+  },
+  {
+    "question": "Welches ist ein Treibhausgas?",
+    "options": [
+      "Methan",
+      "Argon",
+      "Helium",
+      "Neon"
+    ],
+    "answer": "Methan",
+    "explanation": "Wirkt stärker als CO₂ je Molekül."
+  },
+  {
+    "question": "Pflanzenfresser sind …",
+    "options": [
+      "Primärkonsumenten",
+      "Produzenten",
+      "Destruenten",
+      "Sekundärkonsumenten"
+    ],
+    "answer": "Primärkonsumenten",
+    "explanation": "Erste Konsumentenstufe."
+  },
+  {
+    "question": "Die ökologische Nische beschreibt …",
+    "options": [
+      "Ansprüche und Rolle einer Art",
+      "nur den Wohnort",
+      "die Körpergröße",
+      "das Klima"
+    ],
+    "answer": "Ansprüche und Rolle einer Art",
+    "explanation": "Gesamtheit der Faktoren."
+  }
+]

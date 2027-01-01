@@ -53,5 +53,93 @@
     ],
     "answer": "5,5",
     "explanation": "Mittel aus 2 und 9."
+  },
+  {
+    "question": "P(Gegenereignis) bei P(A) = 0,3?",
+    "options": [
+      "0,7",
+      "0,3",
+      "1,3",
+      "0,09"
+    ],
+    "answer": "0,7",
+    "explanation": "1 − P(A)."
+  },
+  {
+    "question": "4! = ?",
+    "options": [
+      "24",
+      "12",
+      "16",
+      "4"
+    ],
+    "answer": "24",
+    "explanation": "4·3·2·1."
+  },
+  {
+    "question": "P(zweimal Kopf)?",
+    "options": [
+      "1/4",
+      "1/2",
+      "1/3",
+      "1"
+    ],
+    "answer": "1/4",
+    "explanation": "1/2 · 1/2."
+  },
+  {
+    "question": "Erwartungswert eines fairen Würfels?",
+    "options": [
+      "3,5",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": "3,5",
+    "explanation": "21/6."
+  },
+  {
+    "question": "Wie verändert vierfache Stichprobe die Konfidenzintervallbreite?",
+    "options": [
+      "halbiert",
+      "viertelt",
+      "verdoppelt",
+      "bleibt"
+    ],
+    "answer": "halbiert",
+    "explanation": "Wurzel aus n."
+  },
+  {
+    "question": "σ bei n = 100, p = 0,5?",
+    "options": [
+      "5",
+      "25",
+      "50",
+      "10"
+    ],
+    "answer": "5",
+    "explanation": "√25."
+  },
+  {
+    "question": "Φ(0) = ?",
+    "options": [
+      "0,5",
+      "0",
+      "1",
+      "0,68"
+    ],
+    "answer": "0,5",
+    "explanation": "Symmetrie."
+  },
+  {
+    "question": "Standardisierung?",
+    "options": [
+      "z = (x − μ)/σ",
+      "z = (x − σ)/μ",
+      "z = x/μ",
+      "z = x − σ"
+    ],
+    "answer": "z = (x − μ)/σ",
+    "explanation": "Abstand in σ."
   }
 ]

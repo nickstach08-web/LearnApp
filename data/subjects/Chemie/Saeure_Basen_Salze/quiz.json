@@ -1,0 +1,134 @@
+[
+  {
+    "question": "Eine Brønsted-Säure ist ein …",
+    "options": [
+      "Protonendonator",
+      "Protonenakzeptor",
+      "Elektronengeber",
+      "Salz"
+    ],
+    "answer": "Protonendonator",
+    "explanation": "Gibt H⁺ ab."
+  },
+  {
+    "question": "pH 7 bei 25 °C ist …",
+    "options": [
+      "neutral",
+      "sauer",
+      "basisch",
+      "unmöglich"
+    ],
+    "answer": "neutral",
+    "explanation": "Gleiche Ionenkonzentrationen."
+  },
+  {
+    "question": "pH bei c(H₃O⁺) = 10⁻³ mol/l?",
+    "options": [
+      "3",
+      "−3",
+      "11",
+      "0,001"
+    ],
+    "answer": "3",
+    "explanation": "Negativer Zehnerlogarithmus."
+  },
+  {
+    "question": "Welche Säure ist schwach?",
+    "options": [
+      "Essigsäure",
+      "Salzsäure",
+      "Salpetersäure",
+      "Schwefelsäure"
+    ],
+    "answer": "Essigsäure",
+    "explanation": "Teilweise dissoziiert."
+  },
+  {
+    "question": "Produkte der Neutralisation?",
+    "options": [
+      "Salz und Wasser",
+      "Säure und Base",
+      "nur Gas",
+      "Metall und Sauerstoff"
+    ],
+    "answer": "Salz und Wasser",
+    "explanation": "Grundschema."
+  },
+  {
+    "question": "NaOH ist …",
+    "options": [
+      "eine starke Base",
+      "eine schwache Base",
+      "eine Säure",
+      "neutral"
+    ],
+    "answer": "eine starke Base",
+    "explanation": "Vollständig dissoziiert."
+  },
+  {
+    "question": "Puffer …",
+    "options": [
+      "dämpfen pH-Änderungen",
+      "halten die Temperatur",
+      "sind Katalysatoren",
+      "sind immer neutral"
+    ],
+    "answer": "dämpfen pH-Änderungen",
+    "explanation": "Wichtig im Blut."
+  },
+  {
+    "question": "pOH bei pH 4 (25 °C)?",
+    "options": [
+      "10",
+      "4",
+      "14",
+      "18"
+    ],
+    "answer": "10",
+    "explanation": "Summe 14."
+  },
+  {
+    "question": "Titration bestimmt …",
+    "options": [
+      "eine Konzentration",
+      "die Dichte",
+      "den Siedepunkt",
+      "die Farbe"
+    ],
+    "answer": "eine Konzentration",
+    "explanation": "Maßlösung bekannt."
+  },
+  {
+    "question": "Konjugierte Base von HCl?",
+    "options": [
+      "Cl⁻",
+      "H₃O⁺",
+      "Cl₂",
+      "NaCl"
+    ],
+    "answer": "Cl⁻",
+    "explanation": "Säure minus Proton."
+  },
+  {
+    "question": "Welches Teilchen kann Säure und Base sein?",
+    "options": [
+      "H₂O",
+      "Na⁺",
+      "Cl₂",
+      "CH₄"
+    ],
+    "answer": "H₂O",
+    "explanation": "Ampholyt."
+  },
+  {
+    "question": "Salz aus HCl und NaOH?",
+    "options": [
+      "Natriumchlorid",
+      "Natriumsulfat",
+      "Kaliumchlorid",
+      "Natriumnitrat"
+    ],
+    "answer": "Natriumchlorid",
+    "explanation": "Kochsalz."
+  }
+]

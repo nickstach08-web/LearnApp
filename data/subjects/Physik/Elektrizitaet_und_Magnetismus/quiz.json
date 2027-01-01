@@ -1,0 +1,134 @@
+[
+  {
+    "question": "Einheit des Widerstands?",
+    "options": [
+      "Ohm",
+      "Volt",
+      "Ampere",
+      "Farad"
+    ],
+    "answer": "Ohm",
+    "explanation": "Ω."
+  },
+  {
+    "question": "U = ?",
+    "options": [
+      "R · I",
+      "R / I",
+      "I / R",
+      "R + I"
+    ],
+    "answer": "R · I",
+    "explanation": "Ohmsches Gesetz."
+  },
+  {
+    "question": "Reihenschaltung: was ist überall gleich?",
+    "options": [
+      "Stromstärke",
+      "Spannung",
+      "Leistung",
+      "Widerstand"
+    ],
+    "answer": "Stromstärke",
+    "explanation": "Nur ein Weg."
+  },
+  {
+    "question": "Parallelschaltung: was ist gleich?",
+    "options": [
+      "Spannung",
+      "Stromstärke",
+      "Widerstand",
+      "Leistung"
+    ],
+    "answer": "Spannung",
+    "explanation": "Gleiche Knoten."
+  },
+  {
+    "question": "Die Lenzsche Regel: Induktionsstrom wirkt …",
+    "options": [
+      "seiner Ursache entgegen",
+      "mit der Ursache",
+      "senkrecht zum Draht",
+      "gar nicht"
+    ],
+    "answer": "seiner Ursache entgegen",
+    "explanation": "Energieerhaltung."
+  },
+  {
+    "question": "Ein Transformator braucht …",
+    "options": [
+      "Wechselspannung",
+      "Gleichspannung",
+      "keine Spule",
+      "Batterien"
+    ],
+    "answer": "Wechselspannung",
+    "explanation": "Änderung des Flusses."
+  },
+  {
+    "question": "Einheit der Kapazität?",
+    "options": [
+      "Farad",
+      "Henry",
+      "Tesla",
+      "Coulomb"
+    ],
+    "answer": "Farad",
+    "explanation": "F = C/V."
+  },
+  {
+    "question": "Gleichnamige Ladungen …",
+    "options": [
+      "stoßen sich ab",
+      "ziehen sich an",
+      "bleiben ruhig",
+      "vernichten sich"
+    ],
+    "answer": "stoßen sich ab",
+    "explanation": "Coulomb."
+  },
+  {
+    "question": "P = ?",
+    "options": [
+      "U · I",
+      "U / I",
+      "I / U",
+      "U + I"
+    ],
+    "answer": "U · I",
+    "explanation": "Elektrische Leistung."
+  },
+  {
+    "question": "Einheit der magnetischen Flussdichte?",
+    "options": [
+      "Tesla",
+      "Weber pro Sekunde",
+      "Volt",
+      "Henry"
+    ],
+    "answer": "Tesla",
+    "explanation": "T."
+  },
+  {
+    "question": "Elementarladung ungefähr?",
+    "options": [
+      "1,6·10⁻¹⁹ C",
+      "9,1·10⁻³¹ C",
+      "6,6·10⁻³⁴ C",
+      "3·10⁸ C"
+    ],
+    "answer": "1,6·10⁻¹⁹ C",
+    "explanation": "Ladung eines Protons."
+  },
+  {
+    "question": "Lorentzkraft wirkt auf …",
+    "options": [
+      "bewegte Ladungen im Magnetfeld",
+      "ruhende Ladungen im Magnetfeld",
+      "Neutronen",
+      "Schall"
+    ],
+    "answer": "bewegte Ladungen im Magnetfeld",
+    "explanation": "Senkrecht zu v und B."
+  }
+]

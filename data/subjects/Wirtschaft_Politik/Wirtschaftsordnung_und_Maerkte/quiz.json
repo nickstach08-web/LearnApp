@@ -1,0 +1,134 @@
+[
+  {
+    "question": "Gleichgewichtspreis: …",
+    "options": [
+      "Angebot gleich Nachfrage",
+      "Staat setzt ihn",
+      "höchster Preis",
+      "Kosten gleich null"
+    ],
+    "answer": "Angebot gleich Nachfrage",
+    "explanation": "Markträumung."
+  },
+  {
+    "question": "Ein Anbieter, viele Nachfrager:",
+    "options": [
+      "Monopol",
+      "Oligopol",
+      "Polypol",
+      "Monopson"
+    ],
+    "answer": "Monopol",
+    "explanation": "Alleinanbieter."
+  },
+  {
+    "question": "Wenige Anbieter:",
+    "options": [
+      "Oligopol",
+      "Monopol",
+      "Polypol",
+      "Kartellamt"
+    ],
+    "answer": "Oligopol",
+    "explanation": "Strategisches Verhalten."
+  },
+  {
+    "question": "Wer macht Geldpolitik im Euroraum?",
+    "options": [
+      "EZB",
+      "Bundestag",
+      "Finanzamt",
+      "Bundesrat"
+    ],
+    "answer": "EZB",
+    "explanation": "Leitzinsen."
+  },
+  {
+    "question": "Fiskalpolitik nutzt …",
+    "options": [
+      "Steuern und Staatsausgaben",
+      "Leitzinsen",
+      "Wechselkursbänder allein",
+      "Patente"
+    ],
+    "answer": "Steuern und Staatsausgaben",
+    "explanation": "Staatshaushalt."
+  },
+  {
+    "question": "Vater der Sozialen Marktwirtschaft als Minister?",
+    "options": [
+      "Ludwig Erhard",
+      "Karl Marx",
+      "Willy Brandt",
+      "Adam Smith"
+    ],
+    "answer": "Ludwig Erhard",
+    "explanation": "Wirtschaftsminister ab 1949."
+  },
+  {
+    "question": "Protektionismus …",
+    "options": [
+      "schützt heimische Anbieter",
+      "öffnet Märkte",
+      "senkt alle Zölle",
+      "ist Freihandel"
+    ],
+    "answer": "schützt heimische Anbieter",
+    "explanation": "Zölle und Quoten."
+  },
+  {
+    "question": "Sinkt der Preis, steigt meist die …",
+    "options": [
+      "nachgefragte Menge",
+      "angebotene Menge",
+      "Steuer",
+      "Inflation"
+    ],
+    "answer": "nachgefragte Menge",
+    "explanation": "Gesetz der Nachfrage."
+  },
+  {
+    "question": "Ziel des Stabilitätsgesetzes?",
+    "options": [
+      "hoher Beschäftigungsstand",
+      "maximaler Export",
+      "keine Steuern",
+      "feste Preise für alles"
+    ],
+    "answer": "hoher Beschäftigungsstand",
+    "explanation": "Magisches Viereck."
+  },
+  {
+    "question": "Inflation bedeutet …",
+    "options": [
+      "allgemeiner Preisanstieg",
+      "sinkende Preise",
+      "steigende Löhne allein",
+      "mehr Exporte"
+    ],
+    "answer": "allgemeiner Preisanstieg",
+    "explanation": "Kaufkraft sinkt."
+  },
+  {
+    "question": "Planwirtschaft: wer lenkt?",
+    "options": [
+      "eine zentrale Behörde",
+      "der Preis",
+      "die Börse",
+      "die Haushalte frei"
+    ],
+    "answer": "eine zentrale Behörde",
+    "explanation": "Zentralverwaltung."
+  },
+  {
+    "question": "Gewinn = ?",
+    "options": [
+      "Erlös minus Kosten",
+      "Kosten minus Erlös",
+      "Preis mal Kosten",
+      "Erlös plus Kosten"
+    ],
+    "answer": "Erlös minus Kosten",
+    "explanation": "Grundformel."
+  }
+]

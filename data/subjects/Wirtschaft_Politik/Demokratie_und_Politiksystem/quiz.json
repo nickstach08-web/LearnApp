@@ -1,0 +1,134 @@
+[
+  {
+    "question": "Art. 1 GG schützt …",
+    "options": [
+      "die Menschenwürde",
+      "das Eigentum",
+      "die Versammlung",
+      "die Kunst"
+    ],
+    "answer": "die Menschenwürde",
+    "explanation": "Unantastbar."
+  },
+  {
+    "question": "Wer wählt den Bundeskanzler?",
+    "options": [
+      "der Bundestag",
+      "das Volk direkt",
+      "der Bundesrat",
+      "das Bundesverfassungsgericht"
+    ],
+    "answer": "der Bundestag",
+    "explanation": "Art. 63 GG."
+  },
+  {
+    "question": "Vertretung der Länder?",
+    "options": [
+      "Bundesrat",
+      "Bundestag",
+      "Bundesversammlung",
+      "Kabinett"
+    ],
+    "answer": "Bundesrat",
+    "explanation": "Länderkammer."
+  },
+  {
+    "question": "Wer prüft die Verfassungsmäßigkeit von Gesetzen?",
+    "options": [
+      "Bundesverfassungsgericht",
+      "Bundesrechnungshof",
+      "Bundespräsidialamt",
+      "Ministerien"
+    ],
+    "answer": "Bundesverfassungsgericht",
+    "explanation": "Sitz in Karlsruhe."
+  },
+  {
+    "question": "Wer wählt den Bundespräsidenten?",
+    "options": [
+      "die Bundesversammlung",
+      "das Volk",
+      "der Bundestag allein",
+      "der Bundesrat allein"
+    ],
+    "answer": "die Bundesversammlung",
+    "explanation": "Art. 54 GG."
+  },
+  {
+    "question": "Sperrklausel bei Bundestagswahlen?",
+    "options": [
+      "5 %",
+      "3 %",
+      "10 %",
+      "1 %"
+    ],
+    "answer": "5 %",
+    "explanation": "Grundmandatsklausel als Ausnahme."
+  },
+  {
+    "question": "Welches ist kein Wahlrechtsgrundsatz?",
+    "options": [
+      "öffentlich",
+      "frei",
+      "gleich",
+      "geheim"
+    ],
+    "answer": "öffentlich",
+    "explanation": "Wahlen sind geheim."
+  },
+  {
+    "question": "Exekutive ist …",
+    "options": [
+      "Regierung und Verwaltung",
+      "Parlament",
+      "Gerichte",
+      "Presse"
+    ],
+    "answer": "Regierung und Verwaltung",
+    "explanation": "Vollziehende Gewalt."
+  },
+  {
+    "question": "Legislaturperiode des Bundestags?",
+    "options": [
+      "4 Jahre",
+      "5 Jahre",
+      "6 Jahre",
+      "2 Jahre"
+    ],
+    "answer": "4 Jahre",
+    "explanation": "Art. 39 GG."
+  },
+  {
+    "question": "Die Ewigkeitsklausel steht in Art. …",
+    "options": [
+      "79 Abs. 3",
+      "48",
+      "1 Abs. 1 allein",
+      "146"
+    ],
+    "answer": "79 Abs. 3",
+    "explanation": "Schützt Art. 1 und 20."
+  },
+  {
+    "question": "Art. 20 GG nennt Deutschland einen …",
+    "options": [
+      "demokratischen und sozialen Bundesstaat",
+      "Einheitsstaat",
+      "Ständestaat",
+      "Kirchenstaat"
+    ],
+    "answer": "demokratischen und sozialen Bundesstaat",
+    "explanation": "Staatsprinzipien."
+  },
+  {
+    "question": "Judikative sind …",
+    "options": [
+      "die Gerichte",
+      "die Minister",
+      "die Abgeordneten",
+      "die Parteien"
+    ],
+    "answer": "die Gerichte",
+    "explanation": "Rechtsprechung."
+  }
+]

@@ -42,5 +42,82 @@
     ],
     "answer": "Umkreismittelpunkt",
     "explanation": "Gleich weit von allen Ecken."
+  },
+  {
+    "question": "Umfang eines Kreises mit r = 5?",
+    "options": [
+      "10π",
+      "25π",
+      "5π",
+      "20π"
+    ],
+    "answer": "10π",
+    "explanation": "2πr."
+  },
+  {
+    "question": "Fläche eines Dreiecks mit g = 8, h = 5?",
+    "options": [
+      "20",
+      "40",
+      "13",
+      "26"
+    ],
+    "answer": "20",
+    "explanation": "Halbes Produkt."
+  },
+  {
+    "question": "Volumen eines Würfels mit a = 3?",
+    "options": [
+      "27",
+      "9",
+      "54",
+      "18"
+    ],
+    "answer": "27",
+    "explanation": "a³."
+  },
+  {
+    "question": "Oberfläche eines Würfels mit a = 2?",
+    "options": [
+      "24",
+      "8",
+      "12",
+      "16"
+    ],
+    "answer": "24",
+    "explanation": "6a²."
+  },
+  {
+    "question": "tan 45° = ?",
+    "options": [
+      "1",
+      "0",
+      "√3",
+      "1/2"
+    ],
+    "answer": "1",
+    "explanation": "Gleiche Katheten."
+  },
+  {
+    "question": "Scheitelwinkel sind …",
+    "options": [
+      "gleich groß",
+      "zusammen 180°",
+      "zusammen 90°",
+      "verschieden"
+    ],
+    "answer": "gleich groß",
+    "explanation": "Gegenüberliegend."
+  },
+  {
+    "question": "Raumdiagonale im Quader 1×2×2?",
+    "options": [
+      "3",
+      "5",
+      "√5",
+      "9"
+    ],
+    "answer": "3",
+    "explanation": "√9."
   }
 ]

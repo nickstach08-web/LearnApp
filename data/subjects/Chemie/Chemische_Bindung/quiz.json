@@ -1,0 +1,134 @@
+[
+  {
+    "question": "NaCl hat eine …",
+    "options": [
+      "Ionenbindung",
+      "Metallbindung",
+      "unpolare Bindung",
+      "Wasserstoffbrücke"
+    ],
+    "answer": "Ionenbindung",
+    "explanation": "Metall und Nichtmetall."
+  },
+  {
+    "question": "Elektronengas gibt es in der …",
+    "options": [
+      "Metallbindung",
+      "Ionenbindung",
+      "Atombindung",
+      "Van-der-Waals-Kraft"
+    ],
+    "answer": "Metallbindung",
+    "explanation": "Delokalisierte Elektronen."
+  },
+  {
+    "question": "Wie viele Elektronenpaare bindet N₂?",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": "3",
+    "explanation": "Dreifachbindung."
+  },
+  {
+    "question": "Stärkste zwischenmolekulare Kraft in Wasser?",
+    "options": [
+      "Wasserstoffbrücken",
+      "London-Kräfte",
+      "Ionenbindung",
+      "Metallbindung"
+    ],
+    "answer": "Wasserstoffbrücken",
+    "explanation": "O−H-Gruppen."
+  },
+  {
+    "question": "VSEPR sagt voraus …",
+    "options": [
+      "die Molekülgeometrie",
+      "die Masse",
+      "den pH",
+      "die Farbe"
+    ],
+    "answer": "die Molekülgeometrie",
+    "explanation": "Elektronenpaare stoßen sich ab."
+  },
+  {
+    "question": "Form von CH₄?",
+    "options": [
+      "tetraedrisch",
+      "linear",
+      "eben quadratisch",
+      "gewinkelt"
+    ],
+    "answer": "tetraedrisch",
+    "explanation": "Vier Bindungspaare."
+  },
+  {
+    "question": "Form von CO₂?",
+    "options": [
+      "linear",
+      "gewinkelt",
+      "tetraedrisch",
+      "pyramidal"
+    ],
+    "answer": "linear",
+    "explanation": "Zwei Doppelbindungen."
+  },
+  {
+    "question": "Warum leiten Salzschmelzen?",
+    "options": [
+      "bewegliche Ionen",
+      "freie Protonen",
+      "Neutronen",
+      "gar nicht"
+    ],
+    "answer": "bewegliche Ionen",
+    "explanation": "Ladungsträger beweglich."
+  },
+  {
+    "question": "Die Oktettregel strebt an …",
+    "options": [
+      "acht Außenelektronen",
+      "acht Protonen",
+      "acht Schalen",
+      "acht Bindungen"
+    ],
+    "answer": "acht Außenelektronen",
+    "explanation": "Edelgaskonfiguration."
+  },
+  {
+    "question": "Polare Atombindung entsteht durch …",
+    "options": [
+      "unterschiedliche Elektronegativität",
+      "gleiche Atome",
+      "freie Elektronen",
+      "Neutronen"
+    ],
+    "answer": "unterschiedliche Elektronegativität",
+    "explanation": "Teilladungen."
+  },
+  {
+    "question": "Form von H₂O?",
+    "options": [
+      "gewinkelt",
+      "linear",
+      "tetraedrisch",
+      "trigonal eben"
+    ],
+    "answer": "gewinkelt",
+    "explanation": "Zwei freie Elektronenpaare."
+  },
+  {
+    "question": "Elektronegativstes Element?",
+    "options": [
+      "Fluor",
+      "Sauerstoff",
+      "Chlor",
+      "Cäsium"
+    ],
+    "answer": "Fluor",
+    "explanation": "Oben rechts im PSE."
+  }
+]

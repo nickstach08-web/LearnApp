@@ -1,0 +1,134 @@
+[
+  {
+    "question": "c = ?",
+    "options": [
+      "λ · f",
+      "λ / f",
+      "f / λ",
+      "λ + f"
+    ],
+    "answer": "λ · f",
+    "explanation": "Wellengleichung."
+  },
+  {
+    "question": "Schall ist in Luft eine …",
+    "options": [
+      "Longitudinalwelle",
+      "Transversalwelle",
+      "elektromagnetische Welle",
+      "stehende Masse"
+    ],
+    "answer": "Longitudinalwelle",
+    "explanation": "Druckschwankungen."
+  },
+  {
+    "question": "Reflexionsgesetz?",
+    "options": [
+      "Einfallswinkel = Ausfallswinkel",
+      "Winkel addieren zu 180°",
+      "Ausfallswinkel ist 90°",
+      "kein Zusammenhang"
+    ],
+    "answer": "Einfallswinkel = Ausfallswinkel",
+    "explanation": "Zum Lot gemessen."
+  },
+  {
+    "question": "Totalreflexion tritt auf beim Übergang …",
+    "options": [
+      "ins optisch dünnere Medium",
+      "ins optisch dichtere Medium",
+      "nur im Vakuum",
+      "bei senkrechtem Einfall"
+    ],
+    "answer": "ins optisch dünnere Medium",
+    "explanation": "Über dem Grenzwinkel."
+  },
+  {
+    "question": "Welche Linse sammelt?",
+    "options": [
+      "konvex",
+      "konkav",
+      "plan",
+      "keine"
+    ],
+    "answer": "konvex",
+    "explanation": "In der Mitte dicker."
+  },
+  {
+    "question": "Was zeigt die Polarisation?",
+    "options": [
+      "Licht ist transversal",
+      "Licht ist longitudinal",
+      "Licht braucht Luft",
+      "Licht ist Schall"
+    ],
+    "answer": "Licht ist transversal",
+    "explanation": "Nur Transversalwellen."
+  },
+  {
+    "question": "Doppelspalt zeigt …",
+    "options": [
+      "Interferenz",
+      "Radioaktivität",
+      "Induktion",
+      "Reibung"
+    ],
+    "answer": "Interferenz",
+    "explanation": "Young."
+  },
+  {
+    "question": "Welches Licht hat die kürzere Wellenlänge?",
+    "options": [
+      "violett",
+      "rot",
+      "beide gleich",
+      "gelb"
+    ],
+    "answer": "violett",
+    "explanation": "Rot ist langwellig."
+  },
+  {
+    "question": "Hörbereich ungefähr?",
+    "options": [
+      "16 Hz bis 20 kHz",
+      "1 bis 100 Hz",
+      "20 bis 200 kHz",
+      "0 bis 1 MHz"
+    ],
+    "answer": "16 Hz bis 20 kHz",
+    "explanation": "Nimmt mit dem Alter ab."
+  },
+  {
+    "question": "Lichtgeschwindigkeit im Vakuum?",
+    "options": [
+      "etwa 3·10⁸ m/s",
+      "340 m/s",
+      "3·10⁵ m/s",
+      "unendlich"
+    ],
+    "answer": "etwa 3·10⁸ m/s",
+    "explanation": "Naturkonstante."
+  },
+  {
+    "question": "Einheit der Frequenz?",
+    "options": [
+      "Hertz",
+      "Meter",
+      "Sekunde",
+      "Dezibel"
+    ],
+    "answer": "Hertz",
+    "explanation": "1/s."
+  },
+  {
+    "question": "Brechung entsteht durch …",
+    "options": [
+      "unterschiedliche Ausbreitungsgeschwindigkeit",
+      "Reibung",
+      "Schwerkraft",
+      "Farbe des Glases allein"
+    ],
+    "answer": "unterschiedliche Ausbreitungsgeschwindigkeit",
+    "explanation": "Snellius."
+  }
+]

@@ -9,5 +9,126 @@
     ],
     "answer": "14",
     "explanation": "Massenzahl = Protonen + Neutronen."
+  },
+  {
+    "question": "Die Ordnungszahl ist die Zahl der …",
+    "options": [
+      "Protonen",
+      "Neutronen",
+      "Nukleonen",
+      "Schalen"
+    ],
+    "answer": "Protonen",
+    "explanation": "Kennzeichnet das Element."
+  },
+  {
+    "question": "Isotope unterscheiden sich in der Zahl der …",
+    "options": [
+      "Neutronen",
+      "Protonen",
+      "Elektronen im Atom",
+      "Ladungen"
+    ],
+    "answer": "Neutronen",
+    "explanation": "Gleiche Ordnungszahl."
+  },
+  {
+    "question": "Welches Modell folgte aus dem Streuversuch?",
+    "options": [
+      "Rutherford",
+      "Dalton",
+      "Thomson",
+      "Bohr"
+    ],
+    "answer": "Rutherford",
+    "explanation": "Kleiner Kern."
+  },
+  {
+    "question": "Trennverfahren nach Siedepunkt?",
+    "options": [
+      "Destillation",
+      "Filtration",
+      "Zentrifugation",
+      "Sieben"
+    ],
+    "answer": "Destillation",
+    "explanation": "Verdampfen und kondensieren."
+  },
+  {
+    "question": "Massenzahl = ?",
+    "options": [
+      "Protonen + Neutronen",
+      "Protonen + Elektronen",
+      "nur Protonen",
+      "Neutronen − Protonen"
+    ],
+    "answer": "Protonen + Neutronen",
+    "explanation": "Nukleonen."
+  },
+  {
+    "question": "Ladung des Elektrons?",
+    "options": [
+      "negativ",
+      "positiv",
+      "neutral",
+      "wechselnd"
+    ],
+    "answer": "negativ",
+    "explanation": "Proton positiv."
+  },
+  {
+    "question": "Elemente einer Gruppe haben gleiche …",
+    "options": [
+      "Zahl der Außenelektronen",
+      "Schalenzahl",
+      "Masse",
+      "Neutronenzahl"
+    ],
+    "answer": "Zahl der Außenelektronen",
+    "explanation": "Bei Hauptgruppen."
+  },
+  {
+    "question": "Luft ist ein …",
+    "options": [
+      "homogenes Gemisch",
+      "Element",
+      "Verbindung",
+      "Suspension"
+    ],
+    "answer": "homogenes Gemisch",
+    "explanation": "Gasgemisch."
+  },
+  {
+    "question": "Maximale Elektronenzahl der L-Schale?",
+    "options": [
+      "8",
+      "2",
+      "18",
+      "32"
+    ],
+    "answer": "8",
+    "explanation": "2n² mit n = 2."
+  },
+  {
+    "question": "Welches ist eine Verbindung?",
+    "options": [
+      "Wasser",
+      "Sauerstoff",
+      "Eisen",
+      "Messing"
+    ],
+    "answer": "Wasser",
+    "explanation": "Feste Zusammensetzung aus Elementen."
+  },
+  {
+    "question": "Edelgase sind reaktionsträge wegen …",
+    "options": [
+      "voller Außenschale",
+      "fehlender Protonen",
+      "großer Masse",
+      "fehlender Neutronen"
+    ],
+    "answer": "voller Außenschale",
+    "explanation": "Stabile Konfiguration."
   }
 ]

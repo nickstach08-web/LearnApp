@@ -31,5 +31,82 @@
     ],
     "answer": "−1",
     "explanation": "Periode 4: Rest 2."
+  },
+  {
+    "question": "i⁴ = ?",
+    "options": [
+      "1",
+      "−1",
+      "i",
+      "−i"
+    ],
+    "answer": "1",
+    "explanation": "Periode 4."
+  },
+  {
+    "question": "(2 + i)(2 − i) = ?",
+    "options": [
+      "5",
+      "3",
+      "4 − i",
+      "4 + i"
+    ],
+    "answer": "5",
+    "explanation": "a² + b²."
+  },
+  {
+    "question": "Lösungen von x² + 4 = 0?",
+    "options": [
+      "±2i",
+      "±2",
+      "keine in ℂ",
+      "4i"
+    ],
+    "answer": "±2i",
+    "explanation": "(2i)² = −4."
+  },
+  {
+    "question": "Realteil von 7 − 2i?",
+    "options": [
+      "7",
+      "−2",
+      "2",
+      "5"
+    ],
+    "answer": "7",
+    "explanation": "Teil ohne i."
+  },
+  {
+    "question": "e^(iπ) = ?",
+    "options": [
+      "−1",
+      "1",
+      "i",
+      "0"
+    ],
+    "answer": "−1",
+    "explanation": "Eulersche Formel."
+  },
+  {
+    "question": "1/i = ?",
+    "options": [
+      "−i",
+      "i",
+      "1",
+      "−1"
+    ],
+    "answer": "−i",
+    "explanation": "Mit i erweitern."
+  },
+  {
+    "question": "Wie viele Lösungen hat z⁵ = 1 in ℂ?",
+    "options": [
+      "5",
+      "1",
+      "2",
+      "unendlich viele"
+    ],
+    "answer": "5",
+    "explanation": "n-te Einheitswurzeln."
   }
 ]

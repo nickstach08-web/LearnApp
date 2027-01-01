@@ -1,0 +1,134 @@
+[
+  {
+    "question": "Sturm auf die Bastille?",
+    "options": [
+      "14. Juli 1789",
+      "1. Juli 1776",
+      "9. November 1799",
+      "18. Juni 1815"
+    ],
+    "answer": "14. Juli 1789",
+    "explanation": "Nationalfeiertag."
+  },
+  {
+    "question": "Wer lehrte die Gewaltenteilung?",
+    "options": [
+      "Montesquieu",
+      "Robespierre",
+      "Metternich",
+      "Luther"
+    ],
+    "answer": "Montesquieu",
+    "explanation": "Vom Geist der Gesetze."
+  },
+  {
+    "question": "Sapere aude wird verbunden mit …",
+    "options": [
+      "Kant",
+      "Voltaire",
+      "Locke",
+      "Rousseau"
+    ],
+    "answer": "Kant",
+    "explanation": "Was ist Aufklärung?"
+  },
+  {
+    "question": "Volkssouveränität und Gesellschaftsvertrag:",
+    "options": [
+      "Rousseau",
+      "Ludwig XVI.",
+      "Necker",
+      "Hobbes als Demokrat"
+    ],
+    "answer": "Rousseau",
+    "explanation": "Gemeinwille."
+  },
+  {
+    "question": "Die Terreur ist verbunden mit …",
+    "options": [
+      "Robespierre",
+      "Lafayette",
+      "Sieyès",
+      "Mirabeau"
+    ],
+    "answer": "Robespierre",
+    "explanation": "1793/94."
+  },
+  {
+    "question": "Napoleons Staatsstreich?",
+    "options": [
+      "1799",
+      "1789",
+      "1804",
+      "1815"
+    ],
+    "answer": "1799",
+    "explanation": "18. Brumaire."
+  },
+  {
+    "question": "Napoleons Gesetzbuch?",
+    "options": [
+      "Code Civil",
+      "Codex Hammurabi",
+      "Bill of Rights",
+      "Grundgesetz"
+    ],
+    "answer": "Code Civil",
+    "explanation": "1804."
+  },
+  {
+    "question": "Neuordnung Europas 1814/15?",
+    "options": [
+      "Wiener Kongress",
+      "Westfälischer Friede",
+      "Versailler Vertrag",
+      "Potsdamer Konferenz"
+    ],
+    "answer": "Wiener Kongress",
+    "explanation": "Restauration."
+  },
+  {
+    "question": "Wer gehörte nicht zum Dritten Stand?",
+    "options": [
+      "Adel",
+      "Bauern",
+      "Handwerker",
+      "Bürger"
+    ],
+    "answer": "Adel",
+    "explanation": "Adel war Zweiter Stand."
+  },
+  {
+    "question": "Erklärung der Menschen- und Bürgerrechte?",
+    "options": [
+      "August 1789",
+      "1791 im Januar",
+      "1799",
+      "1776"
+    ],
+    "answer": "August 1789",
+    "explanation": "Nationalversammlung."
+  },
+  {
+    "question": "Französischer König zur Zeit der Revolution?",
+    "options": [
+      "Ludwig XVI.",
+      "Ludwig XIV.",
+      "Karl X.",
+      "Napoleon III."
+    ],
+    "answer": "Ludwig XVI.",
+    "explanation": "1793 hingerichtet."
+  },
+  {
+    "question": "Die erste französische Verfassung von 1791 schuf …",
+    "options": [
+      "eine konstitutionelle Monarchie",
+      "eine Räterepublik",
+      "ein Kaiserreich",
+      "eine Diktatur"
+    ],
+    "answer": "eine konstitutionelle Monarchie",
+    "explanation": "König blieb, mit Grenzen."
+  }
+]

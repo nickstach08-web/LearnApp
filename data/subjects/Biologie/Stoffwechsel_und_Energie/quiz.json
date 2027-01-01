@@ -1,0 +1,134 @@
+[
+  {
+    "question": "Wo läuft die Glykolyse ab?",
+    "options": [
+      "Cytoplasma",
+      "Mitochondrienmatrix",
+      "Zellkern",
+      "Thylakoid"
+    ],
+    "answer": "Cytoplasma",
+    "explanation": "Auch ohne Sauerstoff."
+  },
+  {
+    "question": "Wo läuft der Citratzyklus ab?",
+    "options": [
+      "Mitochondrienmatrix",
+      "Cytoplasma",
+      "Stroma",
+      "Zellkern"
+    ],
+    "answer": "Mitochondrienmatrix",
+    "explanation": "Beim Menschen in der Matrix."
+  },
+  {
+    "question": "Woher stammt der O₂ der Fotosynthese?",
+    "options": [
+      "aus Wasser",
+      "aus CO₂",
+      "aus Glucose",
+      "aus ATP"
+    ],
+    "answer": "aus Wasser",
+    "explanation": "Photolyse."
+  },
+  {
+    "question": "Wo läuft der Calvin-Zyklus ab?",
+    "options": [
+      "Stroma",
+      "Thylakoidmembran",
+      "Matrix",
+      "Cytoplasma"
+    ],
+    "answer": "Stroma",
+    "explanation": "CO₂-Fixierung."
+  },
+  {
+    "question": "Energiewährung der Zelle?",
+    "options": [
+      "ATP",
+      "DNA",
+      "Glykogen",
+      "Cellulose"
+    ],
+    "answer": "ATP",
+    "explanation": "Adenosintriphosphat."
+  },
+  {
+    "question": "Produkt der Milchsäuregärung?",
+    "options": [
+      "Lactat",
+      "Ethanol",
+      "Sauerstoff",
+      "Stärke"
+    ],
+    "answer": "Lactat",
+    "explanation": "Hefe bildet Ethanol."
+  },
+  {
+    "question": "Enzyme senken die …",
+    "options": [
+      "Aktivierungsenergie",
+      "Reaktionsenergie",
+      "Temperatur",
+      "Stoffmenge"
+    ],
+    "answer": "Aktivierungsenergie",
+    "explanation": "Biokatalysatoren."
+  },
+  {
+    "question": "Größter ATP-Gewinn entsteht in …",
+    "options": [
+      "der Atmungskette",
+      "der Glykolyse",
+      "der Gärung",
+      "der Transkription"
+    ],
+    "answer": "der Atmungskette",
+    "explanation": "Oxidative Phosphorylierung."
+  },
+  {
+    "question": "Welches Gas wird in der Zellatmung verbraucht?",
+    "options": [
+      "Sauerstoff",
+      "Kohlenstoffdioxid",
+      "Stickstoff",
+      "Wasserstoff"
+    ],
+    "answer": "Sauerstoff",
+    "explanation": "CO₂ entsteht."
+  },
+  {
+    "question": "Welche Temperaturwirkung zerstört Enzyme?",
+    "options": [
+      "Denaturierung durch Hitze",
+      "Abkühlung auf 4 °C",
+      "Dunkelheit",
+      "Stille"
+    ],
+    "answer": "Denaturierung durch Hitze",
+    "explanation": "Raumstruktur geht verloren."
+  },
+  {
+    "question": "Die Lichtreaktion liefert …",
+    "options": [
+      "ATP und NADPH",
+      "Glucose direkt",
+      "CO₂",
+      "Lactat"
+    ],
+    "answer": "ATP und NADPH",
+    "explanation": "Für den Calvin-Zyklus."
+  },
+  {
+    "question": "Das Schlüssel-Schloss-Prinzip erklärt die …",
+    "options": [
+      "Substratspezifität",
+      "Zellteilung",
+      "Vererbung",
+      "Osmose"
+    ],
+    "answer": "Substratspezifität",
+    "explanation": "Passende Form."
+  }
+]

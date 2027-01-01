@@ -53,5 +53,93 @@
     ],
     "answer": "0",
     "explanation": "4 − 10 + 6 = 0."
+  },
+  {
+    "question": "Mittelpunkt von A(0|2|4) und B(2|4|0)?|(1 | 3 | 2)|(2 | 6 | 4)|(1 | 1 ",
+    "options": [
+      " −2)",
+      "(0 ",
+      " 3 ",
+      " 2)"
+    ],
+    "answer": " −2)",
+    "explanation": "Mittelwert je Koordinate."
+  },
+  {
+    "question": "(1|2|3) − (3|2|1) = ?|(−2 | 0 | 2)|(2 | 0 | −2)",
+    "options": [
+      "(4 ",
+      " 4 ",
+      " 4)",
+      "0"
+    ],
+    "answer": "(4 ",
+    "explanation": "Koordinatenweise."
+  },
+  {
+    "question": "Kugelgleichung mit Mittelpunkt 0 und Radius 3?",
+    "options": [
+      "x² + y² + z² = 9",
+      "x² + y² + z² = 3",
+      "x + y + z = 9",
+      "x² + y² = 9"
+    ],
+    "answer": "x² + y² + z² = 9",
+    "explanation": "r² rechts."
+  },
+  {
+    "question": "Ebene Kugel mit d = r?",
+    "options": [
+      "Berührpunkt",
+      "Schnittkreis",
+      "kein Punkt",
+      "Gerade"
+    ],
+    "answer": "Berührpunkt",
+    "explanation": "Tangentialebene."
+  },
+  {
+    "question": "Wie viele Punkte legen eine Ebene fest?",
+    "options": [
+      "drei, nicht auf einer Geraden",
+      "zwei",
+      "drei beliebige",
+      "ein Punkt"
+    ],
+    "answer": "drei, nicht auf einer Geraden",
+    "explanation": "Sonst nur eine Gerade."
+  },
+  {
+    "question": "a × a = ?",
+    "options": [
+      "Nullvektor",
+      "a²",
+      "2a",
+      "1"
+    ],
+    "answer": "Nullvektor",
+    "explanation": "Parallele Vektoren."
+  },
+  {
+    "question": "Winkel, wenn Skalarprodukt negativ?",
+    "options": [
+      "stumpf",
+      "spitz",
+      "recht",
+      "0°"
+    ],
+    "answer": "stumpf",
+    "explanation": "Kosinus negativ."
+  },
+  {
+    "question": "Betrag von (1|2|2)?",
+    "options": [
+      "3",
+      "5",
+      "9",
+      "√5"
+    ],
+    "answer": "3",
+    "explanation": "√9."
   }
 ]

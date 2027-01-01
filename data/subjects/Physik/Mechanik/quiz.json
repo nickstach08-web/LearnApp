@@ -20,5 +20,104 @@
     ],
     "answer": "Joule",
     "explanation": "1 J = 1 N·m."
+  },
+  {
+    "question": "Einheit der Kraft?",
+    "options": [
+      "Newton",
+      "Joule",
+      "Watt",
+      "Pascal"
+    ],
+    "answer": "Newton",
+    "explanation": "1 N = 1 kg·m/s²."
+  },
+  {
+    "question": "F = ?",
+    "options": [
+      "m · a",
+      "m / a",
+      "m · v",
+      "a / m"
+    ],
+    "answer": "m · a",
+    "explanation": "Zweites Newtonsches Gesetz."
+  },
+  {
+    "question": "Weg beim freien Fall?",
+    "options": [
+      "½·g·t²",
+      "g·t",
+      "g/t",
+      "2·g·t"
+    ],
+    "answer": "½·g·t²",
+    "explanation": "Gleichmäßig beschleunigt."
+  },
+  {
+    "question": "Impuls?",
+    "options": [
+      "m · v",
+      "m · a",
+      "½·m·v²",
+      "F · s"
+    ],
+    "answer": "m · v",
+    "explanation": "Vektorgröße."
+  },
+  {
+    "question": "Leistung?",
+    "options": [
+      "Arbeit pro Zeit",
+      "Kraft mal Zeit",
+      "Masse mal Weg",
+      "Energie mal Zeit"
+    ],
+    "answer": "Arbeit pro Zeit",
+    "explanation": "Watt."
+  },
+  {
+    "question": "Zentripetalkraft?",
+    "options": [
+      "m·v²/r",
+      "m·r/v",
+      "m·g·r",
+      "m·v·r"
+    ],
+    "answer": "m·v²/r",
+    "explanation": "Zum Mittelpunkt gerichtet."
+  },
+  {
+    "question": "Actio und Reactio greifen an …",
+    "options": [
+      "verschiedenen Körpern an",
+      "demselben Körper an",
+      "keinem Körper an",
+      "nur ruhenden an"
+    ],
+    "answer": "verschiedenen Körpern an",
+    "explanation": "Deshalb kein Aufheben."
+  },
+  {
+    "question": "Doppelter Abstand: Gravitationskraft?",
+    "options": [
+      "ein Viertel",
+      "die Hälfte",
+      "doppelt",
+      "gleich"
+    ],
+    "answer": "ein Viertel",
+    "explanation": "1/r²."
+  },
+  {
+    "question": "E_pot = ?",
+    "options": [
+      "m·g·h",
+      "½·m·v²",
+      "m·v",
+      "F/s"
+    ],
+    "answer": "m·g·h",
+    "explanation": "Lageenergie."
   }
 ]
