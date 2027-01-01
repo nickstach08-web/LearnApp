@@ -1,75 +1,89 @@
 # Weimarer Republik und Nationalsozialismus
 
-Eines der zentralsten Themen des Geschichtsunterrichts in Deutschland.
+Zentralstes Thema des Geschichtsunterrichts in Deutschland – mit besonderer Verantwortung für die Erinnerungskultur.
 
-## 1. Die Weimarer Republik (1918/19 – 1933)
+## 1. Entstehung der Weimarer Republik (1918/19)
 
-### Entstehung
-- Novemberrevolution 1918 → Abdankung des Kaisers
-- Ausrufung der Republik (Scheidemann / Liebknecht)
-- Waffenstillstand 11.11.1918
+- Militärische Niederlage und Erschöpfung im Ersten Weltkrieg
+- Novemberrevolution 1918: Matrosenaufstand, Rätebewegung
+- Abdankung Wilhelms II.
+- Ausrufung der Republik (Scheidemann; parallel Liebknecht)
+- Waffenstillstand 11. November 1918
 - Nationalversammlung in Weimar → Weimarer Verfassung 1919
 
-### Weimarer Verfassung
+## 2. Weimarer Verfassung und politisches System
+
 - Parlamentarische Demokratie
-- Reichspräsident mit starken Machtbefugnissen (Art. 48 – Notverordnungen)
-- Grundrechte
-- Verhältniswahlrecht → viele Parteien, oft instabile Koalitionen
+- Reichstag (Verhältniswahlrecht → viele Parteien, oft instabile Koalitionen)
+- Reichspräsident mit starken Befugnissen (Art. 48 – Notverordnungen)
+- Grundrechtekatalog
+- Föderale Elemente
 
-### Belastungen
-- Versailler Vertrag (1919): Gebietsabtretungen, Reparationszahlungen, Alleinschuld, Abrüstung → „Diktat von Versailles“
-- Wirtschaftskrisen: Hyperinflation 1923, Weltwirtschaftskrise ab 1929
-- Politische Gewalt von links (Spartakus) und rechts (Kapp-Putsch, Hitler-Putsch 1923)
-- Dolchstoßlegende
+**Strukturelle Probleme:**  
+Fragmentierung des Parteiensystems, mangelnde demokratische Tradition bei Teilen der Eliten und der Bevölkerung, Belastung durch die Kriegsfolgen.
 
-### „Goldene Zwanziger“ (ca. 1924–1929)
-- Relative Stabilisierung (Dawes-Plan, Locarno, Beitritt zum Völkerbund)
-- Kulturelle Blüte (Berlin)
+## 3. Belastungen und Krisen
 
-### Scheitern
-- Ab 1930 Präsidialkabinette
+- **Versailler Vertrag 1919:** Gebietsabtretungen, Reparationen, Abrüstung, Art. 231 (Kriegsschuld) → „Diktat“-Wahrnehmung und Dolchstoßlegende
+- Politische Gewalt: Spartakusaufstand, Kapp-Putsch 1920, Hitler-Putsch 1923
+- Hyperinflation 1923
+- Weltwirtschaftskrise ab 1929 → Massenarbeitslosigkeit, Radikalisierung
+
+**Relative Stabilisierung 1924–1929:** Dawes-Plan, Locarno, Völkerbund, kulturelle Blüte („Goldene Zwanziger“).
+
+## 4. Scheitern der Republik
+
+- Ab 1930 Präsidialkabinette (Brüning, Papen, Schleicher)
 - Starke Gewinne von NSDAP und KPD
-- 30. Januar 1933: Ernennung Hitlers zum Reichskanzler
+- Ermächtigung Hitlers durch Eliten und Hindenburg
+- 30. Januar 1933: Ernennung zum Reichskanzler
 
-## 2. Nationalsozialismus (1933–1945)
+## 5. Nationalsozialismus – Machtübernahme und Herrschaft
 
-### Machtübernahme und Gleichschaltung
-- Reichstagsbrand → Notverordnung
-- Ermächtigungsgesetz (23.03.1933)
-- Gleichschaltung von Ländern, Parteien, Verbänden, Medien
-- Verbot anderer Parteien → Einparteienstaat
-- Ermordung der SA-Führung (Röhm-Putsch 1934)
-- Tod Hindenburgs → Hitler wird „Führer und Reichskanzler“
+**Gleichschaltung 1933/34:**
+- Reichstagsbrand und Notverordnung
+- Ermächtigungsgesetz (23. März 1933)
+- Auflösung der Länder und Parteien
+- Gleichschaltung von Verbänden, Medien, Justiz
+- Röhm-Affäre 1934
+- Tod Hindenburgs → „Führer und Reichskanzler“
 
-### Ideologie
-- Rassismus und Antisemitismus (Rassenlehre, „Lebensraum“)
+**Ideologie:**
+- Rassenlehre und Antisemitismus
 - Führerprinzip
 - Volksgemeinschaft
-- Antikommunismus, Antiliberalismus, Antidemokratie
+- Lebensraum-Idee
+- Antimarxismus, Antiliberalismus, Antidemokratie
 
-### Verfolgung und Terror
+**Terror und Verfolgung:**
 - Konzentrationslager ab 1933
 - Nürnberger Gesetze 1935
-- Novemberpogrom 1938 („Kristallnacht“)
-- Holocaust / Shoah: systematische Ermordung von sechs Millionen Juden und weiterer Opfergruppen (Sinti und Roma, behinderte Menschen, politische Gegner, Homosexuelle …)
+- Novemberpogrom 1938
+- Holocaust / Shoah (systematische Ermordung von sechs Millionen Juden und weiterer Opfergruppen)
 - Wannsee-Konferenz 1942
+- Euthanasie-Morde, Verfolgung von Sinti und Roma, politischen Gegnern, Homosexuellen, „Asozialen“
 
-### Außenpolitik und Krieg
+**Außenpolitik und Krieg:**
 - Austritt aus dem Völkerbund, Aufrüstung
-- Anschluss Österreichs 1938
-- Münchner Abkommen 1938
-- Hitler-Stalin-Pakt 1939
-- Überfall auf Polen 1.9.1939 → Beginn des Zweiten Weltkriegs
-- Blitzkriege, dann Krieg gegen die Sowjetunion (1941)
-- Kriegseintritt der USA
-- Totaler Krieg, Zusammenbruch 1945
+- Anschluss Österreichs, Münchner Abkommen, Zerschlagung der Tschechoslowakei
+- Hitler-Stalin-Pakt
+- Überfall auf Polen 1.9.1939 → Zweiter Weltkrieg
+- Vernichtungskrieg gegen die Sowjetunion
+- Totaler Krieg und Zusammenbruch 1945
 
-### Widerstand
-- Verschiedene Formen: kommunistisch, sozialdemokratisch, kirchlich, militärisch (20. Juli 1944 – Stauffenberg), Weiße Rose, Einzelpersonen
+**Widerstand:**  
+Weiße Rose, 20. Juli 1944, kirchlicher, kommunistischer, sozialdemokratischer, individueller Widerstand – trotz der Gefahr.
 
-## 3. Folgen und Erinnerungskultur
+## 6. Folgen und Erinnerung
 
-- Bedingungslose Kapitulation 8./9. Mai 1945
-- Besetzung Deutschlands, Entnazifizierung, Nürnberger Prozesse
+- Bedingungslose Kapitulation
+- Besatzung, Entnazifizierung, Nürnberger Prozesse
 - Teilung Deutschlands
-- Bis heute zentrale Bedeutung der Auseinandersetzung mit dem Nationalsozialismus (Erinnerungskultur, Gedenkstätten, Bildungsauftrag)
+- Bis heute: zentrale Bedeutung der Auseinandersetzung mit dem NS (Gedenkstätten, Bildungsauftrag, „Nie wieder“)
+
+## 7. Leitfragen
+
+- Warum scheiterte die Weimarer Republik?
+- Welche Faktoren ermöglichten die nationalsozialistische Machtübernahme?
+- Wie funktionierte die NS-Herrschaft (Konsens, Zwang, Ideologie)?
+- Welche Verantwortung trägt die Erinnerungskultur heute?

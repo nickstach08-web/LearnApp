@@ -1,45 +1,77 @@
 # Aufklärung und Französische Revolution
 
-## 1. Die Aufklärung
+Eines der Grundlagen-Themen für das Verständnis der modernen Welt.
 
-Geistige Strömung des 17./18. Jahrhunderts.
+## 1. Die Aufklärung (17./18. Jahrhundert)
 
 **Zentrale Ideen:**
-- Vernunft als Maßstab
-- Kritik an Absolutismus, Kirche und Tradition
-- Menschenrechte, Gewaltenteilung, Gesellschaftsvertrag
+- Vernunft als oberster Maßstab („Sapere aude!“ – Kant)
+- Kritik an Absolutismus, Privilegien und kirchlicher Bevormundung
+- Naturrecht und unveräußerliche Rechte
+- Gesellschaftsvertrag
+- Gewaltenteilung
+- Fortschrittsglaube und Erziehung
 
 **Wichtige Denker:**
-- John Locke (Liberalismus, Widerstandsrecht)
-- Montesquieu (Gewaltenteilung)
-- Voltaire (Toleranz, Kritik an Kirche und Staat)
-- Rousseau (Volkssouveränität, Gesellschaftsvertrag)
-- Immanuel Kant („Sapere aude!“ – Habe Mut, dich deines eigenen Verstandes zu bedienen)
-- Enzyklopädisten (Diderot, d’Alembert)
+- **John Locke**: Naturzustand, Leben – Freiheit – Eigentum, Widerstandsrecht, Liberalismus
+- **Montesquieu**: Gewaltenteilung (Legislative, Exekutive, Judikative)
+- **Voltaire**: Toleranz, Kritik an Fanatismus und Despotismus
+- **Rousseau**: Volkssouveränität, Gemeinwille (*volonté générale*), Gesellschaftsvertrag; ambivalente Wirkung (demokratisch und autoritär interpretierbar)
+- **Kant**: Autonomie der Vernunft, kategorischer Imperativ, Aufklärung als Ausgang aus selbstverschuldeter Unmündigkeit
+- Enzyklopädisten (Diderot, d’Alembert): Sammlung und Verbreitung von Wissen
 
-## 2. Französische Revolution (1789–1799)
+**Wirkung:** Ideelle Grundlage der amerikanischen und französischen Revolution sowie der späteren liberalen und demokratischen Bewegungen.
 
-**Ursachen:**
-- Finanzkrise des Staates
-- Ständegesellschaft und Privilegien
-- Aufklärungsideen
-- Missernten und soziale Not
+## 2. Krise des Ancien Régime in Frankreich
 
-**Phasen:**
-1. 1789: Einberufung der Generalstände → Nationalversammlung → Sturm auf die Bastille → Menschen- und Bürgerrechte → Verfassung 1791 (konstitutionelle Monarchie)
-2. 1792–1794: Republik, Jakobinerherrschaft, Terreur (Robespierre)
-3. 1794–1799: Direktorialregierung
-4. 1799: Staatsstreich Napoleons
+- Absolute Monarchie und Ständegesellschaft (Klerus, Adel, Dritter Stand)
+- Finanzkrise durch Kriege und Hofhaltung
+- Missernten, Brotpreise, soziale Not
+- Bildung und Aufklärungsideen im Bürgertum
+- Vorbild der amerikanischen Revolution
 
-**Ergebnisse und Bedeutung:**
-- Ende der Feudalordnung in Frankreich
-- Durchsetzung von Bürgerrechten und nationaler Souveränität
-- Ausstrahlung auf ganz Europa (und die Welt)
-- Ausgangspunkt für das 19. Jahrhundert (Liberalismus, Nationalismus)
+## 3. Verlauf der Französischen Revolution (1789–1799)
 
-## 3. Napoleon und die Folgen
+**1789:**
+- Einberufung der Generalstände
+- Ballhausschwur → Nationalversammlung
+- Sturm auf die Bastille (14. Juli)
+- Augustbeschlüsse (Abschaffung der Feudalrechte)
+- Erklärung der Menschen- und Bürgerrechte (26. August)
+- Marsch der Marktfrauen nach Versailles
 
-- Kaiserreich
-- Code Civil
-- Napoleonische Kriege und Neuordnung Europas
-- Wiener Kongress 1814/15 → Restauration
+**1791:**  
+Verfassung → konstitutionelle Monarchie
+
+**1792–1794:**
+- Krieg gegen europäische Monarchien
+- Sturz der Monarchie, Republik
+- Jakobinerherrschaft und Terreur (Robespierre)
+- Levée en masse, Revolutionskalender, Entchristianisierung
+
+**1794–1799:**  
+Thermidor, Direktorium, Instabilität
+
+**1799:**  
+Staatsstreich Napoleons (18. Brumaire)
+
+## 4. Ergebnisse und historische Bedeutung
+
+- Ende der ständischen Ordnung in Frankreich
+- Durchsetzung von Bürgerrechten und nationaler Souveränität (bei gleichzeitigen Ausschlüssen)
+- Code Civil (später unter Napoleon) – moderne Rechtskodifikation
+- Ausstrahlung auf Europa (und die Welt): Liberalismus, Nationalismus, Verfassungsbewegungen
+- Ambivalenz: Freiheit und Terror, Emanzipation und neue Herrschaftsformen
+
+## 5. Napoleon und der Wiener Kongress
+
+- Kaiserreich, Reformen, Expansion
+- Napoleonische Kriege und nationale Gegenbewegungen
+- Wiener Kongress 1814/15: Restauration, Neuordnung Europas, Gleichgewicht der Kräfte
+- Trotzdem: Die Ideen von 1789 blieben wirkmächtig (1830, 1848)
+
+## 6. Leitfragen für Klausuren
+
+- Inwiefern war die Aufklärung Voraussetzung der Französischen Revolution?
+- Welche Spannungen bestanden zwischen den Menschenrechtsversprechen und der revolutionären Praxis?
+- Beurteilen Sie die historische Bedeutung der Revolution für das 19. Jahrhundert.

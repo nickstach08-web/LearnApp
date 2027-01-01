@@ -1,40 +1,49 @@
-# Mittelalter (ca. 500–1500)
+# Mittelalter
 
-## 1. Übergang von der Antike
+## 1. Grundlagen und Periodisierung
 
-- Völkerwanderung
-- Untergang des Weströmischen Reiches
-- Fränkisches Reich (Merowinger, Karolinger)
-- Karl der Große (Kaiserkrönung 800) und die Idee des Kaisertums
+- Ca. 500–1500
+- Frühmittelalter, Hochmittelalter, Spätmittelalter
+- Transformation der antiken Welt, Völkerwanderungen, Entstehung neuer Reiche
 
-## 2. Lehnswesen und Feudalismus
+## 2. Herrschaft und Gesellschaft
 
-- Lehnshierarchie (König – Vasallen – Hintersassen)
-- Grundherrschaft und bäuerliches Leben
-- Ständeordnung (Lehrstand, Wehrstand, Nährstand)
+- Lehnswesen und grundherrschaftliche Ordnung
+- Königtum und Kaisertum (Heiliges Römisches Reich)
+- Investiturstreit (Geistliche vs. weltliche Gewalt)
+- Ständische Ordnung: Klerus, Adel, Bauern (und später Stadtbürgertum)
 
 ## 3. Kirche und Religion
 
-- Christliche Durchdringung Europas
-- Papsttum und Investiturstreit (Canossa 1077)
-- Mönchtum und Klöster (Benediktiner, Zisterzienser)
+- Zentrale Rolle der lateinischen Kirche
+- Mönchtum und Klosterreformen
 - Kreuzzüge
-- Ketzerbewegungen und Inquisition
+- Häresien und Inquisition
+- Volksfrömmigkeit
 
-## 4. Stadt und Wirtschaft
+## 4. Wirtschaft und Stadt
 
-- Aufschwung der Städte ab dem 11./12. Jh.
-- Handel (Hanse), Handwerk (Zünfte)
-- Geldwirtschaft
+- Agrarische Grundlagen
+- Aufschwung von Handel und Städten ab dem Hochmittelalter
+- Hanse, Messen, Fernhandel
+- Zünfte und städtische Autonomie
 
-## 5. Kaisertum und Territorialisierung
+## 5. Kultur und Bildung
 
-- Ottonen, Salier, Staufer
-- Heiliges Römisches Reich
-- Allmähliche Stärkung der Territorialfürsten
+- Kloster- und Domschulen, Entstehung der Universitäten
+- Scholastik
+- Romanik und Gotik
+- Ritterkultur und höfische Literatur
 
-## 6. Spätmittelalter
+## 6. Krisen des Spätmittelalters
 
-- Krise des 14. Jahrhunderts (Pest, Klimaveränderung)
-- Hundertjähriger Krieg
-- Beginn der Renaissance und des Humanismus
+- Hungersnöte, Pest (Schwarzer Tod)
+- Kriege und soziale Unruhen
+- Kirchenkrise (Avignonesisches Papsttum, Schisma)
+- Wege in die Frühe Neuzeit
+
+## 7. Leitfragen
+
+- Wie funktionierte Herrschaft im mittelalterlichen Lehnssystem?
+- Welche Rolle spielte die Kirche in Politik, Wirtschaft und Alltag?
+- Inwiefern war das Spätmittelalter eine Zeit der Krise und des Wandels?

@@ -1,40 +1,61 @@
 # Kalter Krieg und Deutsche Teilung
 
-## 1. Nachkriegsordnung
+## 1. Ausgangslage 1945
 
-- Konferenzen von Jalta und Potsdam
-- Teilung Deutschlands und Berlins in Besatzungszonen
-- Entnazifizierung, Demilitarisierung, Demokratisierung, Dekartellierung
+- Bedingungslose Kapitulation Deutschlands
+- Vier Siegermächte: USA, UdSSR, Großbritannien, Frankreich
+- Aufteilung in Besatzungszonen und Sektoren Berlins
+- Potsdamer Konferenz: Demilitarisierung, Denazifizierung, Demokratisierung, Dezentralisierung; Reparationsfrage
+- Unterschiedliche Interessen der Sieger → zunehmende Spannungen
 
-## 2. Beginn des Kalten Krieges
+## 2. Entstehung des Kalten Krieges
 
-- Systemgegensatz: westliche Demokratien vs. kommunistischer Ostblock
-- Truman-Doktrin, Marshallplan
-- Berlin-Blockade 1948/49 → Luftbrücke
-- Gründung der Bundesrepublik (23.5.1949) und der DDR (7.10.1949)
-- NATO und Warschauer Pakt
+- Systemgegensatz: westliche Demokratien / Marktwirtschaft vs. kommunistische Diktatur / Planwirtschaft
+- Truman-Doktrin und Containment
+- Marshallplan (ERP) – sowjetische Ablehnung und Gründung des Kominform
+- Berlin-Blockade 1948/49 und Luftbrücke
+- Gründung von NATO (1949) und Warschauer Pakt (1955)
+- Stellvertreterkriege (Korea, Vietnam, …)
+- atomare Abschreckung und Gleichgewicht des Schreckens
+- Höhepunkte der Krise: Berlin-Ultimatum, Bau der Mauer 1961, Kubakrise 1962
 
-## 3. Höhepunkte der Konfrontation
+## 3. Deutsche Teilung
 
-- Korea-Krieg
-- Berlin-Krise und Mauerbau 13. August 1961
-- Kuba-Krise 1962
-- Wettrüsten und atomare Abschreckung (MAD)
-- Stellvertreterkriege (Vietnam, Afghanistan u. a.)
+**Westzonen → Bundesrepublik Deutschland (1949):**
+- Grundgesetz
+- Parlamentarischer Rat
+- Soziale Marktwirtschaft (Erhard)
+- Westintegration (Adenauer): NATO, EGKS/EWG, Souveränität 1955
 
-## 4. Deutsche Teilung im Alltag
+**Sowjetische Zone → Deutsche Demokratische Republik (1949):**
+- Sozialistische Einheitspartei (SED)
+- Volksdemokratie / Diktatur
+- Planwirtschaft
+- Aufstand des 17. Juni 1953
+- Berlin-Mauer 13. August 1961
+- Staatssicherheit (Stasi)
 
-- Zwei Staaten, zwei Systeme
-- Grenzregime und Mauer
-- Wirtschaftswunder im Westen, Planwirtschaft im Osten
-- Opposition und Staatssicherheit in der DDR
+**Besonderheit Berlins:** Vier-Sektoren-Stadt, Frontstadt des Kalten Krieges.
 
-## 5. Entspannung und Ende
+## 4. Von der Konfrontation zur Entspannung und zur Einheit
 
-- Neue Ostpolitik (Brandt)
-- KSZE-Prozess
-- Reformen Gorbatschows (Glasnost, Perestroika)
+- Neue Ostpolitik (Brandt): Wandel durch Annäherung, Moskauer und Warschauer Vertrag, Grundlagenvertrag, Transitabkommen
+- KSZE-Schlussakte 1975 (Helsinki)
+- Nachrüstungsdebatte und Friedensbewegung in den 1980er Jahren
+- Reformpolitik Gorbatschows (Glasnost, Perestroika)
 - Friedliche Revolution in der DDR 1989
-- Mauerfall 9. November 1989
-- Wiedervereinigung 3. Oktober 1990
-- Auflösung der Sowjetunion 1991
+- Fall der Mauer 9. November 1989
+- Zwei-plus-Vier-Vertrag und deutsche Einheit 3. Oktober 1990
+
+## 5. Folgen und historische Einordnung
+
+- Überwindung der deutschen und europäischen Teilung
+- Ende des Kalten Krieges
+- Neue Herausforderungen (Transformation Ostdeutschlands und Osteuropas, NATO-Osterweiterung, Erinnerungskonkurrenzen)
+
+## 6. Leitfragen
+
+- Warum kam es zur Teilung Deutschlands und Europas?
+- Welche Rolle spielte die Berlin-Krise im Kalten Krieg?
+- Beurteilen Sie die Neue Ostpolitik.
+- Welche Faktoren führten 1989/90 zur deutschen Einheit?

@@ -1,21 +1,13 @@
 {
-  "title": "Zuordnen",
+  "title": "Weimar und NS – Zuordnen",
   "pairs": [
-    {
-      "term": "1919",
-      "definition": "Versailler Vertrag"
-    },
-    {
-      "term": "1923",
-      "definition": "Hitlerputsch"
-    },
-    {
-      "term": "1935",
-      "definition": "Nürnberger Gesetze"
-    },
-    {
-      "term": "1938",
-      "definition": "Novemberpogrome"
-    }
+    {"term": "30. Januar 1933", "definition": "Hitler wird Reichskanzler"},
+    {"term": "Ermächtigungsgesetz", "definition": "23. März 1933"},
+    {"term": "Nürnberger Gesetze", "definition": "1935 – rassistische Entrechtung"},
+    {"term": "1. September 1939", "definition": "Beginn des Zweiten Weltkriegs"},
+    {"term": "Art. 48", "definition": "Notverordnungsrecht des Präsidenten"},
+    {"term": "Wannsee-Konferenz", "definition": "Koordination des Holocaust"},
+    {"term": "20. Juli 1944", "definition": "Attentat und Umsturzversuch"},
+    {"term": "Dolchstoßlegende", "definition": "politische Legende gegen die Republik"}
   ]
 }

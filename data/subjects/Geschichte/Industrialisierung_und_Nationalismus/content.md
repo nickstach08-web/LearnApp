@@ -2,37 +2,54 @@
 
 ## 1. Industrialisierung
 
-**Beginn in England** (2. Hälfte 18. Jh.), später Kontinentaleuropa und USA.
+**Voraussetzungen und Beginn:**
+- England als Pionier (Textilindustrie, Dampfmaschine, Kohle und Eisen)
+- Deutschland: verspätet, aber beschleunigt ab den 1830/40er Jahren (Zollverein 1834, Eisenbahn)
 
 **Merkmale:**
-- Mechanisierung (Spinnmaschine, Dampfmaschine – James Watt)
-- Fabriksystem
-- Neue Energiequellen (Kohle, Dampf)
-- Verkehr: Eisenbahn, Dampfschiff
-- Urbanisierung und soziale Frage
+- Übergang von Agrar- zu Industriegesellschaft
+- Fabriksystem, Lohnarbeit, Urbanisierung
+- Soziale Frage: Elend der Arbeiterschaft, Kinderarbeit, Wohnungsnot
+- Neue soziale Klassen: Bürgertum und Industrieproletariat
 
 **Folgen:**
-- Bevölkerungswachstum
-- Neue soziale Klassen (Bürgertum, Industrieproletariat)
-- Soziale Missstände → Arbeiterbewegung, Sozialismus (Marx, Engels), Sozialgesetzgebung (Bismarck)
+- Wirtschaftliches Wachstum und technischer Fortschritt
+- Soziale Spannungen → Arbeiterbewegung (Marx, Engels, Sozialdemokratie, Gewerkschaften)
+- Staatliche Sozialpolitik (Bismarcksche Sozialgesetze)
+- Umweltveränderungen und neue Lebensweisen
 
-## 2. Nationalismus und Nationalstaatsbildung
+## 2. Nationalismus im 19. Jahrhundert
 
 **Ideen:**
-- Volk, Nation, Selbstbestimmung
-- Romantik und Historismus
+- Volk als politische und kulturelle Einheit
+- Selbstbestimmungsrecht der Nationen
+- Unterschiedliche Formen: liberaler (Früh-)Nationalismus vs. aggressiver, exclusiver Nationalismus späterer Zeit
 
 **Deutschland:**
-- Rheinbund, Befreiungskriege
-- Deutscher Bund (1815)
-- Revolution 1848/49 (Scheitern)
-- Reichsgründung 1871 unter preußischer Führung (Bismarck) – „von oben“
-- Kaiserreich: Verfassung, politische Lager, Kulturkampf, Sozialistengesetze
+- Rheinbund und preußische Reformen
+- Befreiungskriege gegen Napoleon
+- Wartburgfest 1817, Hambacher Fest 1832
+- Revolution 1848/49: Nationalversammlung in der Paulskirche – Scheitern an der Großmachtpolitik und inneren Gegensätzen (großdeutsch / kleindeutsch)
+- Reichsgründung 1871 „von oben“ unter preußisch-kleindeutscher Führung (Bismarck)
+- Reichsverfassung: konstitutionelle Monarchie, starker Bundesrat und Kaiser, Reichstag mit begrenzten Rechten
 
-**Italien:** Risorgimento (Cavour, Garibaldi, Viktor Emanuel II.)
+**Italien:**  
+Risorgimento, Einigung unter piemontesischer Führung (Cavour, Garibaldi).
 
-## 3. Imperialismus
+**Folgen des Nationalismus:**
+- Staatsbildungen und Demokratisierungsansätze
+- Zugleich Ausgrenzung, Minderheitenkonflikte und später aggressive Außenpolitik
+- Verbindung mit Imperialismus und Kolonialismus
 
-- Wettlauf um Kolonien (Afrika, Asien)
-- Motive: wirtschaftlich, strategisch, ideologisch („Sozialdarwinismus“)
-- Spannungen zwischen den Großmächten → Weg in den Ersten Weltkrieg
+## 3. Kaiserreich und Imperialismus (kurz)
+
+- Wirtschaftliche Dynamik und soziale Konflikte
+- Bündnispolitik Bismarcks und „Neuer Kurs“ Wilhelms II.
+- Flottenrüstung und Weltpolitik
+- Weg in den Ersten Weltkrieg (Ursachenkomplex)
+
+## 4. Leitfragen
+
+- Welche Chancen und welche sozialen Kosten brachte die Industrialisierung?
+- Warum scheiterte die Revolution von 1848/49 in Deutschland?
+- Inwiefern war die Reichsgründung 1871 ein nationaler Erfolg und zugleich ein demokratisches Defizit?

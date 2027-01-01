@@ -1,22 +1,12 @@
 [
-  {
-    "front": "Ausrufung der Republik",
-    "back": "9. November 1918"
-  },
-  {
-    "front": "Hyperinflation",
-    "back": "1923"
-  },
-  {
-    "front": "Beginn der Weltwirtschaftskrise",
-    "back": "1929"
-  },
-  {
-    "front": "Hitler wird Reichskanzler",
-    "back": "30. Januar 1933"
-  },
-  {
-    "front": "Ende des Zweiten Weltkriegs in Europa",
-    "back": "8. Mai 1945"
-  }
+  {"front": "Wann wurde Hitler Reichskanzler?", "back": "30. Januar 1933"},
+  {"front": "Ermächtigungsgesetz – Datum und Bedeutung?", "back": "23. März 1933 – Grundlage der Diktatur, Ausschaltung des Parlaments."},
+  {"front": "Nürnberger Gesetze?", "back": "1935 – rassistische Diskriminierung und Ausgrenzung der jüdischen Bevölkerung."},
+  {"front": "Beginn des Zweiten Weltkriegs?", "back": "1. September 1939 (Überfall auf Polen)"},
+  {"front": "Art. 48 der Weimarer Verfassung?", "back": "Notverordnungsrecht des Reichspräsidenten – später Instrument der Präsidialkabinette."},
+  {"front": "Dolchstoßlegende?", "back": "Behauptung, das deutsche Heer sei im Weltkrieg „von hinten“ (von der Heimat) erdolcht worden – politische Instrumentalisierung."},
+  {"front": "Wann fiel die Mauer? (bezogen auf spätere Teilung)", "back": "9. November 1989"},
+  {"front": "Was war die Wannsee-Konferenz?", "back": "1942 – Koordination der systematischen Ermordung der europäischen Juden."},
+  {"front": "Widerstand – Beispiele?", "back": "Weiße Rose, 20. Juli 1944, kirchlicher und politischer Widerstand."},
+  {"front": "Zentrale Belastung der Weimarer Republik?", "back": "Versailler Vertrag, Wirtschaftskrisen, politische Gewalt, mangelnde demokratische Tradition bei Teilen der Eliten."}
 ]
