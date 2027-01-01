@@ -4,7 +4,7 @@ Desktop learning app for the German Abitur (Schleswig-Holstein Fachanforderungen
 Written in Blood. Fully offline — no browser, no server.
 
 **UI language:** English  
-**Learning content:** German
+**Learning content:** German (English subject content is in English)
 
 ## Features
 
@@ -46,19 +46,24 @@ Learned flashcards are stored in progress.txt.
 
 ## Subjects currently available
 
-| Subject                | Themes with notes | Full interactive (flashcards + quiz + matching) |
-|------------------------|-------------------|-------------------------------------------------|
-| Mathematik             | 8                 | all 8 + Practice tab                             |
-| Biologie               | 5                 | 1 (Zelle und Zellbiologie)                      |
-| Chemie                 | 4                 | –                                               |
-| Physik                 | 4                 | –                                               |
-| Geschichte             | 6                 | –                                               |
-| Informatik             | 2                 | –                                               |
-| Philosophie            | 2                 | –                                               |
-| Wirtschaft / Politik   | 2                 | –                                               |
-| Deutsch                | 1                 | –                                               |
+| Subject              | Themes | Full interactive (notes + flashcards + quiz + matching) |
+|----------------------|--------|---------------------------------------------------------|
+| Mathematik           | 8      | all 8 + Practice tab                                     |
+| Chemie               | 7      | all 7                                                   |
+| Geschichte           | 7      | all 7                                                   |
+| Biologie             | 5      | all 5                                                   |
+| Physik               | 4      | all 4                                                   |
+| Informatik           | 3      | all 3                                                   |
+| English              | 3      | all 3                                                   |
+| Sport                | 3      | all 3                                                   |
+| Theater              | 3      | all 3                                                   |
+| Philosophie          | 2      | both                                                    |
+| Wirtschaft / Politik | 2      | both                                                    |
+| Deutsch              | 1      | yes                                                     |
 
-See CURRICULUM_OVERVIEW.md for the detailed mapping to the Fachanforderungen and the list of still-missing themes.
+**Total: 12 subjects, 48 themes** — almost all with complete interactive sets.
+
+See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 
 ### Mathematik themes
 1. Zahlen und Zahlbereiche
@@ -70,31 +75,67 @@ See CURRICULUM_OVERVIEW.md for the detailed mapping to the Fachanforderungen and
 7. Komplexe Zahlen / Imaginäre Zahlen (beyond curriculum)
 8. Lineare Algebra und Matrizen (beyond curriculum)
 
-### Other subjects (current themes)
+### Chemie themes
+- Stoffe, Teilchen, Atombau
+- Chemische Bindung
+- Reaktionen und Stöchiometrie
+- Säuren, Basen, Salze
+- Organische Chemie
+- Redox und Elektrochemie
+- Gleichgewicht, Kinetik und Energetik
 
-**Biologie**  
-Zelle und Zellbiologie · Genetik und Molekularbiologie · Evolution · Ökologie · Stoffwechsel und Energie
+### Biologie themes
+- Zelle und Zellbiologie
+- Genetik und Molekularbiologie
+- Evolution
+- Ökologie
+- Stoffwechsel und Energie
 
-**Chemie**  
-Stoffe, Teilchen, Atombau · Chemische Bindung · Reaktionen und Stöchiometrie · Säuren, Basen, Salze
+### Geschichte themes
+- Antike
+- Mittelalter
+- Aufklärung und Französische Revolution
+- Industrialisierung und Nationalismus
+- Weimarer Republik und Nationalsozialismus
+- Kalter Krieg und Deutsche Teilung
+- Menschenrechte und Frauenrechte
 
-**Physik**  
-Mechanik · Elektrizität und Magnetismus · Optik und Wellen · Atom- und Kernphysik
+### Physik themes
+- Mechanik
+- Elektrizität und Magnetismus
+- Optik und Wellen
+- Atom- und Kernphysik
 
-**Geschichte**  
-Antike · Mittelalter · Aufklärung & Französische Revolution · Industrialisierung & Nationalismus · Weimarer Republik & Nationalsozialismus · Kalter Krieg & Deutsche Teilung
+### Informatik themes
+- Algorithmen und Datenstrukturen
+- Programmierung
+- Datenbanken
 
-**Informatik**  
-Algorithmen und Datenstrukturen · Programmierung
+### English themes
+- Grammar and Structures
+- Literature and Culture
+- Text Types and Analysis
 
-**Philosophie**  
-Erkenntnistheorie · Ethik
+### Sport themes
+- Sportbiologie
+- Sportpsychologie
+- Trainingslehre
 
-**Wirtschaft / Politik**  
-Demokratie und Politiksystem · Wirtschaftsordnung und Märkte
+### Theater themes
+- Grundlagen Schauspiel
+- Inszenierung und Analyse
+- Theatergeschichte
 
-**Deutsch**  
-Literatur-Epochen
+### Philosophie themes
+- Erkenntnistheorie
+- Ethik
+
+### Wirtschaft / Politik themes
+- Demokratie und Politiksystem
+- Wirtschaftsordnung und Märkte
+
+### Deutsch themes
+- Literatur-Epochen
 
 ## Not carried over from the earlier Python/Streamlit version
 
@@ -102,4 +143,4 @@ Literatur-Epochen
 
 ## Contributing
 
-PRs and issues are welcome — especially deeper notes and interactive sets for the non-math subjects.
+PRs and issues are welcome — especially deeper notes, additional themes, and full exam-style tasks.

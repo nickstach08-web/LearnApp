@@ -1,34 +1,32 @@
-
-### New `CURRICULUM_OVERVIEW.md`
-
-```markdown
 # Curriculum Overview
 
-**UI:** English · **Content:** German · **Basis:** Fachanforderungen Schleswig-Holstein (allgemeinbildendes Gymnasium, Sek I + II)
+**UI:** English · **Content:** German (English subject in English) · **Basis:** Fachanforderungen Schleswig-Holstein (allgemeinbildendes Gymnasium, Sek I + II)
 
 Last reviewed: 2027-01-01
 
 ## Status summary
 
-| Subject                | Themes with notes | Depth              | Interactive (FC + Quiz + Matching) | Priority for deepening |
-|------------------------|-------------------|--------------------|------------------------------------|------------------------|
-| Mathematik             | 8                 | full (gA + eA)     | all 8                              | maintain               |
-| Biologie               | 5                 | overview           | 1                                  | high                   |
-| Chemie                 | 4                 | overview           | –                                  | high                   |
-| Physik                 | 4                 | overview           | –                                  | high                   |
-| Geschichte             | 6                 | overview           | –                                  | medium                 |
-| Informatik             | 2                 | overview           | –                                  | medium                 |
-| Philosophie            | 2                 | overview           | –                                  | low                    |
-| Wirtschaft / Politik   | 2                 | overview           | –                                  | low                    |
-| Deutsch                | 1                 | overview           | –                                  | low                    |
-| Englisch / Sport / Theater | 0            | –                  | –                                  | later                  |
+| Subject                | Themes | Depth / notes                  | Full interactive (FC + Quiz + Matching) | Notes |
+|------------------------|--------|--------------------------------|-----------------------------------------|-------|
+| Mathematik             | 8      | full (gA + eA + extensions)    | all 8 + Practice tab                     | strongest |
+| Chemie                 | 7      | good coverage                  | all 7                                   | solid |
+| Geschichte             | 7      | good coverage                  | all 7                                   | solid |
+| Biologie               | 5      | core themes present            | all 5                                   | solid |
+| Physik                 | 4      | core themes present            | all 4                                   | solid |
+| Informatik             | 3      | core themes present            | all 3                                   | good |
+| English                | 3      | core themes present            | all 3                                   | good |
+| Sport                  | 3      | core themes present            | all 3                                   | good |
+| Theater                | 3      | core themes present            | all 3                                   | good |
+| Philosophie            | 2      | overview                       | both                                    | expandable |
+| Wirtschaft / Politik   | 2      | overview                       | both                                    | expandable |
+| Deutsch                | 1      | overview                       | yes                                     | expandable |
 
-“Overview only” means the notes exist but have **not** been fully cross-checked against the current Fachanforderungen and are still short of exam depth.
+**Total: 12 subjects · 48 themes · nearly all with complete interactive sets.**
 
 ## Mathematik – coverage of Fachanforderungen
 
 Source: Fachanforderungen Mathematik Sek I/II (Schleswig-Holstein).  
-The official document marks *erhöhtes Anforderungsniveau* in bold; that distinction is **not** yet reflected in the notes – always check with your own course.
+The official document marks *erhöhtes Anforderungsniveau* in bold; that distinction is **not** yet reflected in the notes — always check with your own course.
 
 | Phase | Requirement                                      | Theme in the app                          |
 |-------|--------------------------------------------------|-------------------------------------------|
@@ -46,8 +44,7 @@ The official document marks *erhöhtes Anforderungsniveau* in bold; that distinc
 | Q2    | Signifikanztests, Schätzen                       | Stochastik und Wahrscheinlichkeit         |
 | all   | Gleichungen höheren Grades, Exponential- & trig. Gleichungen, Newton, LGS | Terme, Gleichungen, Ungleichungen |
 
-### Themes present
-
+### Mathematik themes present
 1. Zahlen und Zahlbereiche  
 2. Terme, Gleichungen, Ungleichungen  
 3. Funktionen und Analysis  
@@ -55,47 +52,94 @@ The official document marks *erhöhtes Anforderungsniveau* in bold; that distinc
 5. Analytische Geometrie und Vektoren  
 6. Stochastik und Wahrscheinlichkeit  
 7. Komplexe Zahlen / Imaginäre Zahlen *(beyond curriculum)*  
-8. Lineare Algebra und Matrizen *(beyond curriculum – determinants, eigenvalues, etc.)*
+8. Lineare Algebra und Matrizen *(beyond curriculum)*
 
 **Extra topics already included (beyond official curriculum):**  
 Cardano, Ferrari, complex numbers, determinants, mapping & transition matrices, eigenvalues, countability.
 
-## Other subjects – current themes
+## Theme lists by subject
 
-**Biologie**  
-Zelle und Zellbiologie · Genetik und Molekularbiologie · Evolution · Ökologie · Stoffwechsel und Energie  
+### Chemie (7)
+- Stoffe, Teilchen, Atombau  
+- Chemische Bindung  
+- Reaktionen und Stöchiometrie  
+- Säuren, Basen, Salze  
+- Organische Chemie  
+- Redox und Elektrochemie  
+- Gleichgewicht, Kinetik und Energetik  
 
-**Chemie**  
-Stoffe, Teilchen, Atombau · Chemische Bindung · Reaktionen und Stöchiometrie · Säuren, Basen, Salze  
+### Biologie (5)
+- Zelle und Zellbiologie  
+- Genetik und Molekularbiologie  
+- Evolution  
+- Ökologie  
+- Stoffwechsel und Energie  
 
-**Physik**  
-Mechanik · Elektrizität und Magnetismus · Optik und Wellen · Atom- und Kernphysik  
+### Geschichte (7)
+- Antike  
+- Mittelalter  
+- Aufklärung und Französische Revolution  
+- Industrialisierung und Nationalismus  
+- Weimarer Republik und Nationalsozialismus  
+- Kalter Krieg und Deutsche Teilung  
+- Menschenrechte und Frauenrechte  
 
-**Geschichte**  
-Antike · Mittelalter · Aufklärung & Französische Revolution · Industrialisierung & Nationalismus · Weimarer Republik & Nationalsozialismus · Kalter Krieg & Deutsche Teilung  
+### Physik (4)
+- Mechanik  
+- Elektrizität und Magnetismus  
+- Optik und Wellen  
+- Atom- und Kernphysik  
 
-**Informatik**  
-Algorithmen und Datenstrukturen · Programmierung  
+### Informatik (3)
+- Algorithmen und Datenstrukturen  
+- Programmierung  
+- Datenbanken  
 
-**Philosophie**  
-Erkenntnistheorie · Ethik  
+### English (3)
+- Grammar and Structures  
+- Literature and Culture  
+- Text Types and Analysis  
 
-**Wirtschaft / Politik**  
-Demokratie und Politiksystem · Wirtschaftsordnung und Märkte  
+### Sport (3)
+- Sportbiologie  
+- Sportpsychologie  
+- Trainingslehre  
 
-**Deutsch**  
-Literatur-Epochen  
+### Theater (3)
+- Grundlagen Schauspiel  
+- Inszenierung und Analyse  
+- Theatergeschichte  
 
-## Still missing / next steps
+### Philosophie (2)
+- Erkenntnistheorie  
+- Ethik  
 
-1. Deepen the five Biologie themes to exam level + add interactive sets.  
-2. Same for Chemie and Physik (add missing core themes: Organische Chemie, Redox, Thermodynamik / Kinetik, Relativität & Quanten, …).  
-3. Graphs and figures (currently text-only).  
-4. Full-length Abitur-style tasks.  
-5. Englisch, Sport, Theater (structure only so far).
+### Wirtschaft / Politik (2)
+- Demokratie und Politiksystem  
+- Wirtschaftsordnung und Märkte  
+
+### Deutsch (1)
+- Literatur-Epochen  
+
+## Possible future expansions
+
+These themes are common in SH Abitur courses but not yet present:
+
+- **Physik:** Thermodynamik, Relativität / Quantenphysik  
+- **Biologie:** Humanbiologie, Neurobiologie und Verhalten  
+- **Philosophie:** Politische Philosophie, Anthropologie und Menschenbild  
+- **Wirtschaft/Politik:** Internationale Beziehungen, Soziale Sicherung und Gerechtigkeit  
+- **Deutsch:** Grammatik und Rechtschreibung, Textanalyse und Schreiben, Sprache und Kommunikation  
+- **Informatik:** Netze, Theoretische Informatik / Kryptographie  
+
+## Still open / technical limitations
+
+- Graphs and figures: the app currently shows text only  
+- Full exam-length Abitur tasks (current notes contain shorter exercises)  
+- Explicit marking of grundlegendes vs. erhöhtes Anforderungsniveau inside the notes  
 
 ## Notes on accuracy
 
 - The Mathematik mapping is the most reliable part of this document.  
-- All other subjects still need a systematic pass against the current Fachanforderungen before they can be marked “complete”.  
-- Always verify against the latest official PDFs from fachportal.lernnetz.de / the IQSH site, because the examination rules are updated periodically (especially around 2026+).
+- Other subjects have solid core coverage but have not been line-by-line verified against the latest Fachanforderungen.  
+- Always cross-check with the current official PDFs from fachportal.lernnetz.de / IQSH, as examination rules are updated periodically.
