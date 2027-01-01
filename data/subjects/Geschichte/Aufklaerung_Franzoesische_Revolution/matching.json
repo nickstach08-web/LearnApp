@@ -1,7 +1,13 @@
 {
-  "title": "Aufklaerung_Franzoesische_Revolution – Grundbegriffe",
+  "title": "Aufklärung und Französische Revolution – Grundbegriffe",
   "pairs": [
-    {"term": "Zentrale Epoche/Ereignis", "definition": "Siehe content.md"},
-    {"term": "Wichtigste Folge", "definition": "Siehe content.md"}
+    {"term": "John Locke", "definition": "Leben, Freiheit, Eigentum und Widerstandsrecht"},
+    {"term": "Montesquieu", "definition": "Gewaltenteilung"},
+    {"term": "Rousseau", "definition": "Volkssouveränität und Gemeinwille"},
+    {"term": "Voltaire", "definition": "Toleranz und Kritik am Fanatismus"},
+    {"term": "Diderot", "definition": "Mitherausgeber der Encyclopédie"},
+    {"term": "Augustbeschlüsse", "definition": "Abschaffung der Feudalrechte"},
+    {"term": "Robespierre", "definition": "Führende Figur der Terreur"},
+    {"term": "Code Civil", "definition": "Napoleonisches Gesetzbuch"}
   ]
 }

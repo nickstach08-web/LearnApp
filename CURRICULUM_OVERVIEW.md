@@ -10,7 +10,7 @@ Last reviewed: 2027-01-01
 |------------------------|--------|--------------------------------|-----------------------------------------|-------|
 | Mathematik             | 8      | full (gA + eA + extensions)    | all 8 + Practice tab                     | strongest |
 | Chemie                 | 7      | good coverage                  | all 7                                   | solid |
-| Geschichte             | 7      | notes for all themes           | 2 complete                              | 5 have placeholders |
+| Geschichte             | 7      | notes for all themes           | all 7                                   |                     |
 | Biologie               | 5      | core themes present            | all 5                                   | solid |
 | Physik                 | 4      | core themes present            | all 4                                   | solid |
 | Informatik             | 3      | core themes present            | all 3                                   | good |
@@ -22,8 +22,6 @@ Last reviewed: 2027-01-01
 | Deutsch                | 3      | overview                       | all 3                                   | expandable |
 
 **Total: 12 subjects · 52 themes.**
-
-Placeholder flashcards, quiz and matching: Antike, Mittelalter, Aufklärung und Französische Revolution, Industrialisierung und Nationalismus, and Kalter Krieg und Deutsche Teilung.
 
 ## Mathematik – coverage of Fachanforderungen
 

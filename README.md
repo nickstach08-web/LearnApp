@@ -50,7 +50,7 @@ Learned flashcards are stored in progress.txt.
 |----------------------|--------|---------------------------------------------------------|
 | Mathematik           | 8      | all 8 + Practice tab                                     |
 | Chemie               | 7      | all 7                                                   |
-| Geschichte           | 7      | 2 complete, 5 with placeholders                         |
+| Geschichte           | 7      | all 7                                                   |
 | Biologie             | 5      | all 5                                                   |
 | Physik               | 4      | all 4                                                   |
 | Informatik           | 3      | all 3                                                   |
@@ -62,8 +62,6 @@ Learned flashcards are stored in progress.txt.
 | Deutsch              | 3      | all 3                                                   |
 
 **Total: 12 subjects, 52 themes.**
-
-Known gap: in Antike, Mittelalter, Aufklärung und Französische Revolution, Industrialisierung und Nationalismus, and Kalter Krieg und Deutsche Teilung, the flashcards, quiz and matching are still placeholders (the notes are there).
 
 See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 

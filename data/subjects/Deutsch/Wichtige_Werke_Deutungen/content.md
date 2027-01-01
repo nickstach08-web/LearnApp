@@ -33,7 +33,7 @@ Der Gelehrte Faust schließt einen Pakt mit Mephistopheles. Er sucht nach dem Mo
 ## 3. Friedrich Schiller – *Kabale und Liebe* (1784)
 
 **Inhalt (kurz):**  
-Der bürgerliche Musikersohn Ferdinand liebt die Musikertochter Luise. Der Präsident (Vater Ferdinands) und Hofintrigen (Wurm, Lady Milford) zerstören die Beziehung durch Intrige und erzwungenen Brief. Beide sterben.
+Der adlige Präsidentensohn Ferdinand liebt die bürgerliche Musikertochter Luise. Der Präsident (Vater Ferdinands) und Hofintrigen (Wurm, Lady Milford) zerstören die Beziehung durch Intrige und erzwungenen Brief. Beide sterben.
 
 **Zentrale Deutungshypothesen:**
 - **Standeskonflikt:** Unvereinbarkeit von absolutistischem Hof und bürgerlichem Tugendideal.
@@ -46,7 +46,7 @@ Der bürgerliche Musikersohn Ferdinand liebt die Musikertochter Luise. Der Präs
 ## 4. Georg Büchner – *Woyzeck* (1836/37, Fragment)
 
 **Inhalt (kurz):**  
-Der arme Soldat Woyzeck wird von Hauptmann und Doktor demütigt und ausgebeutet, von seiner Geliebten Marie betrogen und ersticht sie schließlich in einem Anfall von Eifersucht und Verzweiflung.
+Der arme Soldat Woyzeck wird von Hauptmann und Doktor gedemütigt und ausgebeutet, von seiner Geliebten Marie betrogen und ersticht sie schließlich in einem Anfall von Eifersucht und Verzweiflung.
 
 **Zentrale Deutungshypothesen:**
 - **Soziale Anklage:** Der Mensch als Produkt von Armut, Militär und Wissenschaft; Determinismus.

@@ -1,7 +1,13 @@
 {
   "title": "Antike – Grundbegriffe",
   "pairs": [
-    {"term": "Zentrale Epoche/Ereignis", "definition": "Siehe content.md"},
-    {"term": "Wichtigste Folge", "definition": "Siehe content.md"}
+    {"term": "Polis", "definition": "Griechischer Stadtstaat"},
+    {"term": "Kleisthenes", "definition": "Reformen als Grundlage der attischen Demokratie"},
+    {"term": "Perikles", "definition": "Athens Blütezeit im 5. Jahrhundert v. Chr."},
+    {"term": "Volkstribun", "definition": "Vertreter der Plebejer mit Vetorecht"},
+    {"term": "Gracchen", "definition": "Reformversuche in der Krise der Republik"},
+    {"term": "Augustus", "definition": "Begründer des Prinzipats"},
+    {"term": "Pax Romana", "definition": "Lange Friedenszeit im Römischen Reich"},
+    {"term": "Hellenismus", "definition": "Verbreitung griechischer Kultur nach Alexander"}
   ]
 }

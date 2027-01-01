@@ -1,7 +1,13 @@
 {
-  "title": "Kalter_Krieg_und_Deutsche_Teilung – Grundbegriffe",
+  "title": "Kalter Krieg und Deutsche Teilung – Grundbegriffe",
   "pairs": [
-    {"term": "Zentrale Epoche/Ereignis", "definition": "Siehe content.md"},
-    {"term": "Wichtigste Folge", "definition": "Siehe content.md"}
+    {"term": "Containment", "definition": "Eindämmung des sowjetischen Einflusses"},
+    {"term": "Luftbrücke", "definition": "Versorgung West-Berlins 1948/49"},
+    {"term": "NATO", "definition": "Westliches Verteidigungsbündnis von 1949"},
+    {"term": "Warschauer Pakt", "definition": "Östliches Militärbündnis von 1955"},
+    {"term": "Stasi", "definition": "Geheimpolizei der DDR"},
+    {"term": "Kubakrise", "definition": "Atomare Konfrontation 1962"},
+    {"term": "KSZE-Schlussakte", "definition": "Helsinki 1975"},
+    {"term": "9. November 1989", "definition": "Fall der Mauer"}
   ]
 }

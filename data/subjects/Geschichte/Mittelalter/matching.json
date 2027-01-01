@@ -1,7 +1,13 @@
 {
   "title": "Mittelalter – Grundbegriffe",
   "pairs": [
-    {"term": "Zentrale Epoche/Ereignis", "definition": "Siehe content.md"},
-    {"term": "Wichtigste Folge", "definition": "Siehe content.md"}
+    {"term": "Vasall", "definition": "Empfänger eines Lehens, zu Treue verpflichtet"},
+    {"term": "Grundherrschaft", "definition": "Abgaben und Dienste der Bauern"},
+    {"term": "Investiturstreit", "definition": "Konflikt zwischen Papst und Kaiser"},
+    {"term": "Hanse", "definition": "Handelsbund im Nord- und Ostseeraum"},
+    {"term": "Zunft", "definition": "Organisation der Handwerker"},
+    {"term": "Scholastik", "definition": "Glaube und Vernunft an Schulen und Universitäten"},
+    {"term": "Gotik", "definition": "Spitzbogen und große Fenster"},
+    {"term": "Avignon", "definition": "Sitz der Päpste im 14. Jahrhundert"}
   ]
 }

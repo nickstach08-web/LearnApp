@@ -1,3 +1,134 @@
 [
-  {"question": "Welches Thema behandelt dieser Bereich?", "options": ["Industrialisierung_und_Nationalismus", "Mathematik", "Biologie", "Chemie"], "answer": "Industrialisierung_und_Nationalismus", "explanation": "Geschichtsthema der LearnApp."}
+  {
+    "question": "Wo begann die Industrialisierung?",
+    "options": [
+      "England",
+      "Russland",
+      "Spanien",
+      "Italien"
+    ],
+    "answer": "England",
+    "explanation": "18. Jahrhundert."
+  },
+  {
+    "question": "Wer verbesserte die Dampfmaschine entscheidend?",
+    "options": [
+      "James Watt",
+      "James Cook",
+      "Isaac Newton",
+      "Karl Benz"
+    ],
+    "answer": "James Watt",
+    "explanation": "Separater Kondensator."
+  },
+  {
+    "question": "Gründung des Deutschen Kaiserreichs?",
+    "options": [
+      "1871",
+      "1848",
+      "1815",
+      "1890"
+    ],
+    "answer": "1871",
+    "explanation": "In Versailles proklamiert."
+  },
+  {
+    "question": "Revolution im Deutschen Bund?",
+    "options": [
+      "1848/49",
+      "1830/31 erstmals und einzig",
+      "1866",
+      "1918"
+    ],
+    "answer": "1848/49",
+    "explanation": "Paulskirche."
+  },
+  {
+    "question": "Autoren des Kommunistischen Manifests?",
+    "options": [
+      "Marx und Engels",
+      "Bismarck und Moltke",
+      "Lassalle und Bebel",
+      "Smith und Ricardo"
+    ],
+    "answer": "Marx und Engels",
+    "explanation": "1848."
+  },
+  {
+    "question": "Bismarcks Sozialgesetze begannen mit der …",
+    "options": [
+      "Krankenversicherung",
+      "Rentenformel 1957",
+      "Arbeitslosenversicherung",
+      "Pflegeversicherung"
+    ],
+    "answer": "Krankenversicherung",
+    "explanation": "1883."
+  },
+  {
+    "question": "Italiens Einigungsbewegung?",
+    "options": [
+      "Risorgimento",
+      "Renaissance",
+      "Reconquista",
+      "Restauration"
+    ],
+    "answer": "Risorgimento",
+    "explanation": "Cavour und Garibaldi."
+  },
+  {
+    "question": "Deutscher Bund gegründet?",
+    "options": [
+      "1815",
+      "1806",
+      "1834",
+      "1871"
+    ],
+    "answer": "1815",
+    "explanation": "Wiener Kongress."
+  },
+  {
+    "question": "Kulturkampf: Konflikt mit …",
+    "options": [
+      "der katholischen Kirche",
+      "den Gewerkschaften allein",
+      "England",
+      "dem Militär"
+    ],
+    "answer": "der katholischen Kirche",
+    "explanation": "1870er Jahre."
+  },
+  {
+    "question": "Preußisch geführter Zollzusammenschluss von 1834?",
+    "options": [
+      "Deutscher Zollverein",
+      "Rheinbund",
+      "Hanse",
+      "EWG"
+    ],
+    "answer": "Deutscher Zollverein",
+    "explanation": "Wirtschaftliche Einigung."
+  },
+  {
+    "question": "Erste deutsche Eisenbahnstrecke (1835)?",
+    "options": [
+      "Nürnberg–Fürth",
+      "Berlin–Hamburg",
+      "München–Augsburg",
+      "Köln–Bonn"
+    ],
+    "answer": "Nürnberg–Fürth",
+    "explanation": "Lokomotive Adler."
+  },
+  {
+    "question": "Die soziale Frage betraf vor allem …",
+    "options": [
+      "die Lage der Industriearbeiter",
+      "den Adel",
+      "die Kolonien allein",
+      "die Kirche"
+    ],
+    "answer": "die Lage der Industriearbeiter",
+    "explanation": "Löhne, Wohnen, Kinderarbeit."
+  }
 ]

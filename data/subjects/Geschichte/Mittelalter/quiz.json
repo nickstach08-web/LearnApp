@@ -1,3 +1,134 @@
 [
-  {"question": "Welches Thema behandelt dieser Bereich?", "options": ["Mittelalter", "Mathematik", "Biologie", "Chemie"], "answer": "Mittelalter", "explanation": "Geschichtsthema der LearnApp."}
+  {
+    "question": "Kaiserkrönung Karls des Großen?",
+    "options": [
+      "800",
+      "962",
+      "1077",
+      "476"
+    ],
+    "answer": "800",
+    "explanation": "In Rom."
+  },
+  {
+    "question": "Gang nach Canossa?",
+    "options": [
+      "1077",
+      "800",
+      "1215",
+      "1492"
+    ],
+    "answer": "1077",
+    "explanation": "Heinrich IV."
+  },
+  {
+    "question": "Worum ging der Investiturstreit?",
+    "options": [
+      "Einsetzung von Bischöfen",
+      "Steuern der Städte",
+      "Erbfolge in England",
+      "Fernhandel"
+    ],
+    "answer": "Einsetzung von Bischöfen",
+    "explanation": "Kaiser gegen Papst."
+  },
+  {
+    "question": "Städtebund im Nord- und Ostseeraum?",
+    "options": [
+      "Hanse",
+      "Zunft",
+      "Gilde der Alpen",
+      "Deutscher Bund"
+    ],
+    "answer": "Hanse",
+    "explanation": "Lübeck als Zentrum."
+  },
+  {
+    "question": "Zusammenschluss von Handwerkern?",
+    "options": [
+      "Zunft",
+      "Hanse",
+      "Kurie",
+      "Orden"
+    ],
+    "answer": "Zunft",
+    "explanation": "Regelte Handwerk."
+  },
+  {
+    "question": "Große Pestwelle in Europa ab …",
+    "options": [
+      "1347",
+      "1066",
+      "1517",
+      "1215"
+    ],
+    "answer": "1347",
+    "explanation": "Schwarzer Tod."
+  },
+  {
+    "question": "Grundherrschaft bedeutet …",
+    "options": [
+      "Herrschaft über Land und Bauern",
+      "Wahl des Königs",
+      "Handel in Städten",
+      "Kirchenbau"
+    ],
+    "answer": "Herrschaft über Land und Bauern",
+    "explanation": "Abgaben und Dienste."
+  },
+  {
+    "question": "Krieg zwischen England und Frankreich (1337–1453)?",
+    "options": [
+      "Hundertjähriger Krieg",
+      "Dreißigjähriger Krieg",
+      "Rosenkrieg",
+      "Nordischer Krieg"
+    ],
+    "answer": "Hundertjähriger Krieg",
+    "explanation": "Jeanne d'Arc."
+  },
+  {
+    "question": "Krönung Ottos I. zum Kaiser?",
+    "options": [
+      "962",
+      "800",
+      "1122",
+      "1356"
+    ],
+    "answer": "962",
+    "explanation": "Ottonen."
+  },
+  {
+    "question": "Vasall und Lehnsherr schulden sich …",
+    "options": [
+      "Treue und Schutz",
+      "nur Geld",
+      "nichts",
+      "Wahlstimmen"
+    ],
+    "answer": "Treue und Schutz",
+    "explanation": "Gegenseitige Pflichten."
+  },
+  {
+    "question": "Erster Kreuzzug ab …",
+    "options": [
+      "1096",
+      "800",
+      "1204",
+      "1453"
+    ],
+    "answer": "1096",
+    "explanation": "Aufruf Urbans II. 1095."
+  },
+  {
+    "question": "Magna Carta?",
+    "options": [
+      "1215",
+      "1066",
+      "1356",
+      "1492"
+    ],
+    "answer": "1215",
+    "explanation": "England."
+  }
 ]

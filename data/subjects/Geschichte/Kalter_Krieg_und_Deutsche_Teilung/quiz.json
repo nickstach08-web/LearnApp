@@ -1,3 +1,112 @@
 [
-  {"question": "Welches Thema behandelt dieser Bereich?", "options": ["Kalter_Krieg_und_Deutsche_Teilung", "Mathematik", "Biologie", "Chemie"], "answer": "Kalter_Krieg_und_Deutsche_Teilung", "explanation": "Geschichtsthema der LearnApp."}
+  {
+    "question": "Gründung der Bundesrepublik?",
+    "options": [
+      "23. Mai 1949",
+      "7. Oktober 1949",
+      "8. Mai 1945",
+      "17. Juni 1953"
+    ],
+    "answer": "23. Mai 1949",
+    "explanation": "Grundgesetz."
+  },
+  {
+    "question": "Gründung der DDR?",
+    "options": [
+      "7. Oktober 1949",
+      "23. Mai 1949",
+      "13. August 1961",
+      "3. Oktober 1990"
+    ],
+    "answer": "7. Oktober 1949",
+    "explanation": "Nach der BRD."
+  },
+  {
+    "question": "Bau der Mauer?",
+    "options": [
+      "13. August 1961",
+      "9. November 1989",
+      "17. Juni 1953",
+      "24. Juni 1948"
+    ],
+    "answer": "13. August 1961",
+    "explanation": "Berlin."
+  },
+  {
+    "question": "Kubakrise?",
+    "options": [
+      "1962",
+      "1950",
+      "1968",
+      "1979"
+    ],
+    "answer": "1962",
+    "explanation": "Raketen auf Kuba."
+  },
+  {
+    "question": "Volksaufstand in der DDR?",
+    "options": [
+      "17. Juni 1953",
+      "20. August 1968",
+      "4. Juni 1989",
+      "1. Mai 1960"
+    ],
+    "answer": "17. Juni 1953",
+    "explanation": "Niedergeschlagen."
+  },
+  {
+    "question": "Berlin-Blockade wurde überwunden durch …",
+    "options": [
+      "die Luftbrücke",
+      "Krieg",
+      "den Mauerbau",
+      "die NATO-Gründung allein"
+    ],
+    "answer": "die Luftbrücke",
+    "explanation": "1948/49."
+  },
+  {
+    "question": "Neue Ostpolitik:",
+    "options": [
+      "Willy Brandt",
+      "Konrad Adenauer",
+      "Ludwig Erhard",
+      "Helmut Kohl"
+    ],
+    "answer": "Willy Brandt",
+    "explanation": "Wandel durch Annäherung."
+  },
+  {
+    "question": "Gorbatschows Schlagworte?",
+    "options": [
+      "Glasnost und Perestroika",
+      "Containment und Rollback",
+      "Gleichschaltung",
+      "Blut und Eisen"
+    ],
+    "answer": "Glasnost und Perestroika",
+    "explanation": "Offenheit und Umbau."
+  },
+  {
+    "question": "Wiedervereinigung?",
+    "options": [
+      "3. Oktober 1990",
+      "9. November 1989",
+      "18. März 1990",
+      "1. Januar 1991"
+    ],
+    "answer": "3. Oktober 1990",
+    "explanation": "Tag der Deutschen Einheit."
+  },
+  {
+    "question": "Militärbündnis des Ostens?",
+    "options": [
+      "Warschauer Pakt",
+      "NATO",
+      "RGW als Militärpakt",
+      "KSZE"
+    ],
+    "answer": "Warschauer Pakt",
+    "explanation": "1955."
+  }
 ]

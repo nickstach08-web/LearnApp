@@ -1,7 +1,13 @@
 {
-  "title": "Industrialisierung_und_Nationalismus – Grundbegriffe",
+  "title": "Industrialisierung und Nationalismus – Grundbegriffe",
   "pairs": [
-    {"term": "Zentrale Epoche/Ereignis", "definition": "Siehe content.md"},
-    {"term": "Wichtigste Folge", "definition": "Siehe content.md"}
+    {"term": "Zollverein", "definition": "Wirtschaftlicher Zusammenschluss von 1834"},
+    {"term": "Urbanisierung", "definition": "Wachstum der Städte"},
+    {"term": "Proletariat", "definition": "Lohnabhängige Industriearbeiterschaft"},
+    {"term": "Marx und Engels", "definition": "Kommunistisches Manifest von 1848"},
+    {"term": "Wartburgfest", "definition": "Studentisches Treffen von 1817"},
+    {"term": "Paulskirche", "definition": "Tagungsort des Parlaments von 1848/49"},
+    {"term": "Cavour", "definition": "Politiker der italienischen Einigung"},
+    {"term": "Reichsgründung", "definition": "Kaiserreich ab 1871"}
   ]
 }
