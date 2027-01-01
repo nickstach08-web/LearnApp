@@ -1,0 +1,13 @@
+{
+  "title": "Analysebegriffe",
+  "pairs": [
+    {"term": "auktorial", "definition": "allwissender Erzähler"},
+    {"term": "personal", "definition": "Sicht einer Figur"},
+    {"term": "lyrisches Ich", "definition": "Sprechinstanz im Gedicht"},
+    {"term": "Verfremdung", "definition": "Distanzierung im epischen Theater"},
+    {"term": "Peripetie", "definition": "Umschwung der Handlung"},
+    {"term": "Metapher", "definition": "Übertragung ohne „wie“"},
+    {"term": "Anapher", "definition": "Wiederholung am Anfang"},
+    {"term": "Erzählte Zeit", "definition": "Zeit der Handlung"}
+  ]
+}

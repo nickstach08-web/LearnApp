@@ -1,0 +1,13 @@
+{
+  "title": "Werke und zentrale Themen",
+  "pairs": [
+    {"term": "Werther", "definition": "Gefühl vs. Gesellschaft, Suizid"},
+    {"term": "Faust I", "definition": "Streben, Gretchentragödie, Pakt"},
+    {"term": "Kabale und Liebe", "definition": "Standeskonflikt, Intrige"},
+    {"term": "Woyzeck", "definition": "soziale Determiniertheit, Fragment"},
+    {"term": "Die Weber", "definition": "Kollektiv, Ausbeutung, Naturalismus"},
+    {"term": "Die Verwandlung", "definition": "Entfremdung, Familie, Absurdes"},
+    {"term": "Der Prozess", "definition": "undurchschaubare Instanz, Schuld"},
+    {"term": "Andorra", "definition": "Vorurteil, Sündenbock"}
+  ]
+}

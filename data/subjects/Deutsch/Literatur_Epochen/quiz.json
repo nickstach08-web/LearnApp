@@ -1,112 +1,12 @@
 [
-  {
-    "question": "Autor von Nathan der Weise?",
-    "options": [
-      "Lessing",
-      "Goethe",
-      "Schiller",
-      "Kleist"
-    ],
-    "answer": "Lessing",
-    "explanation": "Aufklärung."
-  },
-  {
-    "question": "Werther gehört zu …",
-    "options": [
-      "Sturm und Drang",
-      "Romantik",
-      "Realismus",
-      "Naturalismus"
-    ],
-    "answer": "Sturm und Drang",
-    "explanation": "1774."
-  },
-  {
-    "question": "Autor von Die Räuber?",
-    "options": [
-      "Schiller",
-      "Goethe",
-      "Büchner",
-      "Heine"
-    ],
-    "answer": "Schiller",
-    "explanation": "Sturm und Drang."
-  },
-  {
-    "question": "Ideal der Weimarer Klassik?",
-    "options": [
-      "Humanität und Maß",
-      "Milieustudie",
-      "Weltschmerz allein",
-      "Provokation"
-    ],
-    "answer": "Humanität und Maß",
-    "explanation": "Harmonie."
-  },
-  {
-    "question": "Autor des Woyzeck?",
-    "options": [
-      "Büchner",
-      "Hauptmann",
-      "Fontane",
-      "Brecht"
-    ],
-    "answer": "Büchner",
-    "explanation": "Vormärz."
-  },
-  {
-    "question": "Autor von Effi Briest?",
-    "options": [
-      "Fontane",
-      "Storm",
-      "Keller",
-      "Mann"
-    ],
-    "answer": "Fontane",
-    "explanation": "Realismus."
-  },
-  {
-    "question": "Die Weber stammen von …",
-    "options": [
-      "Hauptmann",
-      "Heine als Drama",
-      "Rilke",
-      "Kafka"
-    ],
-    "answer": "Hauptmann",
-    "explanation": "Naturalismus."
-  },
-  {
-    "question": "Autor von Die Verwandlung?",
-    "options": [
-      "Kafka",
-      "Thomas Mann",
-      "Hofmannsthal",
-      "Böll"
-    ],
-    "answer": "Kafka",
-    "explanation": "1915 erschienen."
-  },
-  {
-    "question": "Typisches Motiv der Romantik?",
-    "options": [
-      "blaue Blume",
-      "Fabriklärm",
-      "Trümmer",
-      "Vernunftlehre"
-    ],
-    "answer": "blaue Blume",
-    "explanation": "Novalis."
-  },
-  {
-    "question": "Die Gruppe 47 entstand …",
-    "options": [
-      "nach 1945",
-      "vor 1900",
-      "in der Klassik",
-      "im Vormärz"
-    ],
-    "answer": "nach 1945",
-    "explanation": "1947."
-  }
+  {"question": "Welche Epoche steht unter dem Motto „sapere aude“?", "options": ["Aufklärung", "Romantik", "Naturalismus", "Expressionismus"], "answer": "Aufklärung", "explanation": "Kants Aufruf: Habe Mut, dich deines eigenen Verstandes zu bedienen."},
+  {"question": "Werthers Leiden gehören zum:", "options": ["Sturm und Drang", "Weimarer Klassik", "Realismus", "Naturalismus"], "answer": "Sturm und Drang", "explanation": "Frühwerk Goethes, extrem subjektiv und gefühlsbetont."},
+  {"question": "Welche Epoche betont Maß und Humanität besonders?", "options": ["Weimarer Klassik", "Sturm und Drang", "Romantik", "Vormärz"], "answer": "Weimarer Klassik", "explanation": "Goethe und Schiller in Weimar."},
+  {"question": "Naturalismus sieht den Menschen vor allem bestimmt durch:", "options": ["Milieu und Vererbung", "göttliche Vorsehung", "reinen Willen", "Zufall"], "answer": "Milieu und Vererbung", "explanation": "Determinismus."},
+  {"question": "Das epische Theater ist verbunden mit:", "options": ["Bertolt Brecht", "Goethe", "Kafka", "Hauptmann"], "answer": "Bertolt Brecht", "explanation": "Verfremdungseffekte, Lehrstück-Charakter."},
+  {"question": "Welche Strömung gehört zum Vormärz?", "options": ["Junges Deutschland", "Romantik", "Klassik", "Symbolismus"], "answer": "Junges Deutschland", "explanation": "Politisch engagierte Literatur vor 1848."},
+  {"question": "Eichendorff und E.T.A. Hoffmann sind Vertreter der:", "options": ["Romantik", "Aufklärung", "Naturalismus", "Neue Sachlichkeit"], "answer": "Romantik", "explanation": "Hoch- und Spätromantik."},
+  {"question": "Die Weber von Hauptmann stehen für den:", "options": ["Naturalismus", "Realismus", "Expressionismus", "Sturm und Drang"], "answer": "Naturalismus", "explanation": "Soziale Anklage, Milieu, Kollektivheld."},
+  {"question": "Typisches Motiv der Romantik?", "options": ["Sehnsucht und Nacht", "reine Vernunft", "industrielle Arbeit", "wissenschaftlicher Determinismus"], "answer": "Sehnsucht und Nacht", "explanation": "Zentrale romantische Leitmotive."},
+  {"question": "Kafka wird der literarischen Moderne zugeordnet, weil er thematisiert:", "options": ["Entfremdung und absurde Instanzen", "nationale Identität", "bäuerliches Leben", "höfische Kultur"], "answer": "Entfremdung und absurde Instanzen", "explanation": "Zentrale moderne Erfahrung."}
 ]

@@ -1,0 +1,13 @@
+{
+  "title": "Epochen und Merkmale",
+  "pairs": [
+    {"term": "Aufklärung", "definition": "Vernunft, Kritik, Toleranz"},
+    {"term": "Sturm und Drang", "definition": "Gefühl, Genie, Freiheit"},
+    {"term": "Weimarer Klassik", "definition": "Humanität, Maß, Antike"},
+    {"term": "Romantik", "definition": "Sehnsucht, Traum, Ironie"},
+    {"term": "Naturalismus", "definition": "Milieu, Vererbung, Determinismus"},
+    {"term": "Poetischer Realismus", "definition": "Wirklichkeit + Verklärung"},
+    {"term": "Episches Theater", "definition": "Verfremdung, Erkenntnis"},
+    {"term": "Vormärz", "definition": "politische Literatur, Kritik"}
+  ]
+}
