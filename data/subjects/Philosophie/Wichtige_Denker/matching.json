@@ -1,0 +1,13 @@
+{
+  "title": "Wichtige Denker – Zuordnen",
+  "pairs": [
+    {"term": "Descartes", "definition": "Cogito ergo sum, methodischer Zweifel"},
+    {"term": "Kant", "definition": "Kategorischer Imperativ, Transzendentalphilosophie"},
+    {"term": "Aristoteles", "definition": "Tugendethik, Eudaimonia"},
+    {"term": "Platon", "definition": "Ideenlehre, Höhlengleichnis"},
+    {"term": "Hume", "definition": "Kritik der Kausalität, Empirismus"},
+    {"term": "Locke", "definition": "tabula rasa"},
+    {"term": "Nietzsche", "definition": "Tod Gottes, Wille zur Macht"},
+    {"term": "Sartre", "definition": "Existenz geht der Essenz voraus"}
+  ]
+}

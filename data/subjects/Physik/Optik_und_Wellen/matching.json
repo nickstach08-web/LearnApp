@@ -1,0 +1,13 @@
+{
+  "title": "Optik und Wellen",
+  "pairs": [
+    {"term": "c = λ f", "definition": "Geschwindigkeit = Wellenlänge · Frequenz"},
+    {"term": "Brechungsgesetz", "definition": "n₁ sin α₁ = n₂ sin α₂"},
+    {"term": "Linsengleichung", "definition": "1/f = 1/g + 1/b"},
+    {"term": "konstruktive Interferenz", "definition": "Δs = k λ"},
+    {"term": "Totalreflexion", "definition": "aus dichterem Medium unter flachem Winkel"},
+    {"term": "Photonenergie", "definition": "E = h f"},
+    {"term": "stehende Welle", "definition": "Knoten und Bäuche"},
+    {"term": "Vergrößerung", "definition": "B/G = b/g"}
+  ]
+}

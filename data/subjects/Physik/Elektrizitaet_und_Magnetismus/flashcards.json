@@ -1,0 +1,12 @@
+[
+  {"front": "Ohmsches Gesetz?", "back": "U = R · I"},
+  {"front": "Coulomb-Gesetz?", "back": "F = (1/(4πε₀)) · |q₁ q₂| / r²"},
+  {"front": "Elektrische Feldstärke?", "back": "E = F / q"},
+  {"front": "Kondensator – Kapazität?", "back": "C = Q / U"},
+  {"front": "Kirchhoffsche Knotenregel?", "back": "Summe der Ströme in einem Knoten ist null (Ladungserhaltung)."},
+  {"front": "Lorentz-Kraft?", "back": "F = q (v × B) bzw. Betrag q v B sin α"},
+  {"front": "Induktionsgesetz (Faraday)?", "back": "U_ind = – dΦ/dt"},
+  {"front": "Leistung im Stromkreis?", "back": "P = U I = I² R = U² / R"},
+  {"front": "Reihenschaltung von Widerständen?", "back": "R_ges = R₁ + R₂ + …"},
+  {"front": "Lenzsche Regel?", "back": "Der Induktionsstrom wirkt der Ursache seiner Entstehung entgegen."}
+]

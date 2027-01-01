@@ -1,36 +1,91 @@
 # Erkenntnistheorie (Epistemologie)
 
-## 1. Grundfrage
+Grundfrage: Was können wir wissen, und wie ist Wissen überhaupt möglich?
 
-Was können wir wissen und wie ist Wissen möglich?
+## 1. René Descartes – Methodischer Zweifel und Cogito
 
-## 2. Klassische Positionen
+Descartes (1596–1650) sucht in den *Meditationes de prima philosophia* ein unbezweifelbares Fundament der Erkenntnis.
 
-**Rationalismus** (Descartes, Spinoza, Leibniz):
-- Vernunft als Hauptquelle der Erkenntnis
-- Angeborene Ideen
-- Descartes: Methodischer Zweifel → „Cogito ergo sum“
+**Methodischer Zweifel:**
+Er bezweifelt systematisch alles, was irgendwie zweifelhaft sein könnte:
+- Sinneswahrnehmungen (können täuschen)
+- Die Existenz der Außenwelt (Traumargument)
+- Sogar mathematische Wahrheiten (Hypothese eines täuschenden Dämons / deus malignus)
 
-**Empirismus** (Locke, Berkeley, Hume):
-- Alle Erkenntnis stammt aus der Erfahrung (Sinnesdaten)
-- Locke: tabula rasa
-- Hume: skeptische Konsequenzen (Kausalität nur Gewohnheit)
+**Das Unbezweifelbare:**
+Während ich zweifle, muss ich existieren. Der Akt des Zweifelns (Denkens) beweist die Existenz des denkenden Subjekts.
 
-**Kants kritische Philosophie**:
-- Synthese: „Gedanken ohne Inhalt sind leer, Anschauungen ohne Begriffe sind blind.“
-- Transzendentalphilosophie: Bedingungen der Möglichkeit von Erkenntnis
-- Unterscheidung Phänomen / Noumenon
-- Kategorien des Verstandes
+> „Cogito, ergo sum“ – Ich denke, also bin ich.
 
-## 3. Wahrheitstheorien
+Das Cogito ist für Descartes die erste gewissheitliche Wahrheit. Von hier aus versucht er (über den Gottesbeweis und die Verlässlichkeit klarer und deutlicher Ideen) die Außenwelt und die Wissenschaften wieder aufzubauen.
 
-- Korrespondenztheorie
-- Kohärenztheorie
-- Konsenstheorie
-- Pragmatische Wahrheitstheorien
+**Dualismus:**  
+Res cogitans (denkende Substanz) und res extensa (ausgedehnte Substanz).
 
-## 4. Moderne Diskussionen
+**Bedeutung:** Ausgangspunkt des neuzeitlichen Rationalismus und der Subjektphilosophie.
 
-- Popper: Falsifikationismus
-- Kuhn: Paradigmen und wissenschaftliche Revolutionen
-- Skeptizismus und seine Grenzen
+## 2. Rationalismus vs. Empirismus
+
+### Rationalismus (Descartes, Spinoza, Leibniz)
+- Vernunft als Hauptquelle und Richterin der Erkenntnis
+- Angeborene Ideen oder Prinzipien
+- Mathematische Methode als Vorbild
+- Leibniz: „Nihil est in intellectu quod non prius fuerit in sensu, nisi intellectus ipse“ (Antwort auf den Empirismus)
+
+### Empirismus (Locke, Berkeley, Hume)
+- Alle Erkenntnis stammt aus der Erfahrung
+- **John Locke:** Geist als tabula rasa (unbeschriebenes Blatt); Ideen aus Sensation und Reflexion
+- **George Berkeley:** „Esse est percipi“ – Sein ist Wahrgenommenwerden (Idealismus)
+- **David Hume:** Radikalisierter Empirismus und Skeptizismus
+  - Kausalität ist keine notwendige Verbindung, sondern nur gewohnheitsmäßige Verknüpfung
+  - Das Ich ist nur ein Bündel von Perzeptionen
+  - Induktion ist nicht logisch zwingend begründbar
+
+## 3. Immanuel Kant – Die kritische Wende
+
+Kant (1724–1804) reagiert auf den Streit zwischen Rationalismus und Empirismus und auf Humes Skeptizismus.
+
+**Zentrale Einsicht:**
+Erkenntnis entsteht aus dem Zusammenspiel von Sinnlichkeit und Verstand.
+
+> „Gedanken ohne Inhalt sind leer, Anschauungen ohne Begriffe sind blind.“
+
+**Transzendentalphilosophie:**
+Kant fragt nicht nur, was wir erkennen, sondern nach den **Bedingungen der Möglichkeit** von Erkenntnis überhaupt (transzendentale Frage).
+
+**Wichtige Unterscheidungen:**
+- **A priori** (unabhängig von Erfahrung) vs. **a posteriori** (aus der Erfahrung)
+- **Analytisch** vs. **synthetisch**
+- Synthetische Urteile a priori sind möglich (z. B. in der Mathematik und in den Grundsätzen der Naturwissenschaft)
+
+**Sinnlichkeit:**
+Raum und Zeit sind reine Formen der Anschauung (a priori).
+
+**Verstand:**
+Die Kategorien (z. B. Kausalität, Substanz, Einheit …) sind reine Verstandesbegriffe, mit denen wir Erscheinungen ordnen.
+
+**Erscheinung (Phänomenon) und Ding an sich (Noumenon):**
+Wir erkennen die Dinge nur, wie sie uns erscheinen, nicht, wie sie an sich selbst sind. Das Ding an sich ist denkmöglich, aber nicht erkennbar.
+
+**Bedeutung:**
+Kant überwindet den naiven Realismus ebenso wie den radikalen Skeptizismus und begründet eine neue, kritische Metaphysik der Erfahrung.
+
+## 4. Wahrheitstheorien (Überblick)
+
+- **Korrespondenztheorie:** Wahrheit als Übereinstimmung von Aussage und Sachverhalt
+- **Kohärenztheorie:** Wahrheit als Widerspruchsfreiheit und Einordnung in ein Aussagensystem
+- **Konsenstheorie:** Wahrheit als das, worauf vernünftige Subjekte sich unter idealen Bedingungen einigen könnten (Habermas u. a.)
+- **Pragmatische Theorien:** Wahrheit als das, was sich bewährt / nützlich ist
+
+## 5. Wissenschaftstheorie (kurze Ergänzung)
+
+- **Karl Popper:** Falsifikationismus – Theorien können nicht endgültig verifiziert, aber widerlegt werden; Fortschritt durch kritische Prüfung
+- **Thomas Kuhn:** Paradigmen und wissenschaftliche Revolutionen; normale Wissenschaft vs. Krise und Paradigmenwechsel
+
+## 6. Typische Klausurfragen
+
+- Erklären Sie Descartes’ methodischen Zweifel und die Bedeutung des Cogito.
+- Vergleichen Sie Rationalismus und Empirismus.
+- Wie löst Kant das Problem der Erkenntnis zwischen Hume und den Rationalisten?
+- Was bedeutet die Unterscheidung von Erscheinung und Ding an sich?
+- Erörtern Sie eine Wahrheitstheorie und ihre Stärken und Schwächen.

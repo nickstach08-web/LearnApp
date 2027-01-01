@@ -1,0 +1,13 @@
+{
+  "title": "Atom- und Kernphysik",
+  "pairs": [
+    {"term": "Bohr-Energien", "definition": "E_n = –13,6 eV / n²"},
+    {"term": "Photon", "definition": "E = h f"},
+    {"term": "Photoeffekt", "definition": "E_kin = h f – W_A"},
+    {"term": "de Broglie", "definition": "λ = h / p"},
+    {"term": "Zerfallsgesetz", "definition": "N = N₀ e^(–λ t)"},
+    {"term": "Halbwertszeit", "definition": "T_{1/2} = ln 2 / λ"},
+    {"term": "Massendefekt", "definition": "E_B = Δm c²"},
+    {"term": "α-Zerfall", "definition": "Aussendung eines Heliumkerns"}
+  ]
+}

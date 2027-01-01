@@ -1,0 +1,13 @@
+{
+  "title": "Erkenntnistheorie – Zuordnen",
+  "pairs": [
+    {"term": "Cogito ergo sum", "definition": "Ich denke, also bin ich (Descartes)"},
+    {"term": "methodischer Zweifel", "definition": "systematisches Bezweifeln zur Fundierung"},
+    {"term": "tabula rasa", "definition": "unbeschriebenes Blatt (Locke)"},
+    {"term": "Rationalismus", "definition": "Vernunft als Hauptquelle der Erkenntnis"},
+    {"term": "Empirismus", "definition": "Erkenntnis aus der Erfahrung"},
+    {"term": "transzendental", "definition": "Bedingungen der Möglichkeit von Erkenntnis"},
+    {"term": "Ding an sich", "definition": "unerkennbar, nur denkmöglich (Kant)"},
+    {"term": "Falsifikation", "definition": "Widerlegung von Theorien (Popper)"}
+  ]
+}

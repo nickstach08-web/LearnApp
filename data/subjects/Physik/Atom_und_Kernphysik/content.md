@@ -1,38 +1,66 @@
 # Atom- und Kernphysik
 
-## 1. Atommodelle (historisch)
+## 1. Atomvorstellungen und Bohr-Modell
 
-Dalton → Thomson → Rutherford → Bohr → Orbitalmodell (Quantenmechanik)
+Historische Modelle: Dalton, Thomson, Rutherford, Bohr.
 
-## 2. Quantisierung
+**Bohrsches Atommodell (Wasserstoff):**
+- Elektronen auf diskreten Bahnen (stationäre Zustände)
+- Energiequantelung: \(E_n = -\frac{13{,}6\,\mathrm{eV}}{n^2}\)
+- Übergänge: \(h f = |E_m - E_n|\)
+- Quantenzahl \(n\), Bahnradius \(r_n \propto n^2\)
 
-- Energiequantelung (Planck)
-- Photoeffekt (Einstein) → Lichtquanten / Photonen
-- Bohrsche Postulate
+Grenzen des Bohr-Modells → Quantenmechanik (Orbitale, Wahrscheinlichkeitsdichten).
 
-## 3. Aufbau des Atomkerns
+## 2. Lichtquant / Photon
 
-- Protonen und Neutronen (Nukleonen)
-- Massenzahl und Ordnungszahl
-- Isotope
-- Kernkräfte (starke Wechselwirkung)
+\[
+E = h f = \frac{h c}{\lambda}
+\]
+mit \(h = 6{,}626 \cdot 10^{-34}\,\mathrm{Js}\)
 
-## 4. Radioaktivität
+Photoeffekt: Einstein-Erklärung, Austrittsarbeit \(W_A\), kinetische Energie der Elektronen \(E_\mathrm{kin} = h f - W_A\).
 
-- Alpha-, Beta-, Gamma-Strahlung
-- Zerfallsgesetz: \( N(t) = N_0 \cdot e^{-\lambda t} \)
-- Halbwertszeit
-- Aktivität
+## 3. Materiewellen und Unschärfe
 
-## 5. Kernspaltung und Kernfusion
+de Broglie: \(\lambda = \frac{h}{p}\)
 
-- Spaltung schwerer Kerne (Uran-235) → Kernkraftwerke und Atombombe
-- Fusion leichter Kerne (Sonne, Wasserstoffbombe)
-- Massendefekt und Äquivalenz von Masse und Energie (\( E = mc^2 \))
+Heisenbergsche Unschärferelation (Ort-Impuls):
+\[
+\Delta x \cdot \Delta p \ge \frac{h}{4\pi}
+\]
 
-## 6. Biologische Wirkung und Strahlenschutz
+## 4. Kernphysik
 
-- Ionisierende Strahlung kann Zellen und DNA schädigen.
-- Äquivalentdosis in Sievert (Sv) berücksichtigt Strahlungsart und Energie.
-- Die drei A: Abstand halten, Aufenthaltszeit kurz, Abschirmung.
-- Abschirmung: α durch Papier, β durch einige Millimeter Aluminium; γ wird durch dickes Blei oder Beton nur geschwächt.
+**Aufbau:** Protonen und Neutronen (Nukleonen). Massenzahl \(A\), Ordnungszahl \(Z\).
+
+**Radioaktivität:**
+- α-Zerfall (Heliumkern)
+- β⁻-Zerfall (Neutron → Proton + Elektron + Antineutrino)
+- β⁺-Zerfall / Elektroneneinfang
+- γ-Strahlung (angeregte Kerne)
+
+Zerfallsgesetz:
+\[
+N(t) = N_0 e^{-\lambda t}, \quad T_{1/2} = \frac{\ln 2}{\lambda}
+\]
+
+Aktivität \(A = \lambda N\).
+
+**Bindungsenergie und Massendefekt:**
+\[
+\Delta m = Z m_p + (A-Z) m_n - M, \quad E_B = \Delta m \cdot c^2
+\]
+Bindungsenergie pro Nukleon – Maximum bei Eisen/Nickel → Fusion leichter und Spaltung schwerer Kerne energetisch günstig.
+
+**Kernspaltung und Kernfusion:**
+- Spaltung von \(^{235}\mathrm{U}\) (Neutroneninduziert), Kettenreaktion, Kernkraftwerk (Prinzip)
+- Fusion (Sonne, Fusionsforschung)
+
+## 5. Typische Prüfungsaufgaben
+
+- Energieniveaus und Spektrallinien im Bohr-Modell berechnen
+- Photoeffekt: Grenzfrequenz und kinetische Energie
+- Zerfallsgesetz und Halbwertszeit
+- Massendefekt und freigesetzte Energie
+- Vergleich α-, β-, γ-Strahlung (Durchdringungsvermögen, Ionisation)

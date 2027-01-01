@@ -1,32 +1,49 @@
 # Wirtschaftsordnung und Märkte
 
-## 1. Wirtschaftssysteme
+## 1. Wirtschaftsordnungen
 
-- Freie Marktwirtschaft
-- Zentralverwaltungswirtschaft
-- Soziale Marktwirtschaft (Deutschland – Ordoliberalismus, Ludwig Erhard)
+- **Marktwirtschaft:** dezentrale Planung, Privateigentum, Preissteuerung
+- **Zentralverwaltungswirtschaft:** zentrale Planung, Staatseigentum
+- **Soziale Marktwirtschaft** (Deutschland): Marktwirtschaft + sozialer Ausgleich + Ordnungsrahmen (Wettbewerb, Sozialversicherung, Mitbestimmung)
+
+Leitideen der Sozialen Marktwirtschaft: Freiheit, Effizienz, sozialer Ausgleich, Ordnungsrahmen gegen Machtkonzentration und Marktversagen.
 
 ## 2. Markt und Preisbildung
 
 - Angebot und Nachfrage
-- Gleichgewichtspreis
-- Elastizitäten
-- Marktformen: vollständige Konkurrenz, Monopol, Oligopol, monopolistische Konkurrenz
+- Gleichgewichtspreis und Gleichgewichtsmenge
+- Verschiebungen der Kurven und ihre Wirkungen
+- Elastizitäten (preiselastisch / unelastisch)
 
-## 3. Unternehmen und Haushalte
+**Marktformen:** Polypol, Oligopol, Monopol – Auswirkungen auf Preis und Menge.
 
-- Produktionsfaktoren: Arbeit, Boden, Kapital, Wissen
-- Kosten, Erlös, Gewinn
-- Kaufentscheidungen der Haushalte
+## 3. Marktversagen
 
-## 4. Staat und Wirtschaft
+Gründe:
+- Öffentliche Güter (Nicht-Rivalität, Nicht-Ausschließbarkeit)
+- Externe Effekte (positiv/negativ)
+- Naturmonopole
+- Informationsasymmetrien
+- Unvollständiger Wettbewerb / Marktmacht
 
-- Wirtschaftspolitik (Stabilitätsgesetz: Stabilität des Preisniveaus, hoher Beschäftigungsstand, außenwirtschaftliches Gleichgewicht, stetiges Wachstum)
-- Fiskalpolitik und Geldpolitik (EZB)
-- Soziale Sicherung
+Staatliche Eingriffe: Bereitstellung öffentlicher Güter, Regulierung, Wettbewerbspolitik, Umweltpolitik, Sozialpolitik.
 
-## 5. Globalisierung und Außenwirtschaft
+## 4. Unternehmen und Haushalte
 
-- Internationale Arbeitsteilung
-- Freihandel vs. Protektionismus
-- Wechselkurse
+- Produktionsfaktoren (Arbeit, Kapital, Boden, Wissen)
+- Kosten (fix, variabel, Grenz-, Durchschnittskosten)
+- Gewinnmaximierung
+- Haushalte: Nutzenmaximierung, Budgetbeschränkung, Angebot an Arbeit
+
+## 5. Geld und Inflation (kurz)
+
+- Funktionen des Geldes
+- Inflation, Deflation, Messung (VPI)
+- Ursachen und Folgen von Inflation
+- Rolle der Zentralbank (EZB) – Preisstabilität
+
+## 6. Leitfragen
+
+- Was unterscheidet die Soziale Marktwirtschaft von einer reinen Marktwirtschaft?
+- Wann versagt der Markt und welche staatlichen Reaktionen sind möglich?
+- Wie bildet sich der Preis und was passiert bei Angebots- oder Nachfrageänderungen?

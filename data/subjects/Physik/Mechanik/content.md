@@ -1,79 +1,101 @@
 # Mechanik
 
-Grundlage der klassischen Physik.
+Grundlage der klassischen Physik. Lehrplanbezug: Kinematik, Dynamik, Energie, Impuls, Kreisbewegung, Gravitation.
 
-## 1. Kinematik (Bewegungslehre)
+## 1. Kinematik
 
-**Grundgrößen:**
-- Weg \( s \), Zeit \( t \), Geschwindigkeit \( v \), Beschleunigung \( a \)
+**Grundgrößen:** Ort/Weg \(s\), Zeit \(t\), Geschwindigkeit \(\vec{v}\), Beschleunigung \(\vec{a}\).
 
 **Gleichförmige Bewegung:**
 \[
-v = \frac{\Delta s}{\Delta t} = \text{const} \quad \Rightarrow \quad s = v \cdot t
+v = \frac{\Delta s}{\Delta t} = \text{const} \quad\Rightarrow\quad s = s_0 + v t
 \]
 
 **Gleichmäßig beschleunigte Bewegung:**
 \[
 \begin{align*}
 v &= v_0 + a t \\
-s &= v_0 t + \frac{1}{2} a t^2 \\
-v^2 &= v_0^2 + 2 a s
+s &= s_0 + v_0 t + \frac{1}{2} a t^2 \\
+v^2 &= v_0^2 + 2 a (s - s_0)
 \end{align*}
 \]
 
-Freier Fall: \( a = g \approx 9{,}81\,\mathrm{m/s^2} \)
+Freier Fall / senkrechter Wurf: \(a = \pm g\) mit \(g \approx 9{,}81\,\mathrm{m/s^2}\).
 
-## 2. Dynamik (Newtonsche Gesetze)
+**Zusammensetzung von Bewegungen:** Unabhängigkeitsprinzip (z. B. horizontaler Wurf).
 
-1. **Trägheitsgesetz**: Ein Körper bleibt in Ruhe oder gleichförmiger Bewegung, solange keine resultierende Kraft wirkt.
-2. **Aktionsprinzip**: \( \vec{F} = m \cdot \vec{a} \)
-3. **Wechselwirkungsprinzip**: \( \vec{F}_{AB} = -\vec{F}_{BA} \) (Actio = Reactio)
+**Kreisbewegung (Kinematik):**
+- Winkelgeschwindigkeit \(\omega = \frac{2\pi}{T} = 2\pi f\)
+- Bahngeschwindigkeit \(v = \omega r\)
+- Zentripetalbeschleunigung \(a_Z = \frac{v^2}{r} = \omega^2 r\)
+
+## 2. Dynamik – Newtonsche Gesetze
+
+1. **Trägheitsgesetz:** Ein Körper verharrt in Ruhe oder gleichförmiger geradliniger Bewegung, wenn die resultierende Kraft null ist.
+2. **Aktionsprinzip:** \(\vec{F} = m \cdot \vec{a}\) (bzw. \(\vec{F} = \frac{d\vec{p}}{dt}\))
+3. **Wechselwirkungsprinzip:** \(\vec{F}_{AB} = -\vec{F}_{BA}\)
 
 **Wichtige Kräfte:**
-- Gewichtskraft \( F_G = m g \)
-- Reibungskräfte (Haft-, Gleit-, Luftreibung)
-- Federkraft (Hookesches Gesetz) \( F = -k \cdot s \)
-- Zentripetalkraft bei Kreisbewegung \( F_Z = \frac{m v^2}{r} \)
+- Gewichtskraft \(F_G = m g\)
+- Normal-/Auflagerkraft
+- Reibung: Haftreibung \(F_H \le \mu_H F_N\), Gleitreibung \(F_G = \mu_G F_N\)
+- Federkraft (Hooke): \(F = -k s\)
+- Zentripetalkraft \(F_Z = \frac{m v^2}{r} = m \omega^2 r\)
+- Gravitationskraft (siehe unten)
+
+Freikörperbilder und Komponentenzerlegung sind zentral für Aufgaben.
 
 ## 3. Arbeit, Energie, Leistung
 
-**Arbeit:**
+**Arbeit** bei konstanter Kraft:
 \[
-W = F \cdot s \cdot \cos \alpha \quad (\text{bei konstanter Kraft})
+W = \vec{F} \cdot \vec{s} = F s \cos\alpha
 \]
 
-**Energieformen:**
-- Kinetische Energie \( E_\mathrm{kin} = \frac{1}{2} m v^2 \)
-- Potentielle Energie (Lage) \( E_\mathrm{pot} = m g h \)
-- Spannenergie / Federenergie \( E_\mathrm{Feder} = \frac{1}{2} k s^2 \)
+**Kinetische Energie:** \(E_\mathrm{kin} = \frac{1}{2} m v^2\)
 
-**Energieerhaltungssatz** (abgeschlossenes System ohne Reibung):
+**Potentielle Energie:**
+- Lage: \(E_\mathrm{pot} = m g h\)
+- Feder: \(E_\mathrm{Feder} = \frac{1}{2} k s^2\)
+
+**Energieerhaltung** (konservative Kräfte, abgeschlossenes System):
 \[
 E_\mathrm{kin} + E_\mathrm{pot} + \dots = \text{const}
 \]
 
-**Leistung:**
-\[
-P = \frac{W}{t} = F \cdot v
-\]
+Bei Reibung wird mechanische Energie in innere Energie (Wärme) umgewandelt.
+
+**Leistung:** \(P = \frac{W}{t} = \vec{F} \cdot \vec{v}\)
+
+**Wirkungsgrad:** \(\eta = \frac{E_\mathrm{nutz}}{E_\mathrm{zugeführt}}\)
 
 ## 4. Impuls und Stoß
 
-Impuls \( \vec{p} = m \cdot \vec{v} \)
+Impuls: \(\vec{p} = m \vec{v}\)
 
-Impulserhaltung bei Stößen (wenn keine äußeren Kräfte).
+Impulserhaltung, wenn keine äußeren Kräfte wirken (oder vernachlässigbar sind).
 
-- Elastischer Stoß
-- Unelastischer Stoß
-- Vollkommen unelastischer Stoß
+**Stoßarten:**
+- elastisch: Impuls- und Energieerhaltung
+- unelastisch: nur Impulserhaltung; kinetische Energie nimmt ab
+- vollkommen unelastisch: Körper bewegen sich nach dem Stoß gemeinsam
 
-## 5. Kreisbewegung und Gravitation
+## 5. Gravitation und Himmelsmechanik
 
-- Winkelgeschwindigkeit \( \omega = \frac{2\pi}{T} \)
-- Bahngeschwindigkeit \( v = \omega r \)
-- Zentripetalbeschleunigung \( a_Z = \frac{v^2}{r} = \omega^2 r \)
-
-**Newtonsches Gravitationsgesetz:**
+Newtonsches Gravitationsgesetz:
 \[
 F = G \frac{m_1 m_2}{r^2}
 \]
+mit \(G = 6{,}67 \cdot 10^{-11}\,\mathrm{Nm^2/kg^2}\).
+
+Gravitationsfeldstärke / Beschleunigung: \(g(r) = G \frac{M}{r^2}\)
+
+Kreisbahnen: Zentripetalkraft = Gravitationskraft → \(v = \sqrt{\frac{G M}{r}}\), Kepler-Gesetze.
+
+## 6. Typische Prüfungsaufgaben
+
+- Bewegungsgesetze aufstellen und lösen (inkl. freier Fall / Wurf)
+- Kräftegleichgewicht und resultierende Kraft
+- Energiebilanz mit und ohne Reibung
+- Elastische und unelastische Stöße berechnen
+- Zentripetalkraft und Gravitationsprobleme

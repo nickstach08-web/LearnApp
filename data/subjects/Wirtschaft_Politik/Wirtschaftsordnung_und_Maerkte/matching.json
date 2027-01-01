@@ -1,0 +1,13 @@
+{
+  "title": "Wirtschaftsordnung und Märkte",
+  "pairs": [
+    {"term": "Soziale Marktwirtschaft", "definition": "Markt + sozialer Ausgleich + Ordnung"},
+    {"term": "Marktversagen", "definition": "Markt führt nicht zu effizientem Ergebnis"},
+    {"term": "öffentliche Güter", "definition": "Nicht-Rivalität und Nicht-Ausschließbarkeit"},
+    {"term": "Gleichgewichtspreis", "definition": "Angebot = Nachfrage"},
+    {"term": "Inflation", "definition": "steigendes Preisniveau"},
+    {"term": "Polypol", "definition": "viele Anbieter, Preisnehmer"},
+    {"term": "Monopol", "definition": "ein Anbieter, Marktmacht"},
+    {"term": "EZB", "definition": "Preisstabilität im Euroraum"}
+  ]
+}

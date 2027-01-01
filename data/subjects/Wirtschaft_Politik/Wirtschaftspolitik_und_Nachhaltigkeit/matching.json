@@ -1,0 +1,13 @@
+{
+  "title": "Wirtschaftspolitik und Nachhaltigkeit",
+  "pairs": [
+    {"term": "Magisches Viereck", "definition": "vier Ziele der Stabilitätspolitik"},
+    {"term": "Zielkonflikt", "definition": "Ziele stehen in Konkurrenz zueinander"},
+    {"term": "negative externe Effekte", "definition": "Kosten für Dritte, nicht im Preis"},
+    {"term": "positive externe Effekte", "definition": "Nutzen für Dritte, nicht im Preis"},
+    {"term": "Emissionshandel", "definition": "Cap and Trade"},
+    {"term": "Greenwashing", "definition": "irreführende grüne Selbstdarstellung"},
+    {"term": "strukturelle Arbeitslosigkeit", "definition": "Mismatch von Angebot und Nachfrage"},
+    {"term": "Internalisierung", "definition": "externe Effekte in Preise einbeziehen"}
+  ]
+}

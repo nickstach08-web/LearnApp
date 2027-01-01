@@ -1,0 +1,13 @@
+{
+  "title": "Demokratie und politisches System",
+  "pairs": [
+    {"term": "Volkssouveränität", "definition": "Staatsgewalt geht vom Volke aus"},
+    {"term": "Gewaltenteilung", "definition": "Legislative, Exekutive, Judikative"},
+    {"term": "Bundesstaat", "definition": "Bund und Länder mit eigenen Zuständigkeiten"},
+    {"term": "Bundesverfassungsgericht", "definition": "Hüter der Verfassung"},
+    {"term": "parlamentarisches System", "definition": "Regierung hängt vom Parlament ab"},
+    {"term": "Zweitstimme", "definition": "entscheidend für Sitzverteilung"},
+    {"term": "Politikzyklus", "definition": "Problem → Entscheidung → Evaluation …"},
+    {"term": "Pluralismus", "definition": "Vielzahl von Interessen und Meinungen"}
+  ]
+}

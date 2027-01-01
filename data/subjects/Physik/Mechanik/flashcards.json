@@ -1,22 +1,12 @@
 [
-  {
-    "front": "2. Newtonsches Gesetz",
-    "back": "F = m · a"
-  },
-  {
-    "front": "Einheit der Kraft",
-    "back": "Newton: 1 N = 1 kg·m/s²"
-  },
-  {
-    "front": "Kinetische Energie",
-    "back": "E = ½ · m · v²"
-  },
-  {
-    "front": "Lageenergie",
-    "back": "E = m · g · h"
-  },
-  {
-    "front": "Trägheitsgesetz",
-    "back": "Ohne resultierende Kraft bleibt ein Körper in Ruhe oder gleichförmiger Bewegung."
-  }
+  {"front": "Newtons 2. Gesetz?", "back": "F = m · a (bzw. F = dp/dt)"},
+  {"front": "Kinetische Energie?", "back": "E_kin = ½ m v²"},
+  {"front": "Potentielle Lageenergie?", "back": "E_pot = m g h"},
+  {"front": "Impuls?", "back": "p = m · v"},
+  {"front": "Zentripetalkraft?", "back": "F_Z = m v² / r = m ω² r"},
+  {"front": "Newtonsches Gravitationsgesetz?", "back": "F = G m₁ m₂ / r²"},
+  {"front": "Arbeit bei konstanter Kraft?", "back": "W = F · s · cos α"},
+  {"front": "Energieerhaltung (konservativ)?", "back": "Summe aller mechanischen Energien bleibt konstant."},
+  {"front": "Elastischer Stoß – was bleibt erhalten?", "back": "Impuls und kinetische Energie."},
+  {"front": "Hookesches Gesetz?", "back": "F = –k · s"}
 ]

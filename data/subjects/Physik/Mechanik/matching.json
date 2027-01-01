@@ -1,21 +1,13 @@
 {
-  "title": "Zuordnen",
+  "title": "Mechanik – Formeln und Begriffe",
   "pairs": [
-    {
-      "term": "Kraft",
-      "definition": "Newton"
-    },
-    {
-      "term": "Energie",
-      "definition": "Joule"
-    },
-    {
-      "term": "Leistung",
-      "definition": "Watt"
-    },
-    {
-      "term": "Druck",
-      "definition": "Pascal"
-    }
+    {"term": "F = m a", "definition": "Newtons 2. Gesetz"},
+    {"term": "E_kin", "definition": "½ m v²"},
+    {"term": "E_pot (Lage)", "definition": "m g h"},
+    {"term": "Impuls p", "definition": "m v"},
+    {"term": "Zentripetalkraft", "definition": "m v² / r"},
+    {"term": "Gravitation", "definition": "G m₁ m₂ / r²"},
+    {"term": "Arbeit W", "definition": "F s cos α"},
+    {"term": "Hooke", "definition": "F = –k s"}
   ]
 }

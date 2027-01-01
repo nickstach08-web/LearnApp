@@ -1,0 +1,13 @@
+{
+  "title": "Ethik – Positionen und Begriffe",
+  "pairs": [
+    {"term": "Kategorischer Imperativ", "definition": "unbedingtes moralisches Gesetz (Kant)"},
+    {"term": "Menschheitsformel", "definition": "Person als Zweck, nie bloß als Mittel"},
+    {"term": "Autonomie", "definition": "Selbstgesetzgebung der Vernunft"},
+    {"term": "Utilitarismus", "definition": "größtes Glück der größten Zahl"},
+    {"term": "Eudaimonia", "definition": "gelingendes Leben (Aristoteles)"},
+    {"term": "Mesotes", "definition": "Mitte zwischen Extremen"},
+    {"term": "Deontologie", "definition": "Pflichtethik"},
+    {"term": "Konsequentialismus", "definition": "Bewertung nach Folgen"}
+  ]
+}

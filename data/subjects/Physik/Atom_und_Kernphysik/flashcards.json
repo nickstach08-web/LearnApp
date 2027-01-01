@@ -1,0 +1,12 @@
+[
+  {"front": "Bohr-Modell – Energieniveaus Wasserstoff?", "back": "E_n = –13,6 eV / n²"},
+  {"front": "Photonenergie?", "back": "E = h f = h c / λ"},
+  {"front": "Photoeffekt – Einstein-Gleichung?", "back": "E_kin = h f – W_A"},
+  {"front": "de-Broglie-Wellenlänge?", "back": "λ = h / p"},
+  {"front": "Zerfallsgesetz?", "back": "N(t) = N₀ e^(–λ t)"},
+  {"front": "Halbwertszeit und Zerfallskonstante?", "back": "T_{1/2} = ln 2 / λ"},
+  {"front": "Massendefekt?", "back": "Δm = Z m_p + (A–Z) m_n – M ; E_B = Δm c²"},
+  {"front": "α-Zerfall?", "back": "Aussendung eines Heliumkerns (2p + 2n)"},
+  {"front": "β⁻-Zerfall?", "back": "Neutron → Proton + Elektron + Antineutrino"},
+  {"front": "Heisenbergsche Unschärferelation (Ort-Impuls)?", "back": "Δx · Δp ≥ h / 4π"}
+]

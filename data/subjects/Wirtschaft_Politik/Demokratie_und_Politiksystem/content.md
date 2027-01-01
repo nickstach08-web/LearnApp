@@ -1,46 +1,48 @@
-# Demokratie und politisches System (Deutschland)
+# Demokratie und politisches System
 
-## 1. Grundgesetz und Verfassungsprinzipien
+## 1. Demokratie – Grundprinzipien
 
-Das Grundgesetz (1949) ist die Verfassung der Bundesrepublik Deutschland.
+- Volkssouveränität
+- Gewaltenteilung / Gewaltenverschränkung
+- Grundrechte und Minderheitenschutz
+- Rechtsstaatlichkeit
+- Periodische, freie, gleiche und geheime Wahlen
+- Pluralismus und Opposition
 
-**Zentrale Prinzipien:**
-- Menschenwürde (Art. 1) – unantastbar
-- Demokratie
-- Rechtsstaat
-- Sozialstaat
-- Bundesstaat
-- Republik
+Formen: direkte und repräsentative Demokratie; parlamentarische und präsidentielle Systeme.
 
-Gewaltenteilung: Legislative (Parlament), Exekutive (Regierung + Verwaltung), Judikative (Gerichte).
+## 2. Das politische System der Bundesrepublik Deutschland
 
-## 2. Verfassungsorgane
+- **Grundgesetz** als Verfassung
+- Bundesstaat (Bund und Länder)
+- Parlamentarisches Regierungssystem
+- Bundestag, Bundesrat, Bundesregierung, Bundespräsident, Bundesverfassungsgericht
+- Parteien und Parteiensystem
+- Wahlen (Personalisiertes Verhältniswahlrecht)
+- Föderalismus und Gesetzgebung (konkurrierend, ausschließend, Gemeinschaftsaufgaben)
 
-- Bundestag
-- Bundesrat
-- Bundespräsident
-- Bundesregierung (Kanzlerprinzip)
-- Bundesverfassungsgericht
+## 3. Politikzyklus und politische Willensbildung
 
-## 3. Wahlen und Parteien
+Problem → Agenda Setting → Entscheidung → Implementation → Evaluation → …
 
-- Wahlrechtsgrundsätze: allgemein, unmittelbar, frei, gleich, geheim
-- Personalisierte Verhältniswahl
-- Fünf-Prozent-Hürde
-- Parteien (Funktionen nach Art. 21 GG)
+Akteure: Parteien, Verbände, Medien, Bürgerbewegungen, internationale Organisationen.
 
-## 4. Direkte und repräsentative Demokratie
+## 4. Europäische Union (Überblick)
 
-Deutschland ist überwiegend repräsentativ. Volksentscheide vor allem auf Landes- und Kommunalebene.
+- Integration und Institutionen (Parlament, Kommission, Rat, EuGH …)
+- Zuständigkeiten und Subsidiarität
+- Herausforderungen: Demokratie, Erweiterung, gemeinsame Politikfelder
 
-## 5. Grundrechte
+## 5. Herausforderungen der Demokratie
 
-Abwehrrechte, Leistungsrechte, Gleichheitsrechte.
-Einschränkungen nur unter strengen Bedingungen (Gesetzesvorbehalt, Wesensgehaltsgarantie).
+- Populismus und Polarisierung
+- Desinformation und Medienwandel
+- Legitimität und Beteiligung
+- Globale Probleme vs. nationale Politik
 
-## 6. Aktuelle Herausforderungen
+## 6. Leitfragen
 
-- Politikverdrossenheit
-- Populismus
-- Digitalisierung und Demokratie
-- Europäische Integration und nationale Souveränität
+- Welche Merkmale zeichnen eine Demokratie aus?
+- Wie funktioniert die Gewaltenteilung in Deutschland?
+- Welche Rolle spielen Parteien und Wahlen?
+- Welche aktuellen Herausforderungen bedrohen oder belasten demokratische Systeme?

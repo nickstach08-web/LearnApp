@@ -1,0 +1,12 @@
+[
+  {"question": "„Cogito, ergo sum“ ist der Leitsatz von:", "options": ["Descartes", "Kant", "Aristoteles", "Nietzsche"], "answer": "Descartes", "explanation": "Fundament nach dem methodischen Zweifel."},
+  {"question": "Das Höhlengleichnis stammt von:", "options": ["Platon", "Aristoteles", "Sokrates", "Locke"], "answer": "Platon", "explanation": "Veranschaulichung der Ideenlehre und des Aufstiegs zur Erkenntnis."},
+  {"question": "Die Mesotes-Lehre gehört zu:", "options": ["Aristoteles", "Kant", "Bentham", "Sartre"], "answer": "Aristoteles", "explanation": "Tugend als Mitte."},
+  {"question": "Kant ist vor allem bekannt für:", "options": ["den kategorischen Imperativ und die Transzendentalphilosophie", "den Utilitarismus", "den Willen zur Macht", "die tabula rasa"], "answer": "den kategorischen Imperativ und die Transzendentalphilosophie", "explanation": "Zentrale Beiträge."},
+  {"question": "„Existenz geht der Essenz voraus“ ist ein Satz von:", "options": ["Sartre", "Descartes", "Platon", "Mill"], "answer": "Sartre", "explanation": "Existenzphilosophie."},
+  {"question": "Die Banalität des Bösen ist ein Konzept von:", "options": ["Hannah Arendt", "Kant", "Nietzsche", "Hume"], "answer": "Hannah Arendt", "explanation": "Analyse im Kontext von Eichmann."},
+  {"question": "Nietzsche diagnostiziert den:", "options": ["Tod Gottes und den Nihilismus", "Sieg der Vernunft", "endgültigen Utilitarismus", "reinen Empirismus"], "answer": "Tod Gottes und den Nihilismus", "explanation": "Zentrale Diagnose."},
+  {"question": "Locke vertritt in der Erkenntnistheorie:", "options": ["Empirismus und tabula rasa", "angeborene Ideen", "den kategorischen Imperativ", "den Willen zur Macht"], "answer": "Empirismus und tabula rasa", "explanation": "Klassischer Empirismus."},
+  {"question": "Habermas ist verbunden mit der:", "options": ["Diskursethik", "reinen Pflichtethik", "Tugendethik der Antike", "Existenzphilosophie"], "answer": "Diskursethik", "explanation": "Kommunikative Vernunft."},
+  {"question": "Sokrates’ Haltung zum Wissen ist vor allem:", "options": ["Wissen des Nichtwissens", "Besitz absoluter Wahrheit", "reiner Skeptizismus ohne Methode", "Utilitarismus"], "answer": "Wissen des Nichtwissens", "explanation": "Ausgangspunkt der sokratischen Methode."}
+]

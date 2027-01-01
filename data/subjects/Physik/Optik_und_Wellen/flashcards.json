@@ -1,0 +1,12 @@
+[
+  {"front": "c = λ f bedeutet?", "back": "Ausbreitungsgeschwindigkeit = Wellenlänge mal Frequenz."},
+  {"front": "Brechungsgesetz (Snellius)?", "back": "n₁ sin α₁ = n₂ sin α₂"},
+  {"front": "Linsengleichung (dünne Linse)?", "back": "1/f = 1/g + 1/b"},
+  {"front": "Bedingung für konstruktive Interferenz (Gangunterschied)?", "back": "Δs = k · λ (k ganzzahlig)"},
+  {"front": "Totalreflexion tritt auf, wenn?", "back": "Licht aus optisch dichterem Medium unter ausreichend flachem Winkel auf die Grenzfläche trifft."},
+  {"front": "Brechungsindex n?", "back": "n = c₀ / c (Vakuumlichtgeschwindigkeit / Geschwindigkeit im Medium)"},
+  {"front": "Stehende Welle – Charakteristikum?", "back": "Ortsfeste Knoten und Bäuche durch Überlagerung von Hin- und Rückwelle."},
+  {"front": "Photonenergie?", "back": "E = h f = h c / λ"},
+  {"front": "Vergrößerung einer Linse?", "back": "V = B/G = b/g"},
+  {"front": "Huygenssches Prinzip?", "back": "Jeder Punkt einer Wellenfront ist Ausgangspunkt einer Elementarwelle."}
+]

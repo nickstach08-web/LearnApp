@@ -1,0 +1,13 @@
+{
+  "title": "Elektrizität und Magnetismus",
+  "pairs": [
+    {"term": "Ohmsches Gesetz", "definition": "U = R I"},
+    {"term": "Coulomb-Gesetz", "definition": "Kraft zwischen Ladungen"},
+    {"term": "Lorentz-Kraft", "definition": "Kraft auf bewegte Ladung im B-Feld"},
+    {"term": "Induktionsgesetz", "definition": "U_ind = –dΦ/dt"},
+    {"term": "Kapazität C", "definition": "Q / U"},
+    {"term": "Knotenregel", "definition": "Summe der Ströme = 0"},
+    {"term": "Lenzsche Regel", "definition": "Induktionsstrom wirkt entgegen"},
+    {"term": "Leistung P", "definition": "U I bzw. I² R"}
+  ]
+}
