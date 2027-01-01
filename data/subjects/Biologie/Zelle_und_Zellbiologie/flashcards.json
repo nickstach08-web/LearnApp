@@ -1,18 +1,42 @@
 [
   {
-    "front": "Aufgabe der Mitochondrien",
-    "back": "Zellatmung: Bereitstellung von ATP"
+    "front": "Zelltheorie – drei Aussagen?",
+    "back": "1. Alle Lebewesen bestehen aus Zellen. 2. Zelle = kleinste lebensfähige Einheit. 3. Neue Zellen entstehen nur aus vorhandenen Zellen."
   },
   {
-    "front": "Aufgabe der Ribosomen",
-    "back": "Proteinbiosynthese (Translation)"
+    "front": "Unterschied Prokaryot / Eukaryot bezüglich Kern?",
+    "back": "Prokaryoten: Nukleoid (kein echter Kern). Eukaryoten: echter Zellkern mit Doppelmembran."
   },
   {
-    "front": "Wo findet die Fotosynthese statt?",
-    "back": "In den Chloroplasten"
+    "front": "Aufgabe der Mitochondrien?",
+    "back": "Aerobe Zellatmung → ATP-Produktion. Eigene DNA und 70S-Ribosomen."
   },
   {
-    "front": "Unterschied Prokaryot / Eukaryot",
-    "back": "Eukaryoten haben einen Zellkern, Prokaryoten nicht."
+    "front": "Unterschied raues und glattes ER?",
+    "back": "Raues ER: mit Ribosomen → Proteinsynthese. Glattes ER: Lipidsynthese, Entgiftung, Ca²⁺-Speicher."
+  },
+  {
+    "front": "Was ist die Endosymbiontentheorie?",
+    "back": "Mitochondrien und Chloroplasten stammen von freilebenden Prokaryoten ab, die aufgenommen wurden."
+  },
+  {
+    "front": "Belege für die Endosymbiontentheorie?",
+    "back": "Eigene ringförmige DNA, 70S-Ribosomen, Doppelmembran, Teilung ähnlich Bakterien."
+  },
+  {
+    "front": "Unterschied Mitose und Meiose?",
+    "back": "Mitose: 2 identische diploide Zellen. Meiose: 4 genetisch unterschiedliche haploide Zellen + Crossing-over."
+  },
+  {
+    "front": "Aktiver vs. passiver Transport?",
+    "back": "Passiv: ohne ATP, mit dem Gefälle. Aktiv: mit ATP, gegen das Gefälle."
+  },
+  {
+    "front": "Aufgabe des Golgi-Apparats?",
+    "back": "Modifikation, Sortierung und Verpackung von Proteinen; Bildung von Lysosomen."
+  },
+  {
+    "front": "Was passiert bei Osmose in hypertoner Lösung?",
+    "back": "Wasser verlässt die Zelle → Zelle schrumpft (Plasmolyse bei Pflanzen)."
   }
 ]

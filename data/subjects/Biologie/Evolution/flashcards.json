@@ -1,0 +1,42 @@
+[
+  {
+    "front": "Was ist Evolution?",
+    "back": "Veränderung der erblichen Merkmale von Populationen über Generationen hinweg."
+  },
+  {
+    "front": "Welche Evolutionsfaktoren gibt es?",
+    "back": "Mutation, Rekombination, Selektion, Gendrift, Genfluss"
+  },
+  {
+    "front": "Unterschied Gendrift und Selektion?",
+    "back": "Gendrift = zufällig. Selektion = nicht zufällig (abhängig von Fitness)."
+  },
+  {
+    "front": "Flaschenhalseffekt?",
+    "back": "Starke Verkleinerung einer Population → zufällige Änderung der Allelfrequenzen."
+  },
+  {
+    "front": "Biologischer Artbegriff (Mayr)?",
+    "back": "Gruppen von Populationen, die sich fortpflanzen können und reproduktiv isoliert sind."
+  },
+  {
+    "front": "Allopatrische vs. sympatrische Artbildung?",
+    "back": "Allopatrisch: mit geografischer Isolation. Sympatrisch: ohne geografische Isolation."
+  },
+  {
+    "front": "Homologie vs. Analogie?",
+    "back": "Homologie: gemeinsame Abstammung. Analogie: ähnliche Funktion durch Konvergenz."
+  },
+  {
+    "front": "Was sind Rudimente?",
+    "back": "Zurückgebildete Organe, die bei Vorfahren eine Funktion hatten (z. B. Appendix)."
+  },
+  {
+    "front": "Gerichtete Selektion?",
+    "back": "Bevorzugt ein Extrem des Merkmalspektrums."
+  },
+  {
+    "front": "Warum evolvieren Individuen nicht?",
+    "back": "Evolution verändert Allelfrequenzen in Populationen, nicht den Phänotyp eines einzelnen Individuums."
+  }
+]

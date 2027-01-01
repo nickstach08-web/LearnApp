@@ -1,0 +1,13 @@
+{
+  "title": "Ökologie – Begriffe zuordnen",
+  "pairs": [
+    {"term": "Biotop", "definition": "Lebensraum (abiotische Umwelt)"},
+    {"term": "Biozönose", "definition": "Lebensgemeinschaft der Organismen"},
+    {"term": "Ökologische Nische", "definition": "Gesamtheit der Existenzbedingungen einer Art"},
+    {"term": "Produzenten", "definition": "Autotrophe, erzeugen Biomasse"},
+    {"term": "Destruenten", "definition": "Zersetzer (Bakterien, Pilze)"},
+    {"term": "Umweltkapazität K", "definition": "maximale dauerhaft tragbare Individuenzahl"},
+    {"term": "Konkurrenzausschluss", "definition": "keine dauerhafte Koexistenz bei gleicher Nische"},
+    {"term": "Eutrophierung", "definition": "Überdüngung mit Folgeerscheinungen"}
+  ]
+}

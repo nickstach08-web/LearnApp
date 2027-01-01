@@ -1,145 +1,62 @@
 [
   {
-    "question": "Was liefert neue genetische Variation ursprünglich?",
-    "options": [
-      "Mutation",
-      "Selektion",
-      "Isolation",
-      "Gendrift"
-    ],
-    "answer": "Mutation",
-    "explanation": "Rekombination mischt Vorhandenes."
-  },
-  {
-    "question": "Zufällige Änderung von Allelhäufigkeiten heißt …",
-    "options": [
-      "Gendrift",
-      "Selektion",
-      "Mutation",
-      "Konvergenz"
-    ],
+    "question": "Welcher Evolutionsfaktor wirkt besonders stark in kleinen Populationen?",
+    "options": ["Gendrift", "Selektion", "Mutation", "Genfluss"],
     "answer": "Gendrift",
-    "explanation": "Wirkt stark in kleinen Populationen."
+    "explanation": "Zufällige Schwankungen der Allelfrequenzen sind in kleinen Populationen größer."
   },
   {
-    "question": "Gleicher Grundbauplan, gleiche Herkunft:",
-    "options": [
-      "Homologie",
-      "Analogie",
-      "Konvergenz",
-      "Mimikry"
-    ],
-    "answer": "Homologie",
-    "explanation": "Wirbeltiergliedmaßen."
+    "question": "Was beschreibt der biologische Artbegriff?",
+    "options": ["reproduktive Isolation", "ähnliches Aussehen", "gleiche ökologische Nische", "gleiche Chromosomenzahl"],
+    "answer": "reproduktive Isolation",
+    "explanation": "Arten sind fortpflanzungsmäßig isolierte Gruppen (Mayr)."
   },
   {
-    "question": "Ähnliche Funktion, unabhängige Entstehung:",
-    "options": [
-      "Analogie",
-      "Homologie",
-      "Rudiment",
-      "Atavismus"
-    ],
-    "answer": "Analogie",
-    "explanation": "Konvergenz."
+    "question": "Homologe Organe entstehen durch?",
+    "options": ["gemeinsame Abstammung", "konvergente Evolution", "Zufall", "Gendrift"],
+    "answer": "gemeinsame Abstammung",
+    "explanation": "Analogien entstehen durch konvergente Evolution."
   },
   {
-    "question": "Artbildung durch geografische Trennung?",
-    "options": [
-      "allopatrisch",
-      "sympatrisch",
-      "künstlich",
-      "parallel"
-    ],
-    "answer": "allopatrisch",
-    "explanation": "Räumliche Isolation."
+    "question": "Allopatrische Artbildung setzt voraus:",
+    "options": ["geografische Isolation", "Polyploidie", "starke sexuelle Selektion", "Genfluss"],
+    "answer": "geografische Isolation",
+    "explanation": "Danach müssen Isolationsmechanismen entstehen."
   },
   {
-    "question": "Brückentier zwischen Reptilien und Vögeln?",
-    "options": [
-      "Archaeopteryx",
-      "Wal",
-      "Fledermaus",
-      "Pinguin"
-    ],
-    "answer": "Archaeopteryx",
-    "explanation": "Merkmale beider Gruppen."
+    "question": "Was ist ein Flaschenhalseffekt?",
+    "options": ["starke Reduktion der Populationsgröße", "Einwanderung neuer Allele", "gerichtete Selektion", "Crossing-over"],
+    "answer": "starke Reduktion der Populationsgröße",
+    "explanation": "Führt zu zufälligen Veränderungen der Allelfrequenzen."
   },
   {
-    "question": "Lamarck nahm an …",
-    "options": [
-      "Vererbung erworbener Eigenschaften",
-      "natürliche Selektion",
-      "Gendrift",
-      "DNA-Vergleiche"
-    ],
-    "answer": "Vererbung erworbener Eigenschaften",
-    "explanation": "Heute widerlegt."
+    "question": "Fitness bedeutet in der Evolutionsbiologie:",
+    "options": ["relativen Fortpflanzungserfolg", "körperliche Leistungsfähigkeit", "Überlebensdauer", "Körpergröße"],
+    "answer": "relativen Fortpflanzungserfolg",
+    "explanation": "Nicht „Überleben“ allein, sondern Weitergabe von Genen."
   },
   {
-    "question": "Wer formulierte neben Darwin die Selektionstheorie?",
-    "options": [
-      "Wallace",
-      "Mendel",
-      "Linné",
-      "Watson"
-    ],
-    "answer": "Wallace",
-    "explanation": "Zeitgleich."
+    "question": "Welches ist ein präzygotischer Isolationsmechanismus?",
+    "options": ["unterschiedliche Paarungszeiten", "Hybridsterilität", "Hybridsterblichkeit", "Hybridzusammenbruch"],
+    "answer": "unterschiedliche Paarungszeiten",
+    "explanation": "Die anderen sind postzygotisch."
   },
   {
-    "question": "Ein plötzlich kleiner Bestand nach einer Katastrophe:",
-    "options": [
-      "Flaschenhalseffekt",
-      "Gründereffekt",
-      "Balz",
-      "Anpassung"
-    ],
-    "answer": "Flaschenhalseffekt",
-    "explanation": "Vielfalt geht verloren."
+    "question": "Rudimente sind:",
+    "options": ["zurückgebildete Organe", "neu entstandene Organe", "analoge Strukturen", "Mutationen"],
+    "answer": "zurückgebildete Organe",
+    "explanation": "Beispiel: Walschwanzbein, menschlicher Appendix."
   },
   {
-    "question": "Was bedeutet „Fitness“ in der Evolutionsbiologie?",
-    "options": [
-      "Fortpflanzungserfolg",
-      "Muskelkraft",
-      "Lebensalter allein",
-      "Körpergröße"
-    ],
-    "answer": "Fortpflanzungserfolg",
-    "explanation": "Weitergabe eigener Gene."
+    "question": "Die synthetische Evolutionstheorie verbindet:",
+    "options": ["Darwins Selektion mit der Genetik", "Lamarck mit Mendel", "Cuvier mit Lyell", "Wallace mit Haeckel"],
+    "answer": "Darwins Selektion mit der Genetik",
+    "explanation": "Moderne Synthese aus den 1930er/40er Jahren."
   },
   {
-    "question": "Bakterien werden resistent vor allem durch …",
-    "options": [
-      "Selektion vorhandener Varianten",
-      "Gewöhnung einzelner Zellen",
-      "Willen",
-      "Training"
-    ],
-    "answer": "Selektion vorhandener Varianten",
-    "explanation": "Resistente vermehren sich."
-  },
-  {
-    "question": "Ein funktionslos gewordenes Merkmal heißt …",
-    "options": [
-      "Rudiment",
-      "Homologie",
-      "Analogie",
-      "Brückentier"
-    ],
-    "answer": "Rudiment",
-    "explanation": "Zum Beispiel beim Menschen der Weisheitszahn."
-  },
-  {
-    "question": "Welche Art ist der moderne Mensch?",
-    "options": [
-      "Homo sapiens",
-      "Homo habilis",
-      "Homo erectus",
-      "Australopithecus"
-    ],
-    "answer": "Homo sapiens",
-    "explanation": "Heutige Art."
+    "question": "Warum ist Genfluss ein Evolutionsfaktor?",
+    "options": ["er verändert Allelfrequenzen durch Migration", "er erzeugt neue Mutationen", "er wirkt nur in großen Populationen", "er verhindert Selektion"],
+    "answer": "er verändert Allelfrequenzen durch Migration",
+    "explanation": "Genfluss homogenisiert Populationen."
   }
 ]

@@ -1,123 +1,62 @@
 [
   {
-    "question": "Welche Struktur hat eine Pflanzenzelle, eine Tierzelle aber nicht?",
-    "options": [
-      "Zellwand",
-      "Zellkern",
-      "Mitochondrium",
-      "Ribosom"
-    ],
-    "answer": "Zellwand",
-    "explanation": "Die Zellwand besteht vor allem aus Cellulose."
+    "question": "Welche Struktur haben Pflanzenzellen, aber keine Tierzellen?",
+    "options": ["Zellwand und Chloroplasten", "Mitochondrien", "Ribosomen", "Zellkern"],
+    "answer": "Zellwand und Chloroplasten",
+    "explanation": "Zellwand aus Cellulose und Chloroplasten sind pflanzenspezifisch."
   },
   {
-    "question": "Was entsteht bei der Mitose?",
-    "options": [
-      "Zwei genetisch gleiche Zellen",
-      "Vier Keimzellen",
-      "Eine größere Zelle",
-      "Zwei haploide Zellen"
-    ],
-    "answer": "Zwei genetisch gleiche Zellen",
-    "explanation": "Keimzellen entstehen durch Meiose."
+    "question": "Wo findet die Proteinbiosynthese statt?",
+    "options": ["Ribosomen", "Golgi-Apparat", "Lysosomen", "Vakuole"],
+    "answer": "Ribosomen",
+    "explanation": "Translation erfolgt an den Ribosomen."
   },
   {
-    "question": "Welche Ribosomen haben Prokaryoten?",
-    "options": [
-      "70S",
-      "80S",
-      "90S",
-      "keine"
-    ],
-    "answer": "70S",
-    "explanation": "80S gehören ins Cytoplasma der Eukaryoten."
-  },
-  {
-    "question": "Wo läuft die Fotosynthese ab?",
-    "options": [
-      "Chloroplasten",
-      "Mitochondrien",
-      "Golgi-Apparat",
-      "Lysosomen"
-    ],
-    "answer": "Chloroplasten",
-    "explanation": "Thylakoide und Stroma."
-  },
-  {
-    "question": "Welches Organell verpackt und sortiert Proteine?",
-    "options": [
-      "Golgi-Apparat",
-      "Zellkern",
-      "Vakuole",
-      "Ribosom"
-    ],
-    "answer": "Golgi-Apparat",
-    "explanation": "Versandstation."
-  },
-  {
-    "question": "Woraus besteht die pflanzliche Zellwand vor allem?",
-    "options": [
-      "Cellulose",
-      "Chitin",
-      "Murein",
-      "Glykogen"
-    ],
-    "answer": "Cellulose",
-    "explanation": "Chitin bei Pilzen."
-  },
-  {
-    "question": "Welcher Transport braucht ATP?",
-    "options": [
-      "aktiver Transport",
-      "Diffusion",
-      "Osmose",
-      "erleichterte Diffusion"
-    ],
-    "answer": "aktiver Transport",
-    "explanation": "Gegen das Gefälle."
+    "question": "Welches Organell besitzt eigene DNA?",
+    "options": ["Mitochondrium", "Golgi-Apparat", "Lysosom", "Ribosom"],
+    "answer": "Mitochondrium",
+    "explanation": "Auch Chloroplasten. Beleg für die Endosymbiontentheorie."
   },
   {
     "question": "Ergebnis der Mitose?",
-    "options": [
-      "zwei genetisch gleiche Zellen",
-      "vier haploide Zellen",
-      "eine Zygote",
-      "zwei haploide Zellen"
-    ],
-    "answer": "zwei genetisch gleiche Zellen",
-    "explanation": "Wachstum und Reparatur."
+    "options": ["zwei genetisch identische diploide Zellen", "vier haploide Zellen", "zwei haploide Zellen", "eine Zygote"],
+    "answer": "zwei genetisch identische diploide Zellen",
+    "explanation": "Meiose führt zu haploiden Keimzellen."
   },
   {
-    "question": "Beleg für die Endosymbiontentheorie?",
-    "options": [
-      "eigene ringförmige DNA",
-      "Zellwand",
-      "Zellkern",
-      "Cytoskelett"
-    ],
-    "answer": "eigene ringförmige DNA",
-    "explanation": "Auch 70S-Ribosomen."
+    "question": "Was ist charakteristisch für aktiven Transport?",
+    "options": ["braucht ATP und läuft gegen das Konzentrationsgefälle", "braucht kein ATP", "nur bei Wasser", "nur bei Sauerstoff"],
+    "answer": "braucht ATP und läuft gegen das Konzentrationsgefälle",
+    "explanation": "Beispiel: Natrium-Kalium-Pumpe."
   },
   {
-    "question": "Was macht das raue ER?",
-    "options": [
-      "Proteinsynthese mit Ribosomen",
-      "Lipidsynthese",
-      "Zellatmung",
-      "Verdauung"
-    ],
-    "answer": "Proteinsynthese mit Ribosomen",
-    "explanation": "Ribosomen machen es rau."
+    "question": "Welche Ribosomen haben Bakterien?",
+    "options": ["70S", "80S", "90S", "keine"],
+    "answer": "70S",
+    "explanation": "Eukaryotisches Cytoplasma hat 80S, Mitochondrien/Chloroplasten 70S."
   },
   {
-    "question": "Haben Bakterien einen Zellkern?",
-    "options": [
-      "Nein",
-      "Ja",
-      "manchmal zwei",
-      "nur im Alter"
-    ],
-    "answer": "Nein",
-    "explanation": "Nukleoid."
+    "question": "Wo läuft die Photosynthese ab?",
+    "options": ["Chloroplasten", "Mitochondrien", "Zellkern", "Golgi-Apparat"],
+    "answer": "Chloroplasten",
+    "explanation": "In den Thylakoiden (Lichtreaktion) und im Stroma (Calvin-Zyklus)."
+  },
+  {
+    "question": "Was bewirkt Crossing-over?",
+    "options": ["genetische Rekombination", "Verdopplung der Chromosomenzahl", "Bildung von ATP", "Proteinabbau"],
+    "answer": "genetische Rekombination",
+    "explanation": "Findet in der Prophase I der Meiose statt."
+  },
+  {
+    "question": "Welches Modell beschreibt den Aufbau der Zellmembran?",
+    "options": ["Fluid-Mosaik-Modell", "Sandwich-Modell", "Endosymbiontenmodell", "Nukleoid-Modell"],
+    "answer": "Fluid-Mosaik-Modell",
+    "explanation": "Phospholipid-Doppelschicht mit eingelagerten Proteinen."
+  },
+  {
+    "question": "Was ist ein Beleg für die Endosymbiontentheorie?",
+    "options": ["eigene ringförmige DNA der Mitochondrien", "Vorhandensein einer Zellwand", "80S-Ribosomen im Cytoplasma", "Fehlen von Organellen"],
+    "answer": "eigene ringförmige DNA der Mitochondrien",
+    "explanation": "Zusätzlich 70S-Ribosomen und Doppelmembran."
   }
 ]

@@ -1,0 +1,13 @@
+{
+  "title": "Genetik – Begriffe zuordnen",
+  "pairs": [
+    {"term": "Genotyp", "definition": "genetische Ausstattung"},
+    {"term": "Phänotyp", "definition": "Erscheinungsbild"},
+    {"term": "Homozygot", "definition": "zwei gleiche Allele"},
+    {"term": "Transkription", "definition": "DNA → mRNA"},
+    {"term": "Translation", "definition": "mRNA → Protein"},
+    {"term": "Codon", "definition": "Basentriplett der mRNA"},
+    {"term": "Frameshift", "definition": "Verschiebung des Leserasters"},
+    {"term": "CRISPR-Cas9", "definition": "moderne Genschere"}
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "front": "Was ist ATP und welche Rolle hat es?",
+    "back": "Adenosintriphosphat – universelle energetische Währung der Zelle."
+  },
+  {
+    "front": "Unterschied Anabolismus und Katabolismus?",
+    "back": "Anabolismus = Aufbau (energieverbrauchend). Katabolismus = Abbau (energieliefernd)."
+  },
+  {
+    "front": "Gesamtgleichung der Photosynthese?",
+    "back": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ (unter Licht)"
+  },
+  {
+    "front": "Wo finden die lichtabhängigen Reaktionen statt?",
+    "back": "In der Thylakoidmembran der Chloroplasten."
+  },
+  {
+    "front": "Was passiert in der Glykolyse?",
+    "back": "Glucose wird zu 2 Pyruvat abgebaut. Nettogewinn: 2 ATP + 2 NADH."
+  },
+  {
+    "front": "Endakzeptor der Elektronen in der Atmungskette?",
+    "back": "Sauerstoff (bildet Wasser)."
+  },
+  {
+    "front": "Warum Gärung bei Sauerstoffmangel?",
+    "back": "Zur Regeneration von NAD⁺, damit die Glykolyse weiter ATP liefern kann."
+  },
+  {
+    "front": "Wie wirken Enzyme?",
+    "back": "Sie senken die Aktivierungsenergie und werden selbst nicht verbraucht."
+  },
+  {
+    "front": "Chemiosmotische Theorie?",
+    "back": "ATP-Bildung wird durch einen Protonengradienten über der Membran angetrieben (Mitchell)."
+  },
+  {
+    "front": "Energiebilanz der aeroben Atmung pro Glucose?",
+    "back": "Ca. 30–32 ATP (theoretisch früher 38)."
+  }
+]

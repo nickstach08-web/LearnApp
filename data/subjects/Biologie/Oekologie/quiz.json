@@ -1,145 +1,62 @@
 [
   {
-    "question": "Alle Lebewesen eines Lebensraums?",
-    "options": [
-      "Biozönose",
-      "Biotop",
-      "Population",
-      "Biosphäre"
-    ],
-    "answer": "Biozönose",
-    "explanation": "Biotop ist der Raum."
+    "question": "Was beschreibt das Konkurrenzausschlussprinzip?",
+    "options": ["Zwei Arten mit gleicher Nische können nicht dauerhaft koexistieren", "Räuber und Beute regulieren sich gegenseitig", "Symbiose ist immer vorteilhaft", "Populationen wachsen exponentiell"],
+    "answer": "Zwei Arten mit gleicher Nische können nicht dauerhaft koexistieren",
+    "explanation": "Formuliert von Gause."
   },
   {
-    "question": "Grüne Pflanzen sind …",
-    "options": [
-      "Produzenten",
-      "Konsumenten",
-      "Destruenten",
-      "Parasiten"
-    ],
-    "answer": "Produzenten",
-    "explanation": "Bauen Biomasse auf."
+    "question": "Welche Beziehung ist für beide Partner positiv?",
+    "options": ["Mutualismus / Symbiose", "Parasitismus", "Konkurrenz", "Amensalismus"],
+    "answer": "Mutualismus / Symbiose",
+    "explanation": "Beide Partner haben einen Vorteil."
   },
   {
-    "question": "Wer zersetzt tote Biomasse?",
-    "options": [
-      "Destruenten",
-      "Produzenten",
-      "Räuber",
-      "Pflanzenfresser"
-    ],
-    "answer": "Destruenten",
-    "explanation": "Bakterien und Pilze."
+    "question": "Warum nimmt die verfügbare Energie in höheren trophischen Ebenen ab?",
+    "options": ["Weil ein großer Teil als Wärme verloren geht", "Weil Destruenten alles verbrauchen", "Weil Pflanzen zu wenig produzieren", "Weil Carnivoren ineffizient sind"],
+    "answer": "Weil ein großer Teil als Wärme verloren geht",
+    "explanation": "Etwa 90 % gehen pro Stufe verloren (10 %-Regel)."
   },
   {
-    "question": "Faustregel Energie zur nächsten Trophieebene?",
-    "options": [
-      "etwa 10 %",
-      "etwa 90 %",
-      "100 %",
-      "1 %"
-    ],
-    "answer": "etwa 10 %",
-    "explanation": "Rest vor allem als Wärme."
+    "question": "Was ist die Umweltkapazität K?",
+    "options": ["maximale Individuenzahl, die ein Lebensraum dauerhaft tragen kann", "minimale Populationsgröße", "Optimale Temperatur", "Anzahl der Arten"],
+    "answer": "maximale Individuenzahl, die ein Lebensraum dauerhaft tragen kann",
+    "explanation": "Bestimmt den Übergang zum logistischen Wachstum."
   },
   {
-    "question": "Wachstum mit Kapazitätsgrenze K?",
-    "options": [
-      "logistisch",
-      "exponentiell",
-      "linear",
-      "periodisch"
-    ],
-    "answer": "logistisch",
-    "explanation": "Nähert sich K."
+    "question": "Welche Organismen gehören zu den Produzenten?",
+    "options": ["Pflanzen und andere Autotrophe", "Herbivoren", "Carnivoren", "Destruenten"],
+    "answer": "Pflanzen und andere Autotrophe",
+    "explanation": "Sie erzeugen Biomasse aus anorganischen Stoffen."
   },
   {
-    "question": "Nährstoffüberschuss im See?",
-    "options": [
-      "Eutrophierung",
-      "Versalzung",
-      "Erosion",
-      "Sukzession"
-    ],
-    "answer": "Eutrophierung",
-    "explanation": "Algenblüte."
+    "question": "Was sind Zeigerarten?",
+    "options": ["Arten, die bestimmte Umweltbedingungen anzeigen", "Dominante Arten einer Biozönose", "Invasive Arten", "Schlüsselarten"],
+    "answer": "Arten, die bestimmte Umweltbedingungen anzeigen",
+    "explanation": "Werden als Bioindikatoren genutzt."
   },
   {
-    "question": "Welcher ist ein abiotischer Faktor?",
-    "options": [
-      "Temperatur",
-      "Räuber",
-      "Parasit",
-      "Konkurrent"
-    ],
-    "answer": "Temperatur",
-    "explanation": "Unbelebt."
+    "question": "Dichteabhängige Regulationsfaktoren sind z. B.:",
+    "options": ["Konkurrenz und Raubdruck", "Frost und Überschwemmung", "Vulkanausbrüche", "Meteoriteneinschläge"],
+    "answer": "Konkurrenz und Raubdruck",
+    "explanation": "Ihre Wirkung steigt mit der Populationsdichte."
   },
   {
-    "question": "Das Minimumgesetz besagt: begrenzend ist …",
-    "options": [
-      "der knappste Faktor",
-      "der häufigste Faktor",
-      "die Größe",
-      "das Alter"
-    ],
-    "answer": "der knappste Faktor",
-    "explanation": "Liebig."
+    "question": "Was ist Eutrophierung?",
+    "options": ["Überdüngung eines Gewässers", "Versauerung", "Erwärmung", "Austrocknung"],
+    "answer": "Überdüngung eines Gewässers",
+    "explanation": "Führt zu Algenblüten und Sauerstoffmangel."
   },
   {
-    "question": "Lebensraum ohne die Lebewesen?",
-    "options": [
-      "Biotop",
-      "Biozönose",
-      "Population",
-      "Nische"
-    ],
-    "answer": "Biotop",
-    "explanation": "Unbelebter Raum."
+    "question": "Primäre Sukzession beginnt auf:",
+    "options": ["Neuland ohne Boden", "bereits bewachsenem Boden", "in stabilen Klimaxgesellschaften", "nur im Wasser"],
+    "answer": "Neuland ohne Boden",
+    "explanation": "z. B. nach Vulkanausbruch oder Gletscherrückzug."
   },
   {
-    "question": "Gruppe von Individuen einer Art in einem Gebiet?",
-    "options": [
-      "Population",
-      "Biosphäre",
-      "Biotop",
-      "Trophieebene"
-    ],
-    "answer": "Population",
-    "explanation": "Pflanzen sich untereinander fort."
-  },
-  {
-    "question": "Welches ist ein Treibhausgas?",
-    "options": [
-      "Methan",
-      "Argon",
-      "Helium",
-      "Neon"
-    ],
-    "answer": "Methan",
-    "explanation": "Wirkt stärker als CO₂ je Molekül."
-  },
-  {
-    "question": "Pflanzenfresser sind …",
-    "options": [
-      "Primärkonsumenten",
-      "Produzenten",
-      "Destruenten",
-      "Sekundärkonsumenten"
-    ],
-    "answer": "Primärkonsumenten",
-    "explanation": "Erste Konsumentenstufe."
-  },
-  {
-    "question": "Die ökologische Nische beschreibt …",
-    "options": [
-      "Ansprüche und Rolle einer Art",
-      "nur den Wohnort",
-      "die Körpergröße",
-      "das Klima"
-    ],
-    "answer": "Ansprüche und Rolle einer Art",
-    "explanation": "Gesamtheit der Faktoren."
+    "question": "Der Stickstoffkreislauf beginnt für die meisten Organismen mit:",
+    "options": ["Stickstofffixierung durch Bakterien", "direkter Aufnahme von N₂ aus der Luft", "Denitrifikation", "Photosynthese"],
+    "answer": "Stickstofffixierung durch Bakterien",
+    "explanation": "Luftstickstoff muss erst in nutzbare Verbindungen umgewandelt werden."
   }
 ]

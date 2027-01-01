@@ -1,0 +1,13 @@
+{
+  "title": "Evolution – Begriffe zuordnen",
+  "pairs": [
+    {"term": "Gendrift", "definition": "zufällige Änderung der Allelfrequenzen"},
+    {"term": "Selektion", "definition": "unterschiedlicher Fortpflanzungserfolg"},
+    {"term": "Homologie", "definition": "Ähnlichkeit durch gemeinsame Abstammung"},
+    {"term": "Analogie", "definition": "Ähnlichkeit durch konvergente Evolution"},
+    {"term": "Allopatrische Artbildung", "definition": "Artbildung mit geografischer Isolation"},
+    {"term": "Flaschenhalseffekt", "definition": "starke Verkleinerung einer Population"},
+    {"term": "Fitness", "definition": "relativer Fortpflanzungserfolg"},
+    {"term": "Rudiment", "definition": "zurückgebildetes Organ"}
+  ]
+}

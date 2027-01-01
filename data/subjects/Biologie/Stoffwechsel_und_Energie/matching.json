@@ -1,0 +1,13 @@
+{
+  "title": "Stoffwechsel – Begriffe zuordnen",
+  "pairs": [
+    {"term": "ATP", "definition": "universelle energetische Währung der Zelle"},
+    {"term": "Glykolyse", "definition": "Abbau von Glucose zu Pyruvat im Cytoplasma"},
+    {"term": "Calvin-Zyklus", "definition": "lichtunabhängige CO₂-Fixierung"},
+    {"term": "Atmungskette", "definition": "oxidative Phosphorylierung an der inneren Mitochondrienmembran"},
+    {"term": "Enzym", "definition": "biologischer Katalysator"},
+    {"term": "Gärung", "definition": "anaerober Abbau zur NAD⁺-Regeneration"},
+    {"term": "Thylakoide", "definition": "Ort der lichtabhängigen Reaktionen"},
+    {"term": "Rubisco", "definition": "Schlüsselenzym der CO₂-Fixierung"}
+  ]
+}

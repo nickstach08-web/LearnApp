@@ -1,21 +1,13 @@
 {
-  "title": "Zuordnen",
+  "title": "Organellen und Funktionen",
   "pairs": [
-    {
-      "term": "Zellkern",
-      "definition": "enthält die DNA"
-    },
-    {
-      "term": "Chloroplast",
-      "definition": "Fotosynthese"
-    },
-    {
-      "term": "Mitochondrium",
-      "definition": "Zellatmung"
-    },
-    {
-      "term": "Ribosom",
-      "definition": "Proteine herstellen"
-    }
+    {"term": "Mitochondrium", "definition": "ATP-Produktion (Zellatmung)"},
+    {"term": "Chloroplast", "definition": "Photosynthese"},
+    {"term": "Raues ER", "definition": "Proteinsynthese mit Ribosomen"},
+    {"term": "Glattes ER", "definition": "Lipidsynthese und Entgiftung"},
+    {"term": "Golgi-Apparat", "definition": "Sortierung und Verpackung von Proteinen"},
+    {"term": "Lysosom", "definition": "Verdauung und Abbau"},
+    {"term": "Ribosom", "definition": "Proteinbiosynthese (Translation)"},
+    {"term": "Zellkern", "definition": "enthält die DNA, steuert die Zelle"}
   ]
 }

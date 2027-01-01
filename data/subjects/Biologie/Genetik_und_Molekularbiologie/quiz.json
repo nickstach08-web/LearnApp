@@ -1,112 +1,50 @@
 [
   {
-    "question": "Welche Base paart in der DNA mit Adenin?",
-    "options": [
-      "Thymin",
-      "Guanin",
-      "Cytosin",
-      "Uracil"
-    ],
-    "answer": "Thymin",
-    "explanation": "Uracil nur in RNA."
+    "question": "Welches Verhältnis ergibt sich bei dominant-rezessiver Vererbung in der F2?",
+    "options": ["3:1 Phänotyp", "1:1", "9:3:3:1", "1:2:1 Phänotyp"],
+    "answer": "3:1 Phänotyp",
+    "explanation": "Genotyp 1:2:1, Phänotyp 3:1."
   },
   {
-    "question": "Die Replikation ist …",
-    "options": [
-      "semikonservativ",
-      "konservativ",
-      "zufällig",
-      "dispers"
-    ],
-    "answer": "semikonservativ",
-    "explanation": "Meselson und Stahl."
+    "question": "Wo findet die Transkription bei Eukaryoten statt?",
+    "options": ["im Zellkern", "an den Ribosomen", "in den Mitochondrien", "im Cytoplasma"],
+    "answer": "im Zellkern",
+    "explanation": "Die mRNA wird danach ins Cytoplasma exportiert."
   },
   {
-    "question": "Wo findet die Translation statt?",
-    "options": [
-      "an den Ribosomen",
-      "im Zellkern",
-      "im Golgi",
-      "in der Vakuole"
-    ],
-    "answer": "an den Ribosomen",
-    "explanation": "mRNA wird zu Protein."
+    "question": "Was ist ein Codon?",
+    "options": ["drei Basen der mRNA, die eine Aminosäure codieren", "ein ganzes Gen", "ein Chromosom", "eine tRNA"],
+    "answer": "drei Basen der mRNA, die eine Aminosäure codieren",
+    "explanation": "Der genetische Code ist ein Triplett-Code."
   },
   {
-    "question": "Wie viele Basen bilden ein Codon?",
-    "options": [
-      "3",
-      "2",
-      "4",
-      "1"
-    ],
-    "answer": "3",
-    "explanation": "Triplett."
+    "question": "Welche Mutation verschiebt das Leseraster?",
+    "options": ["Frameshift (Insertion/Deletion)", "stille Substitution", "Missense", "Nonsense"],
+    "answer": "Frameshift (Insertion/Deletion)",
+    "explanation": "Besonders schwerwiegend, wenn nicht durch 3 teilbar."
   },
   {
-    "question": "Was liefert die Transkription?",
-    "options": [
-      "mRNA",
-      "Protein",
-      "DNA",
-      "Lipid"
-    ],
-    "answer": "mRNA",
-    "explanation": "Abschrift des Gens."
+    "question": "Warum sind Männer häufiger von X-chromosomal-rezessiven Krankheiten betroffen?",
+    "options": ["Sie haben nur ein X-Chromosom", "Sie haben zwei X-Chromosomen", "Das Y-Chromosom kompensiert", "Frauen haben kein X"],
+    "answer": "Sie haben nur ein X-Chromosom",
+    "explanation": "Männer sind hemizygot für X-gebundene Gene."
   },
   {
-    "question": "Trisomie 21 ist eine …",
-    "options": [
-      "Genommutation",
-      "Genmutation",
-      "Chromosomenbruch ohne Zahländerung",
-      "Modifikation"
-    ],
-    "answer": "Genommutation",
-    "explanation": "Chromosomenzahl verändert."
+    "question": "Was beweist das Meselson-Stahl-Experiment?",
+    "options": ["semikonservative Replikation der DNA", "die Doppelhelix-Struktur", "die Existenz von Introns", "die Funktion von tRNA"],
+    "answer": "semikonservative Replikation der DNA",
+    "explanation": "Markierung mit schweren Stickstoffisotopen."
   },
   {
-    "question": "Wozu dient die PCR?",
-    "options": [
-      "DNA vervielfältigen",
-      "Proteine färben",
-      "Zellen teilen",
-      "DNA schneiden"
-    ],
-    "answer": "DNA vervielfältigen",
-    "explanation": "Polymerase-Kettenreaktion."
+    "question": "Welche Enzyme schneiden DNA an spezifischen Stellen?",
+    "options": ["Restriktionsenzyme", "Ligasen", "Polymerasen", "Helicasen"],
+    "answer": "Restriktionsenzyme",
+    "explanation": "Wichtige Werkzeuge der Gentechnik."
   },
   {
-    "question": "Wodurch wird DNA in der Gelelektrophorese getrennt?",
-    "options": [
-      "nach Größe",
-      "nach Farbe",
-      "nach Alter",
-      "nach Temperatur"
-    ],
-    "answer": "nach Größe",
-    "explanation": "Kleine wandern schneller."
-  },
-  {
-    "question": "Zwei Heterozygote (dominant-rezessiv): Phänotypverhältnis?",
-    "options": [
-      "3 : 1",
-      "1 : 1",
-      "1 : 2 : 1",
-      "9 : 3 : 3 : 1"
-    ],
-    "answer": "3 : 1",
-    "explanation": "Spaltungsregel."
-  },
-  {
-    "question": "Wer lieferte wichtige Röntgenaufnahmen der DNA?",
-    "options": [
-      "Rosalind Franklin",
-      "Gregor Mendel",
-      "Charles Darwin",
-      "Louis Pasteur"
-    ],
-    "answer": "Rosalind Franklin",
-    "explanation": "Grundlage für Watson und Crick."
+    "question": "Was ist Crossing-over?",
+    "options": ["Austausch von Abschnitten zwischen homologen Chromosomen", "Trennung der Schwesterchromatiden", "Verdopplung der DNA", "Bildung der Zellwand"],
+    "answer": "Austausch von Abschnitten zwischen homologen Chromosomen",
+    "explanation": "Geschieht in der Prophase I der Meiose."
   }
 ]

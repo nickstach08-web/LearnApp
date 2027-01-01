@@ -1,0 +1,42 @@
+[
+  {
+    "front": "Uniformitätsregel (Mendel)?",
+    "back": "Kreuzung reinerbiger Eltern → alle F1-Nachkommen sind einheitlich."
+  },
+  {
+    "front": "Spaltungsregel?",
+    "back": "Heterozygote spalten in der F2 im Verhältnis 3:1 (Phänotyp) bzw. 1:2:1 (Genotyp)."
+  },
+  {
+    "front": "Komplementäre Basenpaarung?",
+    "back": "A–T (2 H-Brücken), G–C (3 H-Brücken)"
+  },
+  {
+    "front": "Unterschied Transkription und Translation?",
+    "back": "Transkription: DNA → mRNA (im Kern). Translation: mRNA → Protein (an Ribosomen)."
+  },
+  {
+    "front": "Was bedeutet „degenerierter genetischer Code“?",
+    "back": "Mehrere Codons können für dieselbe Aminosäure stehen (Redundanz)."
+  },
+  {
+    "front": "Semikonservative Replikation?",
+    "back": "Jeder neue DNA-Doppelstrang besteht aus einem alten und einem neuen Strang."
+  },
+  {
+    "front": "Frameshift-Mutation?",
+    "back": "Insertion oder Deletion von Basen, die nicht durch 3 teilbar ist → Verschiebung des Leserasters."
+  },
+  {
+    "front": "X-chromosomal-rezessive Vererbung – Besonderheit?",
+    "back": "Männer sind häufiger betroffen, weil sie nur ein X-Chromosom haben."
+  },
+  {
+    "front": "Aufgabe von CRISPR-Cas9?",
+    "back": "Gezielte Veränderung (Schneiden/Editieren) von DNA-Abschnitten."
+  },
+  {
+    "front": "Startcodon?",
+    "back": "AUG (codiert für Methionin)"
+  }
+]

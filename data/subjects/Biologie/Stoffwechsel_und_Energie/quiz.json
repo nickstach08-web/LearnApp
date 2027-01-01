@@ -1,134 +1,62 @@
 [
   {
-    "question": "Wo läuft die Glykolyse ab?",
-    "options": [
-      "Cytoplasma",
-      "Mitochondrienmatrix",
-      "Zellkern",
-      "Thylakoid"
-    ],
-    "answer": "Cytoplasma",
-    "explanation": "Auch ohne Sauerstoff."
+    "question": "Wo findet die Glykolyse statt?",
+    "options": ["im Cytoplasma", "in der Mitochondrien-Matrix", "in der inneren Mitochondrienmembran", "im Stroma"],
+    "answer": "im Cytoplasma",
+    "explanation": "Die weiteren Schritte der Atmung finden in den Mitochondrien statt."
   },
   {
-    "question": "Wo läuft der Citratzyklus ab?",
-    "options": [
-      "Mitochondrienmatrix",
-      "Cytoplasma",
-      "Stroma",
-      "Zellkern"
-    ],
-    "answer": "Mitochondrienmatrix",
-    "explanation": "Beim Menschen in der Matrix."
+    "question": "Was ist der Endakzeptor der Elektronen in der Atmungskette?",
+    "options": ["Sauerstoff", "NAD⁺", "FAD", "Pyruvat"],
+    "answer": "Sauerstoff",
+    "explanation": "Aus Sauerstoff und Protonen entsteht Wasser."
   },
   {
-    "question": "Woher stammt der O₂ der Fotosynthese?",
-    "options": [
-      "aus Wasser",
-      "aus CO₂",
-      "aus Glucose",
-      "aus ATP"
-    ],
-    "answer": "aus Wasser",
-    "explanation": "Photolyse."
+    "question": "Welches Molekül ist die universelle Energie-Währung der Zelle?",
+    "options": ["ATP", "Glucose", "NADH", "Pyruvat"],
+    "answer": "ATP",
+    "explanation": "ATP speichert und überträgt Energie in einem nutzbaren Format."
+  },
+  {
+    "question": "Was produzieren die lichtabhängigen Reaktionen der Photosynthese?",
+    "options": ["ATP und NADPH", "Glucose und Sauerstoff", "nur ATP", "nur NADPH"],
+    "answer": "ATP und NADPH",
+    "explanation": "Diese werden im Calvin-Zyklus für die CO₂-Fixierung benötigt."
+  },
+  {
+    "question": "Warum ist Gärung energetisch ungünstiger als Atmung?",
+    "options": ["Es entstehen nur 2 ATP pro Glucose", "Es entsteht kein CO₂", "Enzyme arbeiten nicht", "Es braucht mehr Sauerstoff"],
+    "answer": "Es entstehen nur 2 ATP pro Glucose",
+    "explanation": "Die oxidative Phosphorylierung entfällt."
+  },
+  {
+    "question": "Was beschreibt das Schlüssel-Schloss-Prinzip?",
+    "options": ["Spezifische Bindung von Substrat an das aktive Zentrum", "ATP-Synthese", "Elektronentransport", "CO₂-Fixierung"],
+    "answer": "Spezifische Bindung von Substrat an das aktive Zentrum",
+    "explanation": "Enzyme sind hochspezifisch."
   },
   {
     "question": "Wo läuft der Calvin-Zyklus ab?",
-    "options": [
-      "Stroma",
-      "Thylakoidmembran",
-      "Matrix",
-      "Cytoplasma"
-    ],
-    "answer": "Stroma",
-    "explanation": "CO₂-Fixierung."
+    "options": ["im Stroma der Chloroplasten", "in den Thylakoiden", "im Cytoplasma", "in der Mitochondrien-Matrix"],
+    "answer": "im Stroma der Chloroplasten",
+    "explanation": "Die lichtunabhängigen Reaktionen."
   },
   {
-    "question": "Energiewährung der Zelle?",
-    "options": [
-      "ATP",
-      "DNA",
-      "Glykogen",
-      "Cellulose"
-    ],
-    "answer": "ATP",
-    "explanation": "Adenosintriphosphat."
+    "question": "Was bewirkt ein kompetitiver Inhibitor?",
+    "options": ["er besetzt das aktive Zentrum", "er verändert die Enzymstruktur dauerhaft", "er erhöht die Aktivierungsenergie", "er zerstört das Enzym"],
+    "answer": "er besetzt das aktive Zentrum",
+    "explanation": "Kann durch höhere Substratkonzentration verdrängt werden."
   },
   {
-    "question": "Produkt der Milchsäuregärung?",
-    "options": [
-      "Lactat",
-      "Ethanol",
-      "Sauerstoff",
-      "Stärke"
-    ],
-    "answer": "Lactat",
-    "explanation": "Hefe bildet Ethanol."
+    "question": "Welche Reaktion findet in der Atmungskette statt?",
+    "options": ["oxidative Phosphorylierung", "Glykolyse", "Citratzyklus", "Gärung"],
+    "answer": "oxidative Phosphorylierung",
+    "explanation": "ATP-Bildung mithilfe des Protonengradienten."
   },
   {
-    "question": "Enzyme senken die …",
-    "options": [
-      "Aktivierungsenergie",
-      "Reaktionsenergie",
-      "Temperatur",
-      "Stoffmenge"
-    ],
-    "answer": "Aktivierungsenergie",
-    "explanation": "Biokatalysatoren."
-  },
-  {
-    "question": "Größter ATP-Gewinn entsteht in …",
-    "options": [
-      "der Atmungskette",
-      "der Glykolyse",
-      "der Gärung",
-      "der Transkription"
-    ],
-    "answer": "der Atmungskette",
-    "explanation": "Oxidative Phosphorylierung."
-  },
-  {
-    "question": "Welches Gas wird in der Zellatmung verbraucht?",
-    "options": [
-      "Sauerstoff",
-      "Kohlenstoffdioxid",
-      "Stickstoff",
-      "Wasserstoff"
-    ],
-    "answer": "Sauerstoff",
-    "explanation": "CO₂ entsteht."
-  },
-  {
-    "question": "Welche Temperaturwirkung zerstört Enzyme?",
-    "options": [
-      "Denaturierung durch Hitze",
-      "Abkühlung auf 4 °C",
-      "Dunkelheit",
-      "Stille"
-    ],
-    "answer": "Denaturierung durch Hitze",
-    "explanation": "Raumstruktur geht verloren."
-  },
-  {
-    "question": "Die Lichtreaktion liefert …",
-    "options": [
-      "ATP und NADPH",
-      "Glucose direkt",
-      "CO₂",
-      "Lactat"
-    ],
-    "answer": "ATP und NADPH",
-    "explanation": "Für den Calvin-Zyklus."
-  },
-  {
-    "question": "Das Schlüssel-Schloss-Prinzip erklärt die …",
-    "options": [
-      "Substratspezifität",
-      "Zellteilung",
-      "Vererbung",
-      "Osmose"
-    ],
-    "answer": "Substratspezifität",
-    "explanation": "Passende Form."
+    "question": "Was ist Photorespiration?",
+    "options": ["Nebenreaktion der Rubisco mit Sauerstoff statt CO₂", "nächtliche Atmung der Pflanzen", "Gärung in Pflanzen", "Wasserabgabe über Spaltöffnungen"],
+    "answer": "Nebenreaktion der Rubisco mit Sauerstoff statt CO₂",
+    "explanation": "Verringert die Effizienz der Photosynthese, besonders bei C3-Pflanzen."
   }
 ]
