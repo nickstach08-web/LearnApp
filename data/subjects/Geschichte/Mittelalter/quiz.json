@@ -130,5 +130,13 @@
     ],
     "answer": "1215",
     "explanation": "England."
-  }
+  },
+  {"question": "Wer verfasste 1517 die 95 Thesen und steht am Übergang zur Neuzeit?", "options": ["Martin Luther", "Thomas von Aquin", "Gregor VII.", "Karl der Große"], "answer": "Martin Luther", "explanation": "Reformation."},
+  {"question": "Papst im Investiturstreit mit Heinrich IV. war:", "options": ["Gregor VII.", "Leo III.", "Urban II.", "Innozenz III."], "answer": "Gregor VII.", "explanation": "Gang nach Canossa."},
+  {"question": "Zum ersten Kreuzzug rief auf:", "options": ["Urban II.", "Gregor VII.", "Leo III.", "Bonifaz VIII."], "answer": "Urban II.", "explanation": "1095 in Clermont."},
+  {"question": "Die Goldene Bulle von 1356 regelte:", "options": ["die Königswahl durch sieben Kurfürsten", "die Zunftordnung", "die Kreuzzüge", "den Handel der Hanse"], "answer": "die Königswahl durch sieben Kurfürsten", "explanation": "Unter Karl IV."},
+  {"question": "Thomas von Aquin ist ein Vertreter der:", "options": ["Scholastik", "Aufklärung", "Romantik", "Reformation"], "answer": "Scholastik", "explanation": "Verbindung von Glaube und Vernunft."},
+  {"question": "„Stadtluft macht frei“ meint:", "options": ["Hörige konnten nach Jahr und Tag frei werden", "Städter zahlen nie Abgaben", "Städte hatten keine Mauern", "alle durften den König wählen"], "answer": "Hörige konnten nach Jahr und Tag frei werden", "explanation": "Mittelalterlicher Rechtsgrundsatz."},
+  {"question": "Die Romanik ist gekennzeichnet durch:", "options": ["Rundbögen und dicke Mauern", "Spitzbögen und Strebewerk", "Säulenordnungen des Barock", "Stahl und Glas"], "answer": "Rundbögen und dicke Mauern", "explanation": "Vorläufer der Gotik."},
+  {"question": "Das Wormser Konkordat von 1122 beendete:", "options": ["den Investiturstreit", "den Hundertjährigen Krieg", "das Schisma", "die Kreuzzüge"], "answer": "den Investiturstreit", "explanation": "Ausgleich zwischen Kaiser und Papst."}
 ]

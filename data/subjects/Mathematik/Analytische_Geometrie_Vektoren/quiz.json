@@ -141,5 +141,15 @@
     ],
     "answer": "3",
     "explanation": "√9."
-  }
+  },
+  {"question": "Der Normalenvektor der Ebene 2x − y + 3z = 5 ist:", "options": ["(2 | −1 | 3)", "(2 | 1 | 3)", "(5 | 0 | 0)", "(−1 | 3 | 5)"], "answer": "(2 | −1 | 3)", "explanation": "Koeffizienten ablesen."},
+  {"question": "Zwei Vektoren sind orthogonal, wenn:", "options": ["ihr Skalarprodukt 0 ist", "ihr Kreuzprodukt 0 ist", "sie gleich lang sind", "sie kollinear sind"], "answer": "ihr Skalarprodukt 0 ist", "explanation": "Kreuzprodukt 0 heißt kollinear."},
+  {"question": "Parametergleichung einer Geraden:", "options": ["x = a + t·u", "x = n · a", "x = a · u", "x = t² + a"], "answer": "x = a + t·u", "explanation": "Stützvektor und Richtungsvektor."},
+  {"question": "Der Betrag des Kreuzprodukts a × b ist die Fläche:", "options": ["des Parallelogramms", "des Dreiecks", "des Quaders", "des Kreises"], "answer": "des Parallelogramms", "explanation": "Dreieck: die Hälfte."},
+  {"question": "Liegt P(1|2|3) in x + y + z = 6?", "options": ["ja", "nein, Summe 5", "nein, Summe 7", "nur für t = 2"], "answer": "ja", "explanation": "1 + 2 + 3 = 6."},
+  {"question": "Abstand des Punktes (0|0|0) zur Ebene x = 4:", "options": ["4", "0", "16", "2"], "answer": "4", "explanation": "Senkrecht zur yz-Ebene."},
+  {"question": "3 · (1 | −2 | 0) =", "options": ["(3 | −6 | 0)", "(4 | 1 | 3)", "(3 | −2 | 0)", "(3 | 6 | 0)"], "answer": "(3 | −6 | 0)", "explanation": "Komponentenweise."},
+  {"question": "Abstand zwischen (1|1|1) und (4|5|1):", "options": ["5", "7", "25", "√7"], "answer": "5", "explanation": "√(9 + 16)."},
+  {"question": "Zwei Ebenen mit nicht kollinearen Normalenvektoren:", "options": ["schneiden sich in einer Geraden", "sind parallel", "sind identisch", "berühren sich in einem Punkt"], "answer": "schneiden sich in einer Geraden", "explanation": "Im ℝ³."},
+  {"question": "Das Spatprodukt ist null, wenn die drei Vektoren:", "options": ["in einer Ebene liegen", "paarweise orthogonal sind", "Einheitsvektoren sind", "gleich lang sind"], "answer": "in einer Ebene liegen", "explanation": "Linear abhängig."}
 ]

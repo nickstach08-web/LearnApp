@@ -1,10 +1,12 @@
 [
-  {"front": "Present Perfect vs. Past Simple?", "back": "Present Perfect: connection to the present / result / experience. Past Simple: finished time in the past."},
-  {"front": "Second Conditional structure?", "back": "If + past simple, would + infinitive (hypothetical present/future)."},
-  {"front": "Defining relative clause?", "back": "Essential information; no commas. E.g. The book that I bought is great."},
-  {"front": "Passive – when useful?", "back": "When the agent is unknown, unimportant, or when you want to focus on the action/result."},
-  {"front": "Thesis statement?", "back": "Clear sentence stating the main claim of an essay."},
-  {"front": "Register?", "back": "Level of formality (formal, neutral, informal) appropriate to audience and purpose."},
+  {"front": "Direct vs. indirect characterisation?", "back": "Direct: traits stated. Indirect: shown through action, speech, thought."},
   {"front": "Unreliable narrator?", "back": "A narrator whose account cannot be fully trusted."},
-  {"front": "Mediation (Sprachmittlung)?", "back": "Conveying relevant information from one language/situation to another, adapted to the addressee."}
+  {"front": "Motif?", "back": "A recurring element that supports a theme."},
+  {"front": "Mise-en-scène?", "back": "Everything placed in front of the camera: set, costume, light, positions."},
+  {"front": "American Dream?", "back": "Belief in success and freedom through hard work and opportunity."},
+  {"front": "Dystopia?", "back": "A frightening society that warns against present trends."},
+  {"front": "Soliloquy?", "back": "Speech in which a character alone reveals thoughts."},
+  {"front": "Dramatic irony?", "back": "The audience knows more than a character."},
+  {"front": "Sonnet?", "back": "14 lines; Shakespearean: 3 quatrains + couplet."},
+  {"front": "Foil?", "back": "A contrasting character who highlights another."}
 ]

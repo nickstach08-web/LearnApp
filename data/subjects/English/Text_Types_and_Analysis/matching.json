@@ -1,13 +1,13 @@
 {
-  "title": "English – Key Concepts",
+  "title": "English – Text Types and Analysis",
   "pairs": [
-    {"term": "Present Perfect", "definition": "link to the present / result / experience"},
-    {"term": "Second Conditional", "definition": "hypothetical present/future"},
-    {"term": "defining relative clause", "definition": "essential information, no commas"},
-    {"term": "passive", "definition": "focus on action or unknown agent"},
     {"term": "thesis statement", "definition": "main claim of an essay"},
     {"term": "register", "definition": "level of formality"},
-    {"term": "unreliable narrator", "definition": "narrator who cannot be fully trusted"},
-    {"term": "mediation", "definition": "conveying adapted information"}
+    {"term": "mediation", "definition": "adapting information across languages"},
+    {"term": "topic sentence", "definition": "main idea of a paragraph"},
+    {"term": "rhetorical question", "definition": "question for effect"},
+    {"term": "anaphora", "definition": "repetition at clause beginnings"},
+    {"term": "nevertheless", "definition": "contrast connector"},
+    {"term": "report", "definition": "factual text with recommendations"}
   ]
 }

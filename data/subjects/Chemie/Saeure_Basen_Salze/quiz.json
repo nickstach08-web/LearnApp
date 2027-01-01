@@ -8,5 +8,15 @@
   {"question": "Was passiert am Äquivalenzpunkt einer Neutralisationstitration?", "options": ["Säure und Base sind in äquivalenten Mengen vorhanden", "pH ist immer 7", "Indikator schlägt nie um", "Volumen ist maximal"], "answer": "Säure und Base sind in äquivalenten Mengen vorhanden", "explanation": "Bei stark/stark liegt der pH bei 7, sonst nicht unbedingt."},
   {"question": "Welche Lösung reagiert basisch?", "options": ["Na₂CO₃-Lösung", "NH₄Cl-Lösung", "NaCl-Lösung", "HCl-Lösung"], "answer": "Na₂CO₃-Lösung", "explanation": "CO₃²⁻ ist die korrespondierende Base der schwachen Säure HCO₃⁻ und protolysiert basisch."},
   {"question": "Puffersysteme bestehen typischerweise aus:", "options": ["schwacher Säure und ihrer korrespondierenden Base", "starker Säure und starker Base", "zwei starken Säuren", "Metall und Nichtmetall"], "answer": "schwacher Säure und ihrer korrespondierenden Base", "explanation": "Klassischer Puffer."},
-  {"question": "pH + pOH ergibt bei 25 °C:", "options": ["14", "7", "0", "1"], "answer": "14", "explanation": "Ionenprodukt des Wassers."}
+  {"question": "pH + pOH ergibt bei 25 °C:", "options": ["14", "7", "0", "1"], "answer": "14", "explanation": "Ionenprodukt des Wassers."},
+  {"question": "pH-Wert einer 0,01-molaren NaOH-Lösung bei 25 °C:", "options": ["12", "2", "10", "14"], "answer": "12", "explanation": "pOH = 2."},
+  {"question": "Eine Brønsted-Base ist:", "options": ["ein Protonenakzeptor", "ein Protonendonator", "ein Elektronendonator in Redoxreaktionen", "immer ein Metall"], "answer": "ein Protonenakzeptor", "explanation": "Gegenstück zur Säure."},
+  {"question": "Die korrespondierende Base zu H₂O ist:", "options": ["OH⁻", "H₃O⁺", "H₂", "O₂"], "answer": "OH⁻", "explanation": "Wasser gibt ein Proton ab."},
+  {"question": "Das Ionenprodukt des Wassers bei 25 °C:", "options": ["10⁻¹⁴ mol²/L²", "10⁻⁷ mol²/L²", "10¹⁴ mol²/L²", "1 mol²/L²"], "answer": "10⁻¹⁴ mol²/L²", "explanation": "K_w = c(H₃O⁺)·c(OH⁻)."},
+  {"question": "Am Halbäquivalenzpunkt einer schwachen Säure gilt:", "options": ["pH = pKₛ", "pH = 7", "pH = 14 − pKₛ", "c(HA) = 0"], "answer": "pH = pKₛ", "explanation": "c(HA) = c(A⁻)."},
+  {"question": "Bei der Titration von Essigsäure mit NaOH ist der Äquivalenzpunkt:", "options": ["basisch", "sauer", "genau neutral", "nicht vorhanden"], "answer": "basisch", "explanation": "Acetat ist eine schwache Base."},
+  {"question": "NH₄Cl in Wasser reagiert:", "options": ["sauer", "basisch", "neutral", "gar nicht löslich"], "answer": "sauer", "explanation": "NH₄⁺ ist eine schwache Säure."},
+  {"question": "Welche ist eine starke Säure?", "options": ["HCl", "CH₃COOH", "H₂CO₃", "NH₄⁺"], "answer": "HCl", "explanation": "Vollständige Protolyse."},
+  {"question": "Ein Indikator:", "options": ["zeigt den pH-Bereich durch Farbwechsel", "beschleunigt die Neutralisation stark", "misst die Masse", "ist stets ein Metall"], "answer": "zeigt den pH-Bereich durch Farbwechsel", "explanation": "Selbst eine schwache Säure oder Base."},
+  {"question": "Verdünnt man eine starke Säure zehnfach, steigt der pH um etwa:", "options": ["1", "10", "0,1", "7"], "answer": "1", "explanation": "Logarithmische Skala."}
 ]

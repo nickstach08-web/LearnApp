@@ -8,5 +8,15 @@
   {"question": "Eine typische Anwendung für einen Stack ist:", "options": ["Rückgängig-Funktion / Undo", "Druckwarteschlange", "Primärschlüssel", "SQL-Join"], "answer": "Rückgängig-Funktion / Undo", "explanation": "LIFO passt perfekt."},
   {"question": "In einem binären Suchbaum gilt:", "options": ["links kleiner, rechts größer", "links größer, rechts kleiner", "keine Ordnung", "nur gerade Zahlen"], "answer": "links kleiner, rechts größer", "explanation": "Suchbaumeigenschaft."},
   {"question": "Lineare Suche hat die Komplexität:", "options": ["O(n)", "O(log n)", "O(1)", "O(n log n)"], "answer": "O(n)", "explanation": "Im Worst Case muss jedes Element angeschaut werden."},
-  {"question": "Verkettete Listen ermöglichen besonders effizient:", "options": ["Einfügen und Löschen an bekannter Position", "direkten Indexzugriff", "binäre Suche", "Hashing"], "answer": "Einfügen und Löschen an bekannter Position", "explanation": "Nur Zeiger ändern."}
+  {"question": "Verkettete Listen ermöglichen besonders effizient:", "options": ["Einfügen und Löschen an bekannter Position", "direkten Indexzugriff", "binäre Suche", "Hashing"], "answer": "Einfügen und Löschen an bekannter Position", "explanation": "Nur Zeiger ändern."},
+  {"question": "Laufzeit der binären Suche:", "options": ["O(log n)", "O(n)", "O(n²)", "O(1)"], "answer": "O(log n)", "explanation": "Halbierung des Suchraums."},
+  {"question": "Bubblesort hat im Mittel:", "options": ["O(n²)", "O(n log n)", "O(log n)", "O(1)"], "answer": "O(n²)", "explanation": "Wiederholtes Vertauschen Nachbarn."},
+  {"question": "Ein binärer Baum hat je Knoten höchstens:", "options": ["zwei Kinder", "ein Kind", "drei Kinder", "beliebig viele"], "answer": "zwei Kinder", "explanation": "Linkes und rechtes Kind."},
+  {"question": "Die Inorder-Traversierung eines Suchbaums liefert:", "options": ["die Werte sortiert", "die Werte rückwärts immer", "nur die Blätter", "zufällige Reihenfolge"], "answer": "die Werte sortiert", "explanation": "Links, Wurzel, rechts."},
+  {"question": "Breitensuche verwendet typischerweise:", "options": ["eine Queue", "einen Stack", "eine Hashtabelle allein", "keine Datenstruktur"], "answer": "eine Queue", "explanation": "Ebene für Ebene."},
+  {"question": "Tiefensuche verwendet typischerweise:", "options": ["einen Stack bzw. Rekursion", "eine Queue", "eine Datenbank", "ein Array fester Werte"], "answer": "einen Stack bzw. Rekursion", "explanation": "Erst in die Tiefe."},
+  {"question": "Rekursion ohne erreichbaren Basisfall führt zu:", "options": ["Stapelüberlauf", "schnellerem Ergebnis", "Sortierung", "leerer Ausgabe immer"], "answer": "Stapelüberlauf", "explanation": "Stack Overflow."},
+  {"question": "Dijkstras Algorithmus findet:", "options": ["kürzeste Wege bei nichtnegativen Kantengewichten", "das größte Element", "alle Primzahlen", "Sortierungen"], "answer": "kürzeste Wege bei nichtnegativen Kantengewichten", "explanation": "Greedy-Verfahren."},
+  {"question": "Nach push 1, push 2, pop, push 3 liegt oben:", "options": ["3", "1", "2", "nichts"], "answer": "3", "explanation": "2 wurde entfernt."},
+  {"question": "Eine Hashtabelle bietet im Mittel Zugriff in:", "options": ["O(1)", "O(n²)", "O(n log n)", "O(2ⁿ)"], "answer": "O(1)", "explanation": "Bei guter Hashfunktion."}
 ]

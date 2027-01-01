@@ -8,5 +8,15 @@
   {"question": "1 mol ideales Gas nimmt unter Normbedingungen welches Volumen ein?", "options": ["22,4 L", "24,0 L", "1 L", "100 L"], "answer": "22,4 L", "explanation": "Molares Normvolumen."},
   {"question": "Welche Größe bleibt bei einer chemischen Reaktion erhalten?", "options": ["Gesamtmasse", "Anzahl der Moleküle", "Volumen", "Farbe"], "answer": "Gesamtmasse", "explanation": "Massenerhaltungssatz (Lavoisier)."},
   {"question": "Wie berechnet man die Stoffmenge aus Masse und molarer Masse?", "options": ["n = m/M", "n = M/m", "n = m·M", "n = c·V"], "answer": "n = m/M", "explanation": "Grundformel."},
-  {"question": "Was ist eine Fällungsreaktion?", "options": ["Bildung eines schwerlöslichen Feststoffs aus Lösungen", "Gasentwicklung", "Farbänderung", "Neutralisation"], "answer": "Bildung eines schwerlöslichen Feststoffs aus Lösungen", "explanation": "Typisches Beispiel: AgCl-Niederschlag."}
+  {"question": "Was ist eine Fällungsreaktion?", "options": ["Bildung eines schwerlöslichen Feststoffs aus Lösungen", "Gasentwicklung", "Farbänderung", "Neutralisation"], "answer": "Bildung eines schwerlöslichen Feststoffs aus Lösungen", "explanation": "Typisches Beispiel: AgCl-Niederschlag."},
+  {"question": "Wie groß ist die molare Masse von Wasser?", "options": ["18 g/mol", "16 g/mol", "20 g/mol", "34 g/mol"], "answer": "18 g/mol", "explanation": "2 · 1 + 16."},
+  {"question": "Wie viele Mol sind 36 g Wasser?", "options": ["2 mol", "1 mol", "0,5 mol", "36 mol"], "answer": "2 mol", "explanation": "n = 36/18."},
+  {"question": "Stoffmengenkonzentration von 0,5 mol in 2 L?", "options": ["0,25 mol/L", "1 mol/L", "4 mol/L", "2,5 mol/L"], "answer": "0,25 mol/L", "explanation": "c = n/V."},
+  {"question": "Wie viele Mol O₂ braucht 1 mol CH₄ zur vollständigen Verbrennung?", "options": ["2", "1", "3", "4"], "answer": "2", "explanation": "CH₄ + 2 O₂ → CO₂ + 2 H₂O."},
+  {"question": "Welche Masse CO₂ entsteht aus 12 g Kohlenstoff (vollständige Verbrennung)?", "options": ["44 g", "12 g", "28 g", "32 g"], "answer": "44 g", "explanation": "1 mol C liefert 1 mol CO₂."},
+  {"question": "Die Ausbeute ist:", "options": ["tatsächliche durch theoretisch mögliche Menge", "Masse durch Volumen", "Druck mal Temperatur", "Edukt minus Katalysator"], "answer": "tatsächliche durch theoretisch mögliche Menge", "explanation": "Oft in Prozent."},
+  {"question": "Die ideale Gasgleichung lautet:", "options": ["pV = nRT", "pT = nRV", "p = nVRT", "V = pnRT"], "answer": "pV = nRT", "explanation": "R = 8,314 J/(mol·K)."},
+  {"question": "Bei einer Neutralisation entstehen:", "options": ["Salz und Wasser", "Säure und Base", "Wasserstoff und Sauerstoff", "Alkohol und Wasser"], "answer": "Salz und Wasser", "explanation": "H⁺ + OH⁻ → H₂O."},
+  {"question": "Welcher Koeffizient steht vor H₂ in N₂ + x H₂ → 2 NH₃?", "options": ["3", "2", "6", "1"], "answer": "3", "explanation": "Sechs H-Atome."},
+  {"question": "Wie viele Teilchen enthalten 0,5 mol?", "options": ["etwa 3,01 · 10²³", "etwa 6,02 · 10²³", "etwa 1,2 · 10²⁴", "0,5"], "answer": "etwa 3,01 · 10²³", "explanation": "Halbe Avogadro-Zahl."}
 ]

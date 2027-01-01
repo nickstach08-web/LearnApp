@@ -8,5 +8,15 @@
   {"question": "α-Strahlung besteht aus:", "options": ["Heliumkernen", "Elektronen", "Photonen", "Neutronen"], "answer": "Heliumkernen", "explanation": "2 Protonen + 2 Neutronen."},
   {"question": "β⁻-Zerfall wandelt ein Neutron um in:", "options": ["Proton + Elektron + Antineutrino", "nur Proton", "Heliumkern", "Photon"], "answer": "Proton + Elektron + Antineutrino", "explanation": "Schwacher Zerfall."},
   {"question": "Die Unschärferelation besagt u. a.:", "options": ["Δx · Δp ≥ h/4π", "E = h f", "F = m a", "c = λ f"], "answer": "Δx · Δp ≥ h/4π", "explanation": "Ort und Impuls nicht gleichzeitig beliebig genau bestimmbar."},
-  {"question": "Kernspaltung ist energetisch günstig bei:", "options": ["schweren Kernen", "sehr leichten Kernen", "nur Eisen", "nur Wasserstoff"], "answer": "schweren Kernen", "explanation": "Bindungsenergie pro Nukleon steigt zur Mitte des Periodensystems."}
+  {"question": "Kernspaltung ist energetisch günstig bei:", "options": ["schweren Kernen", "sehr leichten Kernen", "nur Eisen", "nur Wasserstoff"], "answer": "schweren Kernen", "explanation": "Bindungsenergie pro Nukleon steigt zur Mitte des Periodensystems."},
+  {"question": "Wie viele Nukleonen hat ein α-Teilchen?", "options": ["4", "2", "1", "8"], "answer": "4", "explanation": "Zwei Protonen, zwei Neutronen."},
+  {"question": "Nach drei Halbwertszeiten ist noch vorhanden:", "options": ["ein Achtel", "ein Drittel", "ein Sechstel", "nichts"], "answer": "ein Achtel", "explanation": "(1/2)³."},
+  {"question": "Gammastrahlung ist:", "options": ["elektromagnetische Strahlung", "ein Strom von Elektronen", "ein Heliumkern", "ein Neutron"], "answer": "elektromagnetische Strahlung", "explanation": "Hochenergetische Photonen."},
+  {"question": "Die Einheit Becquerel misst:", "options": ["die Aktivität", "die Energiedosis", "die Äquivalentdosis", "die Halbwertszeit"], "answer": "die Aktivität", "explanation": "1 Bq = 1 Zerfall/s."},
+  {"question": "Welche Strahlung lässt sich schon durch Papier abschirmen?", "options": ["α-Strahlung", "β-Strahlung", "γ-Strahlung", "Neutronenstrahlung"], "answer": "α-Strahlung", "explanation": "Geringe Reichweite."},
+  {"question": "Beim Photoeffekt hängt die maximale Elektronenenergie ab von:", "options": ["der Frequenz des Lichts", "der Intensität allein", "der Bestrahlungsdauer", "der Plattenfläche"], "answer": "der Frequenz des Lichts", "explanation": "E = hf − W_A."},
+  {"question": "Emissionslinien entstehen beim:", "options": ["Übergang eines Elektrons auf ein niedrigeres Niveau", "Aufnehmen eines Protons", "Kernzerfall stets", "Erstarren"], "answer": "Übergang eines Elektrons auf ein niedrigeres Niveau", "explanation": "Photon mit E = ΔE."},
+  {"question": "Die Kernfusion in der Sonne wandelt vor allem:", "options": ["Wasserstoff in Helium", "Helium in Wasserstoff", "Uran in Blei", "Eisen in Gold"], "answer": "Wasserstoff in Helium", "explanation": "Energie aus Massendefekt."},
+  {"question": "Isotope haben gleiche:", "options": ["Protonenzahl", "Neutronenzahl", "Massenzahl", "Halbwertszeit"], "answer": "Protonenzahl", "explanation": "Verschiedene Neutronenzahl."},
+  {"question": "Beim α-Zerfall sinkt die Ordnungszahl um:", "options": ["2", "4", "1", "0"], "answer": "2", "explanation": "Massenzahl sinkt um 4."}
 ]

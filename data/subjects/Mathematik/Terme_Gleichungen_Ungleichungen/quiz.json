@@ -174,5 +174,13 @@
     ],
     "answer": "x = y − b/(4a)",
     "explanation": "Bei Grad 4 durch 4a teilen."
-  }
+  },
+  {"question": "(x + 3)(x − 3) =", "options": ["x² − 9", "x² + 9", "x² − 6x + 9", "x² − 6"], "answer": "x² − 9", "explanation": "Dritte binomische Formel."},
+  {"question": "Die Diskriminante von ax² + bx + c ist:", "options": ["b² − 4ac", "b² + 4ac", "4ac − b", "b − 4ac"], "answer": "b² − 4ac", "explanation": "Sie entscheidet über die Anzahl reeller Lösungen."},
+  {"question": "Lösungen von 2x² − 8 = 0:", "options": ["±2", "±4", "2", "keine"], "answer": "±2", "explanation": "x² = 4."},
+  {"question": "Lösung von 3x − 5 = 16:", "options": ["x = 7", "x = 11/3", "x = 3", "x = 21"], "answer": "x = 7", "explanation": "3x = 21."},
+  {"question": "Faktorisierung von x² + x − 12:", "options": ["(x + 4)(x − 3)", "(x − 4)(x + 3)", "(x + 6)(x − 2)", "(x + 12)(x − 1)"], "answer": "(x + 4)(x − 3)", "explanation": "Summe 1, Produkt −12."},
+  {"question": "Nach Vieta gilt für x² + px + q = 0:", "options": ["x₁ + x₂ = −p und x₁ · x₂ = q", "x₁ + x₂ = p und x₁ · x₂ = −q", "x₁ + x₂ = q und x₁ · x₂ = p", "x₁ − x₂ = p"], "answer": "x₁ + x₂ = −p und x₁ · x₂ = q", "explanation": "Satz von Vieta."},
+  {"question": "Lösung des Systems x + y = 10, x − y = 4:", "options": ["x = 7, y = 3", "x = 6, y = 4", "x = 3, y = 7", "x = 8, y = 2"], "answer": "x = 7, y = 3", "explanation": "Addieren: 2x = 14."},
+  {"question": "Lösung von 3ˣ = 81:", "options": ["4", "3", "27", "5"], "answer": "4", "explanation": "3⁴ = 81."}
 ]

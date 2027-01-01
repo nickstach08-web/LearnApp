@@ -1,10 +1,10 @@
 [
-  {"front": "Ja-und-Prinzip (Improvisation)?", "back": "Angebote annehmen und weiterentwickeln – nicht blockieren."},
-  {"front": "Subtext?", "back": "Das, was unter dem gesprochenen Text mitschwingt – Absicht, Gefühl, unausgesprochene Bedeutung."},
-  {"front": "Episches Theater (Brecht) – zentrales Mittel?", "back": "Verfremdung (V-Effekt) – Zuschauer soll nicht nur mitfühlen, sondern kritisch nachdenken."},
-  {"front": "Status im Spiel?", "back": "Soziale oder situative Über- bzw. Unterlegenheit, die sich in Körper, Stimme und Verhalten zeigt."},
-  {"front": "Regiekonzept?", "back": "Übergreifende künstlerische Idee und Leitlinie für die Inszenierung."},
-  {"front": "Chorisches Spiel?", "back": "Gemeinsames, oft synchrones oder rhythmisch abgestimmtes Spiel einer Gruppe."},
-  {"front": "Präsenz?", "back": "Wahrnehmbare Aufmerksamkeit und Ausstrahlung auf der Bühne – „Dasein“."},
-  {"front": "Postdramatisches Theater?", "back": "Theaterformen, die nicht mehr primär am dramatischen Text und der Figurenhandlung orientiert sind."}
+  {"front": "Regiekonzept?", "back": "Künstlerische Leitidee der Inszenierung."},
+  {"front": "Aufführungsanalyse: Reihenfolge?", "back": "Beschreiben, deuten, begründet bewerten."},
+  {"front": "Bühnenformen?", "back": "Guckkasten, Arena, Traverse, Raumbühne."},
+  {"front": "Haupt- und Nebentext?", "back": "Gesprochene Rede vs. Regieanweisungen."},
+  {"front": "Dramaturgie?", "back": "Arbeit an Aufbau, Deutung und Wirkung."},
+  {"front": "Generalprobe?", "back": "Letzte Probe unter Aufführungsbedingungen."},
+  {"front": "Exposition?", "back": "Einführung in Figuren, Ort und Konflikt."},
+  {"front": "Requisit?", "back": "Beweglicher Gegenstand im Spiel."}
 ]

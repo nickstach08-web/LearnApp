@@ -1,13 +1,13 @@
 {
-  "title": "Theater – Begriffe",
+  "title": "Theater – Inszenierung und Analyse",
   "pairs": [
-    {"term": "Ja-und-Prinzip", "definition": "Annehmen und weiterentwickeln"},
-    {"term": "Subtext", "definition": "unausgesprochene Bedeutung"},
-    {"term": "Verfremdung", "definition": "kritisches Distanzieren (Brecht)"},
-    {"term": "Status", "definition": "Über- / Unterlegenheit im Spiel"},
-    {"term": "Regiekonzept", "definition": "künstlerische Leitidee"},
-    {"term": "Präsenz", "definition": "wahrnehmbares Dasein auf der Bühne"},
-    {"term": "chorisches Spiel", "definition": "gemeinsames Ensemblespiel"},
-    {"term": "postdramatisch", "definition": "nicht primär text- und handlungsorientiert"}
+    {"term": "Leseprobe", "definition": "erstes gemeinsames Lesen"},
+    {"term": "Stellprobe", "definition": "Positionen und Wege"},
+    {"term": "Generalprobe", "definition": "letzte Probe"},
+    {"term": "Guckkastenbühne", "definition": "frontales Publikum"},
+    {"term": "Arenabühne", "definition": "Publikum rundum"},
+    {"term": "Nebentext", "definition": "Regieanweisungen"},
+    {"term": "Requisit", "definition": "beweglicher Gegenstand"},
+    {"term": "Dramaturgie", "definition": "Aufbau und Wirkung"}
   ]
 }

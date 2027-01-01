@@ -58,5 +58,15 @@
     "options": ["Stickstofffixierung durch Bakterien", "direkter Aufnahme von N₂ aus der Luft", "Denitrifikation", "Photosynthese"],
     "answer": "Stickstofffixierung durch Bakterien",
     "explanation": "Luftstickstoff muss erst in nutzbare Verbindungen umgewandelt werden."
-  }
+  },
+  {"question": "Abiotische Faktoren sind z. B.:", "options": ["Licht, Temperatur und Wasser", "Räuber und Beute", "Parasiten", "Konkurrenten"], "answer": "Licht, Temperatur und Wasser", "explanation": "Unbelebte Umweltfaktoren."},
+  {"question": "Die ökologische Nische beschreibt:", "options": ["die Gesamtheit der Beziehungen einer Art zu ihrer Umwelt", "nur den Wohnort", "ein Loch im Boden", "die Körpergröße"], "answer": "die Gesamtheit der Beziehungen einer Art zu ihrer Umwelt", "explanation": "Sie ist kein Ort."},
+  {"question": "Nach der RGT-Regel bzw. bei Wechselwarmen steigt mit der Temperatur (im Toleranzbereich):", "options": ["die Stoffwechselaktivität", "die Körpermasse sofort", "die Chromosomenzahl", "der Salzgehalt"], "answer": "die Stoffwechselaktivität", "explanation": "Enzymreaktionen laufen schneller."},
+  {"question": "Die Lotka-Volterra-Regeln beschreiben:", "options": ["Schwankungen von Räuber- und Beutepopulationen", "den Energiefluss in Pflanzen", "die Zellteilung", "die Gesteinsbildung"], "answer": "Schwankungen von Räuber- und Beutepopulationen", "explanation": "Phasenverschobene Zyklen."},
+  {"question": "Destruenten:", "options": ["bauen organische Stoffe zu anorganischen ab", "bauen mit Licht Glucose auf", "fressen nur Pflanzen", "sind Spitzenräuber"], "answer": "bauen organische Stoffe zu anorganischen ab", "explanation": "Bakterien und Pilze."},
+  {"question": "Logistisches Wachstum ergibt eine:", "options": ["S-förmige Kurve", "Gerade", "unbegrenzte Exponentialkurve", "fallende Parabel"], "answer": "S-förmige Kurve", "explanation": "Annäherung an K."},
+  {"question": "Die Bergmannsche Regel besagt:", "options": ["verwandte gleichwarme Tiere sind in kalten Regionen oft größer", "Körperanhänge sind in Kälte länger", "Wechselwarme sind immer größer", "Pflanzen wachsen im Dunkeln schneller"], "answer": "verwandte gleichwarme Tiere sind in kalten Regionen oft größer", "explanation": "Günstigeres Oberfläche-Volumen-Verhältnis."},
+  {"question": "Parasitismus ist eine Beziehung, bei der:", "options": ["einer profitiert und der andere geschädigt wird", "beide profitieren", "beide geschädigt werden", "keiner betroffen ist"], "answer": "einer profitiert und der andere geschädigt wird", "explanation": "Z. B. Zecke und Säugetier."},
+  {"question": "Der Treibhauseffekt wird verstärkt vor allem durch:", "options": ["steigende CO₂- und Methankonzentrationen", "mehr Stickstoff N₂", "weniger Wasser im Meer", "mehr Argon"], "answer": "steigende CO₂- und Methankonzentrationen", "explanation": "Diese Gase absorbieren Wärmestrahlung."},
+  {"question": "Nachhaltige Nutzung bedeutet:", "options": ["nur so viel entnehmen, wie nachwachsen kann", "möglichst schnell alles ernten", "keine Nutzung jeglicher Art", "Monokultur ohne Pause"], "answer": "nur so viel entnehmen, wie nachwachsen kann", "explanation": "Ressourcen bleiben erhalten."}
 ]

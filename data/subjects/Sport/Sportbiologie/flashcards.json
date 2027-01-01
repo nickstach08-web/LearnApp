@@ -1,10 +1,10 @@
 [
-  {"front": "Superkompensation?", "back": "Nach Belastung und Erholung liegt die Leistungsfähigkeit vorübergehend über dem Ausgangsniveau."},
-  {"front": "Konditionelle Fähigkeiten?", "back": "Kraft, Ausdauer, Schnelligkeit, Beweglichkeit, Koordination."},
-  {"front": "Prinzip der progressiven Belastungssteigerung?", "back": "Die Belastung muss allmählich gesteigert werden, um weitere Anpassungen auszulösen."},
-  {"front": "Aerobe Energiebereitstellung?", "back": "Mit Sauerstoff – für längere, weniger intensive Belastungen (Kohlenhydrate und Fette)."},
-  {"front": "Intrinsische Motivation?", "back": "Handeln aus Interesse und Freude an der Sache selbst."},
-  {"front": "Yerkes-Dodson-Gesetz?", "back": "Es gibt ein optimales Aktivierungsniveau für die Leistung – zu wenig oder zu viel schadet."},
-  {"front": "Konzentrische Muskelarbeit?", "back": "Muskel verkürzt sich unter Spannung (Überwindung)."},
-  {"front": "Exzentrische Muskelarbeit?", "back": "Muskel verlängert sich unter Spannung (Nachgeben)."}
+  {"front": "Gleitfilamenttheorie?", "back": "Aktin und Myosin gleiten ineinander; Ca²⁺ und ATP nötig."},
+  {"front": "Muskelarbeit: drei Formen?", "back": "Konzentrisch (kürzer), exzentrisch (länger), isometrisch (gleich)."},
+  {"front": "Energiebereitstellung: drei Wege?", "back": "Anaerob-alaktazid, anaerob-laktazid, aerob."},
+  {"front": "Herzzeitvolumen?", "back": "Herzfrequenz · Schlagvolumen."},
+  {"front": "VO₂max?", "back": "Maximale Sauerstoffaufnahme."},
+  {"front": "Sehnen vs. Bänder?", "back": "Sehnen: Muskel–Knochen. Bänder: Knochen–Knochen."},
+  {"front": "Muskelfasertypen?", "back": "Typ I: langsam, ausdauernd. Typ II: schnell, ermüdbar."},
+  {"front": "Thermoregulation?", "back": "Schwitzen und Hautdurchblutung führen Wärme ab."}
 ]

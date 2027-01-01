@@ -108,5 +108,15 @@
     ],
     "answer": "Peloponnesischer Krieg",
     "explanation": "431–404 v. Chr."
-  }
+  },
+  {"question": "Wer führte in Athen um 594 v. Chr. Reformen durch und hob die Schuldknechtschaft auf?", "options": ["Solon", "Perikles", "Kleisthenes", "Drakon"], "answer": "Solon", "explanation": "Ein früher Schritt zur Demokratie."},
+  {"question": "Wer war in der Blütezeit Athens der führende Staatsmann?", "options": ["Perikles", "Caesar", "Solon", "Leonidas"], "answer": "Perikles", "explanation": "5. Jahrhundert v. Chr."},
+  {"question": "Wer war vom attischen Bürgerrecht ausgeschlossen?", "options": ["Frauen, Metöken und Sklaven", "alle Männer", "nur Reiche", "nur Bauern"], "answer": "Frauen, Metöken und Sklaven", "explanation": "Grenzen der Demokratie."},
+  {"question": "Die Gracchen wollten vor allem:", "options": ["eine Landreform", "das Kaisertum", "die Abschaffung des Senats", "Karthago wiederaufbauen"], "answer": "eine Landreform", "explanation": "Krise der Republik."},
+  {"question": "Caesar wurde ermordet im Jahr:", "options": ["44 v. Chr.", "27 v. Chr.", "14 n. Chr.", "476 n. Chr."], "answer": "44 v. Chr.", "explanation": "An den Iden des März."},
+  {"question": "Konstantin ist verbunden mit:", "options": ["der Förderung des Christentums", "der Gründung Roms", "den Punischen Kriegen", "der attischen Demokratie"], "answer": "der Förderung des Christentums", "explanation": "Toleranzvereinbarung von Mailand 313."},
+  {"question": "Herodot gilt als:", "options": ["„Vater der Geschichtsschreibung“", "erster römischer Kaiser", "Gesetzgeber Babylons", "Bildhauer"], "answer": "„Vater der Geschichtsschreibung“", "explanation": "Berichte über die Perserkriege."},
+  {"question": "Welches Amt konnte in Rom ein Veto für die Plebs einlegen?", "options": ["Volkstribun", "Quästor", "Ädil", "Pontifex"], "answer": "Volkstribun", "explanation": "Schutz der Plebejer."},
+  {"question": "Das Römische Recht wirkt:", "options": ["in vielen europäischen Rechtsordnungen fort", "gar nicht mehr", "nur in Griechenland", "nur im Kirchenbau"], "answer": "in vielen europäischen Rechtsordnungen fort", "explanation": "Z. B. Vertrags- und Eigentumsrecht."},
+  {"question": "Alexander der Große stammte aus:", "options": ["Makedonien", "Sparta", "Rom", "Karthago"], "answer": "Makedonien", "explanation": "Sohn Philipps II."}
 ]

@@ -1,13 +1,13 @@
 {
-  "title": "Sport – Begriffe",
+  "title": "Sport – Trainingslehre",
   "pairs": [
-    {"term": "Superkompensation", "definition": "Leistungsanstieg nach Belastung + Erholung"},
-    {"term": "Kraft", "definition": "konditionelle Fähigkeit"},
-    {"term": "aerob", "definition": "Energiebereitstellung mit Sauerstoff"},
-    {"term": "intrinsisch", "definition": "Motivation aus der Sache selbst"},
-    {"term": "Yerkes-Dodson", "definition": "optimales Aktivierungsniveau"},
-    {"term": "konzentrisch", "definition": "Muskel verkürzt sich"},
-    {"term": "Periodisierung", "definition": "zeitliche Trainingsstruktur"},
-    {"term": "Übertraining", "definition": "Leistungsabfall durch zu hohe Belastung"}
+    {"term": "Mikrozyklus", "definition": "etwa eine Woche"},
+    {"term": "Reizdichte", "definition": "Verhältnis von Belastung und Pause"},
+    {"term": "Reizumfang", "definition": "Gesamtmenge der Belastung"},
+    {"term": "Schnellkraft", "definition": "viel Kraft in kurzer Zeit"},
+    {"term": "Intervallmethode", "definition": "unvollständige Pausen"},
+    {"term": "Wiederholungsmethode", "definition": "vollständige Pausen"},
+    {"term": "Übergangsperiode", "definition": "aktive Erholung"},
+    {"term": "Plyometrie", "definition": "Sprungtraining für Schnellkraft"}
   ]
 }

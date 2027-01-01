@@ -8,5 +8,15 @@
   {"question": "Leistung P =", "options": ["W/t bzw. F·v", "m·a", "½ m v²", "m g h"], "answer": "W/t bzw. F·v", "explanation": "Definition der Leistung."},
   {"question": "Im freien Fall (ohne Luftwiderstand) ist die Beschleunigung:", "options": ["g ≈ 9,81 m/s²", "null", "abhängig von der Masse", "zunehmend"], "answer": "g ≈ 9,81 m/s²", "explanation": "Erdbeschleunigung."},
   {"question": "Impulserhaltung gilt, wenn:", "options": ["keine äußeren Kräfte wirken (oder vernachlässigbar sind)", "immer", "nur bei elastischen Stößen", "nur bei Reibung"], "answer": "keine äußeren Kräfte wirken (oder vernachlässigbar sind)", "explanation": "Grundbedingung."},
-  {"question": "Federenergie?", "options": ["½ k s²", "½ m v²", "m g h", "F · s"], "answer": "½ k s²", "explanation": "Potentielle Energie der gespannten Feder."}
+  {"question": "Federenergie?", "options": ["½ k s²", "½ m v²", "m g h", "F · s"], "answer": "½ k s²", "explanation": "Potentielle Energie der gespannten Feder."},
+  {"question": "Welchen Weg legt ein frei fallender Körper in 2 s etwa zurück?", "options": ["20 m", "10 m", "40 m", "4 m"], "answer": "20 m", "explanation": "s = ½ g t²."},
+  {"question": "Die Einheit der Kraft ist:", "options": ["Newton", "Joule", "Watt", "Pascal"], "answer": "Newton", "explanation": "1 N = 1 kg·m/s²."},
+  {"question": "Der Impuls ist:", "options": ["p = m·v", "p = m·a", "p = ½ m v²", "p = F/t"], "answer": "p = m·v", "explanation": "Vektorgröße."},
+  {"question": "Beim elastischen Stoß bleiben erhalten:", "options": ["Impuls und kinetische Energie", "nur die kinetische Energie", "nur der Impuls", "die Geschwindigkeit jedes Körpers"], "answer": "Impuls und kinetische Energie", "explanation": "Beide Erhaltungssätze."},
+  {"question": "Newtons drittes Gesetz besagt:", "options": ["Kraft und Gegenkraft sind gleich groß und entgegengesetzt", "F = m·a", "ohne Kraft keine Ruhe", "Energie geht verloren"], "answer": "Kraft und Gegenkraft sind gleich groß und entgegengesetzt", "explanation": "Sie wirken an verschiedenen Körpern."},
+  {"question": "Die Zentripetalkraft ist:", "options": ["m·v²/r", "m·v/r²", "m·r/v", "½ m v²"], "answer": "m·v²/r", "explanation": "Auch mω²r."},
+  {"question": "Die potenzielle Energie nahe der Erdoberfläche:", "options": ["m·g·h", "½ m h²", "m/g·h", "g·h/m"], "answer": "m·g·h", "explanation": "Bezogen auf ein Nullniveau."},
+  {"question": "Beim waagerechten Wurf ist die horizontale Geschwindigkeit (ohne Luft):", "options": ["konstant", "zunehmend", "abnehmend", "null"], "answer": "konstant", "explanation": "Nur vertikal wirkt g."},
+  {"question": "Die Periodendauer eines Fadenpendels (kleine Ausschläge) hängt ab von:", "options": ["der Länge und g", "der Masse", "der Farbe", "der Amplitude stark"], "answer": "der Länge und g", "explanation": "T = 2π √(l/g)."},
+  {"question": "72 km/h sind:", "options": ["20 m/s", "72 m/s", "7,2 m/s", "259 m/s"], "answer": "20 m/s", "explanation": "Durch 3,6 teilen."}
 ]

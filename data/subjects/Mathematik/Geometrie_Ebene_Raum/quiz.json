@@ -119,5 +119,15 @@
     ],
     "answer": "3",
     "explanation": "√9."
-  }
+  },
+  {"question": "Volumen eines Zylinders:", "options": ["π r² h", "2 π r h", "1/3 π r² h", "π r h"], "answer": "π r² h", "explanation": "Grundfläche mal Höhe."},
+  {"question": "Volumen eines Kegels:", "options": ["1/3 π r² h", "π r² h", "1/2 π r² h", "4/3 π r³"], "answer": "1/3 π r² h", "explanation": "Ein Drittel des Zylinders."},
+  {"question": "Volumen einer Kugel:", "options": ["4/3 π r³", "4 π r²", "π r³", "1/3 π r³"], "answer": "4/3 π r³", "explanation": "4πr² ist die Oberfläche."},
+  {"question": "Hypotenuse bei Katheten 5 und 12:", "options": ["13", "17", "15", "169"], "answer": "13", "explanation": "5² + 12² = 13²."},
+  {"question": "cos 60° =", "options": ["1/2", "√3/2", "1", "0"], "answer": "1/2", "explanation": "Standardwert."},
+  {"question": "Fläche eines Trapezes:", "options": ["(a + c)/2 · h", "a · c · h", "(a + c) · 2h", "a · h"], "answer": "(a + c)/2 · h", "explanation": "Mittellinie mal Höhe."},
+  {"question": "Die Winkelhalbierenden eines Dreiecks schneiden sich im:", "options": ["Inkreismittelpunkt", "Umkreismittelpunkt", "Schwerpunkt", "Höhenschnittpunkt"], "answer": "Inkreismittelpunkt", "explanation": "Gleicher Abstand zu den Seiten."},
+  {"question": "Der Schwerpunkt teilt die Seitenhalbierende im Verhältnis:", "options": ["2:1 von der Ecke aus", "1:1", "3:1", "1:3"], "answer": "2:1 von der Ecke aus", "explanation": "Längerer Abschnitt an der Ecke."},
+  {"question": "Der Satz des Thales liefert bei einem Dreieck über dem Durchmesser:", "options": ["einen rechten Winkel", "einen 60°-Winkel", "gleiche Seiten", "einen stumpfen Winkel"], "answer": "einen rechten Winkel", "explanation": "Punkt auf dem Kreis."},
+  {"question": "Flächeninhalt bei Streckung mit Faktor 3:", "options": ["neunfach", "dreifach", "sechsfach", "27-fach"], "answer": "neunfach", "explanation": "Faktor k²."}
 ]

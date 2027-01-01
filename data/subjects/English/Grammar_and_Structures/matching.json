@@ -1,13 +1,13 @@
 {
-  "title": "English – Key Concepts",
+  "title": "English – Grammar and Structures",
   "pairs": [
-    {"term": "Present Perfect", "definition": "link to the present / result / experience"},
-    {"term": "Second Conditional", "definition": "hypothetical present/future"},
-    {"term": "defining relative clause", "definition": "essential information, no commas"},
-    {"term": "passive", "definition": "focus on action or unknown agent"},
-    {"term": "thesis statement", "definition": "main claim of an essay"},
-    {"term": "register", "definition": "level of formality"},
-    {"term": "unreliable narrator", "definition": "narrator who cannot be fully trusted"},
-    {"term": "mediation", "definition": "conveying adapted information"}
+    {"term": "Present Perfect", "definition": "link between past and present"},
+    {"term": "Past Perfect", "definition": "before another past event"},
+    {"term": "Second Conditional", "definition": "hypothetical present or future"},
+    {"term": "Third Conditional", "definition": "unreal past"},
+    {"term": "passive", "definition": "focus on action, agent optional"},
+    {"term": "causative", "definition": "have something done"},
+    {"term": "participle clause", "definition": "shortens a subordinate clause"},
+    {"term": "backshift", "definition": "tense change in reported speech"}
   ]
 }

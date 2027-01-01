@@ -1,13 +1,13 @@
 {
-  "title": "Sport – Begriffe",
+  "title": "Sport – Sportpsychologie",
   "pairs": [
-    {"term": "Superkompensation", "definition": "Leistungsanstieg nach Belastung + Erholung"},
-    {"term": "Kraft", "definition": "konditionelle Fähigkeit"},
-    {"term": "aerob", "definition": "Energiebereitstellung mit Sauerstoff"},
-    {"term": "intrinsisch", "definition": "Motivation aus der Sache selbst"},
-    {"term": "Yerkes-Dodson", "definition": "optimales Aktivierungsniveau"},
-    {"term": "konzentrisch", "definition": "Muskel verkürzt sich"},
-    {"term": "Periodisierung", "definition": "zeitliche Trainingsstruktur"},
-    {"term": "Übertraining", "definition": "Leistungsabfall durch zu hohe Belastung"}
+    {"term": "Attribution", "definition": "Ursachenzuschreibung"},
+    {"term": "Prozessziel", "definition": "Fokus auf die Ausführung"},
+    {"term": "Resilienz", "definition": "Umgang mit Rückschlägen"},
+    {"term": "Kohäsion", "definition": "Zusammenhalt"},
+    {"term": "Social Facilitation", "definition": "Wirkung von Zuschauern"},
+    {"term": "Imagery", "definition": "Bewegung vorstellen"},
+    {"term": "Muskelrelaxation", "definition": "Anspannen und Lösen"},
+    {"term": "extrinsisch", "definition": "Anreiz von außen"}
   ]
 }

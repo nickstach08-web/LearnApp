@@ -58,5 +58,15 @@
     "options": ["Nebenreaktion der Rubisco mit Sauerstoff statt CO₂", "nächtliche Atmung der Pflanzen", "Gärung in Pflanzen", "Wasserabgabe über Spaltöffnungen"],
     "answer": "Nebenreaktion der Rubisco mit Sauerstoff statt CO₂",
     "explanation": "Verringert die Effizienz der Photosynthese, besonders bei C3-Pflanzen."
-  }
+  },
+  {"question": "Wo läuft der Citratzyklus ab?", "options": ["in der Mitochondrienmatrix", "im Zellkern", "an der Zellwand", "im Cytoplasma der Eukaryoten"], "answer": "in der Mitochondrienmatrix", "explanation": "Acetyl-CoA wird abgebaut."},
+  {"question": "Wo liegt die Atmungskette bei Eukaryoten?", "options": ["in der inneren Mitochondrienmembran", "in der äußeren Zellwand", "im Stroma", "im Golgi-Apparat"], "answer": "in der inneren Mitochondrienmembran", "explanation": "Sie baut einen Protonengradienten auf."},
+  {"question": "Wodurch treibt die Chemiosmose die ATP-Synthase an?", "options": ["durch einen Protonengradienten", "durch Sonnenwärme", "durch Natriumchlorid", "durch CO₂-Druck"], "answer": "durch einen Protonengradienten", "explanation": "Protonen fließen durch das Enzym zurück."},
+  {"question": "Woher stammt der bei der Photosynthese freigesetzte Sauerstoff?", "options": ["aus dem Wasser", "aus dem CO₂", "aus der Glucose", "aus Nitrat"], "answer": "aus dem Wasser", "explanation": "Photolyse des Wassers."},
+  {"question": "Welches Enzym fixiert im Calvin-Zyklus CO₂?", "options": ["Rubisco", "Amylase", "Katalase", "Pepsin"], "answer": "Rubisco", "explanation": "Ribulose-1,5-bisphosphat-Carboxylase/Oxygenase."},
+  {"question": "Was entsteht bei der Milchsäuregärung aus Pyruvat?", "options": ["Lactat", "Ethanol und CO₂", "Glucose", "Acetyl-CoA"], "answer": "Lactat", "explanation": "Dabei wird NAD⁺ regeneriert."},
+  {"question": "Welche Produkte hat die alkoholische Gärung?", "options": ["Ethanol und CO₂", "Lactat und O₂", "Wasser und Stickstoff", "Glucose und ATP allein"], "answer": "Ethanol und CO₂", "explanation": "Z. B. bei Hefen."},
+  {"question": "Eine allosterische Hemmung wirkt:", "options": ["über eine Bindestelle außerhalb des aktiven Zentrums", "nur im aktiven Zentrum", "durch Verdauen des Substrats", "durch DNA-Verdopplung"], "answer": "über eine Bindestelle außerhalb des aktiven Zentrums", "explanation": "Die Enzymform ändert sich."},
+  {"question": "Enzyme senken:", "options": ["die Aktivierungsenergie", "die freie Reaktionsenthalpie", "die Substratmenge ohne Umsatz", "die Temperatur der Zelle"], "answer": "die Aktivierungsenergie", "explanation": "ΔG bleibt unverändert."},
+  {"question": "Bei hohen Temperaturen verlieren Enzyme ihre Funktion durch:", "options": ["Denaturierung", "Replikation", "Osmose", "Plasmolyse"], "answer": "Denaturierung", "explanation": "Die Raumstruktur wird zerstört."}
 ]

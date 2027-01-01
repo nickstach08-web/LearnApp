@@ -108,5 +108,15 @@
     ],
     "answer": "Warschauer Pakt",
     "explanation": "1955."
-  }
+  },
+  {"question": "Erster Bundeskanzler war:", "options": ["Konrad Adenauer", "Willy Brandt", "Ludwig Erhard", "Theodor Heuss"], "answer": "Konrad Adenauer", "explanation": "Im Amt 1949–1963."},
+  {"question": "Die Truman-Doktrin wurde verkündet:", "options": ["1947", "1945", "1955", "1961"], "answer": "1947", "explanation": "Containment-Politik."},
+  {"question": "Die DDR wurde politisch beherrscht von der:", "options": ["SED", "CDU der Bundesrepublik", "NSDAP", "FDP"], "answer": "SED", "explanation": "Führungsanspruch in der Verfassung."},
+  {"question": "Die Hallstein-Doktrin betraf:", "options": ["den Alleinvertretungsanspruch der Bundesrepublik", "die Währungsreform", "den Mauerbau", "die Abrüstung der USA"], "answer": "den Alleinvertretungsanspruch der Bundesrepublik", "explanation": "Gegen Anerkennung der DDR."},
+  {"question": "Die Währungsreform in den Westzonen war:", "options": ["1948", "1945", "1953", "1961"], "answer": "1948", "explanation": "Auslöser der Berlin-Blockade."},
+  {"question": "Der Grundlagenvertrag zwischen BRD und DDR stammt von:", "options": ["1972", "1949", "1961", "1990"], "answer": "1972", "explanation": "Teil der Neuen Ostpolitik."},
+  {"question": "Die Montagsdemonstrationen 1989 sind besonders verbunden mit:", "options": ["Leipzig", "Bonn", "Hamburg", "Wien"], "answer": "Leipzig", "explanation": "„Wir sind das Volk“."},
+  {"question": "Der NATO-Beitritt der Bundesrepublik erfolgte:", "options": ["1955", "1949", "1961", "1975"], "answer": "1955", "explanation": "Im selben Jahr Warschauer Pakt."},
+  {"question": "Der erste Staats- und Parteichef, der den Mauerbau verantwortete, war:", "options": ["Walter Ulbricht", "Erich Mielke", "Egon Krenz", "Otto Grotewohl"], "answer": "Walter Ulbricht", "explanation": "Bau 1961."},
+  {"question": "Die KSZE-Schlussakte enthielt auch:", "options": ["Bekenntnisse zu Menschenrechten", "die Gründung der NATO", "das Verbot aller Armeen", "die Einheit Deutschlands"], "answer": "Bekenntnisse zu Menschenrechten", "explanation": "Helsinki 1975."}
 ]

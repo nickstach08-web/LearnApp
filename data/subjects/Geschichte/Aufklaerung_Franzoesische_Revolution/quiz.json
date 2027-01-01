@@ -130,5 +130,13 @@
     ],
     "answer": "eine konstitutionelle Monarchie",
     "explanation": "König blieb, mit Grenzen."
-  }
+  },
+  {"question": "Der Ballhausschwur wurde geleistet von:", "options": ["den Abgeordneten des Dritten Standes", "den Bischöfen", "der königlichen Garde", "den Jakobinern 1793"], "answer": "den Abgeordneten des Dritten Standes", "explanation": "Ziel: eine Verfassung."},
+  {"question": "Wann wurde Ludwig XVI. hingerichtet?", "options": ["1793", "1789", "1791", "1799"], "answer": "1793", "explanation": "Januar 1793."},
+  {"question": "Wer verfasste die „Erklärung der Rechte der Frau und Bürgerin“?", "options": ["Olympe de Gouges", "Madame Roland", "Marie Antoinette", "Rosa Luxemburg"], "answer": "Olympe de Gouges", "explanation": "1791."},
+  {"question": "„Liberté, Égalité, Fraternité“ bedeutet:", "options": ["Freiheit, Gleichheit, Brüderlichkeit", "Freiheit, Eigentum, Frieden", "Gesetz, Ordnung, König", "Einheit, Recht, Freiheit"], "answer": "Freiheit, Gleichheit, Brüderlichkeit", "explanation": "Losung der Revolution."},
+  {"question": "Die Jakobiner waren:", "options": ["ein einflussreicher politischer Klub", "eine Adelsfamilie", "ein Mönchsorden", "die königliche Armee"], "answer": "ein einflussreicher politischer Klub", "explanation": "Führend während der Terreur."},
+  {"question": "Napoleon krönte sich zum Kaiser:", "options": ["1804", "1799", "1815", "1789"], "answer": "1804", "explanation": "Dezember 1804."},
+  {"question": "Das Direktorium regierte Frankreich:", "options": ["1795–1799", "1789–1791", "1804–1814", "1815–1830"], "answer": "1795–1799", "explanation": "Es endete mit dem 18. Brumaire."},
+  {"question": "Die Augustbeschlüsse 1789 schafften ab:", "options": ["die Feudalrechte", "das Privateigentum", "die Nationalversammlung", "die Monarchie"], "answer": "die Feudalrechte", "explanation": "Die Monarchie fiel erst 1792."}
 ]

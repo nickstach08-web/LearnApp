@@ -130,5 +130,13 @@
     ],
     "answer": "die Lage der Industriearbeiter",
     "explanation": "Löhne, Wohnen, Kinderarbeit."
-  }
+  },
+  {"question": "Das Hambacher Fest fand statt:", "options": ["1832", "1817", "1848", "1871"], "answer": "1832", "explanation": "Forderungen nach Einheit und Freiheit."},
+  {"question": "Wer war preußischer Ministerpräsident bei der Reichsgründung?", "options": ["Otto von Bismarck", "Metternich", "Friedrich Ebert", "Stein"], "answer": "Otto von Bismarck", "explanation": "Dann erster Reichskanzler."},
+  {"question": "Der erste deutsche Kaiser war:", "options": ["Wilhelm I.", "Wilhelm II.", "Friedrich Wilhelm IV.", "Franz Joseph"], "answer": "Wilhelm I.", "explanation": "Proklamation in Versailles 1871."},
+  {"question": "Die Karlsbader Beschlüsse von 1819 führten zu:", "options": ["Zensur und Überwachung", "Pressefreiheit", "Reichsgründung", "Arbeiterversicherung"], "answer": "Zensur und Überwachung", "explanation": "Unter Metternich."},
+  {"question": "Der Krieg von 1870/71 wurde geführt gegen:", "options": ["Frankreich", "Russland", "England", "Italien"], "answer": "Frankreich", "explanation": "Danach Reichsgründung."},
+  {"question": "Urbanisierung bedeutet:", "options": ["Wachstum von Städten und städtischer Lebensweise", "Rückkehr aufs Land", "Ausbau der Landwirtschaft", "Auswanderung allein"], "answer": "Wachstum von Städten und städtischer Lebensweise", "explanation": "Folge der Industrialisierung."},
+  {"question": "Die Berliner Kongokonferenz 1884/85 steht für:", "options": ["die Aufteilung Afrikas durch europäische Mächte", "die Gründung des Völkerbunds", "das Ende der Sklaverei in den USA", "die deutsche Revolution"], "answer": "die Aufteilung Afrikas durch europäische Mächte", "explanation": "Imperialismus."},
+  {"question": "Gewerkschaften sollen vor allem:", "options": ["Interessen der Arbeitnehmer vertreten", "Zölle erheben", "Kaiser wählen", "Kolonien verwalten"], "answer": "Interessen der Arbeitnehmer vertreten", "explanation": "Teil der Arbeiterbewegung."}
 ]

@@ -8,5 +8,15 @@
   {"question": "Was ist PET?", "options": ["Polyester (Polykondensat)", "Polyethylen", "Polyamid", "Elastomer"], "answer": "Polyester (Polykondensat)", "explanation": "Polyethylenterephthalat."},
   {"question": "Sₙ2-Reaktionen verlaufen unter:", "options": ["Inversion der Konfiguration", "Erhalt der Konfiguration", "Racemisierung", "ohne stereochemische Änderung"], "answer": "Inversion der Konfiguration", "explanation": "Rückseitenangriff."},
   {"question": "Funktionelle Gruppe der Ester?", "options": ["–COOR", "–COOH", "–CHO", "–OH"], "answer": "–COOR", "explanation": "Carbonsäureester."},
-  {"question": "Aromatizität von Benzol beruht auf:", "options": ["delokalisierten π-Elektronen", "nur Einfachbindungen", "Ionen", "Wasserstoffbrücken"], "answer": "delokalisierten π-Elektronen", "explanation": "Sechs π-Elektronen im Ring."}
+  {"question": "Aromatizität von Benzol beruht auf:", "options": ["delokalisierten π-Elektronen", "nur Einfachbindungen", "Ionen", "Wasserstoffbrücken"], "answer": "delokalisierten π-Elektronen", "explanation": "Sechs π-Elektronen im Ring."},
+  {"question": "Allgemeine Formel der Alkane:", "options": ["CₙH₂ₙ₊₂", "CₙH₂ₙ", "CₙH₂ₙ₋₂", "CₙHₙ"], "answer": "CₙH₂ₙ₊₂", "explanation": "Gesättigte Kohlenwasserstoffe."},
+  {"question": "Welche Gruppe haben Alkohole?", "options": ["–OH", "–CHO", "–COOH", "–NH₂"], "answer": "–OH", "explanation": "Hydroxygruppe."},
+  {"question": "Welche Gruppe haben Carbonsäuren?", "options": ["–COOH", "–OH", "–CHO", "–O–"], "answer": "–COOH", "explanation": "Carboxygruppe."},
+  {"question": "Welcher Nachweis zeigt Aldehyde?", "options": ["Fehling-Probe", "Iod-Stärke-Reaktion", "Biuret-Reaktion", "Flammenfärbung"], "answer": "Fehling-Probe", "explanation": "Aldehyde reduzieren Cu(II)."},
+  {"question": "Womit weist man C=C-Doppelbindungen oft nach?", "options": ["Entfärbung von Bromwasser", "Rotfärbung von Lackmus", "Knallgasprobe", "Glimmspanprobe"], "answer": "Entfärbung von Bromwasser", "explanation": "Elektrophile Addition."},
+  {"question": "Ein Ester entsteht aus:", "options": ["Carbonsäure und Alkohol unter Wasserabspaltung", "Alkan und Wasser", "Aldehyd und Alkan", "zwei Edelgasen"], "answer": "Carbonsäure und Alkohol unter Wasserabspaltung", "explanation": "Säurekatalysierte Gleichgewichtsreaktion."},
+  {"question": "Die Verseifung ist:", "options": ["die alkalische Esterspaltung", "die Bildung von Alkanen", "eine Polymerisation", "eine Neutralisation von HCl"], "answer": "die alkalische Esterspaltung", "explanation": "Aus Fetten entstehen Seifen und Glycerin."},
+  {"question": "Bei der Polymerisation reagieren:", "options": ["Monomere mit Doppelbindungen ohne Nebenprodukte", "Monomere unter Wasserabspaltung", "nur Ionen", "Edelgase"], "answer": "Monomere mit Doppelbindungen ohne Nebenprodukte", "explanation": "Z. B. Ethen zu Polyethen."},
+  {"question": "Aminosäuren sind in Proteinen verbunden durch:", "options": ["Peptidbindungen", "Esterbindungen", "Etherbindungen", "Ionenpaare allein"], "answer": "Peptidbindungen", "explanation": "–CO–NH–."},
+  {"question": "Isomere haben:", "options": ["gleiche Summenformel, verschiedene Struktur", "verschiedene Summenformel, gleiche Struktur", "gleiche Masse, keine Atome", "nur verschiedene Isotope"], "answer": "gleiche Summenformel, verschiedene Struktur", "explanation": "Z. B. Butan und Methylpropan."}
 ]

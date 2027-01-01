@@ -1,13 +1,13 @@
 {
-  "title": "Theater – Begriffe",
+  "title": "Theater – Theatergeschichte",
   "pairs": [
-    {"term": "Ja-und-Prinzip", "definition": "Annehmen und weiterentwickeln"},
-    {"term": "Subtext", "definition": "unausgesprochene Bedeutung"},
-    {"term": "Verfremdung", "definition": "kritisches Distanzieren (Brecht)"},
-    {"term": "Status", "definition": "Über- / Unterlegenheit im Spiel"},
-    {"term": "Regiekonzept", "definition": "künstlerische Leitidee"},
-    {"term": "Präsenz", "definition": "wahrnehmbares Dasein auf der Bühne"},
-    {"term": "chorisches Spiel", "definition": "gemeinsames Ensemblespiel"},
-    {"term": "postdramatisch", "definition": "nicht primär text- und handlungsorientiert"}
+    {"term": "Sophokles", "definition": "antike Tragödie"},
+    {"term": "Arlecchino", "definition": "Commedia dell'arte"},
+    {"term": "Shakespeare", "definition": "Globe Theatre"},
+    {"term": "Lessing", "definition": "bürgerliches Trauerspiel"},
+    {"term": "Brecht", "definition": "episches Theater"},
+    {"term": "Beckett", "definition": "Warten auf Godot"},
+    {"term": "Artaud", "definition": "Theater der Grausamkeit"},
+    {"term": "Ibsen", "definition": "Nora"}
   ]
 }

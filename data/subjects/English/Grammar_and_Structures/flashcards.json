@@ -1,10 +1,12 @@
 [
-  {"front": "Present Perfect vs. Past Simple?", "back": "Present Perfect: connection to the present / result / experience. Past Simple: finished time in the past."},
-  {"front": "Second Conditional structure?", "back": "If + past simple, would + infinitive (hypothetical present/future)."},
-  {"front": "Defining relative clause?", "back": "Essential information; no commas. E.g. The book that I bought is great."},
-  {"front": "Passive – when useful?", "back": "When the agent is unknown, unimportant, or when you want to focus on the action/result."},
-  {"front": "Thesis statement?", "back": "Clear sentence stating the main claim of an essay."},
-  {"front": "Register?", "back": "Level of formality (formal, neutral, informal) appropriate to audience and purpose."},
-  {"front": "Unreliable narrator?", "back": "A narrator whose account cannot be fully trusted."},
-  {"front": "Mediation (Sprachmittlung)?", "back": "Conveying relevant information from one language/situation to another, adapted to the addressee."}
+  {"front": "Present Perfect vs. Past Simple?", "back": "Present Perfect: link to the present. Past Simple: finished time in the past."},
+  {"front": "Second Conditional structure?", "back": "If + past simple, would + infinitive."},
+  {"front": "Third Conditional structure?", "back": "If + past perfect, would have + past participle."},
+  {"front": "Defining vs. non-defining relative clause?", "back": "Defining: essential, no commas. Non-defining: extra information, commas, no \"that\"."},
+  {"front": "When is the passive useful?", "back": "When the agent is unknown or unimportant, or in formal style."},
+  {"front": "Reported speech: backshift?", "back": "Present → past, past → past perfect, will → would."},
+  {"front": "Causative \"have something done\"?", "back": "Someone else does it for you: \"I had my hair cut.\""},
+  {"front": "Deduction in the past?", "back": "must have / might have / can't have + past participle."},
+  {"front": "\"I wish\" + tense?", "back": "Past simple (present wish), past perfect (past regret)."},
+  {"front": "\"for\" vs. \"since\"?", "back": "for + duration, since + starting point."}
 ]

@@ -8,5 +8,15 @@
   {"question": "Daniell-Element besteht aus:", "options": ["Zink- und Kupferelektrode", "Eisen und Kohle", "Lithium und Graphit", "Natrium und Chlor"], "answer": "Zink- und Kupferelektrode", "explanation": "Klassisches Beispiel einer galvanischen Zelle."},
   {"question": "Was ist eine Opferanode?", "options": ["unedleres Metall zum kathodischen Schutz", "edelstes Metall", "Katalysator", "Indikator"], "answer": "unedleres Metall zum kathodischen Schutz", "explanation": "Wird bevorzugt oxidiert."},
   {"question": "Rosten von Eisen ist:", "options": ["eine elektrochemische Korrosion", "eine Säure-Base-Reaktion", "eine Fällung", "eine Substitution"], "answer": "eine elektrochemische Korrosion", "explanation": "Lokallemente mit Sauerstoff und Wasser."},
-  {"question": "In der Spannungsreihe stehen edle Metalle:", "options": ["rechts / bei positiven Potenzialen", "links / bei negativen Potenzialen", "in der Mitte", "nicht in der Reihe"], "answer": "rechts / bei positiven Potenzialen", "explanation": "Je positiver, desto edler."}
+  {"question": "In der Spannungsreihe stehen edle Metalle:", "options": ["rechts / bei positiven Potenzialen", "links / bei negativen Potenzialen", "in der Mitte", "nicht in der Reihe"], "answer": "rechts / bei positiven Potenzialen", "explanation": "Je positiver, desto edler."},
+  {"question": "Was ist eine Reduktion?", "options": ["Elektronenaufnahme", "Elektronenabgabe", "Protonenabgabe", "Neutronenaufnahme"], "answer": "Elektronenaufnahme", "explanation": "Die Oxidationszahl sinkt."},
+  {"question": "Ein Oxidationsmittel:", "options": ["wird selbst reduziert", "wird selbst oxidiert", "bleibt unverändert", "gibt Protonen ab"], "answer": "wird selbst reduziert", "explanation": "Es nimmt Elektronen auf."},
+  {"question": "Oxidationszahl von Mn in KMnO₄:", "options": ["+7", "+4", "+2", "−1"], "answer": "+7", "explanation": "K +1, O viermal −2."},
+  {"question": "Oxidationszahl von S in H₂SO₄:", "options": ["+6", "+4", "−2", "+2"], "answer": "+6", "explanation": "2·(+1) + x + 4·(−2) = 0."},
+  {"question": "Im Daniell-Element wird oxidiert:", "options": ["Zink", "Kupfer", "Cu²⁺", "Sulfat"], "answer": "Zink", "explanation": "Zink ist unedler."},
+  {"question": "Standardspannung Zn/Cu etwa:", "options": ["1,10 V", "0,34 V", "0,76 V", "2,20 V"], "answer": "1,10 V", "explanation": "0,34 V − (−0,76 V)."},
+  {"question": "Bei der Elektrolyse wird an der Kathode:", "options": ["reduziert", "oxidiert", "nichts umgesetzt", "neutralisiert"], "answer": "reduziert", "explanation": "Kationen nehmen Elektronen auf."},
+  {"question": "Das erste Faradaysche Gesetz besagt:", "options": ["abgeschiedene Masse ist proportional zur Ladung", "Spannung ist proportional zur Temperatur", "Masse ist unabhängig vom Strom", "Ladung verschwindet"], "answer": "abgeschiedene Masse ist proportional zur Ladung", "explanation": "Q = I · t."},
+  {"question": "Der Bleiakku ist:", "options": ["ein wiederaufladbares galvanisches Element", "eine Brennstoffzelle", "eine Primärbatterie", "ein Kondensator"], "answer": "ein wiederaufladbares galvanisches Element", "explanation": "Sekundärelement."},
+  {"question": "In der Wasserstoff-Sauerstoff-Brennstoffzelle entsteht:", "options": ["Wasser", "CO₂", "Methan", "Ozon"], "answer": "Wasser", "explanation": "2 H₂ + O₂ → 2 H₂O."}
 ]

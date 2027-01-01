@@ -46,5 +46,17 @@
     "options": ["Austausch von Abschnitten zwischen homologen Chromosomen", "Trennung der Schwesterchromatiden", "Verdopplung der DNA", "Bildung der Zellwand"],
     "answer": "Austausch von Abschnitten zwischen homologen Chromosomen",
     "explanation": "Geschieht in der Prophase I der Meiose."
-  }
+  },
+  {"question": "Welche Basenpaarung gilt in der DNA?", "options": ["A–T und G–C", "A–G und T–C", "A–C und G–T", "A–U und G–C"], "answer": "A–T und G–C", "explanation": "Komplementäre Paarung; U kommt in der RNA vor."},
+  {"question": "Welches Enzym synthetisiert den neuen DNA-Strang?", "options": ["DNA-Polymerase", "Helicase", "Ligase", "Restriktionsendonuklease"], "answer": "DNA-Polymerase", "explanation": "Sie arbeitet in 5'→3'-Richtung."},
+  {"question": "Welches Enzym verbindet Okazaki-Fragmente?", "options": ["DNA-Ligase", "Primase", "Helicase", "RNA-Polymerase"], "answer": "DNA-Ligase", "explanation": "Sie schließt Lücken im Zucker-Phosphat-Rückgrat."},
+  {"question": "Wo findet die Translation statt?", "options": ["an den Ribosomen", "im Golgi-Apparat", "an der Zellwand", "in den Lysosomen"], "answer": "an den Ribosomen", "explanation": "mRNA wird in eine Aminosäurekette übersetzt."},
+  {"question": "Welches Molekül bringt Aminosäuren zum Ribosom?", "options": ["tRNA", "mRNA", "DNA", "Histon"], "answer": "tRNA", "explanation": "Mit passendem Anticodon."},
+  {"question": "Der genetische Code ist degeneriert. Das bedeutet:", "options": ["mehrere Codons können dieselbe Aminosäure kodieren", "ein Codon kodiert viele Aminosäuren", "er ist fehlerhaft", "er gilt nur für Bakterien"], "answer": "mehrere Codons können dieselbe Aminosäure kodieren", "explanation": "Redundanz des Codes."},
+  {"question": "Was geschieht beim Spleißen?", "options": ["Introns werden entfernt, Exons verknüpft", "Exons werden entfernt", "DNA wird verdoppelt", "Proteine werden abgebaut"], "answer": "Introns werden entfernt, Exons verknüpft", "explanation": "Bei Eukaryoten vor dem Export der mRNA."},
+  {"question": "Wozu dient die PCR?", "options": ["zur Vervielfältigung bestimmter DNA-Abschnitte", "zur Trennung von Proteinen nach Farbe", "zur Zellteilung", "zum Abbau von RNA"], "answer": "zur Vervielfältigung bestimmter DNA-Abschnitte", "explanation": "Polymerase-Kettenreaktion."},
+  {"question": "Bei der Gelelektrophorese wandern kurze DNA-Fragmente:", "options": ["schneller und weiter als lange", "langsamer als lange", "gar nicht", "zur Kathode"], "answer": "schneller und weiter als lange", "explanation": "DNA ist negativ geladen und wandert zur Anode."},
+  {"question": "Im lac-Operon bindet der Repressor ohne Lactose an:", "options": ["den Operator", "das Ribosom", "die tRNA", "das Strukturgenprodukt"], "answer": "den Operator", "explanation": "So wird die Transkription blockiert."},
+  {"question": "Eine Testkreuzung erfolgt mit einem:", "options": ["homozygot rezessiven Partner", "homozygot dominanten Partner", "heterozygoten Partner", "beliebigen Partner"], "answer": "homozygot rezessiven Partner", "explanation": "Sie zeigt den Genotyp des dominanten Merkmalsträgers."},
+  {"question": "DNA-Methylierung führt häufig zur:", "options": ["Abschwächung der Genaktivität", "Änderung der Basenfolge in Stopcodons", "Verdopplung des Chromosoms", "Bildung neuer Gene"], "answer": "Abschwächung der Genaktivität", "explanation": "Epigenetische Regulation."}
 ]

@@ -58,5 +58,15 @@
     "options": ["eigene ringförmige DNA der Mitochondrien", "Vorhandensein einer Zellwand", "80S-Ribosomen im Cytoplasma", "Fehlen von Organellen"],
     "answer": "eigene ringförmige DNA der Mitochondrien",
     "explanation": "Zusätzlich 70S-Ribosomen und Doppelmembran."
-  }
+  },
+  {"question": "Welche Zellen besitzen keinen echten Zellkern?", "options": ["Prokaryoten", "Pflanzenzellen", "Tierzellen", "Pilzzellen"], "answer": "Prokaryoten", "explanation": "Bakterien und Archaeen."},
+  {"question": "Das raue endoplasmatische Reticulum trägt:", "options": ["Ribosomen", "Chlorophyll", "Zellulose", "Chromosomen"], "answer": "Ribosomen", "explanation": "Daher „rau“."},
+  {"question": "Der Golgi-Apparat dient vor allem:", "options": ["der Modifikation und dem Versand von Proteinen", "der Zellatmung", "der DNA-Replikation", "der Photosynthese"], "answer": "der Modifikation und dem Versand von Proteinen", "explanation": "Verpackung in Vesikel."},
+  {"question": "Lysosomen enthalten:", "options": ["Verdauungsenzyme", "Erbinformation", "Chlorophyll", "Stärke"], "answer": "Verdauungsenzyme", "explanation": "Abbau von Zellmaterial."},
+  {"question": "Osmose ist:", "options": ["Diffusion von Wasser durch eine selektiv permeable Membran", "Transport unter ATP-Verbrauch", "Bewegung von Feststoffen", "Zellteilung"], "answer": "Diffusion von Wasser durch eine selektiv permeable Membran", "explanation": "Netto zur höher konzentrierten Lösung."},
+  {"question": "Eine Pflanzenzelle in stark salziger Lösung zeigt:", "options": ["Plasmolyse", "Platzen", "Mitose", "Photolyse"], "answer": "Plasmolyse", "explanation": "Der Protoplast löst sich von der Wand."},
+  {"question": "Wie viele Tochterzellen entstehen bei der Meiose aus einer Mutterzelle?", "options": ["vier haploide", "zwei diploide", "vier diploide", "zwei haploide"], "answer": "vier haploide", "explanation": "Zwei Teilungen nacheinander."},
+  {"question": "In welcher Phase wird die DNA repliziert?", "options": ["in der S-Phase", "in der Metaphase", "in der Anaphase", "in der G0-Phase"], "answer": "in der S-Phase", "explanation": "Teil der Interphase."},
+  {"question": "In der Metaphase der Mitose:", "options": ["ordnen sich die Chromosomen in der Äquatorialebene an", "lösen sich die Chromosomen auf", "entsteht die neue Kernhülle", "wird DNA verdoppelt"], "answer": "ordnen sich die Chromosomen in der Äquatorialebene an", "explanation": "Die Spindelfasern sind angeheftet."},
+  {"question": "Tierzellen fehlt im Vergleich zu Pflanzenzellen:", "options": ["die große Zentralvakuole", "das Mitochondrium", "der Zellkern", "die Zellmembran"], "answer": "die große Zentralvakuole", "explanation": "Auch Zellwand und Chloroplasten fehlen."}
 ]

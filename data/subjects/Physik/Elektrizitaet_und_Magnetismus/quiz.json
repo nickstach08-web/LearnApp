@@ -8,5 +8,15 @@
   {"question": "Leistung P in einem ohmschen Widerstand?", "options": ["I² R", "nur U I", "nur ½ C U²", "m g h"], "answer": "I² R", "explanation": "Auch P = U I = U²/R."},
   {"question": "Lenzsche Regel besagt:", "options": ["Induktionsstrom wirkt der Ursache entgegen", "Strom fließt immer vom Plus- zum Minuspol", "Feldlinien sind geschlossen", "Ladungen ziehen sich an"], "answer": "Induktionsstrom wirkt der Ursache entgegen", "explanation": "Wichtig für die Richtung."},
   {"question": "Einheit der Kapazität?", "options": ["Farad (F)", "Ohm", "Henry", "Tesla"], "answer": "Farad (F)", "explanation": "C = Q/U."},
-  {"question": "Magnetische Feldlinien sind:", "options": ["stets geschlossen", "beginnend auf Nordpolen und endend im Unendlichen", "identisch mit elektrischen", "nur in Spulen vorhanden"], "answer": "stets geschlossen", "explanation": "Es gibt keine magnetischen Monopole."}
+  {"question": "Magnetische Feldlinien sind:", "options": ["stets geschlossen", "beginnend auf Nordpolen und endend im Unendlichen", "identisch mit elektrischen", "nur in Spulen vorhanden"], "answer": "stets geschlossen", "explanation": "Es gibt keine magnetischen Monopole."},
+  {"question": "Der Gesamtwiderstand zweier 10-Ω-Widerstände in Reihe ist:", "options": ["20 Ω", "5 Ω", "10 Ω", "100 Ω"], "answer": "20 Ω", "explanation": "Addition."},
+  {"question": "Der Gesamtwiderstand zweier 10-Ω-Widerstände parallel ist:", "options": ["5 Ω", "20 Ω", "10 Ω", "0,2 Ω"], "answer": "5 Ω", "explanation": "1/R = 2/10."},
+  {"question": "Welche Stromstärke fließt bei 12 V und 4 Ω?", "options": ["3 A", "48 A", "0,33 A", "8 A"], "answer": "3 A", "explanation": "I = U/R."},
+  {"question": "Die elektrische Feldstärke im Plattenkondensator ist:", "options": ["E = U/d", "E = U·d", "E = d/U", "E = Q·U"], "answer": "E = U/d", "explanation": "Homogenes Feld."},
+  {"question": "Die Energie eines geladenen Kondensators ist:", "options": ["½ C U²", "C U", "½ C² U", "U/C"], "answer": "½ C U²", "explanation": "Auch Q²/(2C)."},
+  {"question": "Die Lorentzkraft auf eine Ladung parallel zu B ist:", "options": ["null", "maximal", "gleich q·B", "doppelt so groß"], "answer": "null", "explanation": "F = qvB sin α."},
+  {"question": "Ein Elektron im homogenen B-Feld senkrecht zur Bewegung beschreibt:", "options": ["eine Kreisbahn", "eine Parabel", "eine Gerade", "eine Ellipse mit Beschleunigung längs"], "answer": "eine Kreisbahn", "explanation": "Kraft stets senkrecht zu v."},
+  {"question": "Beim idealen Transformator gilt:", "options": ["U₁/U₂ = N₁/N₂", "U₁/U₂ = N₂/N₁", "U₁ = U₂ stets", "N₁ = I₁"], "answer": "U₁/U₂ = N₁/N₂", "explanation": "Nur mit Wechselspannung."},
+  {"question": "Die Einheit der magnetischen Flussdichte ist:", "options": ["Tesla", "Weber", "Henry", "Farad"], "answer": "Tesla", "explanation": "1 T = 1 Wb/m²."},
+  {"question": "Gleichnamige Ladungen:", "options": ["stoßen sich ab", "ziehen sich an", "spüren keine Kraft", "vernichten sich"], "answer": "stoßen sich ab", "explanation": "Coulomb-Gesetz."}
 ]

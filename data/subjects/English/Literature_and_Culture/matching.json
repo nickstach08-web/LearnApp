@@ -1,13 +1,13 @@
 {
-  "title": "English – Key Concepts",
+  "title": "English – Literature and Culture",
   "pairs": [
-    {"term": "Present Perfect", "definition": "link to the present / result / experience"},
-    {"term": "Second Conditional", "definition": "hypothetical present/future"},
-    {"term": "defining relative clause", "definition": "essential information, no commas"},
-    {"term": "passive", "definition": "focus on action or unknown agent"},
-    {"term": "thesis statement", "definition": "main claim of an essay"},
-    {"term": "register", "definition": "level of formality"},
-    {"term": "unreliable narrator", "definition": "narrator who cannot be fully trusted"},
-    {"term": "mediation", "definition": "conveying adapted information"}
+    {"term": "motif", "definition": "recurring element linked to a theme"},
+    {"term": "soliloquy", "definition": "thoughts spoken alone on stage"},
+    {"term": "dramatic irony", "definition": "audience knows more"},
+    {"term": "mise-en-scène", "definition": "everything in front of the camera"},
+    {"term": "simile", "definition": "comparison with like or as"},
+    {"term": "dystopia", "definition": "warning vision of a bad society"},
+    {"term": "foil", "definition": "contrasting character"},
+    {"term": "climax", "definition": "point of highest tension"}
   ]
 }

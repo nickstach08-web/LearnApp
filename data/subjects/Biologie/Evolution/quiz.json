@@ -58,5 +58,15 @@
     "options": ["er verändert Allelfrequenzen durch Migration", "er erzeugt neue Mutationen", "er wirkt nur in großen Populationen", "er verhindert Selektion"],
     "answer": "er verändert Allelfrequenzen durch Migration",
     "explanation": "Genfluss homogenisiert Populationen."
-  }
+  },
+  {"question": "Analoge Organe entstehen durch:", "options": ["ähnlichen Selektionsdruck bei nicht näher verwandten Arten", "gemeinsame Abstammung des Bauplans", "Gendrift allein", "Polyploidie"], "answer": "ähnlichen Selektionsdruck bei nicht näher verwandten Arten", "explanation": "Konvergente Evolution, z. B. Flügel von Vogel und Insekt."},
+  {"question": "Was ist adaptive Radiation?", "options": ["Aufspaltung einer Stammart in viele angepasste Arten", "Aussterben aller Arten", "Verschmelzung zweier Arten", "Strahlenschäden am Erbgut"], "answer": "Aufspaltung einer Stammart in viele angepasste Arten", "explanation": "Beispiel: Darwinfinken."},
+  {"question": "Worauf wirkt die Selektion direkt?", "options": ["auf den Phänotyp", "nur auf stumme Mutationen", "auf einzelne Basen unabhängig vom Merkmal", "auf erworbene Fertigkeiten der Nachkommen"], "answer": "auf den Phänotyp", "explanation": "Der Phänotyp entscheidet über den Fortpflanzungserfolg."},
+  {"question": "Lamarck nahm an, dass:", "options": ["erworbene Eigenschaften vererbt werden", "nur zufällige Mutationen zählen", "Arten unveränderlich sind", "Gene in der DNA liegen"], "answer": "erworbene Eigenschaften vererbt werden", "explanation": "Diese Vorstellung ist so nicht haltbar."},
+  {"question": "Die stabilisierende Selektion begünstigt:", "options": ["mittlere Merkmalsausprägungen", "ein Extrem", "beide Extreme", "zufällige Allele"], "answer": "mittlere Merkmalsausprägungen", "explanation": "Die Varianz nimmt ab."},
+  {"question": "Die disruptive Selektion begünstigt:", "options": ["beide Extreme einer Merkmalsverteilung", "nur den Mittelwert", "nur ein Extrem", "keine Merkmale"], "answer": "beide Extreme einer Merkmalsverteilung", "explanation": "Sie kann Aufspaltung fördern."},
+  {"question": "Der Gründereffekt tritt auf, wenn:", "options": ["wenige Individuen eine neue Population gründen", "eine Population sehr groß wird", "zwei Arten hybridisieren", "die Mutationsrate null ist"], "answer": "wenige Individuen eine neue Population gründen", "explanation": "Die Allelhäufigkeiten weichen zufällig ab."},
+  {"question": "Welches Gesetz beschreibt die Allelfrequenzen einer idealen Population?", "options": ["Hardy-Weinberg-Gesetz", "Ohmsches Gesetz", "Mendels Spaltungsregel allein", "Hagen-Poiseuille-Gesetz"], "answer": "Hardy-Weinberg-Gesetz", "explanation": "p² + 2pq + q² = 1."},
+  {"question": "Bei q = 0,3 ist nach Hardy-Weinberg der Anteil homozygot rezessiver Individuen:", "options": ["0,09", "0,3", "0,49", "0,42"], "answer": "0,09", "explanation": "q² = 0,09."},
+  {"question": "Ein Brückentier wie Archaeopteryx zeigt:", "options": ["Merkmale zweier Tiergruppen", "nur Merkmale heutiger Vögel", "keine Merkmale von Reptilien", "künstliche Züchtung"], "answer": "Merkmale zweier Tiergruppen", "explanation": "Reptilien- und Vogelmerkmale."}
 ]
