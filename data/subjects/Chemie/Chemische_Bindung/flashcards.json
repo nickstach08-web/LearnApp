@@ -1,0 +1,12 @@
+[
+  {"front": "Oktettregel?", "back": "Atome streben 8 Außenelektronen an (Ausnahme He: 2)."},
+  {"front": "Voraussetzung für Ionenbindung?", "back": "Große Elektronegativitätsdifferenz (meist Metall + Nichtmetall)."},
+  {"front": "Warum leiten Ionengitter in Schmelze oder Lösung den Strom?", "back": "Weil die Ionen dann beweglich sind."},
+  {"front": "Was ist Hybridisierung?", "back": "Mathematische Mischung von Atomorbitalen zu neuen Hybridorbitalen (sp, sp², sp³) mit bestimmter Geometrie."},
+  {"front": "VSEPR-Modell – Grundidee?", "back": "Elektronenpaare ordnen sich so an, dass ihr Abstand maximal wird."},
+  {"front": "Wasserstoffbrücke – Bedingung?", "back": "Wasserstoff an N, O oder F und ein freies Elektronenpaar an einem anderen N, O oder F."},
+  {"front": "Metallbindung – Modell?", "back": "Positive Atomrümpfe in einem delokalisierten Elektronengas."},
+  {"front": "Unterschied unpolare und polare Atombindung?", "back": "Unpolar: ΔEN ≈ 0. Polar: ΔEN > 0 → Teilladungen."},
+  {"front": "Warum ist Wasser gewinkelt?", "back": "Zwei Bindungs- und zwei freie Elektronenpaare am Sauerstoff → tetraedrische Anordnung, Molekül gewinkelt."},
+  {"front": "Gitterenergie?", "back": "Energie, die freigesetzt wird, wenn gasförmige Ionen ein Ionengitter bilden (Maß für Bindungsstärke)."}
+]

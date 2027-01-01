@@ -1,0 +1,12 @@
+[
+  {"question": "Allgemeine Formel der Alkene?", "options": ["CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙHₙ"], "answer": "CₙH₂ₙ", "explanation": "Eine Doppelbindung."},
+  {"question": "Welche Reaktion ist typisch für Alkane?", "options": ["radikalische Substitution", "elektrophile Addition", "nukleophile Substitution", "Veresterung"], "answer": "radikalische Substitution", "explanation": "z. B. Chlorierung."},
+  {"question": "Markownikow-Regel gilt für:", "options": ["elektrophile Addition an unsymmetrische Alkene", "radikalische Substitution", "aromatische Substitution", "Eliminierung"], "answer": "elektrophile Addition an unsymmetrische Alkene", "explanation": "H geht an das C mit mehr H-Atomen."},
+  {"question": "Benzol geht bevorzugt welche Reaktion ein?", "options": ["elektrophile Substitution", "elektrophile Addition", "radikalische Substitution", "Eliminierung"], "answer": "elektrophile Substitution", "explanation": "Wegen der Erhaltung des aromatischen Systems."},
+  {"question": "Bei der Polykondensation wird abgespalten:", "options": ["kleine Moleküle wie H₂O oder HCl", "nichts", "nur Radikale", "Elektronen"], "answer": "kleine Moleküle wie H₂O oder HCl", "explanation": "Unterschied zur Polymerisation."},
+  {"question": "Primäre Alkohole können oxidiert werden zu:", "options": ["Aldehyden und weiter zu Carbonsäuren", "nur Ketonen", "nur Alkenen", "nicht oxidierbar"], "answer": "Aldehyden und weiter zu Carbonsäuren", "explanation": "Sekundäre ergeben Ketone, tertiäre sind schwer oxidierbar."},
+  {"question": "Was ist PET?", "options": ["Polyester (Polykondensat)", "Polyethylen", "Polyamid", "Elastomer"], "answer": "Polyester (Polykondensat)", "explanation": "Polyethylenterephthalat."},
+  {"question": "Sₙ2-Reaktionen verlaufen unter:", "options": ["Inversion der Konfiguration", "Erhalt der Konfiguration", "Racemisierung", "ohne stereochemische Änderung"], "answer": "Inversion der Konfiguration", "explanation": "Rückseitenangriff."},
+  {"question": "Funktionelle Gruppe der Ester?", "options": ["–COOR", "–COOH", "–CHO", "–OH"], "answer": "–COOR", "explanation": "Carbonsäureester."},
+  {"question": "Aromatizität von Benzol beruht auf:", "options": ["delokalisierten π-Elektronen", "nur Einfachbindungen", "Ionen", "Wasserstoffbrücken"], "answer": "delokalisierten π-Elektronen", "explanation": "Sechs π-Elektronen im Ring."}
+]

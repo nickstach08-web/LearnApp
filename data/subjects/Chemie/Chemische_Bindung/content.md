@@ -1,45 +1,76 @@
 # Chemische Bindung
 
+Lehrplanbezug: Ionenbindung, Atombindung, Metallbindung, zwischenmolekulare Kräfte, Molekülgeometrie. Zentrales Basiskonzept der Chemie.
+
 ## 1. Oktettregel und Edelgaskonfiguration
 
-Atome streben die Elektronenkonfiguration der Edelgase an (8 Außenelektronen, Ausnahme He: 2).
+Atome streben die Elektronenkonfiguration der Edelgase an (8 Außenelektronen, Ausnahme Helium: 2). Möglichkeiten: Elektronenabgabe, -aufnahme oder -teilung.
 
 ## 2. Ionenbindung (heteropolare Bindung)
 
-- Zwischen Metallen und Nichtmetallen mit großer Elektronegativitätsdifferenz
+**Voraussetzung:** große Elektronegativitätsdifferenz (meist Metall + Nichtmetall).
+
 - Elektronenübergang → Kationen und Anionen
-- Starke elektrostatische Anziehung → Ionengitter
-- Eigenschaften: hohe Schmelzpunkte, leiten im geschmolzenen Zustand und in Lösung den Strom, oft spröde
+- Starke elektrostatische Anziehung → Ionengitter (Koordinationszahl)
+- Eigenschaften: hohe Schmelz- und Siedepunkte, spröde, leiten den Strom nur in Schmelze oder Lösung (bewegliche Ionen), oft wasserlöslich
 
-Beispiele: NaCl, MgO, CaF₂
+Beispiele: NaCl, MgO, CaF₂, Al₂O₃
 
-## 3. Kovalente Bindung (Atombindung / Elektronenpaarbindung)
+Gitterenergie: Maß für die Stärke der Ionenbindung (abhängig von Ladung und Abstand).
 
-- Zwischen Nichtmetallen
-- Gemeinsames Elektronenpaar
+## 3. Kovalente Bindung (Atombindung)
+
+**Voraussetzung:** ähnliche Elektronegativität (meist Nichtmetalle).
+
+- Gemeinsames Elektronenpaar (Bindungselektronenpaar)
 - Einfach-, Doppel-, Dreifachbindungen
-- Unpolare (gleiche EN) und polare (unterschiedliche EN) Bindungen
-- Moleküle oder Atomgitter (Diamant, Quarz)
+- Unpolar (ΔEN ≈ 0) oder polar (ΔEN > 0)
+- Lewis-Formeln / Valenzstrichformeln
+- Formalladungen und mesomere Grenzstrukturen
 
-**Lewis-Formeln** und **Valenzstrichformeln**
+**Molekülorbitaltheorie** (Überblick): bindende und antibindende Orbitale.
 
-**Hybridisierung** und VSEPR-Modell zur Vorhersage der Molekülgeometrie (Oberstufe / Leistungskurs).
+**Hybridisierung** (Oberstufe):
+- sp³ (Tetraeder, z. B. CH₄)
+- sp² (trigonal planar, z. B. C₂H₄)
+- sp (linear, z. B. C₂H₂)
+
+**VSEPR-Modell** (Valence Shell Electron Pair Repulsion):
+Elektronenpaare ordnen sich so an, dass der Abstand maximal wird → Vorhersage der Molekülgeometrie (linear, gewinkelt, trigonal planar, pyramidal, tetraedrisch, oktaedrisch …).
 
 ## 4. Metallbindung
 
-- Metallatome geben Valenzelektronen in ein gemeinsames Elektronengas ab („Elektronensee“)
-- Positive Atomrümpfe + delokalisierte Elektronen
-- Eigenschaften: Leitfähigkeit (Wärme und Strom), Verformbarkeit, metallischer Glanz
+- Metallatome geben Valenzelektronen in ein gemeinsames, delokalisiertes Elektronengas ab
+- Positive Atomrümpfe + bewegliche Elektronen
+- Eigenschaften: elektrische und thermische Leitfähigkeit, Verformbarkeit (Duktilität, Schmiedbarkeit), metallischer Glanz, variable Schmelzpunkte
 
-## 5. Zwischenmolekulare Kräfte
+Legierungen: Mischkristalle oder intermetallische Phasen.
 
-- Van-der-Waals-Kräfte (London-Dispersion)
-- Dipol-Dipol-Wechselwirkungen
-- Wasserstoffbrückenbindungen (besonders stark bei N, O, F)
+## 5. Zwischenmolekulare Wechselwirkungen
 
-Bedeutung für Siedepunkte, Löslichkeit, biologische Strukturen (DNA, Proteine).
+| Art                        | Ursache                              | Stärke          | Beispiel                  |
+|----------------------------|--------------------------------------|-----------------|---------------------------|
+| Van-der-Waals (London)     | momentane Dipole                     | schwach         | Edelgase, Kohlenwasserstoffe |
+| Dipol-Dipol                | permanente Dipole                    | mittel          | HCl, SO₂                  |
+| Wasserstoffbrücken         | H an N, O, F + freies Elektronenpaar | stark           | H₂O, HF, NH₃, DNA, Proteine |
 
-## 6. Elektronegativität und Bindungscharakter
+Wasserstoffbrücken erklären die anomalen Siedepunkte von Wasser, Ammoniak und Fluorwasserstoff sowie die Struktur von Proteinen und DNA.
 
-Je größer die EN-Differenz, desto ionischer der Charakter.  
-Übergänge sind fließend (polare Atombindung ↔ Ionenbindung).
+## 6. Bindungscharakter und Polarität
+
+Der Charakter einer Bindung liegt auf einem Kontinuum:
+- ΔEN = 0 → rein kovalent
+- ΔEN groß → ionisch
+- dazwischen → polar kovalent
+
+Polarität eines Moleküls hängt zusätzlich von der Geometrie ab (Dipolmoment).
+
+## 7. Typische Prüfungsaufgaben
+
+**Aufgabe 1:** Erkläre mit Lewis-Formeln und VSEPR die Struktur von H₂O, NH₃ und CO₂.
+
+**Aufgabe 2:** Warum leitet festes NaCl keinen Strom, die Schmelze aber sehr gut?
+
+**Aufgabe 3:** Warum hat Wasser einen deutlich höheren Siedepunkt als H₂S?
+
+**Aufgabe 4:** Vergleiche Ionenbindung, Atombindung und Metallbindung hinsichtlich Bildungsweise und Eigenschaften.

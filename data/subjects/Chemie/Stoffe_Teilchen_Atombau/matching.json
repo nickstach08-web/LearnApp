@@ -1,21 +1,13 @@
 {
-  "title": "Zuordnen",
+  "title": "Atombau und PSE – Zuordnen",
   "pairs": [
-    {
-      "term": "Proton",
-      "definition": "positiv geladen"
-    },
-    {
-      "term": "Elektron",
-      "definition": "negativ geladen"
-    },
-    {
-      "term": "Neutron",
-      "definition": "ungeladen"
-    },
-    {
-      "term": "Atomkern",
-      "definition": "Protonen und Neutronen"
-    }
+    {"term": "Ordnungszahl Z", "definition": "Anzahl der Protonen"},
+    {"term": "Massenzahl A", "definition": "Protonen + Neutronen"},
+    {"term": "Isotope", "definition": "gleiche Protonenzahl, unterschiedliche Neutronenzahl"},
+    {"term": "Valenzelektronen", "definition": "Außenelektronen, bestimmen chemische Eigenschaften"},
+    {"term": "Pauli-Prinzip", "definition": "max. 2 Elektronen pro Orbital mit gegensätzlichem Spin"},
+    {"term": "Hundsche Regel", "definition": "Orbitale gleicher Energie zuerst einfach besetzen"},
+    {"term": "Elektronegativität", "definition": "Bestrebung, Bindungselektronen anzuziehen"},
+    {"term": "Edelgase", "definition": "volle Außenschale, besonders stabil"}
   ]
 }

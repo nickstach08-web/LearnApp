@@ -1,0 +1,13 @@
+{
+  "title": "Säuren und Basen – Zuordnen",
+  "pairs": [
+    {"term": "Brønsted-Säure", "definition": "Protonendonator"},
+    {"term": "Brønsted-Base", "definition": "Protonenakzeptor"},
+    {"term": "pH-Wert", "definition": "–log c(H₃O⁺)"},
+    {"term": "Puffer", "definition": "stabilisiert den pH-Wert"},
+    {"term": "korrespondierendes Paar", "definition": "unterscheidet sich um ein Proton"},
+    {"term": "Ampholyt", "definition": "kann Säure und Base sein"},
+    {"term": "Äquivalenzpunkt", "definition": "äquivalente Mengen Säure und Base"},
+    {"term": "pKₛ", "definition": "Maß für die Säurestärke"}
+  ]
+}

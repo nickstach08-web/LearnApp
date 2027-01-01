@@ -1,0 +1,12 @@
+[
+  {"front": "Massenwirkungsgesetz?", "back": "K_c = (c_C^c · c_D^d) / (c_A^a · c_B^b)"},
+  {"front": "Prinzip von Le Chatelier?", "back": "Ein System im Gleichgewicht weicht einer äußeren Störung so aus, dass die Störung vermindert wird."},
+  {"front": "Einfluss eines Katalysators auf K?", "back": "Kein Einfluss auf die Lage des Gleichgewichts, nur auf die Einstellungsgeschwindigkeit."},
+  {"front": "ΔG < 0 bedeutet?", "back": "Die Reaktion ist spontan (exergonisch)."},
+  {"front": "ΔG = ΔH – TΔS – Bedeutung?", "back": "Freie Enthalpie entscheidet über die Spontaneität."},
+  {"front": "RGT-Regel?", "back": "Temperaturerhöhung um 10 °C beschleunigt die Reaktion näherungsweise um den Faktor 2–3."},
+  {"front": "Aktivierungsenergie?", "back": "Mindestenergie, die Stoßpartner haben müssen, damit eine Reaktion stattfindet."},
+  {"front": "Exotherm + Temperaturerhöhung?", "back": "Gleichgewicht verschiebt sich zu den Edukten (Le Chatelier)."},
+  {"front": "Wann ist ΔS positiv?", "back": "Wenn die Unordnung zunimmt (z. B. mehr Gasmoleküle, Phasenübergang fest → gasförmig)."},
+  {"front": "Zusammenhang ΔG° und K?", "back": "ΔG° = –RT ln K"}
+]

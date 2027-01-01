@@ -1,0 +1,12 @@
+[
+  {"question": "Was passiert bei einer Oxidation?", "options": ["Elektronenabgabe", "Elektronenaufnahme", "Protonenabgabe", "Neutronenabgabe"], "answer": "Elektronenabgabe", "explanation": "Oxidationszahl steigt."},
+  {"question": "Oxidationszahl von Sauerstoff in den meisten Verbindungen?", "options": ["–2", "–1", "+2", "0"], "answer": "–2", "explanation": "Ausnahmen: Peroxide, OF₂."},
+  {"question": "In einer galvanischen Zelle findet an der Anode statt:", "options": ["Oxidation", "Reduktion", "Neutralisation", "Fällung"], "answer": "Oxidation", "explanation": "Elektronen fließen von der Anode zur Kathode."},
+  {"question": "Standardpotenzial der Wasserstoffelektrode?", "options": ["0 V", "+1 V", "–1 V", "+0,76 V"], "answer": "0 V", "explanation": "Willkürlich festgelegter Bezugspunkt."},
+  {"question": "Was beschreibt die Nernst-Gleichung?", "options": ["Konzentrationsabhängigkeit des Elektrodenpotenzials", "Aktivierungsenergie", "pH-Wert", "Gitterenergie"], "answer": "Konzentrationsabhängigkeit des Elektrodenpotenzials", "explanation": "E = E° + (0,059 V/z) · log(cOx/cRed)."},
+  {"question": "Bei der Elektrolyse ist die Anode:", "options": ["der positive Pol", "der negative Pol", "immer aus Kupfer", "ortsunabhängig"], "answer": "der positive Pol", "explanation": "Hier findet die Oxidation statt."},
+  {"question": "Daniell-Element besteht aus:", "options": ["Zink- und Kupferelektrode", "Eisen und Kohle", "Lithium und Graphit", "Natrium und Chlor"], "answer": "Zink- und Kupferelektrode", "explanation": "Klassisches Beispiel einer galvanischen Zelle."},
+  {"question": "Was ist eine Opferanode?", "options": ["unedleres Metall zum kathodischen Schutz", "edelstes Metall", "Katalysator", "Indikator"], "answer": "unedleres Metall zum kathodischen Schutz", "explanation": "Wird bevorzugt oxidiert."},
+  {"question": "Rosten von Eisen ist:", "options": ["eine elektrochemische Korrosion", "eine Säure-Base-Reaktion", "eine Fällung", "eine Substitution"], "answer": "eine elektrochemische Korrosion", "explanation": "Lokallemente mit Sauerstoff und Wasser."},
+  {"question": "In der Spannungsreihe stehen edle Metalle:", "options": ["rechts / bei positiven Potenzialen", "links / bei negativen Potenzialen", "in der Mitte", "nicht in der Reihe"], "answer": "rechts / bei positiven Potenzialen", "explanation": "Je positiver, desto edler."}
+]

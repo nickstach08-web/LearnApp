@@ -1,0 +1,13 @@
+{
+  "title": "Stöchiometrie – Zuordnen",
+  "pairs": [
+    {"term": "Stoffmenge n", "definition": "Angabe der Teilchenanzahl in mol"},
+    {"term": "Molare Masse M", "definition": "Masse pro Stoffmenge (g/mol)"},
+    {"term": "Konzentration c", "definition": "Stoffmenge pro Volumen (mol/L)"},
+    {"term": "Avogadro-Konstante", "definition": "6,022 · 10²³ mol⁻¹"},
+    {"term": "begrenzendes Edukt", "definition": "bestimmt die maximale Produktmenge"},
+    {"term": "exotherm", "definition": "ΔH < 0, Wärme wird freigesetzt"},
+    {"term": "Katalysator", "definition": "senkt Aktivierungsenergie"},
+    {"term": "Normvolumen", "definition": "22,4 L pro mol Gas"}
+  ]
+}

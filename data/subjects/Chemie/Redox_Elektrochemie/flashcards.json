@@ -1,0 +1,12 @@
+[
+  {"front": "Oxidation / Reduktion?", "back": "Oxidation = Elektronenabgabe. Reduktion = Elektronenaufnahme."},
+  {"front": "Oxidator / Reduktor?", "back": "Oxidator wird selbst reduziert. Reduktor wird selbst oxidiert."},
+  {"front": "Oxidationszahl von elementarem Stoff?", "back": "Immer 0."},
+  {"front": "Standardwasserstoffelektrode?", "back": "E° = 0 V, Bezugspunkt der Spannungsreihe."},
+  {"front": "Wie berechnet man E° der Zelle?", "back": "E°(Kathode) – E°(Anode) bzw. Reduktion + Oxidation."},
+  {"front": "Anode in galvanischer Zelle?", "back": "Ort der Oxidation (negativer Pol)."},
+  {"front": "Anode bei der Elektrolyse?", "back": "Ort der Oxidation (positiver Pol)."},
+  {"front": "Nernst-Gleichung – wozu?", "back": "Berechnung des Potenzials in Abhängigkeit von den Konzentrationen."},
+  {"front": "Was ist Korrosion?", "back": "Elektrochemische Zerstörung von Metallen (z. B. Rosten)."},
+  {"front": "Opferanode?", "back": "Unedleres Metall, das bevorzugt oxidiert wird und das zu schützende Metall kathodisch schützt."}
+]

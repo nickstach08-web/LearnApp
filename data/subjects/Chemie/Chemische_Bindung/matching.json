@@ -1,0 +1,13 @@
+{
+  "title": "Chemische Bindung – Zuordnen",
+  "pairs": [
+    {"term": "Ionenbindung", "definition": "Elektronenübergang, Ionengitter"},
+    {"term": "Atombindung", "definition": "gemeinsames Elektronenpaar"},
+    {"term": "Metallbindung", "definition": "delokalisiertes Elektronengas"},
+    {"term": "Wasserstoffbrücke", "definition": "H an N/O/F + freies Elektronenpaar"},
+    {"term": "VSEPR", "definition": "Vorhersage der Molekülgeometrie"},
+    {"term": "Hybridisierung", "definition": "Mischung von Atomorbitalen"},
+    {"term": "Gitterenergie", "definition": "Stabilität eines Ionengitters"},
+    {"term": "Dipol-Dipol", "definition": "Wechselwirkung permanenter Dipole"}
+  ]
+}

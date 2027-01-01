@@ -1,0 +1,12 @@
+[
+  {"front": "Brønsted-Säure / -Base?", "back": "Säure = Protonendonator, Base = Protonenakzeptor."},
+  {"front": "Korrespondierendes Säure-Base-Paar?", "back": "Unterscheiden sich nur um ein Proton (z. B. HCl / Cl⁻)."},
+  {"front": "pH-Definition?", "back": "pH = –log c(H₃O⁺) (Näherung)."},
+  {"front": "pH + pOH = ?", "back": "14 (bei 25 °C)."},
+  {"front": "Starke vs. schwache Säure?", "back": "Stark: vollständige Protolyse. Schwach: unvollständige Protolyse, Gleichgewicht."},
+  {"front": "Henderson-Hasselbalch-Gleichung?", "back": "pH = pKₛ + log (c(Base)/c(Säure))"},
+  {"front": "Was ist ein Puffer?", "back": "Mischung aus schwacher Säure und korrespondierender Base, stabilisiert den pH-Wert."},
+  {"front": "Äquivalenzpunkt einer Titration?", "back": "Punkt, an dem Säure und Base in äquivalenten Mengen vorliegen."},
+  {"front": "Ampholyt?", "back": "Stoff, der sowohl als Säure als auch als Base reagieren kann (z. B. H₂O, HCO₃⁻)."},
+  {"front": "Warum ist der pKₛ-Wert bei starken Säuren klein?", "back": "Weil Kₛ groß ist (vollständige Protolyse) → –log davon ist klein."}
+]

@@ -1,0 +1,13 @@
+{
+  "title": "Organische Chemie – Zuordnen",
+  "pairs": [
+    {"term": "Alkane", "definition": "gesättigte Kohlenwasserstoffe"},
+    {"term": "Alkene", "definition": "C=C-Doppelbindung"},
+    {"term": "Aromaten", "definition": "delokalisiertes π-System"},
+    {"term": "radikalische Substitution", "definition": "typisch für Alkane"},
+    {"term": "elektrophile Addition", "definition": "typisch für Alkene"},
+    {"term": "Polymerisation", "definition": "ohne Abspaltung kleiner Moleküle"},
+    {"term": "Polykondensation", "definition": "unter Abspaltung von H₂O o. Ä."},
+    {"term": "Markownikow-Regel", "definition": "Regioselektivität der Addition"}
+  ]
+}

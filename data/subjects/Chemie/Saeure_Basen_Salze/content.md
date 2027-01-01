@@ -1,39 +1,90 @@
 # Säuren, Basen und Salze
 
-## 1. Definitionen
+Lehrplanbezug: Säure-Base-Theorien, pH-Wert, Neutralisation, Titration, Puffer, Salze. Eines der zentralen Themen der Qualifikationsphase.
 
-- **Arrhenius**: Säuren geben H⁺ ab, Basen geben OH⁻ ab
-- **Brønsted-Lowry**: Säuren sind Protonendonatoren, Basen Protonenakzeptoren
-- **Lewis**: Elektronenpaarakzeptor / -donator (erweitert)
+## 1. Historische und moderne Definitionen
 
-## 2. Wichtige Säuren und Basen
+**Arrhenius** (1887):
+- Säuren geben in Wasser H⁺ ab
+- Basen geben in Wasser OH⁻ ab
 
-- Starke Säuren: HCl, H₂SO₄, HNO₃
-- Schwache Säuren: CH₃COOH, H₂CO₃
-- Starke Basen: NaOH, KOH
-- Schwache Basen: NH₃
+**Brønsted-Lowry** (1923) – heute Standard:
+- Säure = Protonendonator
+- Base = Protonenakzeptor
+- Säure-Base-Reaktion = Protonenübergang
+- Korrespondierende Säure-Base-Paare
 
-## 3. pH-Wert
+**Lewis** (Überblick): Elektronenpaar-Akzeptor (Säure) / -Donator (Base)
 
-\[
-\mathrm{pH} = -\log_{10} [H_3O^+]
-\]
+## 2. Protolyse und korrespondierende Paare
 
-- pH < 7 sauer, pH = 7 neutral, pH > 7 basisch
-- pOH und Zusammenhang \( \mathrm{pH} + \mathrm{pOH} = 14 \) (bei 25 °C)
+Beispiel:
+\[ \mathrm{HCl + H_2O \rightleftharpoons H_3O^+ + Cl^-} \]
+- HCl / Cl⁻ und H₃O⁺ / H₂O sind korrespondierende Paare
 
-## 4. Neutralisation
+Ampholyte: Stoffe, die sowohl als Säure als auch als Base reagieren können (z. B. H₂O, HCO₃⁻, HSO₄⁻).
 
-Säure + Base → Salz + Wasser
+## 3. Starke und schwache Säuren/Basen
 
-Titration zur Konzentrationsbestimmung.
+- **Stark**: praktisch vollständige Protolyse (HCl, HNO₃, H₂SO₄, NaOH, KOH)
+- **Schwach**: unvollständige Protolyse, Gleichgewicht liegt links (CH₃COOH, H₂CO₃, NH₃)
 
-## 5. Salze
+Säurekonstante \(K_s\) bzw. \(pK_s = -\log K_s\):
+- kleine \(pK_s\) → starke Säure
+- große \(pK_s\) → schwache Säure
 
-Ionenverbindungen aus Kation und Anion.
-- Herstellung: Neutralisation, Umsetzung, direkte Synthese
-- Löslichkeit und Fällungsreaktionen
+Analog Basenkonstante \(K_b\) und \(pK_b\).
+Es gilt: \(pK_s + pK_b = 14\) (bei 25 °C für korrespondierende Paare in Wasser).
 
-## 6. Puffersysteme (Überblick)
+## 4. pH-Wert und pOH
 
-Widerstehen pH-Änderungen (wichtig in der Biologie und Technik).
+\[ \mathrm{pH} = -\log a(\mathrm{H_3O^+}) \approx -\log c(\mathrm{H_3O^+}) \]
+\[ \mathrm{pOH} = -\log c(\mathrm{OH^-}) \]
+\[ \mathrm{pH} + \mathrm{pOH} = 14 \] (bei 25 °C)
+
+- pH < 7 sauer
+- pH = 7 neutral
+- pH > 7 basisch
+
+Berechnung:
+- starke Säuren/Basen: direkt aus der Konzentration
+- schwache Säuren: Näherung \( c(\mathrm{H_3O^+}) \approx \sqrt{K_s \cdot c_0} \)
+
+## 5. Neutralisation und Titration
+
+Neutralisation:
+\[ \mathrm{H_3O^+ + OH^- \rightarrow 2\,H_2O} \]
+
+Titration: quantitative Bestimmung der Konzentration einer Säure oder Base.
+
+- Maßlösung bekannter Konzentration
+- Indikator oder pH-Meter
+- Äquivalenzpunkt
+- Titrationskurven (starke/starke, starke/schwache, …)
+
+## 6. Puffersysteme
+
+Puffer = Mischung aus schwacher Säure und ihrer korrespondierenden Base (oder umgekehrt).
+
+Eigenschaften:
+- halten den pH-Wert bei Zugabe von H₃O⁺ oder OH⁻ annähernd konstant
+- Henderson-Hasselbalch-Gleichung:
+\[ \mathrm{pH} = pK_s + \log \frac{c(\mathrm{Base})}{c(\mathrm{Säure})} \]
+
+Wichtige Puffer: Essigsäure/Acetat, Kohlenstoffsäure/Hydrogencarbonat (Blut!), Ammoniak/Ammonium.
+
+## 7. Salze
+
+Entstehen bei Neutralisation oder anderen Reaktionen.
+- neutrale, saure oder basische Reaktion in Wasser (Hydrolyse)
+- Löslichkeit (Löslichkeitsprodukt \(K_L\))
+
+## 8. Typische Prüfungsaufgaben
+
+**Aufgabe 1:** Berechne den pH-Wert einer 0,01-molaren HCl-Lösung und einer 0,01-molaren Essigsäure (\(pK_s = 4,76\)).
+
+**Aufgabe 2:** Erkläre die Wirkungsweise eines Essigsäure/Acetat-Puffers.
+
+**Aufgabe 3:** Skizziere die Titrationskurve von starker Säure mit starker Base und markiere den Äquivalenzpunkt.
+
+**Aufgabe 4:** Warum reagiert eine Lösung von Na₂CO₃ basisch?

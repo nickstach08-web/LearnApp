@@ -1,0 +1,12 @@
+[
+  {"front": "Was ist die Stoffmenge n?", "back": "n = N / N_A (Einheit: mol). Maß für die Teilchenanzahl."},
+  {"front": "Avogadro-Konstante?", "back": "6,022 · 10²³ mol⁻¹"},
+  {"front": "Formel für Stoffmengenkonzentration?", "back": "c = n / V (mol/L)"},
+  {"front": "Verdünnungsformel?", "back": "c₁ · V₁ = c₂ · V₂"},
+  {"front": "Was bedeutet „begrenzendes Edukt“?", "back": "Das Edukt, das zuerst verbraucht wird und damit die maximale Produktmenge bestimmt."},
+  {"front": "Normvolumen von 1 mol Gas?", "back": "ca. 22,4 L (bei 0 °C und 1,013 bar)"},
+  {"front": "Exotherm vs. endotherm?", "back": "Exotherm: ΔH < 0 (Wärme abgegeben). Endotherm: ΔH > 0 (Wärme aufgenommen)."},
+  {"front": "Was leistet ein Katalysator?", "back": "Senkt die Aktivierungsenergie, wird selbst nicht verbraucht."},
+  {"front": "Erhaltungssätze bei chemischen Reaktionen?", "back": "Masse, Atome (Art und Anzahl), Ladung."},
+  {"front": "Molare Masse M?", "back": "M = m / n (g/mol). Numerisch gleich der relativen Atom- bzw. Molekülmasse."}
+]

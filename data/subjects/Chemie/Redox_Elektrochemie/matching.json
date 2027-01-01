@@ -1,0 +1,13 @@
+{
+  "title": "Redox und Elektrochemie – Zuordnen",
+  "pairs": [
+    {"term": "Oxidation", "definition": "Elektronenabgabe"},
+    {"term": "Reduktion", "definition": "Elektronenaufnahme"},
+    {"term": "Oxidator", "definition": "wird selbst reduziert"},
+    {"term": "Anode (galvanisch)", "definition": "Ort der Oxidation"},
+    {"term": "Kathode (galvanisch)", "definition": "Ort der Reduktion"},
+    {"term": "Spannungsreihe", "definition": "Ordnung nach Standardpotenzialen"},
+    {"term": "Elektrolyse", "definition": "erzwungene Redoxreaktion"},
+    {"term": "Opferanode", "definition": "kathodischer Korrosionsschutz"}
+  ]
+}

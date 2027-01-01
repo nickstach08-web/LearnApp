@@ -1,0 +1,13 @@
+{
+  "title": "Gleichgewicht, Kinetik, Energetik – Zuordnen",
+  "pairs": [
+    {"term": "Massenwirkungsgesetz", "definition": "beschreibt die Gleichgewichtslage"},
+    {"term": "Le Chatelier", "definition": "Ausweichen vor äußeren Störungen"},
+    {"term": "Aktivierungsenergie", "definition": "Mindestenergie für einen erfolgreichen Stoß"},
+    {"term": "Katalysator", "definition": "senkt E_A, ändert K nicht"},
+    {"term": "ΔG < 0", "definition": "spontane Reaktion"},
+    {"term": "ΔH < 0", "definition": "exotherme Reaktion"},
+    {"term": "Entropie S", "definition": "Maß für Unordnung"},
+    {"term": "RGT-Regel", "definition": "Temperaturabhängigkeit der Geschwindigkeit"}
+  ]
+}

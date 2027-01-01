@@ -1,0 +1,12 @@
+[
+  {"front": "Allgemeine Formel der Alkane?", "back": "CₙH₂ₙ₊₂"},
+  {"front": "Was ist eine radikalische Substitution?", "back": "Reaktion von Alkanen mit Halogenen über Radikale (Start, Kette, Abbruch)."},
+  {"front": "Markownikow-Regel?", "back": "Bei der Addition an unsymmetrische Alkene geht der elektrophile Teil an das wasserstoffreichere C-Atom."},
+  {"front": "Warum ist Benzol so stabil?", "back": "Delokalisiertes π-Elektronensystem (Aromatizität)."},
+  {"front": "Elektrophile aromatische Substitution – Beispiele?", "back": "Nitrierung, Sulfonierung, Halogenierung, Friedel-Crafts-Alkylierung/Acylierung."},
+  {"front": "Unterschied Polymerisation und Polykondensation?", "back": "Polymerisation: ohne Abspaltung. Polykondensation: unter Abspaltung kleiner Moleküle (H₂O, HCl …)."},
+  {"front": "Funktionelle Gruppe der Carbonsäuren?", "back": "–COOH (Carboxygruppe)"},
+  {"front": "Was entsteht bei der Oxidation primärer Alkohole?", "back": "Zuerst Aldehyde, dann Carbonsäuren."},
+  {"front": "Sₙ2-Reaktion – Merkmale?", "back": "Bimolekular, Rückseitenangriff, Inversion der Konfiguration, bevorzugt bei primären Substraten."},
+  {"front": "Thermoplaste vs. Duroplaste?", "back": "Thermoplaste: schmelzbar, wiederverformbar. Duroplaste: vernetzt, nicht schmelzbar."}
+]

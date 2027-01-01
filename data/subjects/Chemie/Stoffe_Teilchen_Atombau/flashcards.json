@@ -1,18 +1,12 @@
 [
-  {
-    "front": "Ladung eines Protons",
-    "back": "positiv"
-  },
-  {
-    "front": "Was sind Isotope?",
-    "back": "Atome mit gleicher Protonenzahl, aber verschiedener Neutronenzahl"
-  },
-  {
-    "front": "Was gibt die Ordnungszahl an?",
-    "back": "Die Anzahl der Protonen"
-  },
-  {
-    "front": "Wo befinden sich die Elektronen?",
-    "back": "In der Atomhülle"
-  }
+  {"front": "Unterschied Reinstoff und Gemisch?", "back": "Reinstoff: feste Zusammensetzung (Element oder Verbindung). Gemisch: variable Zusammensetzung, physikalisch trennbar."},
+  {"front": "Was ist die Ordnungszahl Z?", "back": "Anzahl der Protonen im Kern = Anzahl der Elektronen im neutralen Atom."},
+  {"front": "Was sind Isotope?", "back": "Atome mit gleicher Ordnungszahl, aber unterschiedlicher Neutronenzahl (und damit Massenzahl)."},
+  {"front": "Rutherfordscher Streuversuch – Ergebnis?", "back": "Atom ist fast leer, positive Ladung und Masse sind im sehr kleinen Kern konzentriert."},
+  {"front": "Trend der Elektronegativität im PSE?", "back": "Nimmt in der Periode von links nach rechts zu, in der Gruppe von oben nach unten ab."},
+  {"front": "Maximale Elektronenzahl in einer Schale?", "back": "2n² (n = Hauptquantenzahl)."},
+  {"front": "Pauli-Prinzip?", "back": "In einem Orbital maximal zwei Elektronen mit gegensätzlichem Spin."},
+  {"front": "Hundsche Regel?", "back": "Orbitale gleicher Energie werden zuerst einfach und parallel besetzt."},
+  {"front": "Unterschied Haupt- und Nebengruppenelemente?", "back": "Hauptgruppen: s- und p-Block. Nebengruppen: d-Block (Übergangsmetalle)."},
+  {"front": "Warum sind Edelgase so stabil?", "back": "Voll besetzte Außenschale (Oktett bzw. Duplett bei He)."}
 ]
