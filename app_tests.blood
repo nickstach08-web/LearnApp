@@ -5,7 +5,7 @@ fn all_themes() -> Vec<Theme> needs { std.sys.Fs } { load("data/subjects") }
 test "every theme loads, and every tab can be used" {
     provide { std.sys.Host } {
         let themes = all_themes()
-        assert themes.len() == 34
+        assert themes.len() == 52
         for t in themes { assert t.problem.is_empty() }
         let s = State.new(move themes, 7, "")
         for i in 0..s.themes.len() {

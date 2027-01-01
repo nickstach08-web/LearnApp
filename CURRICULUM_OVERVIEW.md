@@ -10,18 +10,20 @@ Last reviewed: 2027-01-01
 |------------------------|--------|--------------------------------|-----------------------------------------|-------|
 | Mathematik             | 8      | full (gA + eA + extensions)    | all 8 + Practice tab                     | strongest |
 | Chemie                 | 7      | good coverage                  | all 7                                   | solid |
-| Geschichte             | 7      | good coverage                  | all 7                                   | solid |
+| Geschichte             | 7      | notes for all themes           | 2 complete                              | 5 have placeholders |
 | Biologie               | 5      | core themes present            | all 5                                   | solid |
 | Physik                 | 4      | core themes present            | all 4                                   | solid |
 | Informatik             | 3      | core themes present            | all 3                                   | good |
-| English                | 3      | core themes present            | all 3                                   | good |
-| Sport                  | 3      | core themes present            | all 3                                   | good |
-| Theater                | 3      | core themes present            | all 3                                   | good |
-| Philosophie            | 2      | overview                       | both                                    | expandable |
-| Wirtschaft / Politik   | 2      | overview                       | both                                    | expandable |
-| Deutsch                | 1      | overview                       | yes                                     | expandable |
+| English                | 3      | short outlines                 | all 3                                   | expandable |
+| Sport                  | 3      | short outlines                 | all 3                                   | expandable |
+| Theater                | 3      | short outlines                 | all 3                                   | expandable |
+| Philosophie            | 3      | overview                       | all 3                                   | expandable |
+| Wirtschaft / Politik   | 3      | overview                       | all 3                                   | expandable |
+| Deutsch                | 3      | overview                       | all 3                                   | expandable |
 
-**Total: 12 subjects · 48 themes · nearly all with complete interactive sets.**
+**Total: 12 subjects · 52 themes.**
+
+Placeholder flashcards, quiz and matching: Antike, Mittelalter, Aufklärung und Französische Revolution, Industrialisierung und Nationalismus, and Kalter Krieg und Deutsche Teilung.
 
 ## Mathematik – coverage of Fachanforderungen
 
@@ -110,16 +112,20 @@ Cardano, Ferrari, complex numbers, determinants, mapping & transition matrices, 
 - Inszenierung und Analyse  
 - Theatergeschichte  
 
-### Philosophie (2)
+### Philosophie (3)
 - Erkenntnistheorie  
-- Ethik  
+- Ethik
+- Wichtige Denker  
 
-### Wirtschaft / Politik (2)
+### Wirtschaft / Politik (3)
 - Demokratie und Politiksystem  
-- Wirtschaftsordnung und Märkte  
+- Wirtschaftsordnung und Märkte
+- Wirtschaftspolitik und Nachhaltigkeit  
 
-### Deutsch (1)
-- Literatur-Epochen  
+### Deutsch (3)
+- Literatur-Epochen
+- Textanalyse-Methoden
+- Wichtige Werke und Deutungen  
 
 ## Possible future expansions
 
@@ -129,7 +135,7 @@ These themes are common in SH Abitur courses but not yet present:
 - **Biologie:** Humanbiologie, Neurobiologie und Verhalten  
 - **Philosophie:** Politische Philosophie, Anthropologie und Menschenbild  
 - **Wirtschaft/Politik:** Internationale Beziehungen, Soziale Sicherung und Gerechtigkeit  
-- **Deutsch:** Grammatik und Rechtschreibung, Textanalyse und Schreiben, Sprache und Kommunikation  
+- **Deutsch:** Grammatik und Rechtschreibung, Schreiben, Sprache und Kommunikation  
 - **Informatik:** Netze, Theoretische Informatik / Kryptographie  
 
 ## Still open / technical limitations

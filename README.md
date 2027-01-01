@@ -10,7 +10,7 @@ Written in Blood. Fully offline — no browser, no server.
 
 - Structured notes per theme (`content.md`)
 - Flashcards with progress tracking
-- Multiple-choice quizzes (random rounds)
+- Multiple-choice quizzes (up to 10 random questions per round)
 - Matching exercises
 - Practice tab for Mathematik (generated tasks)
 - LaTeX support for formulas
@@ -50,18 +50,20 @@ Learned flashcards are stored in progress.txt.
 |----------------------|--------|---------------------------------------------------------|
 | Mathematik           | 8      | all 8 + Practice tab                                     |
 | Chemie               | 7      | all 7                                                   |
-| Geschichte           | 7      | all 7                                                   |
+| Geschichte           | 7      | 2 complete, 5 with placeholders                         |
 | Biologie             | 5      | all 5                                                   |
 | Physik               | 4      | all 4                                                   |
 | Informatik           | 3      | all 3                                                   |
 | English              | 3      | all 3                                                   |
 | Sport                | 3      | all 3                                                   |
 | Theater              | 3      | all 3                                                   |
-| Philosophie          | 2      | both                                                    |
-| Wirtschaft / Politik | 2      | both                                                    |
-| Deutsch              | 1      | yes                                                     |
+| Philosophie          | 3      | all 3                                                   |
+| Wirtschaft / Politik | 3      | all 3                                                   |
+| Deutsch              | 3      | all 3                                                   |
 
-**Total: 12 subjects, 48 themes** — almost all with complete interactive sets.
+**Total: 12 subjects, 52 themes.**
+
+Known gap: in Antike, Mittelalter, Aufklärung und Französische Revolution, Industrialisierung und Nationalismus, and Kalter Krieg und Deutsche Teilung, the flashcards, quiz and matching are still placeholders (the notes are there).
 
 See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 
@@ -129,13 +131,17 @@ See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 ### Philosophie themes
 - Erkenntnistheorie
 - Ethik
+- Wichtige Denker
 
 ### Wirtschaft / Politik themes
 - Demokratie und Politiksystem
 - Wirtschaftsordnung und Märkte
+- Wirtschaftspolitik und Nachhaltigkeit
 
 ### Deutsch themes
 - Literatur-Epochen
+- Textanalyse-Methoden
+- Wichtige Werke und Deutungen
 
 ## Not carried over from the earlier Python/Streamlit version
 
