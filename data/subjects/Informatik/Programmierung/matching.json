@@ -1,0 +1,13 @@
+{
+  "title": "Programmierung / OOP – Zuordnen",
+  "pairs": [
+    {"term": "Klasse", "definition": "Bauplan für Objekte"},
+    {"term": "Objekt", "definition": "Instanz einer Klasse"},
+    {"term": "Kapselung", "definition": "Datenverbergung"},
+    {"term": "Vererbung", "definition": "is-a-Beziehung"},
+    {"term": "Polymorphie", "definition": "gleiche Schnittstelle, unterschiedliches Verhalten"},
+    {"term": "Konstruktor", "definition": "Initialisierung eines Objekts"},
+    {"term": "Rekursion", "definition": "Selbstaufruf mit Abbruchbedingung"},
+    {"term": "Overriding", "definition": "Neudefinition einer geerbten Methode"}
+  ]
+}

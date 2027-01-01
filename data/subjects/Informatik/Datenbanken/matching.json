@@ -1,0 +1,13 @@
+{
+  "title": "Datenbanken – Begriffe zuordnen",
+  "pairs": [
+    {"term": "atomare Werte", "definition": "unteilbare Attributwerte (1NF)"},
+    {"term": "funktionale Abhängigkeit", "definition": "A → B (zu jedem A genau ein B)"},
+    {"term": "1NF", "definition": "nur atomare Werte"},
+    {"term": "2NF", "definition": "volle funktionale Abhängigkeit vom Schlüssel"},
+    {"term": "3NF", "definition": "keine transitiven Abhängigkeiten"},
+    {"term": "Primärschlüssel", "definition": "eindeutige Identifikation eines Tupels"},
+    {"term": "Fremdschlüssel", "definition": "Verweis auf Primärschlüssel"},
+    {"term": "Anomalie", "definition": "Problem durch Redundanz (Einfügen/Ändern/Löschen)"}
+  ]
+}

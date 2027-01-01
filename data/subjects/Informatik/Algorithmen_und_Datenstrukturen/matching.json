@@ -1,0 +1,13 @@
+{
+  "title": "Datenstrukturen und Algorithmen",
+  "pairs": [
+    {"term": "Stack", "definition": "LIFO – Last In First Out"},
+    {"term": "Queue", "definition": "FIFO – First In First Out"},
+    {"term": "Array", "definition": "direkter Indexzugriff O(1)"},
+    {"term": "verkettete Liste", "definition": "effizientes Einfügen/Löschen"},
+    {"term": "binäre Suche", "definition": "O(log n), sortierte Daten"},
+    {"term": "Quicksort", "definition": "durchschnittlich O(n log n)"},
+    {"term": "Mergesort", "definition": "stabil, immer O(n log n)"},
+    {"term": "binärer Suchbaum", "definition": "links kleiner, rechts größer"}
+  ]
+}

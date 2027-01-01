@@ -1,0 +1,12 @@
+[
+  {"front": "Stack – Prinzip und Operationen?", "back": "LIFO (Last In – First Out). Operationen: push, pop, top/peek."},
+  {"front": "Queue – Prinzip und Operationen?", "back": "FIFO (First In – First Out). Operationen: enqueue, dequeue."},
+  {"front": "Vorteil von Arrays?", "back": "Direkter Zugriff über Index in O(1)."},
+  {"front": "Nachteil von Arrays (klassisch)?", "back": "Feste Größe; Einfügen/Löschen in der Mitte aufwendig."},
+  {"front": "Vorteil verketteter Listen?", "back": "Einfügen und Löschen an bekannter Position effizient möglich."},
+  {"front": "Binäre Suche – Voraussetzung und Komplexität?", "back": "Daten müssen sortiert sein. O(log n)."},
+  {"front": "Worst-Case von Quicksort?", "back": "O(n²) – bei ungünstiger Pivotwahl (z. B. bereits sortierte Liste)."},
+  {"front": "Mergesort – Komplexität und Eigenschaft?", "back": "Immer O(n log n), stabil, benötigt zusätzlichen Speicher."},
+  {"front": "Was ist ein binärer Suchbaum?", "back": "Binärbaum, bei dem links kleinere und rechts größere Werte stehen."},
+  {"front": "Anwendung von Stacks?", "back": "Rückgängig-Funktion, Laufzeitstack bei Rekursion, Tiefensuche, Ausdrucksauswertung."}
+]

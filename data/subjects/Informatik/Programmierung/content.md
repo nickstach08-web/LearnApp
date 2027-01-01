@@ -2,37 +2,62 @@
 
 ## 1. Grundlagen
 
-- Variablen, Datentypen (int, float, string, boolean, …)
-- Operatoren
-- Kontrollstrukturen: Sequenz, Auswahl (if/else), Wiederholung (for, while)
-- Funktionen / Methoden / Prozeduren
-- Parameter und Rückgabewerte
+- **Variable:** benannter Speicherplatz
+- **Datentypen:** ganzzahlig, Gleitkomma, Zeichenkette, Wahrheitswert, …
+- **Operatoren:** arithmetisch, vergleichend, logisch, Zuweisung
+- **Kontrollstrukturen:**
+  - Sequenz
+  - Auswahl (if / else if / else, switch/case)
+  - Wiederholung (for, while, do-while)
+- **Funktionen / Methoden:** Parameter, Rückgabewert, lokale Variablen
+- **Sichtbarkeit und Lebensdauer** von Variablen
 
 ## 2. Wichtige Konzepte
 
-- Modularisierung
+- Modularisierung und Wiederverwendbarkeit
 - Rekursion
-- Fehlerbehandlung
+- Fehlerbehandlung (Exceptions / try-catch)
 - Ein- und Ausgabe
+- Dateiverarbeitung
 
 ## 3. Objektorientierte Programmierung (OOP)
 
-- Klasse und Objekt
-- Attribute und Methoden
-- Konstruktor
-- Vererbung
-- Kapselung
-- Polymorphie
+Zentrale Ideen:
+- **Klasse** = Bauplan
+- **Objekt** = Instanz einer Klasse
+- **Attribute** (Daten) und **Methoden** (Verhalten)
+- **Konstruktor**
+- **Kapselung** (private / public / protected) – Daten verbergen
+- **Vererbung** (is-a-Beziehung) – Code-Wiederverwendung und Spezialisierung
+- **Polymorphie** – gleiche Schnittstelle, unterschiedliches Verhalten
+- **Abstrakte Klassen und Interfaces** (je nach Sprache)
 
-## 4. Sprachen im schulischen Kontext
+Weitere Begriffe: this/self, Überladung (Overloading), Überschreiben (Overriding), statische vs. Instanzmethoden.
 
-- Python (häufig Einsteigersprache)
-- Java (häufig in der Oberstufe)
-- Weitere: Scratch (früher), JavaScript, C++
+## 4. Algorithmen in der Programmierung
+
+- Iterative und rekursive Lösungen
+- Suchen und Sortieren implementieren
+- Einfache Datenstrukturen selbst bauen (Liste, Stack, Queue)
 
 ## 5. Gute Praktiken
 
-- Lesbarer Code
-- Kommentare
-- Sinnvolle Bezeichner
-- Testen
+- Aussagekräftige Bezeichner
+- Kurze, klare Funktionen
+- Kommentare und Dokumentation
+- Vermeidung von Code-Duplikation
+- Testen (auch Grenzfälle)
+- Lesbarkeit vor verfrühter Optimierung
+
+## 6. Sprachen im schulischen Kontext
+
+- **Python:** Einsteigerfreundlich, dynamisch typisiert
+- **Java:** stark in der Oberstufe, statisch typisiert, konsequent objektorientiert
+- Weitere: JavaScript, C++, Kotlin, Scratch (für den Einstieg)
+
+## 7. Typische Prüfungsaufgaben
+
+- Schreiben Sie eine Funktion, die … (z. B. Maximum finden, Liste umkehren, Prüfen auf Sortiertheit).
+- Erklären Sie den Unterschied zwischen Vererbung und Komposition.
+- Analysieren Sie gegebenen Code und bestimmen Sie die Ausgabe oder die Laufzeit.
+- Modellieren Sie eine einfache Situation mit Klassen und Beziehungen.

@@ -1,0 +1,12 @@
+[
+  {"front": "Was ist eine Klasse in der OOP?", "back": "Bauplan für Objekte – definiert Attribute und Methoden."},
+  {"front": "Kapselung bedeutet?", "back": "Daten (Attribute) werden verborgen und nur über Methoden zugänglich gemacht."},
+  {"front": "Vererbung (Inheritance)?", "back": "Eine Klasse übernimmt Attribute und Methoden einer anderen Klasse (is-a-Beziehung)."},
+  {"front": "Polymorphie?", "back": "Gleiche Schnittstelle, unterschiedliches Verhalten (z. B. überschriebene Methoden)."},
+  {"front": "Unterschied between Overloading und Overriding?", "back": "Overloading: gleichnamige Methoden mit unterschiedlichen Parametern. Overriding: Neudefinition einer geerbten Methode."},
+  {"front": "Was ist Rekursion?", "back": "Eine Funktion ruft sich selbst auf – Abbruchbedingung ist zwingend."},
+  {"front": "Lokale Variable?", "back": "Nur innerhalb des Blocks/der Funktion sichtbar und gültig."},
+  {"front": "Warum Modularisierung?", "back": "Wiederverwendbarkeit, bessere Lesbarkeit, einfachere Wartung und Testbarkeit."},
+  {"front": "Was macht ein Konstruktor?", "back": "Initialisiert ein neu erzeugtes Objekt."},
+  {"front": "Statische vs. Instanzmethode?", "back": "Statisch: gehört zur Klasse, kein Objekt nötig. Instanzmethode: wird auf einem Objekt aufgerufen."}
+]

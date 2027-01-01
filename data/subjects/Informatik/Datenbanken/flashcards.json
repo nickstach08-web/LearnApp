@@ -1,0 +1,12 @@
+[
+  {"front": "Was bedeutet „atomare Datenwerte“?", "back": "Jeder Attributwert ist unteilbar – keine Listen oder zusammengesetzten Werte in einer Zelle. Grundlage der 1NF."},
+  {"front": "Funktionale Abhängigkeit A → B bedeutet?", "back": "Zu jedem Wert von A gehört genau ein Wert von B."},
+  {"front": "1. Normalform (1NF)?", "back": "Alle Attributwerte sind atomar; keine Wiederholungsgruppen."},
+  {"front": "2. Normalform (2NF)?", "back": "Ist in 1NF und jedes Nichtschlüsselattribut ist voll funktional abhängig vom gesamten Primärschlüssel."},
+  {"front": "3. Normalform (3NF)?", "back": "Ist in 2NF und es gibt keine transitiven Abhängigkeiten von Nichtschlüsselattributen."},
+  {"front": "Primärschlüssel vs. Fremdschlüssel?", "back": "Primärschlüssel identifiziert Tupel eindeutig. Fremdschlüssel verweist auf den Primärschlüssel einer anderen (oder derselben) Tabelle."},
+  {"front": "Was sind Anomalien in Datenbanken?", "back": "Einfüge-, Änderungs- und Löschanomalien – Probleme durch Redundanz und schlechte Struktur."},
+  {"front": "n:m-Beziehung wird umgesetzt durch?", "back": "Eine eigene Beziehungstabelle mit zusammengesetztem Primärschlüssel (beide Fremdschlüssel)."},
+  {"front": "SELECT … FROM … WHERE … dient wozu?", "back": "Abfrage von Daten aus einer oder mehreren Tabellen mit optionaler Filterung."},
+  {"front": "Ziel der Normalisierung?", "back": "Redundanzen vermeiden und Anomalien verhindern (meist bis 3NF)."}
+]
