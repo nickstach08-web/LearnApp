@@ -200,7 +200,7 @@ The original 62 themes have been deepened, and 24 interactive foundation themes 
 - **Sport:** biomechanics, movement analysis, tactics, Fair Play, sport and society, and training-plan evaluation.
 - **Theater:** practical Stanislavski and Brecht exercises, contrasting staging concepts and production analysis.
 - **Informatik:** cryptography, digital signatures, certificates and complexity.
-- **Biologie:** synaptic plasticity, LTP experiment evaluation and text-based diagrams.
+- **Biologie:** synaptic plasticity, LTP experiment evaluation and native vector diagrams for neurons, action potentials, synapses and chloroplasts.
 - **Mathematik, Physik, Chemie and Geschichte:** graph and force schematics, equilibrium/energy diagrams, worked examples and source-analysis practice.
 
 ### Abitur practice and scope limitations
@@ -208,9 +208,9 @@ The original 62 themes have been deepened, and 24 interactive foundation themes 
 - `ABITUR_MOCK_EXAMS.md` contains 12 original subject-specific mock examination packs for the established core subjects. Each uses fictional practice materials, multi-part tasks, point allocations and suggested study time. They are practice papers, not official examination papers or a guarantee of official timing.
 - All 62 original theme notes have been checked for explicit **[gA]** / **[eA]** learning orientation. All 24 new foundation themes also include level guidance. These are editorial study aids, not an official IQSH classification of every individual topic.
 - New subject modules provide a foundation. The exact course, proficiency path, required works and local syllabus still need to be checked with the school.
-- The app's current content renderer is text-based. Diagrams are readable text schematics, not embedded graphical illustrations.
+- The content renderer supports offline vector diagrams through the UI library's canvas API. Four initial Biology figures are implemented; Mathematics, Physics and Chemistry still need subject-specific diagrams.
 
-The app's current content renderer is text-based. Diagrams are readable text schematics, not embedded graphical illustrations. The 12 newly completed subjects have two interactive foundation themes each; further course-specific depth and a line-by-line standards audit remain open.
+The content renderer supports offline vector diagrams. Initial Biology figures are implemented; diagram coverage across Mathematics, Physics and Chemistry remains open. The 12 newly completed subjects have two interactive foundation themes each; further course-specific depth and a line-by-line standards audit remain open.
 
 ## Not carried over from the earlier Python/Streamlit version
 

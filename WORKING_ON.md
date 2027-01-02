@@ -17,7 +17,7 @@ All foundation/shallow subjects are ignored for now.
 - [~] Analytische Geometrie: Lotfußpunktverfahren, Abstandsverfahren, systematic treatment of spheres/circles in space (eA)
 - [~] Stochastik: Normalverteilung + Hypothesentests fully on eA level (currently present but needs more exam-style multi-part tasks)
 - [~] Two original two-part practice papers added in MATHEMATIK_ABITUR_KLAUSUREN.md; still need alignment with current annual rules, fuller step-by-step solutions and local timing
-- [~] Graph-to-derivative and antiderivative interpretation added to notes; add a larger set of graph-based tasks when graphical rendering is available
+- [~] Graph-to-derivative and antiderivative interpretation added to notes; now add plotted graph exercises using the new vector renderer
 - [~] Notes expanded; two-part papers now include a one-sided test task, but numerical solution and marking scheme still need validation
 - [ ] Clearer separation of gA vs eA content inside the notes (editorial labels exist, but depth difference still soft)
 
@@ -63,7 +63,7 @@ Current coverage is solid on core cell biology, genetics, evolution, ecology and
 ### Remaining gaps
 Required content is largely present (Mechanik, Felder, Schwingungen/Wellen, Quanten, Atom/Kern). Optional topics exist.
 Still open:
-- [~] Added graph interpretation, iterative modelling, error analysis and a multi-part braking task; graphical diagrams remain open
+- [~] Added graph interpretation, iterative modelling, error analysis and a multi-part braking task; add vector field, force and wave diagrams
 - [~] Bewegungen in Feldern – more quantitative multi-step tasks
 - [~] Quantenphysik + Atom/Kern – more typical Abitur-style interpretation tasks
 - [~] Direct cross-check against official IQSH 2022 Sek-II PDF completed; see PHYSIK_CURRICULUM_CROSSWALK.md. Still validate task-by-task depth and practical coverage
