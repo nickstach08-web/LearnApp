@@ -151,3 +151,113 @@ Bei der äußeren Atmung findet in den Alveolen der Gasaustausch durch Diffusion
 - Arterie ≠ sauerstoffreiches Blut: Arterien werden nach Flussrichtung definiert, nicht nach Sauerstoffgehalt. Die Lungenarterie führt sauerstoffarmes Blut.
 
 > Für Abituraufgaben zählt nicht nur das Wiedergeben von Begriffen: Du solltest Abläufe kausal erklären, Modelle anwenden und unbekannte Materialien auswerten können.
+
+
+## 11. Lernen als Veränderung neuronaler Netzwerke
+
+**Lernen** ist ein Prozess, durch den Erfahrungen relativ dauerhafte Veränderungen von Wissen, Verhalten oder Fertigkeiten bewirken. Auf neuronaler Ebene verändert Lernen die Verbindungen und die Aktivität von Nervenzellnetzwerken. Diese Anpassungsfähigkeit heißt **neuronale Plastizität**.
+
+Wichtige Mechanismen:
+- Synapsen können ihre Übertragungsstärke verändern.
+- Häufig gemeinsam aktive Nervenzellen können ihre Verbindung verstärken.
+- Neue synaptische Kontakte können entstehen; wenig genutzte Verbindungen können abgeschwächt oder abgebaut werden.
+- Bei längerfristigen Veränderungen können Genexpression und Proteinsynthese beteiligt sein.
+
+**Langzeitpotenzierung (LTP)** ist eine anhaltende Verstärkung der synaptischen Übertragung nach bestimmten Aktivitätsmustern. Im Hippocampus kann dabei unter anderem die Aktivierung von NMDA-Rezeptoren einen Ca²⁺-Einstrom auslösen. Dadurch werden Signalwege aktiviert, die die Wirksamkeit der Synapse erhöhen, etwa durch den Einbau zusätzlicher AMPA-Rezeptoren. LTP gilt als ein wichtiges zelluläres Modell für Lernen und Gedächtnis; sie erklärt aber nicht allein alle Formen des Lernens.
+
+> Lernen verändert nicht einfach einzelne „Gedächtniszellen“: Erinnerungen beruhen auf verteilten Aktivitätsmustern und veränderlichen Verbindungen in neuronalen Netzwerken.
+
+## 12. Gedächtnis: Speicherung und Abruf
+
+Gedächtnis lässt sich nach Dauer und Funktion unterscheiden:
+
+- **Sensorisches Gedächtnis:** hält Sinneseindrücke sehr kurz verfügbar.
+- **Arbeitsgedächtnis:** hält Informationen kurzfristig aktiv und verarbeitet sie; seine Kapazität ist begrenzt.
+- **Langzeitgedächtnis:** speichert Informationen über längere Zeiträume und besitzt eine große Kapazität.
+
+Formen des Langzeitgedächtnisses:
+- **Deklaratives/explizites Gedächtnis:** bewusst abrufbare Fakten und Ereignisse. Dazu gehören semantisches Wissen und episodische Erinnerungen.
+- **Nicht-deklaratives/implizites Gedächtnis:** zeigt sich beispielsweise in Fertigkeiten, Gewohnheiten und erlernten Reaktionen; es muss nicht bewusst erinnert werden.
+
+Der **Hippocampus** ist besonders wichtig für die Bildung und Konsolidierung neuer deklarativer Erinnerungen. Langfristige Speicherung ist über verschiedene Bereiche der Großhirnrinde verteilt. Das **Kleinhirn** und die **Basalganglien** sind unter anderem an motorischem Lernen und Gewohnheiten beteiligt. Die Amygdala ist wichtig für die emotionale Bewertung und Modulation von Erinnerungen.
+
+**Konsolidierung** bezeichnet die Stabilisierung neu erworbener Gedächtnisinhalte. Schlaf unterstützt diese Prozesse, unter anderem durch die erneute Aktivierung und Einordnung zuvor verarbeiteter Informationen. Schlaf ist jedoch kein automatischer Garant für dauerhaftes Behalten.
+
+Der Abruf kann durch passende Hinweisreize erleichtert werden. Erinnern ist zudem kein unveränderliches Abspielen einer gespeicherten Aufnahme: Erinnerungen können beim Abruf rekonstruiert und unter bestimmten Bedingungen verändert werden.
+
+## 13. Lernformen und Konditionierung
+
+### Nicht-assoziatives Lernen
+
+- **Habituation (Gewöhnung):** Eine Reaktion auf einen wiederholten, bedeutungslosen Reiz nimmt ab.
+- **Sensitivierung:** Eine Reaktion wird nach einem starken oder wiederholten Reiz stärker.
+
+### Klassische Konditionierung
+
+Bei der klassischen Konditionierung wird ein ursprünglich neutraler Reiz mit einem biologisch bedeutsamen Reiz verknüpft.
+
+Begriffe:
+- **Unkonditionierter Reiz (US):** löst ohne vorheriges Lernen eine Reaktion aus.
+- **Unkonditionierte Reaktion (UR):** angeborene Reaktion auf den US.
+- **Neutraler Reiz (NS):** löst die betreffende Reaktion zunächst nicht aus.
+- **Konditionierter Reiz (CS):** ehemals neutraler Reiz, der nach der Verknüpfung eine gelernte Reaktion auslöst.
+- **Konditionierte Reaktion (CR):** erlernte Reaktion auf den CS.
+
+Bei wiederholter Präsentation des CS ohne US kann die Reaktion schwächer werden (**Extinktion**). Sie muss nicht vollständig gelöscht sein; nach einer Pause kann sie teilweise wieder auftreten.
+
+### Operante Konditionierung
+
+Bei der operanten Konditionierung beeinflussen die Konsequenzen eines Verhaltens, wie häufig es künftig gezeigt wird.
+
+- **Positive Verstärkung:** Ein angenehmer Reiz wird hinzugefügt; das Verhalten nimmt zu.
+- **Negative Verstärkung:** Ein unangenehmer Reiz wird beendet oder vermieden; das Verhalten nimmt zu.
+- **Positive Bestrafung:** Ein unangenehmer Reiz wird hinzugefügt; das Verhalten nimmt ab.
+- **Negative Bestrafung:** Ein angenehmer Reiz wird entzogen; das Verhalten nimmt ab.
+
+Wichtig: „Positiv“ bedeutet Hinzufügen, „negativ“ bedeutet Wegnehmen. Verstärkung erhöht Verhalten; Bestrafung verringert es. Negative Verstärkung ist daher keine Bestrafung.
+
+## 14. Beobachtungslernen und angeborenes Verhalten
+
+Beim **Beobachtungslernen** wird Verhalten durch das Beobachten anderer Individuen erworben oder verändert. Das Modell kann dabei als Vorbild dienen. Aufmerksamkeit, Behalten, Ausführen und Motivation beeinflussen, ob beobachtetes Verhalten übernommen wird.
+
+Verhalten entsteht häufig aus dem Zusammenspiel von genetischen Voraussetzungen, Entwicklung, Erfahrung und Umwelt.
+
+- **Angeborene Verhaltensweisen** treten ohne individuelles Lernen auf, können aber durch Erfahrung beeinflusst werden.
+- **Erlernte Verhaltensweisen** verändern sich durch individuelle Erfahrung.
+- **Prägung** ist eine besondere Lernform in einer sensiblen Entwicklungsphase; sie kann langfristig stabile Folgen haben.
+- **Schlüsselreiz** bezeichnet einen Reiz, der bei entsprechender innerer Bereitschaft eine bestimmte Verhaltensreaktion auslösen kann.
+
+In der Verhaltensbiologie unterscheidet man:
+- **Proximale Ursachen (Wie?):** unmittelbare Mechanismen, z. B. Reize, Nervensystem und Hormone.
+- **Ultimative Ursachen (Warum?):** evolutionsbiologische Funktion und Entstehung eines Verhaltens, z. B. sein möglicher Beitrag zu Überleben und Fortpflanzung.
+
+Eine vollständige Erklärung von Verhalten kann beide Perspektiven verbinden. Eine evolutionsbiologische Funktion ist dabei nicht mit einer bewussten Absicht des Tieres gleichzusetzen.
+
+## 15. Experimente zu Lernen und Gedächtnis auswerten
+
+Bei der Auswertung biologischer Lernexperimente:
+1. **Fragestellung und Hypothese** benennen.
+2. **Unabhängige Variable** (gezielt veränderter Faktor) und **abhängige Variable** (gemessene Reaktion) bestimmen.
+3. Kontrollgruppe, Versuchsgruppe und möglichst konstante Bedingungen identifizieren.
+4. Daten sachlich beschreiben: Trends, Unterschiede, Streuung und auffällige Werte.
+5. Ergebnisse biologisch deuten und mit Fachwissen verknüpfen.
+6. Grenzen der Aussagekraft nennen: Stichprobengröße, Störvariablen, Messmethode und alternative Erklärungen.
+
+Eine Korrelation belegt nicht automatisch eine Ursache-Wirkungs-Beziehung. Wenn beispielsweise eine Lernleistung nach einer Schlafphase höher ist, muss geprüft werden, ob andere Unterschiede zwischen den Gruppen ausgeschlossen wurden.
+
+### Typische Abituraufgaben
+
+- Erkläre, wie synaptische Plastizität eine längerfristige Veränderung der Signalübertragung ermöglicht.
+- Vergleiche Arbeitsgedächtnis und Langzeitgedächtnis anhand von Funktion und beteiligten Hirnstrukturen.
+- Ordne ein Beispiel den Phasen der klassischen Konditionierung zu.
+- Unterscheide positive Verstärkung, negative Verstärkung und Bestrafung anhand konkreter Konsequenzen.
+- Werte ein Experiment zum Einfluss von Schlaf oder Wiederholung auf die Gedächtnisleistung aus.
+- Erkläre ein Verhalten sowohl proximal als auch ultimativ.
+
+## 16. Häufige Verwechslungen beim Lernen
+
+- **LTP ≠ vollständige Gedächtniserklärung:** LTP ist ein wichtiger Mechanismus synaptischer Plastizität, aber Gedächtnis beruht auf komplexen Netzwerken.
+- **Hippocampus ≠ dauerhafter Speicher aller Erinnerungen:** Er ist besonders an der Bildung und Konsolidierung neuer deklarativer Erinnerungen beteiligt.
+- **Negative Verstärkung ≠ Bestrafung:** Negative Verstärkung entfernt etwas Unangenehmes und erhöht dadurch Verhalten.
+- **Extinktion ≠ zwingendes Löschen:** Eine konditionierte Reaktion kann nach einer Pause teilweise wieder auftreten.
+- **Proximale ≠ ultimative Erklärung:** Die eine beschreibt unmittelbare Mechanismen, die andere evolutionsbiologische Funktion und Entstehung.
