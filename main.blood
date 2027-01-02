@@ -70,7 +70,7 @@ fn State.new(move themes: Vec<Theme>, seed: u64, saved: str, saved_config: str) 
     }
     let irrelevant: Set<str> = Set.new()
     for name in config.irrelevant_subjects {
-        if subjects.contains(name) { let _ = irrelevant.insert(name) }
+        if subjects.contains(name) { let _ = irrelevant.insert(name.clone()) }
     }
     let known: Set<str> = Set.new()
     for line in saved.lines() { if !line.is_empty() { let _ = known.insert(line.clone()) } }

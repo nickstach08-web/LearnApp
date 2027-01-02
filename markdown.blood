@@ -17,7 +17,7 @@ pub fn blocks(source: str) -> Vec<Block> {
     for raw in source.lines() {
         let line = raw.trim()
         if in_formula {
-            if line.starts_with("\\]") {
+            if line.starts_with("\\]") || line.starts_with("\\end{align") {
                 in_formula = false
                 for part in math(formula).split("\n") { add(mut out, .Formula, part.trim().clone()) }
             } else if !line.starts_with("\\begin{align") && !line.starts_with("\\end{align") {
@@ -28,7 +28,7 @@ pub fn blocks(source: str) -> Vec<Block> {
         }
         if line.starts_with("```") { in_code = !in_code; continue }
         if in_code { add(mut out, .Formula, raw.clone()); continue }
-        if line == "\\[" { in_formula = true; formula = ""; continue }
+        if line == "\\[" || line.starts_with("\\begin{align") { in_formula = true; formula = ""; continue }
         if line.is_empty() || line == "---" || line.starts_with("|--") { continue }
         if line.starts_with("### ") { add(mut out, .Sub, inline_text(line[4..line.len()])) }
         else if line.starts_with("## ") { add(mut out, .Heading, inline_text(line[3..line.len()])) }
@@ -42,6 +42,7 @@ pub fn blocks(source: str) -> Vec<Block> {
             let start: u64 = if end > 0 { 1 } else { 0 }
             add(mut out, .Table, cells[start..end].trim())
         }
+        else if line.contains("\\") { add(mut out, .Formula, math(line)) }
         else { add(mut out, .Text, inline_text(line)) }
     }
     out
