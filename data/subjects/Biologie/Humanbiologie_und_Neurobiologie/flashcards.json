@@ -146,5 +146,29 @@
   {
     "front": "Proximale vs. ultimative Verhaltensursache?",
     "back": "Proximal erklärt unmittelbare Mechanismen (Wie?); ultimativ erklärt evolutionsbiologische Funktion und Entstehung (Warum?)."
+  },
+  {
+    "front": "Was wird bei einem LTP-Versuch typischerweise gemessen?",
+    "back": "Die Stärke der synaptischen bzw. postsynaptischen Antwort vor und nach einer definierten Aktivierung."
+  },
+  {
+    "front": "Welche Rolle hat der NMDA-Rezeptor bei einem vereinfachten LTP-Modell?",
+    "back": "Bei ausreichender Depolarisation wird der Mg²⁺-Block entfernt; Ca²⁺ kann einströmen und Signalwege zur länger anhaltenden Verstärkung auslösen."
+  },
+  {
+    "front": "Was ist bei einem Experiment die unabhängige Variable?",
+    "back": "Die gezielt veränderte Einflussgröße, deren Wirkung untersucht werden soll."
+  },
+  {
+    "front": "Was ist eine Kontrollbedingung?",
+    "back": "Eine Vergleichsbedingung, bei der die untersuchte Veränderung fehlt oder anders ausfällt, sodass Effekte besser zugeordnet werden können."
+  },
+  {
+    "front": "Warum beweist eine verstärkte synaptische Antwort nicht automatisch besseres menschliches Erinnern?",
+    "back": "Ein Modellversuch untersucht nur einen begrenzten Mechanismus. Lernen und Gedächtnis beruhen auf komplexen Netzwerken und weiteren Einflussfaktoren."
+  },
+  {
+    "front": "Was zeigt eine negative Rückkopplung im Regelkreis?",
+    "back": "Die ausgelöste Reaktion wirkt der ursprünglichen Abweichung vom Sollwert entgegen."
   }
 ]
