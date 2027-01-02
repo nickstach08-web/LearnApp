@@ -1,22 +1,277 @@
 [
-  {"question": "Ein auktorialer Erzähler ist:", "options": ["allwissend und oft kommentierend", "an die Sicht einer Figur gebunden", "immer ein Ich-Erzähler", "nur in der Lyrik vorhanden"], "answer": "allwissend und oft kommentierend", "explanation": "Klassische Erzählsituation."},
-  {"question": "Das lyrische Ich ist:", "options": ["die Sprechinstanz im Gedicht", "immer der Autor", "eine Romanfigur", "der Adressat"], "answer": "die Sprechinstanz im Gedicht", "explanation": "Nicht mit dem empirischen Autor gleichsetzen."},
-  {"question": "Verfremdung dient bei Brecht dazu,", "options": ["den Zuschauer distanzieren und zum Urteil befähigen", "Maximierung der Einfühlung", "reine Unterhaltung", "historische Genauigkeit um jeden Preis"], "answer": "den Zuschauer distanzieren und zum Urteil befähigen", "explanation": "Grundprinzip des epischen Theaters."},
-  {"question": "Eine Metapher ist:", "options": ["eine Übertragung ohne Vergleichspartikel", "ein Vergleich mit „wie“", "eine Übertreibung", "eine Wiederholung"], "answer": "eine Übertragung ohne Vergleichspartikel", "explanation": "Im Unterschied zum Vergleich."},
-  {"question": "Die Peripetie im Drama ist:", "options": ["der Umschwung der Handlung", "die Exposition", "das Happy End", "der Monolog"], "answer": "der Umschwung der Handlung", "explanation": "Häufig im dritten Akt."},
-  {"question": "Erzählte Zeit ist:", "options": ["die Zeit der dargestellten Handlung", "die Zeit, die man zum Lesen braucht", "die Lebenszeit des Autors", "die Zeit der Erstveröffentlichung"], "answer": "die Zeit der dargestellten Handlung", "explanation": "Im Unterschied zur Erzählzeit."},
-  {"question": "Ein offenes Drama kennzeichnet sich durch:", "options": ["epische Züge, Orts- und Zeitsprünge, oft offenes Ende", "strenge Einheiten und geschlossenen Bau", "nur Chöre", "Ausschluss von Prosa"], "answer": "epische Züge, Orts- und Zeitsprünge, oft offenes Ende", "explanation": "Nach Volker Klotz."},
-  {"question": "Eine gute Deutungshypothese sollte:", "options": ["am Text belegt und als Lesart formuliert sein", "als absolute Wahrheit behauptet werden", "ohne Textbelege auskommen", "nur die Absicht des Autors wiedergeben"], "answer": "am Text belegt und als Lesart formuliert sein", "explanation": "Klausurstandard."},
-  {"question": "Anapher bedeutet:", "options": ["Wiederholung am Satz- oder Versanfang", "Gegensatz", "Übertreibung", "Klangmalerei"], "answer": "Wiederholung am Satz- oder Versanfang", "explanation": "Häufiges rhetorisches Mittel."},
-  {"question": "Interne Fokalisierung entspricht in etwa:", "options": ["personalem Erzählen", "auktorialem Erzählen", "neutralem Bericht", "lyrischem Ich"], "answer": "personalem Erzählen", "explanation": "Sicht einer Figur."},
-  {"question": "Ein Enjambement ist:", "options": ["ein Zeilensprung", "ein Reimschema", "eine Strophenform", "ein Erzählertyp"], "answer": "ein Zeilensprung", "explanation": "Der Satz läuft über das Versende."},
-  {"question": "Der Jambus ist die Folge:", "options": ["unbetont – betont", "betont – unbetont", "betont – unbetont – unbetont", "unbetont – unbetont"], "answer": "unbetont – betont", "explanation": "Steigendes Metrum."},
-  {"question": "Das Reimschema abab heißt:", "options": ["Kreuzreim", "Paarreim", "umarmender Reim", "Schweifreim"], "answer": "Kreuzreim", "explanation": "Paarreim ist aabb."},
-  {"question": "Eine Personifikation:", "options": ["verleiht Nichtmenschlichem menschliche Züge", "vergleicht mit „wie“", "wiederholt Anlaute", "übertreibt"], "answer": "verleiht Nichtmenschlichem menschliche Züge", "explanation": "„Der Wind flüstert“."},
-  {"question": "Erlebte Rede steht meist:", "options": ["in der 3. Person und im Präteritum ohne Redeeinleitung", "in Anführungszeichen", "in der 1. Person Präsens immer", "im Imperativ"], "answer": "in der 3. Person und im Präteritum ohne Redeeinleitung", "explanation": "Mischt Erzähler- und Figurenstimme."},
-  {"question": "Zeitraffung liegt vor, wenn:", "options": ["die Erzählzeit kürzer als die erzählte Zeit ist", "beide gleich lang sind", "die Erzählzeit länger ist", "keine Zeit vergeht"], "answer": "die Erzählzeit kürzer als die erzählte Zeit ist", "explanation": "Z. B. „Jahre vergingen“."},
-  {"question": "Das geschlossene Drama folgt:", "options": ["dem Aufbau mit Exposition bis Katastrophe", "lose gereihten Stationen", "keinem Konflikt", "nur Liedern"], "answer": "dem Aufbau mit Exposition bis Katastrophe", "explanation": "Freytags Pyramide."},
-  {"question": "Bei der Gedichtanalyse sollte Form:", "options": ["auf ihre Wirkung für den Inhalt bezogen werden", "nur aufgezählt werden", "ignoriert werden", "am Ende geraten werden"], "answer": "auf ihre Wirkung für den Inhalt bezogen werden", "explanation": "Form-Inhalt-Bezug."},
-  {"question": "Eine Antithese ist:", "options": ["eine Gegenüberstellung von Gegensätzen", "eine Steigerung", "eine Auslassung", "eine Umschreibung"], "answer": "eine Gegenüberstellung von Gegensätzen", "explanation": "Häufig im Barock."},
-  {"question": "Die Einleitung einer Analyse nennt:", "options": ["Autor, Titel, Textsorte, Jahr und Thema", "das Endergebnis aller Stilmittel", "persönliche Urlaubserlebnisse", "nur die Wortzahl"], "answer": "Autor, Titel, Textsorte, Jahr und Thema", "explanation": "Dazu oft die Deutungshypothese."}
+  {
+    "question": "Ein auktorialer Erzähler ist:",
+    "options": [
+      "allwissend und oft kommentierend",
+      "an die Sicht einer Figur gebunden",
+      "immer ein Ich-Erzähler",
+      "nur in der Lyrik vorhanden"
+    ],
+    "answer": "allwissend und oft kommentierend",
+    "explanation": "Klassische Erzählsituation."
+  },
+  {
+    "question": "Das lyrische Ich ist:",
+    "options": [
+      "die Sprechinstanz im Gedicht",
+      "immer der Autor",
+      "eine Romanfigur",
+      "der Adressat"
+    ],
+    "answer": "die Sprechinstanz im Gedicht",
+    "explanation": "Nicht mit dem empirischen Autor gleichsetzen."
+  },
+  {
+    "question": "Verfremdung dient bei Brecht dazu,",
+    "options": [
+      "den Zuschauer distanzieren und zum Urteil befähigen",
+      "Maximierung der Einfühlung",
+      "reine Unterhaltung",
+      "historische Genauigkeit um jeden Preis"
+    ],
+    "answer": "den Zuschauer distanzieren und zum Urteil befähigen",
+    "explanation": "Grundprinzip des epischen Theaters."
+  },
+  {
+    "question": "Eine Metapher ist:",
+    "options": [
+      "eine Übertragung ohne Vergleichspartikel",
+      "ein Vergleich mit „wie“",
+      "eine Übertreibung",
+      "eine Wiederholung"
+    ],
+    "answer": "eine Übertragung ohne Vergleichspartikel",
+    "explanation": "Im Unterschied zum Vergleich."
+  },
+  {
+    "question": "Die Peripetie im Drama ist:",
+    "options": [
+      "der Umschwung der Handlung",
+      "die Exposition",
+      "das Happy End",
+      "der Monolog"
+    ],
+    "answer": "der Umschwung der Handlung",
+    "explanation": "Häufig im dritten Akt."
+  },
+  {
+    "question": "Erzählte Zeit ist:",
+    "options": [
+      "die Zeit der dargestellten Handlung",
+      "die Zeit, die man zum Lesen braucht",
+      "die Lebenszeit des Autors",
+      "die Zeit der Erstveröffentlichung"
+    ],
+    "answer": "die Zeit der dargestellten Handlung",
+    "explanation": "Im Unterschied zur Erzählzeit."
+  },
+  {
+    "question": "Ein offenes Drama kennzeichnet sich durch:",
+    "options": [
+      "epische Züge, Orts- und Zeitsprünge, oft offenes Ende",
+      "strenge Einheiten und geschlossenen Bau",
+      "nur Chöre",
+      "Ausschluss von Prosa"
+    ],
+    "answer": "epische Züge, Orts- und Zeitsprünge, oft offenes Ende",
+    "explanation": "Nach Volker Klotz."
+  },
+  {
+    "question": "Eine gute Deutungshypothese sollte:",
+    "options": [
+      "am Text belegt und als Lesart formuliert sein",
+      "als absolute Wahrheit behauptet werden",
+      "ohne Textbelege auskommen",
+      "nur die Absicht des Autors wiedergeben"
+    ],
+    "answer": "am Text belegt und als Lesart formuliert sein",
+    "explanation": "Klausurstandard."
+  },
+  {
+    "question": "Anapher bedeutet:",
+    "options": [
+      "Wiederholung am Satz- oder Versanfang",
+      "Gegensatz",
+      "Übertreibung",
+      "Klangmalerei"
+    ],
+    "answer": "Wiederholung am Satz- oder Versanfang",
+    "explanation": "Häufiges rhetorisches Mittel."
+  },
+  {
+    "question": "Interne Fokalisierung entspricht in etwa:",
+    "options": [
+      "personalem Erzählen",
+      "auktorialem Erzählen",
+      "neutralem Bericht",
+      "lyrischem Ich"
+    ],
+    "answer": "personalem Erzählen",
+    "explanation": "Sicht einer Figur."
+  },
+  {
+    "question": "Ein Enjambement ist:",
+    "options": [
+      "ein Zeilensprung",
+      "ein Reimschema",
+      "eine Strophenform",
+      "ein Erzählertyp"
+    ],
+    "answer": "ein Zeilensprung",
+    "explanation": "Der Satz läuft über das Versende."
+  },
+  {
+    "question": "Der Jambus ist die Folge:",
+    "options": [
+      "unbetont – betont",
+      "betont – unbetont",
+      "betont – unbetont – unbetont",
+      "unbetont – unbetont"
+    ],
+    "answer": "unbetont – betont",
+    "explanation": "Steigendes Metrum."
+  },
+  {
+    "question": "Das Reimschema abab heißt:",
+    "options": [
+      "Kreuzreim",
+      "Paarreim",
+      "umarmender Reim",
+      "Schweifreim"
+    ],
+    "answer": "Kreuzreim",
+    "explanation": "Paarreim ist aabb."
+  },
+  {
+    "question": "Eine Personifikation:",
+    "options": [
+      "verleiht Nichtmenschlichem menschliche Züge",
+      "vergleicht mit „wie“",
+      "wiederholt Anlaute",
+      "übertreibt"
+    ],
+    "answer": "verleiht Nichtmenschlichem menschliche Züge",
+    "explanation": "„Der Wind flüstert“."
+  },
+  {
+    "question": "Erlebte Rede steht meist:",
+    "options": [
+      "in der 3. Person und im Präteritum ohne Redeeinleitung",
+      "in Anführungszeichen",
+      "in der 1. Person Präsens immer",
+      "im Imperativ"
+    ],
+    "answer": "in der 3. Person und im Präteritum ohne Redeeinleitung",
+    "explanation": "Mischt Erzähler- und Figurenstimme."
+  },
+  {
+    "question": "Zeitraffung liegt vor, wenn:",
+    "options": [
+      "die Erzählzeit kürzer als die erzählte Zeit ist",
+      "beide gleich lang sind",
+      "die Erzählzeit länger ist",
+      "keine Zeit vergeht"
+    ],
+    "answer": "die Erzählzeit kürzer als die erzählte Zeit ist",
+    "explanation": "Z. B. „Jahre vergingen“."
+  },
+  {
+    "question": "Das geschlossene Drama folgt:",
+    "options": [
+      "dem Aufbau mit Exposition bis Katastrophe",
+      "lose gereihten Stationen",
+      "keinem Konflikt",
+      "nur Liedern"
+    ],
+    "answer": "dem Aufbau mit Exposition bis Katastrophe",
+    "explanation": "Freytags Pyramide."
+  },
+  {
+    "question": "Bei der Gedichtanalyse sollte Form:",
+    "options": [
+      "auf ihre Wirkung für den Inhalt bezogen werden",
+      "nur aufgezählt werden",
+      "ignoriert werden",
+      "am Ende geraten werden"
+    ],
+    "answer": "auf ihre Wirkung für den Inhalt bezogen werden",
+    "explanation": "Form-Inhalt-Bezug."
+  },
+  {
+    "question": "Eine Antithese ist:",
+    "options": [
+      "eine Gegenüberstellung von Gegensätzen",
+      "eine Steigerung",
+      "eine Auslassung",
+      "eine Umschreibung"
+    ],
+    "answer": "eine Gegenüberstellung von Gegensätzen",
+    "explanation": "Häufig im Barock."
+  },
+  {
+    "question": "Die Einleitung einer Analyse nennt:",
+    "options": [
+      "Autor, Titel, Textsorte, Jahr und Thema",
+      "das Endergebnis aller Stilmittel",
+      "persönliche Urlaubserlebnisse",
+      "nur die Wortzahl"
+    ],
+    "answer": "Autor, Titel, Textsorte, Jahr und Thema",
+    "explanation": "Dazu oft die Deutungshypothese."
+  },
+  {
+    "question": "Welche Beschreibung trifft auf Hypotaxe zu?",
+    "options": [
+      "Unterordnung von Nebensätzen unter einen Hauptsatz oder andere Nebensätze",
+      "Ausschließliche Verwendung von Hauptsätzen",
+      "Aneinanderreihung gleichrangiger Satzglieder ohne Verben",
+      "Weglassen aller Konjunktionen"
+    ],
+    "answer": "Unterordnung von Nebensätzen unter einen Hauptsatz oder andere Nebensätze",
+    "explanation": "Hypotaxe bezeichnet komplexe Satzgefüge mit untergeordneten Nebensätzen."
+  },
+  {
+    "question": "Welche Ebene des Vier-Seiten-Modells betrifft die Beziehung zwischen Sprecher und Empfänger?",
+    "options": [
+      "Beziehung",
+      "Sachinhalt",
+      "Selbstkundgabe",
+      "Appell"
+    ],
+    "answer": "Beziehung",
+    "explanation": "Die Beziehungsseite vermittelt, wie der Sprecher zum Empfänger steht bzw. wie er ihn sieht."
+  },
+  {
+    "question": "Was ist bei einer Stilanalyse besonders wichtig?",
+    "options": [
+      "Die Funktion des Mittels im konkreten Kontext zu erklären",
+      "Möglichst viele Stilmittel aufzuzählen",
+      "Die Absicht des Autors ohne Textbeleg festzulegen",
+      "Alle wertenden Wörter als Metaphern zu bezeichnen"
+    ],
+    "answer": "Die Funktion des Mittels im konkreten Kontext zu erklären",
+    "explanation": "Eine Analyse verbindet Beobachtung, Beleg, Wirkung und Aussage."
+  },
+  {
+    "question": "Welche Aussage über Sprachwandel ist sachgerecht?",
+    "options": [
+      "Sprachwandel kann durch soziale und technische Veränderungen entstehen",
+      "Jede neue Sprachform ist ein Fehler",
+      "Anglizismen machen Sprache automatisch unverständlich",
+      "Grammatik verändert sich niemals"
+    ],
+    "answer": "Sprachwandel kann durch soziale und technische Veränderungen entstehen",
+    "explanation": "Sprachen verändern sich fortlaufend; eine Bewertung braucht Kontext und Kriterien."
+  },
+  {
+    "question": "Wann kann in indirekter Rede eine Ersatzform sinnvoll sein?",
+    "options": [
+      "Wenn Konjunktiv I und Indikativ gleich aussehen",
+      "Wenn ein Satz besonders kurz ist",
+      "Immer nach einem Fragezeichen",
+      "Nur bei wörtlicher Rede"
+    ],
+    "answer": "Wenn Konjunktiv I und Indikativ gleich aussehen",
+    "explanation": "Eine Ersatzform kann die Markierung der indirekten Rede erhalten."
+  }
 ]
