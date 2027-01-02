@@ -1,0 +1,53 @@
+{
+  "title": "Begriffe der theoretischen Informatik",
+  "pairs": [
+    {
+      "term": "Alphabet",
+      "definition": "Endliche, nichtleere Menge von Symbolen"
+    },
+    {
+      "term": "Formale Sprache",
+      "definition": "Menge von Wörtern über einem Alphabet"
+    },
+    {
+      "term": "DFA",
+      "definition": "Endlicher Automat mit genau einem Folgezustand je Symbol und Zustand"
+    },
+    {
+      "term": "NFA",
+      "definition": "Endlicher Automat mit möglicherweise mehreren Folgezuständen"
+    },
+    {
+      "term": "Reguläre Sprache",
+      "definition": "Sprache, die ein endlicher Automat erkennen kann"
+    },
+    {
+      "term": "Kleene-Stern",
+      "definition": "Beliebig viele Wiederholungen einschließlich null"
+    },
+    {
+      "term": "Kontextfreie Grammatik",
+      "definition": "Grammatik mit genau einem Nichtterminal auf der linken Regelseite"
+    },
+    {
+      "term": "Turingmaschine",
+      "definition": "Abstraktes Modell allgemeiner algorithmischer Berechnung"
+    },
+    {
+      "term": "Entscheidbarkeit",
+      "definition": "Ein Algorithmus hält für jede Eingabe mit korrekter Ja/Nein-Antwort"
+    },
+    {
+      "term": "Halteproblem",
+      "definition": "Allgemein unentscheidbare Frage, ob ein Programm bei einer Eingabe anhält"
+    },
+    {
+      "term": "P",
+      "definition": "Entscheidungsprobleme, deterministisch in Polynomialzeit lösbar"
+    },
+    {
+      "term": "NP",
+      "definition": "Entscheidungsprobleme mit in Polynomialzeit überprüfbaren Lösungsvorschlägen"
+    }
+  ]
+}
