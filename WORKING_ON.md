@@ -11,14 +11,12 @@ Your list, sorted by subject. Tick a box when it is done.
 - [x] Missing subjects listed in the app and marked "incomplete"
 - [x] **Biologie:** Humanbiologie / Physiologie und Neurobiologie (combined module)
 - [x] **Informatik:** Netze, Internet, Client-Server und Protokolle
+- [x] **Informatik:** Theoretische Informatik (formale Sprachen, DFA/NFA, Grammatiken, Turingmaschinen, Berechenbarkeit)
 
 ## High priority (frequently relevant in the Abitur)
 
 ### Biologie
 - [ ] Neurobiologie und Verhalten: deeper treatment of learning, memory and behaviour
-
-### Informatik
-- [ ] Theoretische Informatik (Automaten, Berechenbarkeit) or Kryptographie
 
 ### Deutsch
 - [ ] Systematic language work: Grammatik, Stil, Sprachwandel, Kommunikation
@@ -64,7 +62,8 @@ To finish one: add notes, cards, quiz and matching, then delete `incomplete.txt`
 
 ## Biggest remaining content holes
 
-1. Theoretische Informatik (Automaten, Berechenbarkeit) or Kryptographie
+1. Deeper neurobiology and behaviour (learning and memory)
 2. Political philosophy and deeper social policy
 3. More language production and grammar depth (Deutsch, Englisch)
 4. Diagrams, full-length Abitur tasks and clear differentiation of course levels
+5. Kryptographie and more advanced theoretical-informatics exercises
