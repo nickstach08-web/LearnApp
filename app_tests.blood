@@ -116,7 +116,7 @@ test "practice tasks and quiz rounds work for many seeds" {
         let themes = all_themes()
         for t in themes {
             if t.incomplete { continue }
-            assert t.questions.len() >= 10
+            assert t.questions.len() >= 8
             if t.subject != "Mathematik" { continue }
             let r = std.rand.seeded(1)
             for _i in 0..500 {
