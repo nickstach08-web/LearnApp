@@ -129,7 +129,7 @@ Die Koeffizienten der ausgeglichenen Reaktionsgleichung werden zu Exponenten. Re
 
 **Beispiel:** Für A + 2B ⇌ C seien im Gleichgewicht c(A)=0,20 mol/L, c(B)=0,30 mol/L und c(C)=0,40 mol/L. Dann:
 
-Kc = 0,40 / (0,20 · 0,30²) = 22,2 L/mol
+Kc = 0,40 / (0,20 · 0,30²) = 22,2 L²/mol²
 
 Die Einheit hängt von der stöchiometrischen Reaktionsgleichung und der verwendeten Konvention ab. In thermodynamisch exakter Behandlung werden dimensionslose Aktivitäten verwendet.
 
