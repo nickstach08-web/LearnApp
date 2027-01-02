@@ -62,7 +62,7 @@ Learned flashcards are stored in progress.txt.
 | Wirtschaft / Politik | 3      | all 3                                                   |
 | Deutsch              | 3      | all 3                                                   |
 
-**Total: 12 subjects with 61 themes, plus 12 subjects that are listed but incomplete.**
+**Total: 12 subjects with 62 themes, plus 12 subjects that are listed but incomplete.**
 
 ### Incomplete (outline only, no cards or quiz yet)
 Chinesisch, Dänisch, Evangelische Religion, Französisch, Geographie, Griechisch, Katholische Religion, Kunst, Latein, Musik, Russisch, Spanisch
@@ -158,7 +158,7 @@ See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 
 ## Recent curriculum expansions
 
-The existing 61 themes have been deepened without changing the theme count:
+The existing 62 themes have been deepened without changing the theme count:
 
 - **Deutsch:** grammar and syntax, communication models, register and language change, material-based writing and literary comparison.
 - **Philosophie:** anthropology and conceptions of human nature, responsibility and care ethics, epistemology and scientific reasoning.
