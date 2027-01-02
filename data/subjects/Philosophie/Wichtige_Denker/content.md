@@ -202,3 +202,56 @@ Ein fairer Diskurs setzt unter anderem voraus, dass Beteiligte sprechen, Fragen 
 - Habermas meint mit Diskurs nicht bloß eine Diskussion oder Abstimmung, sondern einen Austausch, in dem Gründe frei geprüft werden können.
 
 > Für eine gute Beurteilung reicht es nicht, eine Theorie „gut“ oder „schlecht“ zu nennen. Entscheidend ist, welche Annahmen sie macht, welches Problem sie löst und welche Schwierigkeiten offenbleiben.
+## Anthropologie und Menschenbilder
+
+Die philosophische Anthropologie fragt, was den Menschen auszeichnet, wie Freiheit und Natur zusammenhängen und welche Lebensformen als menschlich oder gelungen gelten können. Ein Menschenbild ist nie nur eine neutrale Beschreibung: Es beeinflusst Erziehung, Recht, Politik und moralische Verantwortung.
+
+### 1. Antike: Vernunft, Seele und Gemeinschaft
+
+- **Platon:** Der Mensch ist durch eine Seele geprägt, deren vernünftiger Teil Orientierung geben soll. Im Wagenlenker-Gleichnis müssen Vernunft, Mut und Begierden geordnet werden. Die Seele ist nicht mit dem Körper gleichzusetzen.
+- **Aristoteles:** Der Mensch ist ein vernunftbegabtes Lebewesen und ein politisches Lebewesen (zoon politikon). Sprache ermöglicht, über gerecht und ungerecht zu urteilen. Ein gelingendes Leben braucht Tugend und Gemeinschaft.
+- **Sokrates:** Selbstprüfung und die Frage nach dem guten Leben stehen im Zentrum. Unreflektierte Überzeugungen sollen im Gespräch geprüft werden.
+
+### 2. Neuzeit: Natur, Vernunft und Freiheit
+
+- **Thomas Hobbes:** Menschen sind verletzlich, verfolgen eigene Interessen und können in Konkurrenz geraten. Politische Ordnung soll Sicherheit schaffen.
+- **Jean-Jacques Rousseau:** Menschen sind nicht von Natur aus einfach auf Konkurrenz und Ungleichheit festgelegt. Gesellschaftliche Institutionen können Abhängigkeit und Ungleichheit verstärken.
+- **Immanuel Kant:** Menschen sind vernunft- und selbstgesetzgebungsfähig. Autonomie begründet Würde; Personen dürfen nicht bloß als Mittel behandelt werden.
+
+### 3. Moderne: Arbeit, Trieb, Existenz und Handeln
+
+- **Karl Marx:** Menschliches Leben ist gesellschaftlich und materiell vermittelt. Arbeit kann Selbstverwirklichung ermöglichen, unter entfremdeten Bedingungen aber fremdbestimmt werden. Menschenbilder müssen Produktions- und Machtverhältnisse berücksichtigen.
+- **Friedrich Nietzsche:** Er kritisiert starre Moralordnungen und fragt nach ihren historischen Ursprüngen. Werte sind nicht einfach selbstverständlich; ihre Entstehung und Funktion müssen untersucht werden.
+- **Jean-Paul Sartre:** „Existenz geht der Essenz voraus“: Menschen haben kein vollständig festgelegtes Wesen, sondern entwerfen sich durch Entscheidungen. Freiheit bedeutet Verantwortung, ist aber durch Situation und Bedingungen begrenzt.
+- **Hannah Arendt:** Menschliches Leben umfasst Arbeiten, Herstellen und Handeln. Politische Freiheit zeigt sich besonders im gemeinsamen Handeln und Sprechen in einer pluralen Öffentlichkeit.
+
+### 4. Vergleichende Dimensionen
+
+| Frage | Mögliche Positionen |
+|---|---|
+| Natur oder Kultur? | Naturgegebenheiten prägen den Menschen; zugleich formen Sprache, Erziehung und Institutionen Lebensweisen. |
+| Vernunft oder Trieb? | Vernunft kann Handeln steuern; Bedürfnisse und unbewusste Motive begrenzen rationale Selbstbilder. |
+| Individuum oder Gemeinschaft? | Selbstbestimmung braucht soziale Beziehungen und politische Institutionen, kann aber durch sie eingeschränkt werden. |
+| Freiheit oder Determination? | Entscheidungen sind bedeutsam, stehen aber unter biologischen, sozialen und historischen Bedingungen. |
+| Gleichheit oder Hierarchie? | Menschenwürde und gleiche Rechte können mit tatsächlichen Leistungs- und Machtunterschieden kollidieren. |
+
+### 5. Moderne Einwände gegen einfache Menschenbilder
+
+Ein Menschenbild wird problematisch, wenn es eine Gruppe als „natürlich“ minderwertig, unveränderlich oder weniger urteilsfähig darstellt. Biologische Unterschiede erklären nicht automatisch soziale Rollen oder politische Rechte. Umgekehrt darf die Bedeutung biologischer Bedingungen nicht geleugnet werden. Eine sorgfältige Argumentation trennt Beschreibung, Erklärung und normative Bewertung.
+
+Frage bei jeder Position:
+- Welche Eigenschaften gelten als grundlegend?
+- Welche Belege oder Annahmen stützen diese Aussage?
+- Welche Rolle spielen Umwelt, Geschichte und Macht?
+- Welche politischen oder ethischen Folgen entstehen aus diesem Menschenbild?
+- Welche Gegenbeispiele oder alternativen Menschenbilder gibt es?
+
+## Anthropologie: Abitur-Übungsaufgabe
+
+**Material (fiktiv):** Eine Schulordnung begründet verbindliche Regeln damit, dass Menschen erst durch Regeln zu verantwortlichem Handeln befähigt würden. Eine Schülergruppe hält dagegen, Regeln müssten die bereits vorhandene Fähigkeit zur Selbstbestimmung respektieren und begründet sein.
+
+1. Rekonstruiere beide Menschenbilder und ihre jeweiligen Freiheitsbegriffe. (6 Punkte)
+2. Vergleiche die Positionen von Kant und Rousseau im Hinblick auf Selbstbestimmung und Gemeinschaft. (8 Punkte)
+3. Beurteile, ob Regeln Freiheit grundsätzlich einschränken oder auch ermöglichen können. Beziehe einen Einwand ein. (10 Punkte)
+
+**Niveauorientierung:** [gA] Menschenbilder erläutern und Positionen vergleichen; [eA] Voraussetzungen der Positionen prüfen und ihre Folgen für Institutionen eigenständig beurteilen.
