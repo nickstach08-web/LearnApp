@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Pinyin”?",
+    "options": [
+      "Lateinische Umschrift zur Darstellung der Aussprache; sie ist nicht das chinesische Schriftsystem.",
+      "Suprasegmentales Merkmal, das im Mandarin Bedeutungen unterscheiden kann.",
+      "Traditionelle Zeichenkomponente, die oft bei Bedeutung oder Wörterbuchordnung hilft.",
+      "Zählwort zwischen Zahlwort und Nomen, z. B. 个 in 一个人."
+    ],
+    "answer": "Lateinische Umschrift zur Darstellung der Aussprache; sie ist nicht das chinesische Schriftsystem.",
+    "explanation": "Lateinische Umschrift zur Darstellung der Aussprache; sie ist nicht das chinesische Schriftsystem."
+  },
+  {
+    "question": "Which description best fits “Ton”?",
+    "options": [
+      "Suprasegmentales Merkmal, das im Mandarin Bedeutungen unterscheiden kann.",
+      "Lateinische Umschrift zur Darstellung der Aussprache; sie ist nicht das chinesische Schriftsystem.",
+      "Traditionelle Zeichenkomponente, die oft bei Bedeutung oder Wörterbuchordnung hilft.",
+      "Zählwort zwischen Zahlwort und Nomen, z. B. 个 in 一个人."
+    ],
+    "answer": "Suprasegmentales Merkmal, das im Mandarin Bedeutungen unterscheiden kann.",
+    "explanation": "Suprasegmentales Merkmal, das im Mandarin Bedeutungen unterscheiden kann."
+  },
+  {
+    "question": "Which description best fits “Radikal”?",
+    "options": [
+      "Traditionelle Zeichenkomponente, die oft bei Bedeutung oder Wörterbuchordnung hilft.",
+      "Lateinische Umschrift zur Darstellung der Aussprache; sie ist nicht das chinesische Schriftsystem.",
+      "Suprasegmentales Merkmal, das im Mandarin Bedeutungen unterscheiden kann.",
+      "Zählwort zwischen Zahlwort und Nomen, z. B. 个 in 一个人."
+    ],
+    "answer": "Traditionelle Zeichenkomponente, die oft bei Bedeutung oder Wörterbuchordnung hilft.",
+    "explanation": "Traditionelle Zeichenkomponente, die oft bei Bedeutung oder Wörterbuchordnung hilft."
+  },
+  {
+    "question": "Which description best fits “Klassifikator”?",
+    "options": [
+      "Zählwort zwischen Zahlwort und Nomen, z. B. 个 in 一个人.",
+      "Lateinische Umschrift zur Darstellung der Aussprache; sie ist nicht das chinesische Schriftsystem.",
+      "Suprasegmentales Merkmal, das im Mandarin Bedeutungen unterscheiden kann.",
+      "Traditionelle Zeichenkomponente, die oft bei Bedeutung oder Wörterbuchordnung hilft."
+    ],
+    "answer": "Zählwort zwischen Zahlwort und Nomen, z. B. 个 in 一个人.",
+    "explanation": "Zählwort zwischen Zahlwort und Nomen, z. B. 个 in 一个人."
+  },
+  {
+    "question": "Which description best fits “了”?",
+    "options": [
+      "Aspekt- bzw. Situationspartikel, deren Funktion vom Satzkontext abhängt.",
+      "Lateinische Umschrift zur Darstellung der Aussprache; sie ist nicht das chinesische Schriftsystem.",
+      "Suprasegmentales Merkmal, das im Mandarin Bedeutungen unterscheiden kann.",
+      "Traditionelle Zeichenkomponente, die oft bei Bedeutung oder Wörterbuchordnung hilft."
+    ],
+    "answer": "Aspekt- bzw. Situationspartikel, deren Funktion vom Satzkontext abhängt.",
+    "explanation": "Aspekt- bzw. Situationspartikel, deren Funktion vom Satzkontext abhängt."
+  },
+  {
+    "question": "Which description best fits “过”?",
+    "options": [
+      "Partikel, die häufig eine gemachte Erfahrung ausdrückt.",
+      "Lateinische Umschrift zur Darstellung der Aussprache; sie ist nicht das chinesische Schriftsystem.",
+      "Suprasegmentales Merkmal, das im Mandarin Bedeutungen unterscheiden kann.",
+      "Traditionelle Zeichenkomponente, die oft bei Bedeutung oder Wörterbuchordnung hilft."
+    ],
+    "answer": "Partikel, die häufig eine gemachte Erfahrung ausdrückt.",
+    "explanation": "Partikel, die häufig eine gemachte Erfahrung ausdrückt."
+  },
+  {
+    "question": "Warum ist Pinyin nicht mit chinesischer Schrift gleichzusetzen?",
+    "options": [
+      "Pinyin transkribiert Aussprache mit lateinischen Buchstaben; Schriftzeichen bilden das reguläre Schriftsystem.",
+      "Pinyin enthält nur historische Zeichen.",
+      "Pinyin ersetzt die Töne vollständig.",
+      "Pinyin ist ein System aus Radikalen."
+    ],
+    "answer": "Pinyin transkribiert Aussprache mit lateinischen Buchstaben; Schriftzeichen bilden das reguläre Schriftsystem.",
+    "explanation": "Pinyin hilft beim Lesen und Lernen der Aussprache, ist aber keine Zeichenorthographie."
+  },
+  {
+    "question": "Welche Funktion hat ein Klassifikator?",
+    "options": [
+      "Er steht häufig zwischen Zahlwort und Nomen.",
+      "Er markiert immer die Vergangenheit.",
+      "Er ersetzt das Subjekt.",
+      "Er zeigt den Satzmodus an."
+    ],
+    "answer": "Er steht häufig zwischen Zahlwort und Nomen.",
+    "explanation": "Klassifikatoren begleiten Zahlwörter und bestimmte Nomen."
+  }
+]

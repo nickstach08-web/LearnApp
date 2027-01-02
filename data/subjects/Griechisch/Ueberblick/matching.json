@@ -1,0 +1,37 @@
+{
+  "title": "Altgriechisch – Sprache und Übersetzungsmethode – Zuordnung",
+  "pairs": [
+    {
+      "term": "Kasus",
+      "definition": "Flexionskategorie, die syntaktische Funktionen eines Nomens oder Pronomens markiert."
+    },
+    {
+      "term": "Aorist",
+      "definition": "Griechische Tempusform, die einen Vorgang häufig als Ganzes darstellt."
+    },
+    {
+      "term": "Imperfekt",
+      "definition": "Vergangenheitsform, die oft Verlauf oder Wiederholung markiert."
+    },
+    {
+      "term": "Partizip",
+      "definition": "Verbform mit adjektivischen Eigenschaften, die eine Handlung oder einen Zustand verdichtet."
+    },
+    {
+      "term": "Genitivus absolutus",
+      "definition": "Eigenständige Partizipialkonstruktion im Genitiv, die häufig Umstände angibt."
+    },
+    {
+      "term": "Diathese",
+      "definition": "Verbalform, die das Verhältnis des Subjekts zur Handlung ausdrückt, z. B. Aktiv oder Medium/Passiv."
+    },
+    {
+      "term": "Modus",
+      "definition": "Verbkategorie, die die Art der Aussage oder Einstellung markiert, z. B. Indikativ oder Konjunktiv."
+    },
+    {
+      "term": "Übersetzungsanalyse",
+      "definition": "Schrittweise Bestimmung von Verb, Satzgliedern, Formen und Konstruktionen vor der Übertragung."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "front": "Klangfarbe",
+    "back": "Klangqualität, die Instrumente und Stimmen auch bei gleicher Tonhöhe unterscheidbar macht."
+  },
+  {
+    "front": "Puls",
+    "back": "Regelmäßiges zeitliches Grundraster eines Musikstücks."
+  },
+  {
+    "front": "Synkope",
+    "back": "Rhythmische Betonung entgegen der erwarteten metrischen Betonung."
+  },
+  {
+    "front": "Intervall",
+    "back": "Abstand zwischen zwei Tonhöhen."
+  },
+  {
+    "front": "Kadenz",
+    "back": "Harmonische Folge mit strukturierender oder abschließender Funktion."
+  },
+  {
+    "front": "Homophonie",
+    "back": "Satztechnik mit einer dominanten Melodie und begleitenden Stimmen."
+  },
+  {
+    "front": "Polyphonie",
+    "back": "Mehrstimmiger Satz mit mehreren selbstständig geführten Stimmen."
+  },
+  {
+    "front": "Motiv",
+    "back": "Kleine prägnante musikalische Einheit, die wiederholt oder verändert werden kann."
+  }
+]

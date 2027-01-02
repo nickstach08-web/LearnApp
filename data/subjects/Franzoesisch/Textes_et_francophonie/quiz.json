@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Frankophonie”?",
+    "options": [
+      "Gesamtheit französischsprachiger Länder, Regionen und Gemeinschaften in ihrer kulturellen und sprachlichen Vielfalt.",
+      "Adressatenorientierte Auswahl und Übertragung wesentlicher Informationen.",
+      "Standpunkt, Interessenlage und Perspektive der sprechenden Person.",
+      "Historische Herrschafts- und Machtverhältnisse, die Gesellschaft und Sprache bis heute prägen können."
+    ],
+    "answer": "Gesamtheit französischsprachiger Länder, Regionen und Gemeinschaften in ihrer kulturellen und sprachlichen Vielfalt.",
+    "explanation": "Gesamtheit französischsprachiger Länder, Regionen und Gemeinschaften in ihrer kulturellen und sprachlichen Vielfalt."
+  },
+  {
+    "question": "Which description best fits “Sprachmittlung”?",
+    "options": [
+      "Adressatenorientierte Auswahl und Übertragung wesentlicher Informationen.",
+      "Gesamtheit französischsprachiger Länder, Regionen und Gemeinschaften in ihrer kulturellen und sprachlichen Vielfalt.",
+      "Standpunkt, Interessenlage und Perspektive der sprechenden Person.",
+      "Historische Herrschafts- und Machtverhältnisse, die Gesellschaft und Sprache bis heute prägen können."
+    ],
+    "answer": "Adressatenorientierte Auswahl und Übertragung wesentlicher Informationen.",
+    "explanation": "Adressatenorientierte Auswahl und Übertragung wesentlicher Informationen."
+  },
+  {
+    "question": "Which description best fits “Sprecherposition”?",
+    "options": [
+      "Standpunkt, Interessenlage und Perspektive der sprechenden Person.",
+      "Gesamtheit französischsprachiger Länder, Regionen und Gemeinschaften in ihrer kulturellen und sprachlichen Vielfalt.",
+      "Adressatenorientierte Auswahl und Übertragung wesentlicher Informationen.",
+      "Historische Herrschafts- und Machtverhältnisse, die Gesellschaft und Sprache bis heute prägen können."
+    ],
+    "answer": "Standpunkt, Interessenlage und Perspektive der sprechenden Person.",
+    "explanation": "Standpunkt, Interessenlage und Perspektive der sprechenden Person."
+  },
+  {
+    "question": "Which description best fits “Kolonialgeschichte”?",
+    "options": [
+      "Historische Herrschafts- und Machtverhältnisse, die Gesellschaft und Sprache bis heute prägen können.",
+      "Gesamtheit französischsprachiger Länder, Regionen und Gemeinschaften in ihrer kulturellen und sprachlichen Vielfalt.",
+      "Adressatenorientierte Auswahl und Übertragung wesentlicher Informationen.",
+      "Standpunkt, Interessenlage und Perspektive der sprechenden Person."
+    ],
+    "answer": "Historische Herrschafts- und Machtverhältnisse, die Gesellschaft und Sprache bis heute prägen können.",
+    "explanation": "Historische Herrschafts- und Machtverhältnisse, die Gesellschaft und Sprache bis heute prägen können."
+  },
+  {
+    "question": "Which description best fits “Mehrsprachigkeit”?",
+    "options": [
+      "Gebrauch oder Vorhandensein mehrerer Sprachen in einer Person oder Gesellschaft.",
+      "Gesamtheit französischsprachiger Länder, Regionen und Gemeinschaften in ihrer kulturellen und sprachlichen Vielfalt.",
+      "Adressatenorientierte Auswahl und Übertragung wesentlicher Informationen.",
+      "Standpunkt, Interessenlage und Perspektive der sprechenden Person."
+    ],
+    "answer": "Gebrauch oder Vorhandensein mehrerer Sprachen in einer Person oder Gesellschaft.",
+    "explanation": "Gebrauch oder Vorhandensein mehrerer Sprachen in einer Person oder Gesellschaft."
+  },
+  {
+    "question": "Which description best fits “Argumentationsstruktur”?",
+    "options": [
+      "Aufbau aus These, Gründen, Belegen, Gegenargumenten und Schlussfolgerung.",
+      "Gesamtheit französischsprachiger Länder, Regionen und Gemeinschaften in ihrer kulturellen und sprachlichen Vielfalt.",
+      "Adressatenorientierte Auswahl und Übertragung wesentlicher Informationen.",
+      "Standpunkt, Interessenlage und Perspektive der sprechenden Person."
+    ],
+    "answer": "Aufbau aus These, Gründen, Belegen, Gegenargumenten und Schlussfolgerung.",
+    "explanation": "Aufbau aus These, Gründen, Belegen, Gegenargumenten und Schlussfolgerung."
+  },
+  {
+    "question": "Warum ist der Begriff Frankophonie vielfältiger als „Frankreich“?",
+    "options": [
+      "Französisch wird in vielen Regionen mit unterschiedlichen historischen und sozialen Kontexten verwendet.",
+      "Alle französischsprachigen Länder haben dieselbe Kultur.",
+      "Frankophonie bezeichnet ausschließlich die französische Regierung.",
+      "Französisch wird nur in Europa gesprochen."
+    ],
+    "answer": "Französisch wird in vielen Regionen mit unterschiedlichen historischen und sozialen Kontexten verwendet.",
+    "explanation": "Frankophonie umfasst unterschiedliche sprachliche Gemeinschaften und historische Erfahrungen."
+  },
+  {
+    "question": "Was muss bei Sprachmittlung erhalten bleiben?",
+    "options": [
+      "Relevante Inhalte und die Unsicherheit bzw. Einschränkung der Quelle.",
+      "Die Satzstruktur des Ausgangstextes Wort für Wort.",
+      "Eigene, nicht belegte Ergänzungen.",
+      "Nur die persönliche Meinung der vermittelnden Person."
+    ],
+    "answer": "Relevante Inhalte und die Unsicherheit bzw. Einschränkung der Quelle.",
+    "explanation": "Sprachmittlung darf Aussagen nicht stärker oder eindeutiger machen als die Quelle."
+  }
+]

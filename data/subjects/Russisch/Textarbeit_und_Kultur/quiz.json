@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Diaspora”?",
+    "options": [
+      "Gemeinschaft von Menschen, die außerhalb eines historischen oder familiären Herkunftsraums lebt.",
+      "Zweck- und adressatenorientierte Vermittlung von Informationen.",
+      "Bedingungen, unter denen ein Text veröffentlicht und verbreitet wird.",
+      "Kontrolle oder Einschränkung von Veröffentlichungen und Kommunikation."
+    ],
+    "answer": "Gemeinschaft von Menschen, die außerhalb eines historischen oder familiären Herkunftsraums lebt.",
+    "explanation": "Gemeinschaft von Menschen, die außerhalb eines historischen oder familiären Herkunftsraums lebt."
+  },
+  {
+    "question": "Which description best fits “Sprachmittlung”?",
+    "options": [
+      "Zweck- und adressatenorientierte Vermittlung von Informationen.",
+      "Gemeinschaft von Menschen, die außerhalb eines historischen oder familiären Herkunftsraums lebt.",
+      "Bedingungen, unter denen ein Text veröffentlicht und verbreitet wird.",
+      "Kontrolle oder Einschränkung von Veröffentlichungen und Kommunikation."
+    ],
+    "answer": "Zweck- und adressatenorientierte Vermittlung von Informationen.",
+    "explanation": "Zweck- und adressatenorientierte Vermittlung von Informationen."
+  },
+  {
+    "question": "Which description best fits “Publikationskontext”?",
+    "options": [
+      "Bedingungen, unter denen ein Text veröffentlicht und verbreitet wird.",
+      "Gemeinschaft von Menschen, die außerhalb eines historischen oder familiären Herkunftsraums lebt.",
+      "Zweck- und adressatenorientierte Vermittlung von Informationen.",
+      "Kontrolle oder Einschränkung von Veröffentlichungen und Kommunikation."
+    ],
+    "answer": "Bedingungen, unter denen ein Text veröffentlicht und verbreitet wird.",
+    "explanation": "Bedingungen, unter denen ein Text veröffentlicht und verbreitet wird."
+  },
+  {
+    "question": "Which description best fits “Zensur”?",
+    "options": [
+      "Kontrolle oder Einschränkung von Veröffentlichungen und Kommunikation.",
+      "Gemeinschaft von Menschen, die außerhalb eines historischen oder familiären Herkunftsraums lebt.",
+      "Zweck- und adressatenorientierte Vermittlung von Informationen.",
+      "Bedingungen, unter denen ein Text veröffentlicht und verbreitet wird."
+    ],
+    "answer": "Kontrolle oder Einschränkung von Veröffentlichungen und Kommunikation.",
+    "explanation": "Kontrolle oder Einschränkung von Veröffentlichungen und Kommunikation."
+  },
+  {
+    "question": "Which description best fits “Mehrstimmigkeit”?",
+    "options": [
+      "Vorhandensein mehrerer Perspektiven oder Stimmen in einem Text.",
+      "Gemeinschaft von Menschen, die außerhalb eines historischen oder familiären Herkunftsraums lebt.",
+      "Zweck- und adressatenorientierte Vermittlung von Informationen.",
+      "Bedingungen, unter denen ein Text veröffentlicht und verbreitet wird."
+    ],
+    "answer": "Vorhandensein mehrerer Perspektiven oder Stimmen in einem Text.",
+    "explanation": "Vorhandensein mehrerer Perspektiven oder Stimmen in einem Text."
+  },
+  {
+    "question": "Which description best fits “Register”?",
+    "options": [
+      "Sprachliche Gestaltung passend zu Situation, Medium und Zielgruppe.",
+      "Gemeinschaft von Menschen, die außerhalb eines historischen oder familiären Herkunftsraums lebt.",
+      "Zweck- und adressatenorientierte Vermittlung von Informationen.",
+      "Bedingungen, unter denen ein Text veröffentlicht und verbreitet wird."
+    ],
+    "answer": "Sprachliche Gestaltung passend zu Situation, Medium und Zielgruppe.",
+    "explanation": "Sprachliche Gestaltung passend zu Situation, Medium und Zielgruppe."
+  },
+  {
+    "question": "Warum ist Russisch nicht automatisch einer einzigen nationalen Identität zuzuordnen?",
+    "options": [
+      "Es wird in mehreren Staaten und Diasporagemeinschaften verwendet.",
+      "Nur eine staatliche Institution darf Russisch sprechen.",
+      "Sprache und Identität sind immer dasselbe.",
+      "Russisch wird ausschließlich in Literatur verwendet."
+    ],
+    "answer": "Es wird in mehreren Staaten und Diasporagemeinschaften verwendet.",
+    "explanation": "Sprachgemeinschaften überschreiten Staatsgrenzen und sind intern vielfältig."
+  },
+  {
+    "question": "Was gehört zur Analyse des Publikationskontexts?",
+    "options": [
+      "Autor, Adressat, Veröffentlichungsort und mögliche Einschränkungen.",
+      "Nur die Zahl der Wörter.",
+      "Ausschließlich der Titel des Textes.",
+      "Nur die private Meinung des Lesers."
+    ],
+    "answer": "Autor, Adressat, Veröffentlichungsort und mögliche Einschränkungen.",
+    "explanation": "Der Publikationskontext hilft, Perspektiven und Grenzen einer Quelle zu verstehen."
+  }
+]

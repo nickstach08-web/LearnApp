@@ -1,0 +1,34 @@
+[
+  {
+    "front": "Pinyin",
+    "back": "Lateinische Umschrift zur Darstellung der Aussprache; sie ist nicht das chinesische Schriftsystem."
+  },
+  {
+    "front": "Ton",
+    "back": "Suprasegmentales Merkmal, das im Mandarin Bedeutungen unterscheiden kann."
+  },
+  {
+    "front": "Radikal",
+    "back": "Traditionelle Zeichenkomponente, die oft bei Bedeutung oder Wörterbuchordnung hilft."
+  },
+  {
+    "front": "Klassifikator",
+    "back": "Zählwort zwischen Zahlwort und Nomen, z. B. 个 in 一个人."
+  },
+  {
+    "front": "了",
+    "back": "Aspekt- bzw. Situationspartikel, deren Funktion vom Satzkontext abhängt."
+  },
+  {
+    "front": "过",
+    "back": "Partikel, die häufig eine gemachte Erfahrung ausdrückt."
+  },
+  {
+    "front": "着",
+    "back": "Partikel, die häufig einen andauernden Zustand markiert."
+  },
+  {
+    "front": "A-not-A-Frage",
+    "back": "Fragemuster, das eine Verbal- oder Adjektivform positiv und negiert gegenüberstellt."
+  }
+]

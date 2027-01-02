@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Kasus”?",
+    "options": [
+      "Flexionskategorie, die syntaktische Funktionen eines Nomens oder Pronomens markiert.",
+      "Griechische Tempusform, die einen Vorgang häufig als Ganzes darstellt.",
+      "Vergangenheitsform, die oft Verlauf oder Wiederholung markiert.",
+      "Verbform mit adjektivischen Eigenschaften, die eine Handlung oder einen Zustand verdichtet."
+    ],
+    "answer": "Flexionskategorie, die syntaktische Funktionen eines Nomens oder Pronomens markiert.",
+    "explanation": "Flexionskategorie, die syntaktische Funktionen eines Nomens oder Pronomens markiert."
+  },
+  {
+    "question": "Which description best fits “Aorist”?",
+    "options": [
+      "Griechische Tempusform, die einen Vorgang häufig als Ganzes darstellt.",
+      "Flexionskategorie, die syntaktische Funktionen eines Nomens oder Pronomens markiert.",
+      "Vergangenheitsform, die oft Verlauf oder Wiederholung markiert.",
+      "Verbform mit adjektivischen Eigenschaften, die eine Handlung oder einen Zustand verdichtet."
+    ],
+    "answer": "Griechische Tempusform, die einen Vorgang häufig als Ganzes darstellt.",
+    "explanation": "Griechische Tempusform, die einen Vorgang häufig als Ganzes darstellt."
+  },
+  {
+    "question": "Which description best fits “Imperfekt”?",
+    "options": [
+      "Vergangenheitsform, die oft Verlauf oder Wiederholung markiert.",
+      "Flexionskategorie, die syntaktische Funktionen eines Nomens oder Pronomens markiert.",
+      "Griechische Tempusform, die einen Vorgang häufig als Ganzes darstellt.",
+      "Verbform mit adjektivischen Eigenschaften, die eine Handlung oder einen Zustand verdichtet."
+    ],
+    "answer": "Vergangenheitsform, die oft Verlauf oder Wiederholung markiert.",
+    "explanation": "Vergangenheitsform, die oft Verlauf oder Wiederholung markiert."
+  },
+  {
+    "question": "Which description best fits “Partizip”?",
+    "options": [
+      "Verbform mit adjektivischen Eigenschaften, die eine Handlung oder einen Zustand verdichtet.",
+      "Flexionskategorie, die syntaktische Funktionen eines Nomens oder Pronomens markiert.",
+      "Griechische Tempusform, die einen Vorgang häufig als Ganzes darstellt.",
+      "Vergangenheitsform, die oft Verlauf oder Wiederholung markiert."
+    ],
+    "answer": "Verbform mit adjektivischen Eigenschaften, die eine Handlung oder einen Zustand verdichtet.",
+    "explanation": "Verbform mit adjektivischen Eigenschaften, die eine Handlung oder einen Zustand verdichtet."
+  },
+  {
+    "question": "Which description best fits “Genitivus absolutus”?",
+    "options": [
+      "Eigenständige Partizipialkonstruktion im Genitiv, die häufig Umstände angibt.",
+      "Flexionskategorie, die syntaktische Funktionen eines Nomens oder Pronomens markiert.",
+      "Griechische Tempusform, die einen Vorgang häufig als Ganzes darstellt.",
+      "Vergangenheitsform, die oft Verlauf oder Wiederholung markiert."
+    ],
+    "answer": "Eigenständige Partizipialkonstruktion im Genitiv, die häufig Umstände angibt.",
+    "explanation": "Eigenständige Partizipialkonstruktion im Genitiv, die häufig Umstände angibt."
+  },
+  {
+    "question": "Which description best fits “Diathese”?",
+    "options": [
+      "Verbalform, die das Verhältnis des Subjekts zur Handlung ausdrückt, z. B. Aktiv oder Medium/Passiv.",
+      "Flexionskategorie, die syntaktische Funktionen eines Nomens oder Pronomens markiert.",
+      "Griechische Tempusform, die einen Vorgang häufig als Ganzes darstellt.",
+      "Vergangenheitsform, die oft Verlauf oder Wiederholung markiert."
+    ],
+    "answer": "Verbalform, die das Verhältnis des Subjekts zur Handlung ausdrückt, z. B. Aktiv oder Medium/Passiv.",
+    "explanation": "Verbalform, die das Verhältnis des Subjekts zur Handlung ausdrückt, z. B. Aktiv oder Medium/Passiv."
+  },
+  {
+    "question": "Was ist beim altgriechischen Aorist besonders zu beachten?",
+    "options": [
+      "Er stellt einen Vorgang häufig als Ganzes dar und ist nicht einfach eine feste deutsche Vergangenheitsform.",
+      "Er bedeutet immer Zukunft.",
+      "Er ist eine Kasusform des Nomens.",
+      "Er markiert ausschließlich einen andauernden Zustand."
+    ],
+    "answer": "Er stellt einen Vorgang häufig als Ganzes dar und ist nicht einfach eine feste deutsche Vergangenheitsform.",
+    "explanation": "Der Aorist hat eine aspektuelle Funktion, die im Übersetzungskontext zu berücksichtigen ist."
+  },
+  {
+    "question": "Was ist ein Genitivus absolutus?",
+    "options": [
+      "Eine eigenständige Partizipialkonstruktion im Genitiv.",
+      "Ein Akkusativobjekt mit Präposition.",
+      "Ein Imperativsatz ohne Verb.",
+      "Ein zusammengesetztes Nomen."
+    ],
+    "answer": "Eine eigenständige Partizipialkonstruktion im Genitiv.",
+    "explanation": "Die Konstruktion gibt häufig zeitliche oder kausale Umstände an."
+  }
+]

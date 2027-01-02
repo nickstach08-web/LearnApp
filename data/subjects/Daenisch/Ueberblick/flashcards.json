@@ -1,0 +1,34 @@
+[
+  {
+    "front": "Stød",
+    "back": "Dänisches prosodisches Merkmal mit besonderer Stimm- bzw. Kehlkopfartikulation in bestimmten Wörtern."
+  },
+  {
+    "front": "V2-Regel",
+    "back": "Im dänischen Hauptsatz steht das finite Verb typischerweise an zweiter Satzgliedposition."
+  },
+  {
+    "front": "Utrum",
+    "back": "Grammatisches Genus vieler dänischer Nomen, typischerweise mit en."
+  },
+  {
+    "front": "Neutrum",
+    "back": "Grammatisches Genus vieler dänischer Nomen, typischerweise mit et."
+  },
+  {
+    "front": "Suffigierter Artikel",
+    "back": "Bestimmtheit wird häufig durch eine Endung am Nomen markiert, z. B. bogen."
+  },
+  {
+    "front": "Hauptsatz",
+    "back": "Selbstständiger Satz mit der typischen V2-Wortstellung."
+  },
+  {
+    "front": "Nebensatz",
+    "back": "Untergeordneter Satz mit veränderter Wortstellung, z. B. Position von ikke."
+  },
+  {
+    "front": "Sin/sit/sine",
+    "back": "Reflexive Possessivformen, die sich auf das Subjekt des Satzes beziehen."
+  }
+]

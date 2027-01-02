@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Ser”?",
+    "options": [
+      "Verb, das unter anderem Identität, Herkunft, Klassifikation und bestimmte Eigenschaften ausdrückt.",
+      "Verb, das unter anderem Zustand und Aufenthaltsort ausdrückt; Bedeutung hängt vom Kontext ab.",
+      "Vergangenheitsform für abgeschlossene Ereignisse in einer abgeschlossenen Zeitperspektive.",
+      "Vergangenheitsform für Hintergrund, Gewohnheit oder Verlauf."
+    ],
+    "answer": "Verb, das unter anderem Identität, Herkunft, Klassifikation und bestimmte Eigenschaften ausdrückt.",
+    "explanation": "Verb, das unter anderem Identität, Herkunft, Klassifikation und bestimmte Eigenschaften ausdrückt."
+  },
+  {
+    "question": "Which description best fits “Estar”?",
+    "options": [
+      "Verb, das unter anderem Zustand und Aufenthaltsort ausdrückt; Bedeutung hängt vom Kontext ab.",
+      "Verb, das unter anderem Identität, Herkunft, Klassifikation und bestimmte Eigenschaften ausdrückt.",
+      "Vergangenheitsform für abgeschlossene Ereignisse in einer abgeschlossenen Zeitperspektive.",
+      "Vergangenheitsform für Hintergrund, Gewohnheit oder Verlauf."
+    ],
+    "answer": "Verb, das unter anderem Zustand und Aufenthaltsort ausdrückt; Bedeutung hängt vom Kontext ab.",
+    "explanation": "Verb, das unter anderem Zustand und Aufenthaltsort ausdrückt; Bedeutung hängt vom Kontext ab."
+  },
+  {
+    "question": "Which description best fits “Pretérito indefinido”?",
+    "options": [
+      "Vergangenheitsform für abgeschlossene Ereignisse in einer abgeschlossenen Zeitperspektive.",
+      "Verb, das unter anderem Identität, Herkunft, Klassifikation und bestimmte Eigenschaften ausdrückt.",
+      "Verb, das unter anderem Zustand und Aufenthaltsort ausdrückt; Bedeutung hängt vom Kontext ab.",
+      "Vergangenheitsform für Hintergrund, Gewohnheit oder Verlauf."
+    ],
+    "answer": "Vergangenheitsform für abgeschlossene Ereignisse in einer abgeschlossenen Zeitperspektive.",
+    "explanation": "Vergangenheitsform für abgeschlossene Ereignisse in einer abgeschlossenen Zeitperspektive."
+  },
+  {
+    "question": "Which description best fits “Imperfecto”?",
+    "options": [
+      "Vergangenheitsform für Hintergrund, Gewohnheit oder Verlauf.",
+      "Verb, das unter anderem Identität, Herkunft, Klassifikation und bestimmte Eigenschaften ausdrückt.",
+      "Verb, das unter anderem Zustand und Aufenthaltsort ausdrückt; Bedeutung hängt vom Kontext ab.",
+      "Vergangenheitsform für abgeschlossene Ereignisse in einer abgeschlossenen Zeitperspektive."
+    ],
+    "answer": "Vergangenheitsform für Hintergrund, Gewohnheit oder Verlauf.",
+    "explanation": "Vergangenheitsform für Hintergrund, Gewohnheit oder Verlauf."
+  },
+  {
+    "question": "Which description best fits “Subjuntivo”?",
+    "options": [
+      "Verbmodus, der nach bestimmten Ausdrücken von Wunsch, Zweifel, Gefühl oder Bewertung auftritt.",
+      "Verb, das unter anderem Identität, Herkunft, Klassifikation und bestimmte Eigenschaften ausdrückt.",
+      "Verb, das unter anderem Zustand und Aufenthaltsort ausdrückt; Bedeutung hängt vom Kontext ab.",
+      "Vergangenheitsform für abgeschlossene Ereignisse in einer abgeschlossenen Zeitperspektive."
+    ],
+    "answer": "Verbmodus, der nach bestimmten Ausdrücken von Wunsch, Zweifel, Gefühl oder Bewertung auftritt.",
+    "explanation": "Verbmodus, der nach bestimmten Ausdrücken von Wunsch, Zweifel, Gefühl oder Bewertung auftritt."
+  },
+  {
+    "question": "Which description best fits “Objektpronomen”?",
+    "options": [
+      "Pronomen, das ein direktes oder indirektes Objekt ersetzt.",
+      "Verb, das unter anderem Identität, Herkunft, Klassifikation und bestimmte Eigenschaften ausdrückt.",
+      "Verb, das unter anderem Zustand und Aufenthaltsort ausdrückt; Bedeutung hängt vom Kontext ab.",
+      "Vergangenheitsform für abgeschlossene Ereignisse in einer abgeschlossenen Zeitperspektive."
+    ],
+    "answer": "Pronomen, das ein direktes oder indirektes Objekt ersetzt.",
+    "explanation": "Pronomen, das ein direktes oder indirektes Objekt ersetzt."
+  },
+  {
+    "question": "Welche Aussage zu ser und estar ist richtig?",
+    "options": [
+      "Die Wahl hängt von Konstruktion und Bedeutung ab; „dauerhaft gegen vorübergehend“ reicht als Regel nicht aus.",
+      "Ser wird immer für Vergangenheit verwendet.",
+      "Estar steht nur mit Ortsangaben.",
+      "Beide Verben sind immer austauschbar."
+    ],
+    "answer": "Die Wahl hängt von Konstruktion und Bedeutung ab; „dauerhaft gegen vorübergehend“ reicht als Regel nicht aus.",
+    "explanation": "Adjektive können mit ser und estar unterschiedliche Bedeutungen erhalten."
+  },
+  {
+    "question": "Welche Funktion hat das imperfecto typischerweise?",
+    "options": [
+      "Hintergrund, Gewohnheit oder Verlauf in der Vergangenheit.",
+      "Nur ein einzelnes abgeschlossenes Ereignis.",
+      "Ausschließlich zukünftige Absichten.",
+      "Eine direkte Objektmarkierung."
+    ],
+    "answer": "Hintergrund, Gewohnheit oder Verlauf in der Vergangenheit.",
+    "explanation": "Das imperfecto beschreibt häufig den Rahmen oder wiederholte Situationen."
+  }
+]

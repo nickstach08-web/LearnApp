@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Gottebenbildlichkeit”?",
+    "options": [
+      "Biblisches Motiv, nach dem Menschen als Ebenbilder Gottes eine besondere Würde zukommt.",
+      "Soziales Handeln der evangelischen Kirche und ihrer Einrichtungen.",
+      "Beziehung, Dialog und Zusammenarbeit zwischen christlichen Kirchen.",
+      "Recht, einen Glauben zu haben und ihn auszuüben."
+    ],
+    "answer": "Biblisches Motiv, nach dem Menschen als Ebenbilder Gottes eine besondere Würde zukommt.",
+    "explanation": "Biblisches Motiv, nach dem Menschen als Ebenbilder Gottes eine besondere Würde zukommt."
+  },
+  {
+    "question": "Which description best fits “Diakonie”?",
+    "options": [
+      "Soziales Handeln der evangelischen Kirche und ihrer Einrichtungen.",
+      "Biblisches Motiv, nach dem Menschen als Ebenbilder Gottes eine besondere Würde zukommt.",
+      "Beziehung, Dialog und Zusammenarbeit zwischen christlichen Kirchen.",
+      "Recht, einen Glauben zu haben und ihn auszuüben."
+    ],
+    "answer": "Soziales Handeln der evangelischen Kirche und ihrer Einrichtungen.",
+    "explanation": "Soziales Handeln der evangelischen Kirche und ihrer Einrichtungen."
+  },
+  {
+    "question": "Which description best fits “Ökumene”?",
+    "options": [
+      "Beziehung, Dialog und Zusammenarbeit zwischen christlichen Kirchen.",
+      "Biblisches Motiv, nach dem Menschen als Ebenbilder Gottes eine besondere Würde zukommt.",
+      "Soziales Handeln der evangelischen Kirche und ihrer Einrichtungen.",
+      "Recht, einen Glauben zu haben und ihn auszuüben."
+    ],
+    "answer": "Beziehung, Dialog und Zusammenarbeit zwischen christlichen Kirchen.",
+    "explanation": "Beziehung, Dialog und Zusammenarbeit zwischen christlichen Kirchen."
+  },
+  {
+    "question": "Which description best fits “Positiver Religionsfreiheit”?",
+    "options": [
+      "Recht, einen Glauben zu haben und ihn auszuüben.",
+      "Biblisches Motiv, nach dem Menschen als Ebenbilder Gottes eine besondere Würde zukommt.",
+      "Soziales Handeln der evangelischen Kirche und ihrer Einrichtungen.",
+      "Beziehung, Dialog und Zusammenarbeit zwischen christlichen Kirchen."
+    ],
+    "answer": "Recht, einen Glauben zu haben und ihn auszuüben.",
+    "explanation": "Recht, einen Glauben zu haben und ihn auszuüben."
+  },
+  {
+    "question": "Which description best fits “Negativer Religionsfreiheit”?",
+    "options": [
+      "Recht, keinen Glauben zu haben oder religiöse Praxis abzulehnen.",
+      "Biblisches Motiv, nach dem Menschen als Ebenbilder Gottes eine besondere Würde zukommt.",
+      "Soziales Handeln der evangelischen Kirche und ihrer Einrichtungen.",
+      "Beziehung, Dialog und Zusammenarbeit zwischen christlichen Kirchen."
+    ],
+    "answer": "Recht, keinen Glauben zu haben oder religiöse Praxis abzulehnen.",
+    "explanation": "Recht, keinen Glauben zu haben oder religiöse Praxis abzulehnen."
+  },
+  {
+    "question": "Which description best fits “Gewissen”?",
+    "options": [
+      "Fähigkeit, Handlungen moralisch zu beurteilen; es benötigt Bildung und kritische Prüfung.",
+      "Biblisches Motiv, nach dem Menschen als Ebenbilder Gottes eine besondere Würde zukommt.",
+      "Soziales Handeln der evangelischen Kirche und ihrer Einrichtungen.",
+      "Beziehung, Dialog und Zusammenarbeit zwischen christlichen Kirchen."
+    ],
+    "answer": "Fähigkeit, Handlungen moralisch zu beurteilen; es benötigt Bildung und kritische Prüfung.",
+    "explanation": "Fähigkeit, Handlungen moralisch zu beurteilen; es benötigt Bildung und kritische Prüfung."
+  },
+  {
+    "question": "Was umfasst negative Religionsfreiheit?",
+    "options": [
+      "Das Recht, keinen Glauben zu haben oder religiöse Praxis abzulehnen.",
+      "Die Pflicht, religiöse Symbole zu tragen.",
+      "Das Recht, andere zum Glauben zu zwingen.",
+      "Die Abschaffung jeder privaten Religion."
+    ],
+    "answer": "Das Recht, keinen Glauben zu haben oder religiöse Praxis abzulehnen.",
+    "explanation": "Religionsfreiheit schützt sowohl religiöse Praxis als auch die Freiheit davon."
+  },
+  {
+    "question": "Warum ist das Gewissen nicht als unfehlbar zu behandeln?",
+    "options": [
+      "Es muss informiert, gebildet und kritisch geprüft werden.",
+      "Es ist grundsätzlich bedeutungslos.",
+      "Es hängt ausschließlich von staatlichen Gesetzen ab.",
+      "Es kann keine moralischen Konflikte erkennen."
+    ],
+    "answer": "Es muss informiert, gebildet und kritisch geprüft werden.",
+    "explanation": "Gewissensurteile können irren und müssen begründet werden."
+  }
+]

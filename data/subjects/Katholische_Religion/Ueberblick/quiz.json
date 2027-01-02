@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Christologie”?",
+    "options": [
+      "Theologische Lehre von Person und Bedeutung Jesu Christi.",
+      "Christliche Lehre vom einen Gott in drei Personen: Vater, Sohn und Heiliger Geist.",
+      "In katholischer Theologie wirksames Zeichen göttlicher Gnade.",
+      "Sakrament der Danksagung und des Gedenkens an das letzte Abendmahl; zentraler Gottesdienstteil."
+    ],
+    "answer": "Theologische Lehre von Person und Bedeutung Jesu Christi.",
+    "explanation": "Theologische Lehre von Person und Bedeutung Jesu Christi."
+  },
+  {
+    "question": "Which description best fits “Trinität”?",
+    "options": [
+      "Christliche Lehre vom einen Gott in drei Personen: Vater, Sohn und Heiliger Geist.",
+      "Theologische Lehre von Person und Bedeutung Jesu Christi.",
+      "In katholischer Theologie wirksames Zeichen göttlicher Gnade.",
+      "Sakrament der Danksagung und des Gedenkens an das letzte Abendmahl; zentraler Gottesdienstteil."
+    ],
+    "answer": "Christliche Lehre vom einen Gott in drei Personen: Vater, Sohn und Heiliger Geist.",
+    "explanation": "Christliche Lehre vom einen Gott in drei Personen: Vater, Sohn und Heiliger Geist."
+  },
+  {
+    "question": "Which description best fits “Sakrament”?",
+    "options": [
+      "In katholischer Theologie wirksames Zeichen göttlicher Gnade.",
+      "Theologische Lehre von Person und Bedeutung Jesu Christi.",
+      "Christliche Lehre vom einen Gott in drei Personen: Vater, Sohn und Heiliger Geist.",
+      "Sakrament der Danksagung und des Gedenkens an das letzte Abendmahl; zentraler Gottesdienstteil."
+    ],
+    "answer": "In katholischer Theologie wirksames Zeichen göttlicher Gnade.",
+    "explanation": "In katholischer Theologie wirksames Zeichen göttlicher Gnade."
+  },
+  {
+    "question": "Which description best fits “Eucharistie”?",
+    "options": [
+      "Sakrament der Danksagung und des Gedenkens an das letzte Abendmahl; zentraler Gottesdienstteil.",
+      "Theologische Lehre von Person und Bedeutung Jesu Christi.",
+      "Christliche Lehre vom einen Gott in drei Personen: Vater, Sohn und Heiliger Geist.",
+      "In katholischer Theologie wirksames Zeichen göttlicher Gnade."
+    ],
+    "answer": "Sakrament der Danksagung und des Gedenkens an das letzte Abendmahl; zentraler Gottesdienstteil.",
+    "explanation": "Sakrament der Danksagung und des Gedenkens an das letzte Abendmahl; zentraler Gottesdienstteil."
+  },
+  {
+    "question": "Which description best fits “Tradition”?",
+    "options": [
+      "Überlieferung von Glaubensinhalten und Praktiken in der Kirche.",
+      "Theologische Lehre von Person und Bedeutung Jesu Christi.",
+      "Christliche Lehre vom einen Gott in drei Personen: Vater, Sohn und Heiliger Geist.",
+      "In katholischer Theologie wirksames Zeichen göttlicher Gnade."
+    ],
+    "answer": "Überlieferung von Glaubensinhalten und Praktiken in der Kirche.",
+    "explanation": "Überlieferung von Glaubensinhalten und Praktiken in der Kirche."
+  },
+  {
+    "question": "Which description best fits “Konzil”?",
+    "options": [
+      "Versammlung kirchlicher Amtsträger zur Beratung und Entscheidung wichtiger Lehr- und Ordnungsfragen.",
+      "Theologische Lehre von Person und Bedeutung Jesu Christi.",
+      "Christliche Lehre vom einen Gott in drei Personen: Vater, Sohn und Heiliger Geist.",
+      "In katholischer Theologie wirksames Zeichen göttlicher Gnade."
+    ],
+    "answer": "Versammlung kirchlicher Amtsträger zur Beratung und Entscheidung wichtiger Lehr- und Ordnungsfragen.",
+    "explanation": "Versammlung kirchlicher Amtsträger zur Beratung und Entscheidung wichtiger Lehr- und Ordnungsfragen."
+  },
+  {
+    "question": "Was sagt die Trinitätslehre aus?",
+    "options": [
+      "Der eine Gott wird in drei Personen verstanden: Vater, Sohn und Heiliger Geist.",
+      "Es gibt drei voneinander unabhängige Götter.",
+      "Jesus ist nur ein Prophet ohne theologische Bedeutung.",
+      "Die Kirche ersetzt die Gottesfrage."
+    ],
+    "answer": "Der eine Gott wird in drei Personen verstanden: Vater, Sohn und Heiliger Geist.",
+    "explanation": "Die Trinitätslehre unterscheidet Personen, ohne drei Götter anzunehmen."
+  },
+  {
+    "question": "Wie sollten Evangelien im Religionsunterricht gelesen werden?",
+    "options": [
+      "Als theologische Zeugnisse mit je eigener Perspektive und historischem Kontext.",
+      "Als moderne neutrale Reportagen ohne Deutung.",
+      "Als Texte ohne literarische Gattung.",
+      "Als identische Abschriften voneinander."
+    ],
+    "answer": "Als theologische Zeugnisse mit je eigener Perspektive und historischem Kontext.",
+    "explanation": "Literarische Form, Entstehung und theologische Absicht gehören zur Analyse."
+  }
+]

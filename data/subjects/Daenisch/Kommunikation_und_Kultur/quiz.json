@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Nachbarsprache”?",
+    "options": [
+      "Sprache einer benachbarten Region oder eines Nachbarstaats, die im Alltag grenzüberschreitend relevant ist.",
+      "Zielgerichtete Auswahl und Übertragung relevanter Informationen für eine bestimmte Person.",
+      "Sprachstil, der an Situation, Adressat und Medium angepasst ist.",
+      "Gruppe, die sich etwa sprachlich oder kulturell von der Mehrheit unterscheidet und besondere Teilhabefragen haben kann."
+    ],
+    "answer": "Sprache einer benachbarten Region oder eines Nachbarstaats, die im Alltag grenzüberschreitend relevant ist.",
+    "explanation": "Sprache einer benachbarten Region oder eines Nachbarstaats, die im Alltag grenzüberschreitend relevant ist."
+  },
+  {
+    "question": "Which description best fits “Sprachmittlung”?",
+    "options": [
+      "Zielgerichtete Auswahl und Übertragung relevanter Informationen für eine bestimmte Person.",
+      "Sprache einer benachbarten Region oder eines Nachbarstaats, die im Alltag grenzüberschreitend relevant ist.",
+      "Sprachstil, der an Situation, Adressat und Medium angepasst ist.",
+      "Gruppe, die sich etwa sprachlich oder kulturell von der Mehrheit unterscheidet und besondere Teilhabefragen haben kann."
+    ],
+    "answer": "Zielgerichtete Auswahl und Übertragung relevanter Informationen für eine bestimmte Person.",
+    "explanation": "Zielgerichtete Auswahl und Übertragung relevanter Informationen für eine bestimmte Person."
+  },
+  {
+    "question": "Which description best fits “Register”?",
+    "options": [
+      "Sprachstil, der an Situation, Adressat und Medium angepasst ist.",
+      "Sprache einer benachbarten Region oder eines Nachbarstaats, die im Alltag grenzüberschreitend relevant ist.",
+      "Zielgerichtete Auswahl und Übertragung relevanter Informationen für eine bestimmte Person.",
+      "Gruppe, die sich etwa sprachlich oder kulturell von der Mehrheit unterscheidet und besondere Teilhabefragen haben kann."
+    ],
+    "answer": "Sprachstil, der an Situation, Adressat und Medium angepasst ist.",
+    "explanation": "Sprachstil, der an Situation, Adressat und Medium angepasst ist."
+  },
+  {
+    "question": "Which description best fits “Minderheit”?",
+    "options": [
+      "Gruppe, die sich etwa sprachlich oder kulturell von der Mehrheit unterscheidet und besondere Teilhabefragen haben kann.",
+      "Sprache einer benachbarten Region oder eines Nachbarstaats, die im Alltag grenzüberschreitend relevant ist.",
+      "Zielgerichtete Auswahl und Übertragung relevanter Informationen für eine bestimmte Person.",
+      "Sprachstil, der an Situation, Adressat und Medium angepasst ist."
+    ],
+    "answer": "Gruppe, die sich etwa sprachlich oder kulturell von der Mehrheit unterscheidet und besondere Teilhabefragen haben kann.",
+    "explanation": "Gruppe, die sich etwa sprachlich oder kulturell von der Mehrheit unterscheidet und besondere Teilhabefragen haben kann."
+  },
+  {
+    "question": "Which description best fits “Argumentationsanalyse”?",
+    "options": [
+      "Untersuchung von These, Begründungen, Belegen und Gegenargumenten.",
+      "Sprache einer benachbarten Region oder eines Nachbarstaats, die im Alltag grenzüberschreitend relevant ist.",
+      "Zielgerichtete Auswahl und Übertragung relevanter Informationen für eine bestimmte Person.",
+      "Sprachstil, der an Situation, Adressat und Medium angepasst ist."
+    ],
+    "answer": "Untersuchung von These, Begründungen, Belegen und Gegenargumenten.",
+    "explanation": "Untersuchung von These, Begründungen, Belegen und Gegenargumenten."
+  },
+  {
+    "question": "Which description best fits “Grenzregion”?",
+    "options": [
+      "Raum, in dem politische Grenzen und grenzüberschreitende soziale Beziehungen zusammentreffen.",
+      "Sprache einer benachbarten Region oder eines Nachbarstaats, die im Alltag grenzüberschreitend relevant ist.",
+      "Zielgerichtete Auswahl und Übertragung relevanter Informationen für eine bestimmte Person.",
+      "Sprachstil, der an Situation, Adressat und Medium angepasst ist."
+    ],
+    "answer": "Raum, in dem politische Grenzen und grenzüberschreitende soziale Beziehungen zusammentreffen.",
+    "explanation": "Raum, in dem politische Grenzen und grenzüberschreitende soziale Beziehungen zusammentreffen."
+  },
+  {
+    "question": "Was kennzeichnet gute Sprachmittlung?",
+    "options": [
+      "Informationen werden nach Zielgruppe und Zweck ausgewählt und verständlich übertragen.",
+      "Jeder Satz wird wortwörtlich übersetzt.",
+      "Eigene Meinung ersetzt die Quelle.",
+      "Alle Details müssen unabhängig von der Aufgabe übernommen werden."
+    ],
+    "answer": "Informationen werden nach Zielgruppe und Zweck ausgewählt und verständlich übertragen.",
+    "explanation": "Sprachmittlung ist adressaten- und aufgabenorientiert."
+  },
+  {
+    "question": "Warum ist die deutsch-dänische Grenzregion ein relevantes Unterrichtsthema?",
+    "options": [
+      "Sie zeigt, wie Sprache, Minderheiten und Institutionen grenzüberschreitend zusammenwirken.",
+      "Sie ist kulturell vollständig homogen.",
+      "Sie besteht nur aus Tourismus.",
+      "Politische Grenzen haben dort keine gesellschaftliche Bedeutung."
+    ],
+    "answer": "Sie zeigt, wie Sprache, Minderheiten und Institutionen grenzüberschreitend zusammenwirken.",
+    "explanation": "Grenzregionen bieten konkrete Beispiele für Mehrsprachigkeit und gesellschaftliche Teilhabe."
+  }
+]

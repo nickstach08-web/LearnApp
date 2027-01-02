@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Passé composé”?",
+    "options": [
+      "Vergangenheitsform für abgeschlossene Ereignisse und Ereignisfolgen.",
+      "Vergangenheitsform für Hintergründe, Gewohnheiten und andauernde Situationen.",
+      "Modus, der nach bestimmten Ausdrücken von Wunsch, Notwendigkeit, Gefühl, Zweifel oder Bewertung steht.",
+      "Complément d'objet direct: direktes Objekt ohne Präposition."
+    ],
+    "answer": "Vergangenheitsform für abgeschlossene Ereignisse und Ereignisfolgen.",
+    "explanation": "Vergangenheitsform für abgeschlossene Ereignisse und Ereignisfolgen."
+  },
+  {
+    "question": "Which description best fits “Imparfait”?",
+    "options": [
+      "Vergangenheitsform für Hintergründe, Gewohnheiten und andauernde Situationen.",
+      "Vergangenheitsform für abgeschlossene Ereignisse und Ereignisfolgen.",
+      "Modus, der nach bestimmten Ausdrücken von Wunsch, Notwendigkeit, Gefühl, Zweifel oder Bewertung steht.",
+      "Complément d'objet direct: direktes Objekt ohne Präposition."
+    ],
+    "answer": "Vergangenheitsform für Hintergründe, Gewohnheiten und andauernde Situationen.",
+    "explanation": "Vergangenheitsform für Hintergründe, Gewohnheiten und andauernde Situationen."
+  },
+  {
+    "question": "Which description best fits “Subjonctif”?",
+    "options": [
+      "Modus, der nach bestimmten Ausdrücken von Wunsch, Notwendigkeit, Gefühl, Zweifel oder Bewertung steht.",
+      "Vergangenheitsform für abgeschlossene Ereignisse und Ereignisfolgen.",
+      "Vergangenheitsform für Hintergründe, Gewohnheiten und andauernde Situationen.",
+      "Complément d'objet direct: direktes Objekt ohne Präposition."
+    ],
+    "answer": "Modus, der nach bestimmten Ausdrücken von Wunsch, Notwendigkeit, Gefühl, Zweifel oder Bewertung steht.",
+    "explanation": "Modus, der nach bestimmten Ausdrücken von Wunsch, Notwendigkeit, Gefühl, Zweifel oder Bewertung steht."
+  },
+  {
+    "question": "Which description best fits “COD”?",
+    "options": [
+      "Complément d'objet direct: direktes Objekt ohne Präposition.",
+      "Vergangenheitsform für abgeschlossene Ereignisse und Ereignisfolgen.",
+      "Vergangenheitsform für Hintergründe, Gewohnheiten und andauernde Situationen.",
+      "Modus, der nach bestimmten Ausdrücken von Wunsch, Notwendigkeit, Gefühl, Zweifel oder Bewertung steht."
+    ],
+    "answer": "Complément d'objet direct: direktes Objekt ohne Präposition.",
+    "explanation": "Complément d'objet direct: direktes Objekt ohne Präposition."
+  },
+  {
+    "question": "Which description best fits “COI”?",
+    "options": [
+      "Complément d'objet indirect: indirektes Objekt, häufig mit Präposition.",
+      "Vergangenheitsform für abgeschlossene Ereignisse und Ereignisfolgen.",
+      "Vergangenheitsform für Hintergründe, Gewohnheiten und andauernde Situationen.",
+      "Modus, der nach bestimmten Ausdrücken von Wunsch, Notwendigkeit, Gefühl, Zweifel oder Bewertung steht."
+    ],
+    "answer": "Complément d'objet indirect: indirektes Objekt, häufig mit Präposition.",
+    "explanation": "Complément d'objet indirect: indirektes Objekt, häufig mit Präposition."
+  },
+  {
+    "question": "Which description best fits “Y”?",
+    "options": [
+      "Pronomen, das oft Ortsangaben oder à-Ergänzungen ersetzt.",
+      "Vergangenheitsform für abgeschlossene Ereignisse und Ereignisfolgen.",
+      "Vergangenheitsform für Hintergründe, Gewohnheiten und andauernde Situationen.",
+      "Modus, der nach bestimmten Ausdrücken von Wunsch, Notwendigkeit, Gefühl, Zweifel oder Bewertung steht."
+    ],
+    "answer": "Pronomen, das oft Ortsangaben oder à-Ergänzungen ersetzt.",
+    "explanation": "Pronomen, das oft Ortsangaben oder à-Ergänzungen ersetzt."
+  },
+  {
+    "question": "Welche Funktion hat das imparfait typischerweise?",
+    "options": [
+      "Es beschreibt häufig Hintergrund, Gewohnheit oder andauernde Zustände in der Vergangenheit.",
+      "Es markiert ausschließlich einmalige abgeschlossene Ereignisse.",
+      "Es ersetzt immer den Subjonctif.",
+      "Es drückt nur Zukunft aus."
+    ],
+    "answer": "Es beschreibt häufig Hintergrund, Gewohnheit oder andauernde Zustände in der Vergangenheit.",
+    "explanation": "Das imparfait setzt häufig den Hintergrund für Ereignisse im passé composé."
+  },
+  {
+    "question": "Wofür steht COD?",
+    "options": [
+      "Direktes Objekt ohne Präposition.",
+      "Indirektes Objekt mit à.",
+      "Ein Vergangenheitsmodus.",
+      "Eine Form der Verneinung."
+    ],
+    "answer": "Direktes Objekt ohne Präposition.",
+    "explanation": "COD bezeichnet das direkte Objekt."
+  }
+]

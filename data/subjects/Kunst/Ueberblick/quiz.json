@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Komposition”?",
+    "options": [
+      "Anordnung und Beziehung der Bildelemente innerhalb der Bildfläche oder des Raums.",
+      "Eigentliche Farbkategorie, z. B. Rot, Blau oder Gelb.",
+      "Intensität bzw. Reinheit eines Farbtons.",
+      "Raumdarstellung mithilfe von Fluchtlinien und Fluchtpunkten."
+    ],
+    "answer": "Anordnung und Beziehung der Bildelemente innerhalb der Bildfläche oder des Raums.",
+    "explanation": "Anordnung und Beziehung der Bildelemente innerhalb der Bildfläche oder des Raums."
+  },
+  {
+    "question": "Which description best fits “Farbton”?",
+    "options": [
+      "Eigentliche Farbkategorie, z. B. Rot, Blau oder Gelb.",
+      "Anordnung und Beziehung der Bildelemente innerhalb der Bildfläche oder des Raums.",
+      "Intensität bzw. Reinheit eines Farbtons.",
+      "Raumdarstellung mithilfe von Fluchtlinien und Fluchtpunkten."
+    ],
+    "answer": "Eigentliche Farbkategorie, z. B. Rot, Blau oder Gelb.",
+    "explanation": "Eigentliche Farbkategorie, z. B. Rot, Blau oder Gelb."
+  },
+  {
+    "question": "Which description best fits “Sättigung”?",
+    "options": [
+      "Intensität bzw. Reinheit eines Farbtons.",
+      "Anordnung und Beziehung der Bildelemente innerhalb der Bildfläche oder des Raums.",
+      "Eigentliche Farbkategorie, z. B. Rot, Blau oder Gelb.",
+      "Raumdarstellung mithilfe von Fluchtlinien und Fluchtpunkten."
+    ],
+    "answer": "Intensität bzw. Reinheit eines Farbtons.",
+    "explanation": "Intensität bzw. Reinheit eines Farbtons."
+  },
+  {
+    "question": "Which description best fits “Linearperspektive”?",
+    "options": [
+      "Raumdarstellung mithilfe von Fluchtlinien und Fluchtpunkten.",
+      "Anordnung und Beziehung der Bildelemente innerhalb der Bildfläche oder des Raums.",
+      "Eigentliche Farbkategorie, z. B. Rot, Blau oder Gelb.",
+      "Intensität bzw. Reinheit eines Farbtons."
+    ],
+    "answer": "Raumdarstellung mithilfe von Fluchtlinien und Fluchtpunkten.",
+    "explanation": "Raumdarstellung mithilfe von Fluchtlinien und Fluchtpunkten."
+  },
+  {
+    "question": "Which description best fits “Blickführung”?",
+    "options": [
+      "Gestaltungsmittel, die die Aufmerksamkeit der Betrachtenden lenken.",
+      "Anordnung und Beziehung der Bildelemente innerhalb der Bildfläche oder des Raums.",
+      "Eigentliche Farbkategorie, z. B. Rot, Blau oder Gelb.",
+      "Intensität bzw. Reinheit eines Farbtons."
+    ],
+    "answer": "Gestaltungsmittel, die die Aufmerksamkeit der Betrachtenden lenken.",
+    "explanation": "Gestaltungsmittel, die die Aufmerksamkeit der Betrachtenden lenken."
+  },
+  {
+    "question": "Which description best fits “Installation”?",
+    "options": [
+      "Räumliche Kunstform, die Objekte und Umgebung zu einer Gesamtsituation verbindet.",
+      "Anordnung und Beziehung der Bildelemente innerhalb der Bildfläche oder des Raums.",
+      "Eigentliche Farbkategorie, z. B. Rot, Blau oder Gelb.",
+      "Intensität bzw. Reinheit eines Farbtons."
+    ],
+    "answer": "Räumliche Kunstform, die Objekte und Umgebung zu einer Gesamtsituation verbindet.",
+    "explanation": "Räumliche Kunstform, die Objekte und Umgebung zu einer Gesamtsituation verbindet."
+  },
+  {
+    "question": "Was ist der erste Schritt einer systematischen Werkanalyse?",
+    "options": [
+      "Sachliche Beschreibung dessen, was sichtbar ist.",
+      "Eine endgültige Deutung ohne Belege.",
+      "Eine Bewertung des Preises.",
+      "Die Biografie des Künstlers auswendig wiedergeben."
+    ],
+    "answer": "Sachliche Beschreibung dessen, was sichtbar ist.",
+    "explanation": "Die Beschreibung schafft eine nachvollziehbare Grundlage für Analyse und Interpretation."
+  },
+  {
+    "question": "Was beschreibt Sättigung?",
+    "options": [
+      "Die Intensität bzw. Reinheit eines Farbtons.",
+      "Die Größe eines Bildes.",
+      "Die Anzahl der dargestellten Figuren.",
+      "Den Abstand zum Fluchtpunkt."
+    ],
+    "answer": "Die Intensität bzw. Reinheit eines Farbtons.",
+    "explanation": "Sättigung ist eine der zentralen Farbdimensionen."
+  }
+]

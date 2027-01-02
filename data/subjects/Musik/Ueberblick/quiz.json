@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Klangfarbe”?",
+    "options": [
+      "Klangqualität, die Instrumente und Stimmen auch bei gleicher Tonhöhe unterscheidbar macht.",
+      "Regelmäßiges zeitliches Grundraster eines Musikstücks.",
+      "Rhythmische Betonung entgegen der erwarteten metrischen Betonung.",
+      "Abstand zwischen zwei Tonhöhen."
+    ],
+    "answer": "Klangqualität, die Instrumente und Stimmen auch bei gleicher Tonhöhe unterscheidbar macht.",
+    "explanation": "Klangqualität, die Instrumente und Stimmen auch bei gleicher Tonhöhe unterscheidbar macht."
+  },
+  {
+    "question": "Which description best fits “Puls”?",
+    "options": [
+      "Regelmäßiges zeitliches Grundraster eines Musikstücks.",
+      "Klangqualität, die Instrumente und Stimmen auch bei gleicher Tonhöhe unterscheidbar macht.",
+      "Rhythmische Betonung entgegen der erwarteten metrischen Betonung.",
+      "Abstand zwischen zwei Tonhöhen."
+    ],
+    "answer": "Regelmäßiges zeitliches Grundraster eines Musikstücks.",
+    "explanation": "Regelmäßiges zeitliches Grundraster eines Musikstücks."
+  },
+  {
+    "question": "Which description best fits “Synkope”?",
+    "options": [
+      "Rhythmische Betonung entgegen der erwarteten metrischen Betonung.",
+      "Klangqualität, die Instrumente und Stimmen auch bei gleicher Tonhöhe unterscheidbar macht.",
+      "Regelmäßiges zeitliches Grundraster eines Musikstücks.",
+      "Abstand zwischen zwei Tonhöhen."
+    ],
+    "answer": "Rhythmische Betonung entgegen der erwarteten metrischen Betonung.",
+    "explanation": "Rhythmische Betonung entgegen der erwarteten metrischen Betonung."
+  },
+  {
+    "question": "Which description best fits “Intervall”?",
+    "options": [
+      "Abstand zwischen zwei Tonhöhen.",
+      "Klangqualität, die Instrumente und Stimmen auch bei gleicher Tonhöhe unterscheidbar macht.",
+      "Regelmäßiges zeitliches Grundraster eines Musikstücks.",
+      "Rhythmische Betonung entgegen der erwarteten metrischen Betonung."
+    ],
+    "answer": "Abstand zwischen zwei Tonhöhen.",
+    "explanation": "Abstand zwischen zwei Tonhöhen."
+  },
+  {
+    "question": "Which description best fits “Kadenz”?",
+    "options": [
+      "Harmonische Folge mit strukturierender oder abschließender Funktion.",
+      "Klangqualität, die Instrumente und Stimmen auch bei gleicher Tonhöhe unterscheidbar macht.",
+      "Regelmäßiges zeitliches Grundraster eines Musikstücks.",
+      "Rhythmische Betonung entgegen der erwarteten metrischen Betonung."
+    ],
+    "answer": "Harmonische Folge mit strukturierender oder abschließender Funktion.",
+    "explanation": "Harmonische Folge mit strukturierender oder abschließender Funktion."
+  },
+  {
+    "question": "Which description best fits “Homophonie”?",
+    "options": [
+      "Satztechnik mit einer dominanten Melodie und begleitenden Stimmen.",
+      "Klangqualität, die Instrumente und Stimmen auch bei gleicher Tonhöhe unterscheidbar macht.",
+      "Regelmäßiges zeitliches Grundraster eines Musikstücks.",
+      "Rhythmische Betonung entgegen der erwarteten metrischen Betonung."
+    ],
+    "answer": "Satztechnik mit einer dominanten Melodie und begleitenden Stimmen.",
+    "explanation": "Satztechnik mit einer dominanten Melodie und begleitenden Stimmen."
+  },
+  {
+    "question": "Was unterscheidet Puls und Rhythmus?",
+    "options": [
+      "Puls ist das regelmäßige Grundraster; Rhythmus organisiert Ereignisse relativ dazu.",
+      "Puls beschreibt nur Lautstärke; Rhythmus nur Tonhöhe.",
+      "Beide Begriffe sind identisch.",
+      "Rhythmus ist immer langsamer als Puls."
+    ],
+    "answer": "Puls ist das regelmäßige Grundraster; Rhythmus organisiert Ereignisse relativ dazu.",
+    "explanation": "Der Puls bietet die zeitliche Orientierung, Rhythmus gestaltet die Ereignisse."
+  },
+  {
+    "question": "Was ist Polyphonie?",
+    "options": [
+      "Mehrere selbstständig geführte Stimmen verbinden sich zu einem Satz.",
+      "Eine einzige Melodie ohne Begleitung.",
+      "Ein Musikstück ohne Rhythmus.",
+      "Ein einzelner Akkord ohne zeitlichen Verlauf."
+    ],
+    "answer": "Mehrere selbstständig geführte Stimmen verbinden sich zu einem Satz.",
+    "explanation": "Polyphone Musik führt mehrere Stimmen eigenständig."
+  }
+]

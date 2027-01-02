@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Stød”?",
+    "options": [
+      "Dänisches prosodisches Merkmal mit besonderer Stimm- bzw. Kehlkopfartikulation in bestimmten Wörtern.",
+      "Im dänischen Hauptsatz steht das finite Verb typischerweise an zweiter Satzgliedposition.",
+      "Grammatisches Genus vieler dänischer Nomen, typischerweise mit en.",
+      "Grammatisches Genus vieler dänischer Nomen, typischerweise mit et."
+    ],
+    "answer": "Dänisches prosodisches Merkmal mit besonderer Stimm- bzw. Kehlkopfartikulation in bestimmten Wörtern.",
+    "explanation": "Dänisches prosodisches Merkmal mit besonderer Stimm- bzw. Kehlkopfartikulation in bestimmten Wörtern."
+  },
+  {
+    "question": "Which description best fits “V2-Regel”?",
+    "options": [
+      "Im dänischen Hauptsatz steht das finite Verb typischerweise an zweiter Satzgliedposition.",
+      "Dänisches prosodisches Merkmal mit besonderer Stimm- bzw. Kehlkopfartikulation in bestimmten Wörtern.",
+      "Grammatisches Genus vieler dänischer Nomen, typischerweise mit en.",
+      "Grammatisches Genus vieler dänischer Nomen, typischerweise mit et."
+    ],
+    "answer": "Im dänischen Hauptsatz steht das finite Verb typischerweise an zweiter Satzgliedposition.",
+    "explanation": "Im dänischen Hauptsatz steht das finite Verb typischerweise an zweiter Satzgliedposition."
+  },
+  {
+    "question": "Which description best fits “Utrum”?",
+    "options": [
+      "Grammatisches Genus vieler dänischer Nomen, typischerweise mit en.",
+      "Dänisches prosodisches Merkmal mit besonderer Stimm- bzw. Kehlkopfartikulation in bestimmten Wörtern.",
+      "Im dänischen Hauptsatz steht das finite Verb typischerweise an zweiter Satzgliedposition.",
+      "Grammatisches Genus vieler dänischer Nomen, typischerweise mit et."
+    ],
+    "answer": "Grammatisches Genus vieler dänischer Nomen, typischerweise mit en.",
+    "explanation": "Grammatisches Genus vieler dänischer Nomen, typischerweise mit en."
+  },
+  {
+    "question": "Which description best fits “Neutrum”?",
+    "options": [
+      "Grammatisches Genus vieler dänischer Nomen, typischerweise mit et.",
+      "Dänisches prosodisches Merkmal mit besonderer Stimm- bzw. Kehlkopfartikulation in bestimmten Wörtern.",
+      "Im dänischen Hauptsatz steht das finite Verb typischerweise an zweiter Satzgliedposition.",
+      "Grammatisches Genus vieler dänischer Nomen, typischerweise mit en."
+    ],
+    "answer": "Grammatisches Genus vieler dänischer Nomen, typischerweise mit et.",
+    "explanation": "Grammatisches Genus vieler dänischer Nomen, typischerweise mit et."
+  },
+  {
+    "question": "Which description best fits “Suffigierter Artikel”?",
+    "options": [
+      "Bestimmtheit wird häufig durch eine Endung am Nomen markiert, z. B. bogen.",
+      "Dänisches prosodisches Merkmal mit besonderer Stimm- bzw. Kehlkopfartikulation in bestimmten Wörtern.",
+      "Im dänischen Hauptsatz steht das finite Verb typischerweise an zweiter Satzgliedposition.",
+      "Grammatisches Genus vieler dänischer Nomen, typischerweise mit en."
+    ],
+    "answer": "Bestimmtheit wird häufig durch eine Endung am Nomen markiert, z. B. bogen.",
+    "explanation": "Bestimmtheit wird häufig durch eine Endung am Nomen markiert, z. B. bogen."
+  },
+  {
+    "question": "Which description best fits “Hauptsatz”?",
+    "options": [
+      "Selbstständiger Satz mit der typischen V2-Wortstellung.",
+      "Dänisches prosodisches Merkmal mit besonderer Stimm- bzw. Kehlkopfartikulation in bestimmten Wörtern.",
+      "Im dänischen Hauptsatz steht das finite Verb typischerweise an zweiter Satzgliedposition.",
+      "Grammatisches Genus vieler dänischer Nomen, typischerweise mit en."
+    ],
+    "answer": "Selbstständiger Satz mit der typischen V2-Wortstellung.",
+    "explanation": "Selbstständiger Satz mit der typischen V2-Wortstellung."
+  },
+  {
+    "question": "Was bedeutet die dänische V2-Regel?",
+    "options": [
+      "Das finite Verb steht im Hauptsatz an zweiter Satzgliedposition.",
+      "Das Verb steht immer als zweites Wort.",
+      "Das Subjekt muss immer am Satzanfang stehen.",
+      "Das Verb steht in jedem Nebensatz an zweiter Stelle."
+    ],
+    "answer": "Das finite Verb steht im Hauptsatz an zweiter Satzgliedposition.",
+    "explanation": "Die erste Position kann auch durch eine Zeit- oder Ortsangabe besetzt sein."
+  },
+  {
+    "question": "Wie wird der bestimmte Artikel in „bogen“ markiert?",
+    "options": [
+      "Durch eine Endung am Nomen.",
+      "Durch ein Präfix vor dem Nomen.",
+      "Durch eine Änderung des Verbs.",
+      "Durch das Weglassen des Nomens."
+    ],
+    "answer": "Durch eine Endung am Nomen.",
+    "explanation": "Dänisch verwendet häufig suffigierte bestimmte Artikel."
+  }
+]

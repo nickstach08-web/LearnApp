@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Exordium”?",
+    "options": [
+      "Einleitungsteil einer Rede, der Thema und Aufmerksamkeit vorbereitet.",
+      "Darstellung des Sachverhalts innerhalb einer Rede.",
+      "Teil einer Rede, in dem Begründungen und Gegenargumente entwickelt werden.",
+      "Schlussteil einer Rede, der Argumente bündelt und auf das Urteil zielt."
+    ],
+    "answer": "Einleitungsteil einer Rede, der Thema und Aufmerksamkeit vorbereitet.",
+    "explanation": "Einleitungsteil einer Rede, der Thema und Aufmerksamkeit vorbereitet."
+  },
+  {
+    "question": "Which description best fits “Narratio”?",
+    "options": [
+      "Darstellung des Sachverhalts innerhalb einer Rede.",
+      "Einleitungsteil einer Rede, der Thema und Aufmerksamkeit vorbereitet.",
+      "Teil einer Rede, in dem Begründungen und Gegenargumente entwickelt werden.",
+      "Schlussteil einer Rede, der Argumente bündelt und auf das Urteil zielt."
+    ],
+    "answer": "Darstellung des Sachverhalts innerhalb einer Rede.",
+    "explanation": "Darstellung des Sachverhalts innerhalb einer Rede."
+  },
+  {
+    "question": "Which description best fits “Argumentatio”?",
+    "options": [
+      "Teil einer Rede, in dem Begründungen und Gegenargumente entwickelt werden.",
+      "Einleitungsteil einer Rede, der Thema und Aufmerksamkeit vorbereitet.",
+      "Darstellung des Sachverhalts innerhalb einer Rede.",
+      "Schlussteil einer Rede, der Argumente bündelt und auf das Urteil zielt."
+    ],
+    "answer": "Teil einer Rede, in dem Begründungen und Gegenargumente entwickelt werden.",
+    "explanation": "Teil einer Rede, in dem Begründungen und Gegenargumente entwickelt werden."
+  },
+  {
+    "question": "Which description best fits “Peroratio”?",
+    "options": [
+      "Schlussteil einer Rede, der Argumente bündelt und auf das Urteil zielt.",
+      "Einleitungsteil einer Rede, der Thema und Aufmerksamkeit vorbereitet.",
+      "Darstellung des Sachverhalts innerhalb einer Rede.",
+      "Teil einer Rede, in dem Begründungen und Gegenargumente entwickelt werden."
+    ],
+    "answer": "Schlussteil einer Rede, der Argumente bündelt und auf das Urteil zielt.",
+    "explanation": "Schlussteil einer Rede, der Argumente bündelt und auf das Urteil zielt."
+  },
+  {
+    "question": "Which description best fits “Patronage”?",
+    "options": [
+      "Soziales und politisches Beziehungsnetz aus gegenseitigen Leistungen und Abhängigkeiten.",
+      "Einleitungsteil einer Rede, der Thema und Aufmerksamkeit vorbereitet.",
+      "Darstellung des Sachverhalts innerhalb einer Rede.",
+      "Teil einer Rede, in dem Begründungen und Gegenargumente entwickelt werden."
+    ],
+    "answer": "Soziales und politisches Beziehungsnetz aus gegenseitigen Leistungen und Abhängigkeiten.",
+    "explanation": "Soziales und politisches Beziehungsnetz aus gegenseitigen Leistungen und Abhängigkeiten."
+  },
+  {
+    "question": "Which description best fits “Prinzipat”?",
+    "options": [
+      "Politische Ordnung der frühen römischen Kaiserzeit mit dem Princeps als zentraler Machtfigur.",
+      "Einleitungsteil einer Rede, der Thema und Aufmerksamkeit vorbereitet.",
+      "Darstellung des Sachverhalts innerhalb einer Rede.",
+      "Teil einer Rede, in dem Begründungen und Gegenargumente entwickelt werden."
+    ],
+    "answer": "Politische Ordnung der frühen römischen Kaiserzeit mit dem Princeps als zentraler Machtfigur.",
+    "explanation": "Politische Ordnung der frühen römischen Kaiserzeit mit dem Princeps als zentraler Machtfigur."
+  },
+  {
+    "question": "Warum muss Caesars Kommentar als Quelle kritisch gelesen werden?",
+    "options": [
+      "Er kann historische Darstellung mit politischer Selbstdarstellung verbinden.",
+      "Er wurde immer von neutralen Beobachtern verfasst.",
+      "Er enthält keinerlei rhetorische Mittel.",
+      "Er beschreibt nur private Erlebnisse."
+    ],
+    "answer": "Er kann historische Darstellung mit politischer Selbstdarstellung verbinden.",
+    "explanation": "Quellenkritik untersucht Interessen und Perspektiven des Verfassers."
+  },
+  {
+    "question": "Welche Funktion hat die Argumentatio?",
+    "options": [
+      "Sie entwickelt Begründungen und behandelt Gegenargumente.",
+      "Sie stellt nur den Autor vor.",
+      "Sie beendet die Rede mit einem Gruß.",
+      "Sie enthält ausschließlich die Datierung."
+    ],
+    "answer": "Sie entwickelt Begründungen und behandelt Gegenargumente.",
+    "explanation": "Die Argumentatio ist das argumentative Zentrum einer Rede."
+  }
+]

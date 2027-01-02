@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Personalität”?",
+    "options": [
+      "Prinzip, nach dem die Würde und Entfaltung der Person Maßstab gesellschaftlicher Ordnung ist.",
+      "Verantwortung und Verbundenheit zwischen Menschen und Gruppen.",
+      "Höhere Ebenen sollen unterstützen, kleinere Einheiten aber nicht unnötig ersetzen.",
+      "Gesamtheit gesellschaftlicher Bedingungen, die Teilhabe und Entfaltung ermöglichen."
+    ],
+    "answer": "Prinzip, nach dem die Würde und Entfaltung der Person Maßstab gesellschaftlicher Ordnung ist.",
+    "explanation": "Prinzip, nach dem die Würde und Entfaltung der Person Maßstab gesellschaftlicher Ordnung ist."
+  },
+  {
+    "question": "Which description best fits “Solidarität”?",
+    "options": [
+      "Verantwortung und Verbundenheit zwischen Menschen und Gruppen.",
+      "Prinzip, nach dem die Würde und Entfaltung der Person Maßstab gesellschaftlicher Ordnung ist.",
+      "Höhere Ebenen sollen unterstützen, kleinere Einheiten aber nicht unnötig ersetzen.",
+      "Gesamtheit gesellschaftlicher Bedingungen, die Teilhabe und Entfaltung ermöglichen."
+    ],
+    "answer": "Verantwortung und Verbundenheit zwischen Menschen und Gruppen.",
+    "explanation": "Verantwortung und Verbundenheit zwischen Menschen und Gruppen."
+  },
+  {
+    "question": "Which description best fits “Subsidiarität”?",
+    "options": [
+      "Höhere Ebenen sollen unterstützen, kleinere Einheiten aber nicht unnötig ersetzen.",
+      "Prinzip, nach dem die Würde und Entfaltung der Person Maßstab gesellschaftlicher Ordnung ist.",
+      "Verantwortung und Verbundenheit zwischen Menschen und Gruppen.",
+      "Gesamtheit gesellschaftlicher Bedingungen, die Teilhabe und Entfaltung ermöglichen."
+    ],
+    "answer": "Höhere Ebenen sollen unterstützen, kleinere Einheiten aber nicht unnötig ersetzen.",
+    "explanation": "Höhere Ebenen sollen unterstützen, kleinere Einheiten aber nicht unnötig ersetzen."
+  },
+  {
+    "question": "Which description best fits “Gemeinwohl”?",
+    "options": [
+      "Gesamtheit gesellschaftlicher Bedingungen, die Teilhabe und Entfaltung ermöglichen.",
+      "Prinzip, nach dem die Würde und Entfaltung der Person Maßstab gesellschaftlicher Ordnung ist.",
+      "Verantwortung und Verbundenheit zwischen Menschen und Gruppen.",
+      "Höhere Ebenen sollen unterstützen, kleinere Einheiten aber nicht unnötig ersetzen."
+    ],
+    "answer": "Gesamtheit gesellschaftlicher Bedingungen, die Teilhabe und Entfaltung ermöglichen.",
+    "explanation": "Gesamtheit gesellschaftlicher Bedingungen, die Teilhabe und Entfaltung ermöglichen."
+  },
+  {
+    "question": "Which description best fits “Option für die Armen”?",
+    "options": [
+      "Vorrangige Aufmerksamkeit für die Lebenslagen benachteiligter Menschen.",
+      "Prinzip, nach dem die Würde und Entfaltung der Person Maßstab gesellschaftlicher Ordnung ist.",
+      "Verantwortung und Verbundenheit zwischen Menschen und Gruppen.",
+      "Höhere Ebenen sollen unterstützen, kleinere Einheiten aber nicht unnötig ersetzen."
+    ],
+    "answer": "Vorrangige Aufmerksamkeit für die Lebenslagen benachteiligter Menschen.",
+    "explanation": "Vorrangige Aufmerksamkeit für die Lebenslagen benachteiligter Menschen."
+  },
+  {
+    "question": "Which description best fits “Gewissensbildung”?",
+    "options": [
+      "Informierte und kritische Entwicklung moralischer Urteilsfähigkeit.",
+      "Prinzip, nach dem die Würde und Entfaltung der Person Maßstab gesellschaftlicher Ordnung ist.",
+      "Verantwortung und Verbundenheit zwischen Menschen und Gruppen.",
+      "Höhere Ebenen sollen unterstützen, kleinere Einheiten aber nicht unnötig ersetzen."
+    ],
+    "answer": "Informierte und kritische Entwicklung moralischer Urteilsfähigkeit.",
+    "explanation": "Informierte und kritische Entwicklung moralischer Urteilsfähigkeit."
+  },
+  {
+    "question": "Was meint das Subsidiaritätsprinzip?",
+    "options": [
+      "Höhere Ebenen sollen unterstützen, aber kleinere Einheiten nicht unnötig ersetzen.",
+      "Alle Entscheidungen müssen zentral getroffen werden.",
+      "Individuelle Verantwortung ist immer bedeutungslos.",
+      "Nur wirtschaftliche Akteure dürfen Entscheidungen treffen."
+    ],
+    "answer": "Höhere Ebenen sollen unterstützen, aber kleinere Einheiten nicht unnötig ersetzen.",
+    "explanation": "Subsidiarität verbindet Unterstützung mit dem Erhalt eigenständiger Handlungsmöglichkeiten."
+  },
+  {
+    "question": "Welche Aussage passt zur Option für die Armen?",
+    "options": [
+      "Benachteiligte Menschen und ihre Lebenslagen erhalten besondere Aufmerksamkeit.",
+      "Nur die Interessen der stärksten Gruppen zählen.",
+      "Soziale Ungleichheit ist grundsätzlich irrelevant.",
+      "Armut wird ausschließlich als individuelles Versagen verstanden."
+    ],
+    "answer": "Benachteiligte Menschen und ihre Lebenslagen erhalten besondere Aufmerksamkeit.",
+    "explanation": "Das Prinzip verlangt, politische und soziale Entscheidungen auch aus der Perspektive marginalisierter Menschen zu prüfen."
+  }
+]

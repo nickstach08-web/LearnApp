@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Generalbass”?",
+    "options": [
+      "Barocke Begleitpraxis mit Basslinie und harmonischer Ausfüllung.",
+      "Historische Vorstellung, dass musikalische Mittel bestimmte Affekte und Ausdrucksqualitäten gestalten.",
+      "Instrumentalmusik, die außermusikalische Inhalte oder Vorstellungen darstellt.",
+      "Kompositionsverfahren, das die zwölf chromatischen Töne systematisch organisiert."
+    ],
+    "answer": "Barocke Begleitpraxis mit Basslinie und harmonischer Ausfüllung.",
+    "explanation": "Barocke Begleitpraxis mit Basslinie und harmonischer Ausfüllung."
+  },
+  {
+    "question": "Which description best fits “Affektenlehre”?",
+    "options": [
+      "Historische Vorstellung, dass musikalische Mittel bestimmte Affekte und Ausdrucksqualitäten gestalten.",
+      "Barocke Begleitpraxis mit Basslinie und harmonischer Ausfüllung.",
+      "Instrumentalmusik, die außermusikalische Inhalte oder Vorstellungen darstellt.",
+      "Kompositionsverfahren, das die zwölf chromatischen Töne systematisch organisiert."
+    ],
+    "answer": "Historische Vorstellung, dass musikalische Mittel bestimmte Affekte und Ausdrucksqualitäten gestalten.",
+    "explanation": "Historische Vorstellung, dass musikalische Mittel bestimmte Affekte und Ausdrucksqualitäten gestalten."
+  },
+  {
+    "question": "Which description best fits “Programmmusik”?",
+    "options": [
+      "Instrumentalmusik, die außermusikalische Inhalte oder Vorstellungen darstellt.",
+      "Barocke Begleitpraxis mit Basslinie und harmonischer Ausfüllung.",
+      "Historische Vorstellung, dass musikalische Mittel bestimmte Affekte und Ausdrucksqualitäten gestalten.",
+      "Kompositionsverfahren, das die zwölf chromatischen Töne systematisch organisiert."
+    ],
+    "answer": "Instrumentalmusik, die außermusikalische Inhalte oder Vorstellungen darstellt.",
+    "explanation": "Instrumentalmusik, die außermusikalische Inhalte oder Vorstellungen darstellt."
+  },
+  {
+    "question": "Which description best fits “Dodekaphonie”?",
+    "options": [
+      "Kompositionsverfahren, das die zwölf chromatischen Töne systematisch organisiert.",
+      "Barocke Begleitpraxis mit Basslinie und harmonischer Ausfüllung.",
+      "Historische Vorstellung, dass musikalische Mittel bestimmte Affekte und Ausdrucksqualitäten gestalten.",
+      "Instrumentalmusik, die außermusikalische Inhalte oder Vorstellungen darstellt."
+    ],
+    "answer": "Kompositionsverfahren, das die zwölf chromatischen Töne systematisch organisiert.",
+    "explanation": "Kompositionsverfahren, das die zwölf chromatischen Töne systematisch organisiert."
+  },
+  {
+    "question": "Which description best fits “Sampling”?",
+    "options": [
+      "Übernahme und Bearbeitung vorhandener Klangaufnahmen in einer neuen Produktion.",
+      "Barocke Begleitpraxis mit Basslinie und harmonischer Ausfüllung.",
+      "Historische Vorstellung, dass musikalische Mittel bestimmte Affekte und Ausdrucksqualitäten gestalten.",
+      "Instrumentalmusik, die außermusikalische Inhalte oder Vorstellungen darstellt."
+    ],
+    "answer": "Übernahme und Bearbeitung vorhandener Klangaufnahmen in einer neuen Produktion.",
+    "explanation": "Übernahme und Bearbeitung vorhandener Klangaufnahmen in einer neuen Produktion."
+  },
+  {
+    "question": "Which description best fits “Arrangement”?",
+    "options": [
+      "Bearbeitung oder Einrichtung eines Musikstücks für eine bestimmte Besetzung.",
+      "Barocke Begleitpraxis mit Basslinie und harmonischer Ausfüllung.",
+      "Historische Vorstellung, dass musikalische Mittel bestimmte Affekte und Ausdrucksqualitäten gestalten.",
+      "Instrumentalmusik, die außermusikalische Inhalte oder Vorstellungen darstellt."
+    ],
+    "answer": "Bearbeitung oder Einrichtung eines Musikstücks für eine bestimmte Besetzung.",
+    "explanation": "Bearbeitung oder Einrichtung eines Musikstücks für eine bestimmte Besetzung."
+  },
+  {
+    "question": "Was ist Generalbass?",
+    "options": [
+      "Barocke Begleitpraxis mit Basslinie und harmonischer Ausfüllung.",
+      "Ein bestimmter Gesangsstil des 20. Jahrhunderts.",
+      "Eine Form der Schlagzeugnotation.",
+      "Ein einzelner tiefer Instrumentalton ohne harmonische Funktion."
+    ],
+    "answer": "Barocke Begleitpraxis mit Basslinie und harmonischer Ausfüllung.",
+    "explanation": "Der Generalbass bildet eine zentrale Grundlage vieler barocker Ensembles."
+  },
+  {
+    "question": "Warum sind Zeitmarken in der Höranalyse sinnvoll?",
+    "options": [
+      "Sie machen Beobachtungen an konkreten Stellen überprüfbar.",
+      "Sie ersetzen die Beschreibung des Klangs.",
+      "Sie bestimmen automatisch die Epoche.",
+      "Sie sind nur bei Film wichtig."
+    ],
+    "answer": "Sie machen Beobachtungen an konkreten Stellen überprüfbar.",
+    "explanation": "Zeitmarken helfen, die Analyse präzise am Hörbeispiel zu verankern."
+  }
+]

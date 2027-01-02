@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Epos”?",
+    "options": [
+      "Erzählende Großform, die häufig heroische Handlungen und kollektive Wertvorstellungen darstellt.",
+      "Dramatische Gattung, die Konflikte, Schuld, Recht und menschliche Grenzen untersucht.",
+      "Griechischer Stadtstaat und politischer Gemeinschaftsraum.",
+      "Dialogisches Fragen, das Begriffe prüft und Widersprüche sichtbar macht."
+    ],
+    "answer": "Erzählende Großform, die häufig heroische Handlungen und kollektive Wertvorstellungen darstellt.",
+    "explanation": "Erzählende Großform, die häufig heroische Handlungen und kollektive Wertvorstellungen darstellt."
+  },
+  {
+    "question": "Which description best fits “Tragödie”?",
+    "options": [
+      "Dramatische Gattung, die Konflikte, Schuld, Recht und menschliche Grenzen untersucht.",
+      "Erzählende Großform, die häufig heroische Handlungen und kollektive Wertvorstellungen darstellt.",
+      "Griechischer Stadtstaat und politischer Gemeinschaftsraum.",
+      "Dialogisches Fragen, das Begriffe prüft und Widersprüche sichtbar macht."
+    ],
+    "answer": "Dramatische Gattung, die Konflikte, Schuld, Recht und menschliche Grenzen untersucht.",
+    "explanation": "Dramatische Gattung, die Konflikte, Schuld, Recht und menschliche Grenzen untersucht."
+  },
+  {
+    "question": "Which description best fits “Polis”?",
+    "options": [
+      "Griechischer Stadtstaat und politischer Gemeinschaftsraum.",
+      "Erzählende Großform, die häufig heroische Handlungen und kollektive Wertvorstellungen darstellt.",
+      "Dramatische Gattung, die Konflikte, Schuld, Recht und menschliche Grenzen untersucht.",
+      "Dialogisches Fragen, das Begriffe prüft und Widersprüche sichtbar macht."
+    ],
+    "answer": "Griechischer Stadtstaat und politischer Gemeinschaftsraum.",
+    "explanation": "Griechischer Stadtstaat und politischer Gemeinschaftsraum."
+  },
+  {
+    "question": "Which description best fits “Sokratische Methode”?",
+    "options": [
+      "Dialogisches Fragen, das Begriffe prüft und Widersprüche sichtbar macht.",
+      "Erzählende Großform, die häufig heroische Handlungen und kollektive Wertvorstellungen darstellt.",
+      "Dramatische Gattung, die Konflikte, Schuld, Recht und menschliche Grenzen untersucht.",
+      "Griechischer Stadtstaat und politischer Gemeinschaftsraum."
+    ],
+    "answer": "Dialogisches Fragen, das Begriffe prüft und Widersprüche sichtbar macht.",
+    "explanation": "Dialogisches Fragen, das Begriffe prüft und Widersprüche sichtbar macht."
+  },
+  {
+    "question": "Which description best fits “Platonischer Dialog”?",
+    "options": [
+      "Philosophische Textform, in der Positionen im Gespräch entwickelt und geprüft werden.",
+      "Erzählende Großform, die häufig heroische Handlungen und kollektive Wertvorstellungen darstellt.",
+      "Dramatische Gattung, die Konflikte, Schuld, Recht und menschliche Grenzen untersucht.",
+      "Griechischer Stadtstaat und politischer Gemeinschaftsraum."
+    ],
+    "answer": "Philosophische Textform, in der Positionen im Gespräch entwickelt und geprüft werden.",
+    "explanation": "Philosophische Textform, in der Positionen im Gespräch entwickelt und geprüft werden."
+  },
+  {
+    "question": "Which description best fits “Rhetorik”?",
+    "options": [
+      "Kunst der wirkungsvollen und begründeten Rede.",
+      "Erzählende Großform, die häufig heroische Handlungen und kollektive Wertvorstellungen darstellt.",
+      "Dramatische Gattung, die Konflikte, Schuld, Recht und menschliche Grenzen untersucht.",
+      "Griechischer Stadtstaat und politischer Gemeinschaftsraum."
+    ],
+    "answer": "Kunst der wirkungsvollen und begründeten Rede.",
+    "explanation": "Kunst der wirkungsvollen und begründeten Rede."
+  },
+  {
+    "question": "Warum darf die athenische Demokratie nicht mit heutiger Demokratie gleichgesetzt werden?",
+    "options": [
+      "Weil politische Teilhabe historisch stark begrenzt war und viele Gruppen ausgeschlossen waren.",
+      "Weil es in Athen keine politischen Entscheidungen gab.",
+      "Weil alle Bewohner dieselben Rechte hatten.",
+      "Weil die Polis ein moderner Nationalstaat war."
+    ],
+    "answer": "Weil politische Teilhabe historisch stark begrenzt war und viele Gruppen ausgeschlossen waren.",
+    "explanation": "Historische Institutionen müssen in ihren sozialen und rechtlichen Bedingungen betrachtet werden."
+  },
+  {
+    "question": "Welche Aussage beschreibt eine tragfähige literarische Interpretation?",
+    "options": [
+      "Sie stützt Deutungen auf sprachliche und inhaltliche Textbelege.",
+      "Sie ersetzt den Text durch eine allgemeine Geschichtserzählung.",
+      "Sie nimmt an, dass jede Tragödie dieselbe Aussage hat.",
+      "Sie verzichtet auf die Analyse der Sprache."
+    ],
+    "answer": "Sie stützt Deutungen auf sprachliche und inhaltliche Textbelege.",
+    "explanation": "Kontext hilft bei der Deutung, ersetzt aber nicht den Textnachweis."
+  }
+]

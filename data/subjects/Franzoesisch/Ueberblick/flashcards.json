@@ -1,0 +1,34 @@
+[
+  {
+    "front": "Passé composé",
+    "back": "Vergangenheitsform für abgeschlossene Ereignisse und Ereignisfolgen."
+  },
+  {
+    "front": "Imparfait",
+    "back": "Vergangenheitsform für Hintergründe, Gewohnheiten und andauernde Situationen."
+  },
+  {
+    "front": "Subjonctif",
+    "back": "Modus, der nach bestimmten Ausdrücken von Wunsch, Notwendigkeit, Gefühl, Zweifel oder Bewertung steht."
+  },
+  {
+    "front": "COD",
+    "back": "Complément d'objet direct: direktes Objekt ohne Präposition."
+  },
+  {
+    "front": "COI",
+    "back": "Complément d'objet indirect: indirektes Objekt, häufig mit Präposition."
+  },
+  {
+    "front": "Y",
+    "back": "Pronomen, das oft Ortsangaben oder à-Ergänzungen ersetzt."
+  },
+  {
+    "front": "En",
+    "back": "Pronomen, das häufig de-Ergänzungen oder Mengenangaben ersetzt."
+  },
+  {
+    "front": "Konnektor",
+    "back": "Wort oder Ausdruck, der logische Beziehungen zwischen Aussagen kennzeichnet."
+  }
+]

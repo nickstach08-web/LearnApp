@@ -1,0 +1,37 @@
+{
+  "title": "Kunst – Bildsprache und Werkanalyse – Zuordnung",
+  "pairs": [
+    {
+      "term": "Komposition",
+      "definition": "Anordnung und Beziehung der Bildelemente innerhalb der Bildfläche oder des Raums."
+    },
+    {
+      "term": "Farbton",
+      "definition": "Eigentliche Farbkategorie, z. B. Rot, Blau oder Gelb."
+    },
+    {
+      "term": "Sättigung",
+      "definition": "Intensität bzw. Reinheit eines Farbtons."
+    },
+    {
+      "term": "Linearperspektive",
+      "definition": "Raumdarstellung mithilfe von Fluchtlinien und Fluchtpunkten."
+    },
+    {
+      "term": "Blickführung",
+      "definition": "Gestaltungsmittel, die die Aufmerksamkeit der Betrachtenden lenken."
+    },
+    {
+      "term": "Installation",
+      "definition": "Räumliche Kunstform, die Objekte und Umgebung zu einer Gesamtsituation verbindet."
+    },
+    {
+      "term": "Materialität",
+      "definition": "Eigenschaften und Wirkung des verwendeten Materials."
+    },
+    {
+      "term": "Interpretation",
+      "definition": "Begründete Deutung eines Werks auf Grundlage konkreter Gestaltung und Kontext."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Kyrillisches Alphabet”?",
+    "options": [
+      "Schriftsystem, das für Russisch und weitere Sprachen verwendet wird.",
+      "Artikulation, bei der ein Konsonant durch eine zusätzliche Zungenhebung Richtung Gaumen verändert wird.",
+      "Flexionsform, die syntaktische Beziehungen eines Nomens oder Pronomens markiert.",
+      "Grammatische Kategorie, die im Russischen unter anderem den Akkusativ beeinflusst."
+    ],
+    "answer": "Schriftsystem, das für Russisch und weitere Sprachen verwendet wird.",
+    "explanation": "Schriftsystem, das für Russisch und weitere Sprachen verwendet wird."
+  },
+  {
+    "question": "Which description best fits “Palatalisierung”?",
+    "options": [
+      "Artikulation, bei der ein Konsonant durch eine zusätzliche Zungenhebung Richtung Gaumen verändert wird.",
+      "Schriftsystem, das für Russisch und weitere Sprachen verwendet wird.",
+      "Flexionsform, die syntaktische Beziehungen eines Nomens oder Pronomens markiert.",
+      "Grammatische Kategorie, die im Russischen unter anderem den Akkusativ beeinflusst."
+    ],
+    "answer": "Artikulation, bei der ein Konsonant durch eine zusätzliche Zungenhebung Richtung Gaumen verändert wird.",
+    "explanation": "Artikulation, bei der ein Konsonant durch eine zusätzliche Zungenhebung Richtung Gaumen verändert wird."
+  },
+  {
+    "question": "Which description best fits “Kasus”?",
+    "options": [
+      "Flexionsform, die syntaktische Beziehungen eines Nomens oder Pronomens markiert.",
+      "Schriftsystem, das für Russisch und weitere Sprachen verwendet wird.",
+      "Artikulation, bei der ein Konsonant durch eine zusätzliche Zungenhebung Richtung Gaumen verändert wird.",
+      "Grammatische Kategorie, die im Russischen unter anderem den Akkusativ beeinflusst."
+    ],
+    "answer": "Flexionsform, die syntaktische Beziehungen eines Nomens oder Pronomens markiert.",
+    "explanation": "Flexionsform, die syntaktische Beziehungen eines Nomens oder Pronomens markiert."
+  },
+  {
+    "question": "Which description best fits “Belebtheit”?",
+    "options": [
+      "Grammatische Kategorie, die im Russischen unter anderem den Akkusativ beeinflusst.",
+      "Schriftsystem, das für Russisch und weitere Sprachen verwendet wird.",
+      "Artikulation, bei der ein Konsonant durch eine zusätzliche Zungenhebung Richtung Gaumen verändert wird.",
+      "Flexionsform, die syntaktische Beziehungen eines Nomens oder Pronomens markiert."
+    ],
+    "answer": "Grammatische Kategorie, die im Russischen unter anderem den Akkusativ beeinflusst.",
+    "explanation": "Grammatische Kategorie, die im Russischen unter anderem den Akkusativ beeinflusst."
+  },
+  {
+    "question": "Which description best fits “Imperfektiver Aspekt”?",
+    "options": [
+      "Verbalaspekt, der häufig Verlauf, Wiederholung oder allgemeine Tätigkeit ausdrückt.",
+      "Schriftsystem, das für Russisch und weitere Sprachen verwendet wird.",
+      "Artikulation, bei der ein Konsonant durch eine zusätzliche Zungenhebung Richtung Gaumen verändert wird.",
+      "Flexionsform, die syntaktische Beziehungen eines Nomens oder Pronomens markiert."
+    ],
+    "answer": "Verbalaspekt, der häufig Verlauf, Wiederholung oder allgemeine Tätigkeit ausdrückt.",
+    "explanation": "Verbalaspekt, der häufig Verlauf, Wiederholung oder allgemeine Tätigkeit ausdrückt."
+  },
+  {
+    "question": "Which description best fits “Perfektiver Aspekt”?",
+    "options": [
+      "Verbalaspekt, der einen Vorgang häufig als abgeschlossenes Ganzes darstellt.",
+      "Schriftsystem, das für Russisch und weitere Sprachen verwendet wird.",
+      "Artikulation, bei der ein Konsonant durch eine zusätzliche Zungenhebung Richtung Gaumen verändert wird.",
+      "Flexionsform, die syntaktische Beziehungen eines Nomens oder Pronomens markiert."
+    ],
+    "answer": "Verbalaspekt, der einen Vorgang häufig als abgeschlossenes Ganzes darstellt.",
+    "explanation": "Verbalaspekt, der einen Vorgang häufig als abgeschlossenes Ganzes darstellt."
+  },
+  {
+    "question": "Warum muss der Wortakzent im Russischen mitgelernt werden?",
+    "options": [
+      "Weil er nicht zuverlässig aus der Schreibung abgeleitet werden kann und Aussprache beeinflusst.",
+      "Weil jedes Wort immer auf der letzten Silbe betont wird.",
+      "Weil der Akzent die Kasusform ersetzt.",
+      "Weil russische Wörter keinen festen Wortakzent haben."
+    ],
+    "answer": "Weil er nicht zuverlässig aus der Schreibung abgeleitet werden kann und Aussprache beeinflusst.",
+    "explanation": "Der Wortakzent ist wichtig und häufig nicht vorhersagbar."
+  },
+  {
+    "question": "Was beschreibt der perfektive Aspekt typischerweise?",
+    "options": [
+      "Einen Vorgang als abgeschlossenes Ganzes.",
+      "Ausschließlich eine dauerhafte Gewohnheit.",
+      "Nur eine zukünftige Absicht ohne Handlung.",
+      "Eine Kasusform."
+    ],
+    "answer": "Einen Vorgang als abgeschlossenes Ganzes.",
+    "explanation": "Der perfektive Aspekt stellt häufig das Resultat oder den Gesamtvorgang in den Mittelpunkt."
+  }
+]

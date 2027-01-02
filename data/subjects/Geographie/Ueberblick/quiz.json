@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Wetter”?",
+    "options": [
+      "Kurzfristiger Zustand der Atmosphäre an einem Ort.",
+      "Statistische Beschreibung atmosphärischer Bedingungen über einen langen Zeitraum.",
+      "Natürlicher oder menschlich beeinflusster Faktor, der Landschaftsprozesse mitprägt.",
+      "Ausmaß, in dem Menschen oder Sachwerte einer Gefahr räumlich ausgesetzt sind."
+    ],
+    "answer": "Kurzfristiger Zustand der Atmosphäre an einem Ort.",
+    "explanation": "Kurzfristiger Zustand der Atmosphäre an einem Ort."
+  },
+  {
+    "question": "Which description best fits “Klima”?",
+    "options": [
+      "Statistische Beschreibung atmosphärischer Bedingungen über einen langen Zeitraum.",
+      "Kurzfristiger Zustand der Atmosphäre an einem Ort.",
+      "Natürlicher oder menschlich beeinflusster Faktor, der Landschaftsprozesse mitprägt.",
+      "Ausmaß, in dem Menschen oder Sachwerte einer Gefahr räumlich ausgesetzt sind."
+    ],
+    "answer": "Statistische Beschreibung atmosphärischer Bedingungen über einen langen Zeitraum.",
+    "explanation": "Statistische Beschreibung atmosphärischer Bedingungen über einen langen Zeitraum."
+  },
+  {
+    "question": "Which description best fits “Geofaktor”?",
+    "options": [
+      "Natürlicher oder menschlich beeinflusster Faktor, der Landschaftsprozesse mitprägt.",
+      "Kurzfristiger Zustand der Atmosphäre an einem Ort.",
+      "Statistische Beschreibung atmosphärischer Bedingungen über einen langen Zeitraum.",
+      "Ausmaß, in dem Menschen oder Sachwerte einer Gefahr räumlich ausgesetzt sind."
+    ],
+    "answer": "Natürlicher oder menschlich beeinflusster Faktor, der Landschaftsprozesse mitprägt.",
+    "explanation": "Natürlicher oder menschlich beeinflusster Faktor, der Landschaftsprozesse mitprägt."
+  },
+  {
+    "question": "Which description best fits “Exposition”?",
+    "options": [
+      "Ausmaß, in dem Menschen oder Sachwerte einer Gefahr räumlich ausgesetzt sind.",
+      "Kurzfristiger Zustand der Atmosphäre an einem Ort.",
+      "Statistische Beschreibung atmosphärischer Bedingungen über einen langen Zeitraum.",
+      "Natürlicher oder menschlich beeinflusster Faktor, der Landschaftsprozesse mitprägt."
+    ],
+    "answer": "Ausmaß, in dem Menschen oder Sachwerte einer Gefahr räumlich ausgesetzt sind.",
+    "explanation": "Ausmaß, in dem Menschen oder Sachwerte einer Gefahr räumlich ausgesetzt sind."
+  },
+  {
+    "question": "Which description best fits “Vulnerabilität”?",
+    "options": [
+      "Verwundbarkeit einer Gesellschaft oder Infrastruktur gegenüber einer Gefahr.",
+      "Kurzfristiger Zustand der Atmosphäre an einem Ort.",
+      "Statistische Beschreibung atmosphärischer Bedingungen über einen langen Zeitraum.",
+      "Natürlicher oder menschlich beeinflusster Faktor, der Landschaftsprozesse mitprägt."
+    ],
+    "answer": "Verwundbarkeit einer Gesellschaft oder Infrastruktur gegenüber einer Gefahr.",
+    "explanation": "Verwundbarkeit einer Gesellschaft oder Infrastruktur gegenüber einer Gefahr."
+  },
+  {
+    "question": "Which description best fits “Resilienz”?",
+    "options": [
+      "Fähigkeit eines Systems, Störungen zu bewältigen und Funktionen wiederherzustellen.",
+      "Kurzfristiger Zustand der Atmosphäre an einem Ort.",
+      "Statistische Beschreibung atmosphärischer Bedingungen über einen langen Zeitraum.",
+      "Natürlicher oder menschlich beeinflusster Faktor, der Landschaftsprozesse mitprägt."
+    ],
+    "answer": "Fähigkeit eines Systems, Störungen zu bewältigen und Funktionen wiederherzustellen.",
+    "explanation": "Fähigkeit eines Systems, Störungen zu bewältigen und Funktionen wiederherzustellen."
+  },
+  {
+    "question": "Was ist der Unterschied zwischen Wetter und Klima?",
+    "options": [
+      "Wetter beschreibt kurzfristige Zustände, Klima statistische Eigenschaften über lange Zeiträume.",
+      "Wetter gilt für ein Jahrhundert, Klima für einen Tag.",
+      "Beide Begriffe sind identisch.",
+      "Klima beschreibt nur Niederschlag."
+    ],
+    "answer": "Wetter beschreibt kurzfristige Zustände, Klima statistische Eigenschaften über lange Zeiträume.",
+    "explanation": "Die zeitliche Perspektive ist die zentrale Unterscheidung."
+  },
+  {
+    "question": "Welche drei Faktoren prägen das Naturgefahrenrisiko besonders?",
+    "options": [
+      "Gefährdung, Exposition und Vulnerabilität.",
+      "Temperatur, Wind und Wolken allein.",
+      "Bevölkerungszahl, Fläche und Sprache.",
+      "Relief, Boden und Vegetation allein."
+    ],
+    "answer": "Gefährdung, Exposition und Vulnerabilität.",
+    "explanation": "Risiko entsteht durch das Zusammenwirken einer Gefahr mit exponierten und verwundbaren Menschen oder Werten."
+  }
+]

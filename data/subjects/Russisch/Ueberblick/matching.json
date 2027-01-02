@@ -1,0 +1,37 @@
+{
+  "title": "Russisch – Schrift, Aussprache und Grammatik – Zuordnung",
+  "pairs": [
+    {
+      "term": "Kyrillisches Alphabet",
+      "definition": "Schriftsystem, das für Russisch und weitere Sprachen verwendet wird."
+    },
+    {
+      "term": "Palatalisierung",
+      "definition": "Artikulation, bei der ein Konsonant durch eine zusätzliche Zungenhebung Richtung Gaumen verändert wird."
+    },
+    {
+      "term": "Kasus",
+      "definition": "Flexionsform, die syntaktische Beziehungen eines Nomens oder Pronomens markiert."
+    },
+    {
+      "term": "Belebtheit",
+      "definition": "Grammatische Kategorie, die im Russischen unter anderem den Akkusativ beeinflusst."
+    },
+    {
+      "term": "Imperfektiver Aspekt",
+      "definition": "Verbalaspekt, der häufig Verlauf, Wiederholung oder allgemeine Tätigkeit ausdrückt."
+    },
+    {
+      "term": "Perfektiver Aspekt",
+      "definition": "Verbalaspekt, der einen Vorgang häufig als abgeschlossenes Ganzes darstellt."
+    },
+    {
+      "term": "Bewegungsverb",
+      "definition": "Verb, dessen Wahl u. a. Richtung, Wiederholung oder Art der Bewegung markiert."
+    },
+    {
+      "term": "Wortakzent",
+      "definition": "Betonung einer Silbe im Wort, die im Russischen bedeutungs- und aussprachewichtig ist."
+    }
+  ]
+}

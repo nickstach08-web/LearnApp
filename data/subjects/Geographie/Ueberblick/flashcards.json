@@ -1,0 +1,34 @@
+[
+  {
+    "front": "Wetter",
+    "back": "Kurzfristiger Zustand der Atmosphäre an einem Ort."
+  },
+  {
+    "front": "Klima",
+    "back": "Statistische Beschreibung atmosphärischer Bedingungen über einen langen Zeitraum."
+  },
+  {
+    "front": "Geofaktor",
+    "back": "Natürlicher oder menschlich beeinflusster Faktor, der Landschaftsprozesse mitprägt."
+  },
+  {
+    "front": "Exposition",
+    "back": "Ausmaß, in dem Menschen oder Sachwerte einer Gefahr räumlich ausgesetzt sind."
+  },
+  {
+    "front": "Vulnerabilität",
+    "back": "Verwundbarkeit einer Gesellschaft oder Infrastruktur gegenüber einer Gefahr."
+  },
+  {
+    "front": "Resilienz",
+    "back": "Fähigkeit eines Systems, Störungen zu bewältigen und Funktionen wiederherzustellen."
+  },
+  {
+    "front": "Klimadiagramm",
+    "back": "Darstellung von Monatswerten der Temperatur und des Niederschlags."
+  },
+  {
+    "front": "Plattentektonik",
+    "back": "Bewegung lithosphärischer Platten, die u. a. Erdbeben und Vulkanismus verursacht."
+  }
+]

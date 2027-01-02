@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Deklination”?",
+    "options": [
+      "Flexion von Nomen, Pronomen und Adjektiven nach Kasus, Numerus und Genus.",
+      "Akkusativ mit Infinitiv; abhängige Aussagekonstruktion.",
+      "Eigenständige Ablativkonstruktion, häufig mit Partizip.",
+      "Partizip, das sich auf ein Satzglied des übergeordneten Satzes bezieht."
+    ],
+    "answer": "Flexion von Nomen, Pronomen und Adjektiven nach Kasus, Numerus und Genus.",
+    "explanation": "Flexion von Nomen, Pronomen und Adjektiven nach Kasus, Numerus und Genus."
+  },
+  {
+    "question": "Which description best fits “AcI”?",
+    "options": [
+      "Akkusativ mit Infinitiv; abhängige Aussagekonstruktion.",
+      "Flexion von Nomen, Pronomen und Adjektiven nach Kasus, Numerus und Genus.",
+      "Eigenständige Ablativkonstruktion, häufig mit Partizip.",
+      "Partizip, das sich auf ein Satzglied des übergeordneten Satzes bezieht."
+    ],
+    "answer": "Akkusativ mit Infinitiv; abhängige Aussagekonstruktion.",
+    "explanation": "Akkusativ mit Infinitiv; abhängige Aussagekonstruktion."
+  },
+  {
+    "question": "Which description best fits “Ablativus absolutus”?",
+    "options": [
+      "Eigenständige Ablativkonstruktion, häufig mit Partizip.",
+      "Flexion von Nomen, Pronomen und Adjektiven nach Kasus, Numerus und Genus.",
+      "Akkusativ mit Infinitiv; abhängige Aussagekonstruktion.",
+      "Partizip, das sich auf ein Satzglied des übergeordneten Satzes bezieht."
+    ],
+    "answer": "Eigenständige Ablativkonstruktion, häufig mit Partizip.",
+    "explanation": "Eigenständige Ablativkonstruktion, häufig mit Partizip."
+  },
+  {
+    "question": "Which description best fits “Participium coniunctum”?",
+    "options": [
+      "Partizip, das sich auf ein Satzglied des übergeordneten Satzes bezieht.",
+      "Flexion von Nomen, Pronomen und Adjektiven nach Kasus, Numerus und Genus.",
+      "Akkusativ mit Infinitiv; abhängige Aussagekonstruktion.",
+      "Eigenständige Ablativkonstruktion, häufig mit Partizip."
+    ],
+    "answer": "Partizip, das sich auf ein Satzglied des übergeordneten Satzes bezieht.",
+    "explanation": "Partizip, das sich auf ein Satzglied des übergeordneten Satzes bezieht."
+  },
+  {
+    "question": "Which description best fits “Gerundivum”?",
+    "options": [
+      "Verbale Adjektivform, die häufig Notwendigkeit oder Verpflichtung ausdrückt.",
+      "Flexion von Nomen, Pronomen und Adjektiven nach Kasus, Numerus und Genus.",
+      "Akkusativ mit Infinitiv; abhängige Aussagekonstruktion.",
+      "Eigenständige Ablativkonstruktion, häufig mit Partizip."
+    ],
+    "answer": "Verbale Adjektivform, die häufig Notwendigkeit oder Verpflichtung ausdrückt.",
+    "explanation": "Verbale Adjektivform, die häufig Notwendigkeit oder Verpflichtung ausdrückt."
+  },
+  {
+    "question": "Which description best fits “Konjunktiv”?",
+    "options": [
+      "Verbmodus mit Funktionen wie Wunsch, Möglichkeit oder abhängiger Aussage.",
+      "Flexion von Nomen, Pronomen und Adjektiven nach Kasus, Numerus und Genus.",
+      "Akkusativ mit Infinitiv; abhängige Aussagekonstruktion.",
+      "Eigenständige Ablativkonstruktion, häufig mit Partizip."
+    ],
+    "answer": "Verbmodus mit Funktionen wie Wunsch, Möglichkeit oder abhängiger Aussage.",
+    "explanation": "Verbmodus mit Funktionen wie Wunsch, Möglichkeit oder abhängiger Aussage."
+  },
+  {
+    "question": "Was ist ein AcI?",
+    "options": [
+      "Eine Konstruktion aus Akkusativ und Infinitiv, oft als abhängige Aussage.",
+      "Ein Hauptsatz ohne finites Verb.",
+      "Ein Ablativ mit zwei Präpositionen.",
+      "Eine Form des Gerundiums."
+    ],
+    "answer": "Eine Konstruktion aus Akkusativ und Infinitiv, oft als abhängige Aussage.",
+    "explanation": "Im AcI ist der Akkusativ das logische Subjekt des Infinitivs."
+  },
+  {
+    "question": "Was ist beim Übersetzen der sinnvollste erste grammatische Schritt?",
+    "options": [
+      "Das Prädikat und seine Verbform bestimmen.",
+      "Alle Wörter sofort in ihrer Reihenfolge übersetzen.",
+      "Unbekannte Wörter überspringen.",
+      "Den Satz ohne Analyse frei nacherzählen."
+    ],
+    "answer": "Das Prädikat und seine Verbform bestimmen.",
+    "explanation": "Das Prädikat legt Satzstruktur und wichtige Ergänzungen fest."
+  }
+]

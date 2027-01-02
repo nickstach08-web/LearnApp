@@ -1,0 +1,37 @@
+{
+  "title": "Chinesisch – Schriftsystem und Grammatik – Zuordnung",
+  "pairs": [
+    {
+      "term": "Pinyin",
+      "definition": "Lateinische Umschrift zur Darstellung der Aussprache; sie ist nicht das chinesische Schriftsystem."
+    },
+    {
+      "term": "Ton",
+      "definition": "Suprasegmentales Merkmal, das im Mandarin Bedeutungen unterscheiden kann."
+    },
+    {
+      "term": "Radikal",
+      "definition": "Traditionelle Zeichenkomponente, die oft bei Bedeutung oder Wörterbuchordnung hilft."
+    },
+    {
+      "term": "Klassifikator",
+      "definition": "Zählwort zwischen Zahlwort und Nomen, z. B. 个 in 一个人."
+    },
+    {
+      "term": "了",
+      "definition": "Aspekt- bzw. Situationspartikel, deren Funktion vom Satzkontext abhängt."
+    },
+    {
+      "term": "过",
+      "definition": "Partikel, die häufig eine gemachte Erfahrung ausdrückt."
+    },
+    {
+      "term": "着",
+      "definition": "Partikel, die häufig einen andauernden Zustand markiert."
+    },
+    {
+      "term": "A-not-A-Frage",
+      "definition": "Fragemuster, das eine Verbal- oder Adjektivform positiv und negiert gegenüberstellt."
+    }
+  ]
+}

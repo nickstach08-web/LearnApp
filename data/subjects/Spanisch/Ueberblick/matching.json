@@ -1,0 +1,37 @@
+{
+  "title": "Spanisch – Gramática y comunicación – Zuordnung",
+  "pairs": [
+    {
+      "term": "Ser",
+      "definition": "Verb, das unter anderem Identität, Herkunft, Klassifikation und bestimmte Eigenschaften ausdrückt."
+    },
+    {
+      "term": "Estar",
+      "definition": "Verb, das unter anderem Zustand und Aufenthaltsort ausdrückt; Bedeutung hängt vom Kontext ab."
+    },
+    {
+      "term": "Pretérito indefinido",
+      "definition": "Vergangenheitsform für abgeschlossene Ereignisse in einer abgeschlossenen Zeitperspektive."
+    },
+    {
+      "term": "Imperfecto",
+      "definition": "Vergangenheitsform für Hintergrund, Gewohnheit oder Verlauf."
+    },
+    {
+      "term": "Subjuntivo",
+      "definition": "Verbmodus, der nach bestimmten Ausdrücken von Wunsch, Zweifel, Gefühl oder Bewertung auftritt."
+    },
+    {
+      "term": "Objektpronomen",
+      "definition": "Pronomen, das ein direktes oder indirektes Objekt ersetzt."
+    },
+    {
+      "term": "Por",
+      "definition": "Präposition mit Funktionen wie Ursache, Austausch oder Weg; Bedeutung kontextabhängig."
+    },
+    {
+      "term": "Para",
+      "definition": "Präposition mit Funktionen wie Zweck, Ziel oder Frist; Bedeutung kontextabhängig."
+    }
+  ]
+}

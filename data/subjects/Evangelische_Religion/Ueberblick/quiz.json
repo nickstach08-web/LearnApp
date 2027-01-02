@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Historisch-kritische Methode”?",
+    "options": [
+      "Verfahren, das Entstehung, Überlieferung, Redaktion und historischen Kontext eines Textes untersucht.",
+      "Erzählung mit einem Übertragungs- oder Deutungshorizont, die zum Nachdenken über eine Sache anregt.",
+      "Philosophisch-theologische Frage nach der Vereinbarkeit von Gottes Güte und Macht mit dem Leid in der Welt.",
+      "Christliche Lehre, dass der Mensch aus Gnade angenommen wird und sich dies nicht verdienen kann."
+    ],
+    "answer": "Verfahren, das Entstehung, Überlieferung, Redaktion und historischen Kontext eines Textes untersucht.",
+    "explanation": "Verfahren, das Entstehung, Überlieferung, Redaktion und historischen Kontext eines Textes untersucht."
+  },
+  {
+    "question": "Which description best fits “Gleichnis”?",
+    "options": [
+      "Erzählung mit einem Übertragungs- oder Deutungshorizont, die zum Nachdenken über eine Sache anregt.",
+      "Verfahren, das Entstehung, Überlieferung, Redaktion und historischen Kontext eines Textes untersucht.",
+      "Philosophisch-theologische Frage nach der Vereinbarkeit von Gottes Güte und Macht mit dem Leid in der Welt.",
+      "Christliche Lehre, dass der Mensch aus Gnade angenommen wird und sich dies nicht verdienen kann."
+    ],
+    "answer": "Erzählung mit einem Übertragungs- oder Deutungshorizont, die zum Nachdenken über eine Sache anregt.",
+    "explanation": "Erzählung mit einem Übertragungs- oder Deutungshorizont, die zum Nachdenken über eine Sache anregt."
+  },
+  {
+    "question": "Which description best fits “Theodizee”?",
+    "options": [
+      "Philosophisch-theologische Frage nach der Vereinbarkeit von Gottes Güte und Macht mit dem Leid in der Welt.",
+      "Verfahren, das Entstehung, Überlieferung, Redaktion und historischen Kontext eines Textes untersucht.",
+      "Erzählung mit einem Übertragungs- oder Deutungshorizont, die zum Nachdenken über eine Sache anregt.",
+      "Christliche Lehre, dass der Mensch aus Gnade angenommen wird und sich dies nicht verdienen kann."
+    ],
+    "answer": "Philosophisch-theologische Frage nach der Vereinbarkeit von Gottes Güte und Macht mit dem Leid in der Welt.",
+    "explanation": "Philosophisch-theologische Frage nach der Vereinbarkeit von Gottes Güte und Macht mit dem Leid in der Welt."
+  },
+  {
+    "question": "Which description best fits “Rechtfertigung”?",
+    "options": [
+      "Christliche Lehre, dass der Mensch aus Gnade angenommen wird und sich dies nicht verdienen kann.",
+      "Verfahren, das Entstehung, Überlieferung, Redaktion und historischen Kontext eines Textes untersucht.",
+      "Erzählung mit einem Übertragungs- oder Deutungshorizont, die zum Nachdenken über eine Sache anregt.",
+      "Philosophisch-theologische Frage nach der Vereinbarkeit von Gottes Güte und Macht mit dem Leid in der Welt."
+    ],
+    "answer": "Christliche Lehre, dass der Mensch aus Gnade angenommen wird und sich dies nicht verdienen kann.",
+    "explanation": "Christliche Lehre, dass der Mensch aus Gnade angenommen wird und sich dies nicht verdienen kann."
+  },
+  {
+    "question": "Which description best fits “Sola scriptura”?",
+    "options": [
+      "Reformatorisches Prinzip der besonderen Autorität der Heiligen Schrift.",
+      "Verfahren, das Entstehung, Überlieferung, Redaktion und historischen Kontext eines Textes untersucht.",
+      "Erzählung mit einem Übertragungs- oder Deutungshorizont, die zum Nachdenken über eine Sache anregt.",
+      "Philosophisch-theologische Frage nach der Vereinbarkeit von Gottes Güte und Macht mit dem Leid in der Welt."
+    ],
+    "answer": "Reformatorisches Prinzip der besonderen Autorität der Heiligen Schrift.",
+    "explanation": "Reformatorisches Prinzip der besonderen Autorität der Heiligen Schrift."
+  },
+  {
+    "question": "Which description best fits “Sola gratia”?",
+    "options": [
+      "Reformatorisches Prinzip, dass Gottes Gnade nicht verdient werden kann.",
+      "Verfahren, das Entstehung, Überlieferung, Redaktion und historischen Kontext eines Textes untersucht.",
+      "Erzählung mit einem Übertragungs- oder Deutungshorizont, die zum Nachdenken über eine Sache anregt.",
+      "Philosophisch-theologische Frage nach der Vereinbarkeit von Gottes Güte und Macht mit dem Leid in der Welt."
+    ],
+    "answer": "Reformatorisches Prinzip, dass Gottes Gnade nicht verdient werden kann.",
+    "explanation": "Reformatorisches Prinzip, dass Gottes Gnade nicht verdient werden kann."
+  },
+  {
+    "question": "Was untersucht die historisch-kritische Methode?",
+    "options": [
+      "Entstehung, Überlieferung, Redaktion und historischen Kontext eines Textes.",
+      "Nur die heutige persönliche Wirkung eines Textes.",
+      "Ausschließlich die Grammatik moderner Sprachen.",
+      "Die Frage, ob alle Lesenden denselben Glauben teilen."
+    ],
+    "answer": "Entstehung, Überlieferung, Redaktion und historischen Kontext eines Textes.",
+    "explanation": "Die Methode klärt historische und literarische Bedingungen eines Textes."
+  },
+  {
+    "question": "Was bedeutet Rechtfertigung in lutherischer Theologie?",
+    "options": [
+      "Der Mensch wird aus Gnade angenommen und kann Gottes Zuwendung nicht verdienen.",
+      "Der Mensch verdient Erlösung ausschließlich durch gute Werke.",
+      "Glaube bedeutet, keine Fragen stellen zu dürfen.",
+      "Kirchliche Ämter ersetzen jede persönliche Verantwortung."
+    ],
+    "answer": "Der Mensch wird aus Gnade angenommen und kann Gottes Zuwendung nicht verdienen.",
+    "explanation": "Rechtfertigung aus Gnade ist ein Kernpunkt der Reformation."
+  }
+]

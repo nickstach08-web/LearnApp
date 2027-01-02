@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Demographischer Übergang”?",
+    "options": [
+      "Modell der langfristigen Veränderung von Geburten- und Sterberaten im Entwicklungsprozess.",
+      "Bedingung, die Menschen dazu veranlasst, einen Herkunftsort zu verlassen.",
+      "Bedingung, die einen Zielort attraktiv macht.",
+      "Zunahme des Anteils der Bevölkerung, der in Städten lebt."
+    ],
+    "answer": "Modell der langfristigen Veränderung von Geburten- und Sterberaten im Entwicklungsprozess.",
+    "explanation": "Modell der langfristigen Veränderung von Geburten- und Sterberaten im Entwicklungsprozess."
+  },
+  {
+    "question": "Which description best fits “Push-Faktor”?",
+    "options": [
+      "Bedingung, die Menschen dazu veranlasst, einen Herkunftsort zu verlassen.",
+      "Modell der langfristigen Veränderung von Geburten- und Sterberaten im Entwicklungsprozess.",
+      "Bedingung, die einen Zielort attraktiv macht.",
+      "Zunahme des Anteils der Bevölkerung, der in Städten lebt."
+    ],
+    "answer": "Bedingung, die Menschen dazu veranlasst, einen Herkunftsort zu verlassen.",
+    "explanation": "Bedingung, die Menschen dazu veranlasst, einen Herkunftsort zu verlassen."
+  },
+  {
+    "question": "Which description best fits “Pull-Faktor”?",
+    "options": [
+      "Bedingung, die einen Zielort attraktiv macht.",
+      "Modell der langfristigen Veränderung von Geburten- und Sterberaten im Entwicklungsprozess.",
+      "Bedingung, die Menschen dazu veranlasst, einen Herkunftsort zu verlassen.",
+      "Zunahme des Anteils der Bevölkerung, der in Städten lebt."
+    ],
+    "answer": "Bedingung, die einen Zielort attraktiv macht.",
+    "explanation": "Bedingung, die einen Zielort attraktiv macht."
+  },
+  {
+    "question": "Which description best fits “Urbanisierung”?",
+    "options": [
+      "Zunahme des Anteils der Bevölkerung, der in Städten lebt.",
+      "Modell der langfristigen Veränderung von Geburten- und Sterberaten im Entwicklungsprozess.",
+      "Bedingung, die Menschen dazu veranlasst, einen Herkunftsort zu verlassen.",
+      "Bedingung, die einen Zielort attraktiv macht."
+    ],
+    "answer": "Zunahme des Anteils der Bevölkerung, der in Städten lebt.",
+    "explanation": "Zunahme des Anteils der Bevölkerung, der in Städten lebt."
+  },
+  {
+    "question": "Which description best fits “Suburbanisierung”?",
+    "options": [
+      "Verlagerung von Bevölkerung oder Funktionen aus der Kernstadt ins Umland.",
+      "Modell der langfristigen Veränderung von Geburten- und Sterberaten im Entwicklungsprozess.",
+      "Bedingung, die Menschen dazu veranlasst, einen Herkunftsort zu verlassen.",
+      "Bedingung, die einen Zielort attraktiv macht."
+    ],
+    "answer": "Verlagerung von Bevölkerung oder Funktionen aus der Kernstadt ins Umland.",
+    "explanation": "Verlagerung von Bevölkerung oder Funktionen aus der Kernstadt ins Umland."
+  },
+  {
+    "question": "Which description best fits “Gentrifizierung”?",
+    "options": [
+      "Aufwertung eines Stadtviertels, die häufig mit steigenden Kosten und Verdrängungsrisiken verbunden ist.",
+      "Modell der langfristigen Veränderung von Geburten- und Sterberaten im Entwicklungsprozess.",
+      "Bedingung, die Menschen dazu veranlasst, einen Herkunftsort zu verlassen.",
+      "Bedingung, die einen Zielort attraktiv macht."
+    ],
+    "answer": "Aufwertung eines Stadtviertels, die häufig mit steigenden Kosten und Verdrängungsrisiken verbunden ist.",
+    "explanation": "Aufwertung eines Stadtviertels, die häufig mit steigenden Kosten und Verdrängungsrisiken verbunden ist."
+  },
+  {
+    "question": "Was bedeutet Gentrifizierung?",
+    "options": [
+      "Aufwertung eines Stadtviertels, häufig verbunden mit steigenden Mieten und Verdrängungsrisiken.",
+      "Rückgang der städtischen Bevölkerung durch sinkende Geburtenraten.",
+      "Ausbreitung eines Vulkangebiets.",
+      "Die Verlagerung aller Arbeitsplätze in ländliche Regionen."
+    ],
+    "answer": "Aufwertung eines Stadtviertels, häufig verbunden mit steigenden Mieten und Verdrängungsrisiken.",
+    "explanation": "Gentrifizierung hat oft sowohl Investitions- als auch Verdrängungsfolgen."
+  },
+  {
+    "question": "Warum beweist eine Kartenkorrelation keine Kausalität?",
+    "options": [
+      "Ein räumliches Muster kann durch weitere Faktoren erklärt werden und braucht zusätzliche Prüfung.",
+      "Weil Karten keine Daten enthalten.",
+      "Weil räumliche Zusammenhänge nie untersucht werden können.",
+      "Weil alle statistischen Werte zufällig sind."
+    ],
+    "answer": "Ein räumliches Muster kann durch weitere Faktoren erklärt werden und braucht zusätzliche Prüfung.",
+    "explanation": "Korrelation zeigt gemeinsames Auftreten, nicht automatisch eine Ursache."
+  }
+]

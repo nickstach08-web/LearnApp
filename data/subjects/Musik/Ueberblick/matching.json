@@ -1,0 +1,37 @@
+{
+  "title": "Musik – Musiktheorie und Werkanalyse – Zuordnung",
+  "pairs": [
+    {
+      "term": "Klangfarbe",
+      "definition": "Klangqualität, die Instrumente und Stimmen auch bei gleicher Tonhöhe unterscheidbar macht."
+    },
+    {
+      "term": "Puls",
+      "definition": "Regelmäßiges zeitliches Grundraster eines Musikstücks."
+    },
+    {
+      "term": "Synkope",
+      "definition": "Rhythmische Betonung entgegen der erwarteten metrischen Betonung."
+    },
+    {
+      "term": "Intervall",
+      "definition": "Abstand zwischen zwei Tonhöhen."
+    },
+    {
+      "term": "Kadenz",
+      "definition": "Harmonische Folge mit strukturierender oder abschließender Funktion."
+    },
+    {
+      "term": "Homophonie",
+      "definition": "Satztechnik mit einer dominanten Melodie und begleitenden Stimmen."
+    },
+    {
+      "term": "Polyphonie",
+      "definition": "Mehrstimmiger Satz mit mehreren selbstständig geführten Stimmen."
+    },
+    {
+      "term": "Motiv",
+      "definition": "Kleine prägnante musikalische Einheit, die wiederholt oder verändert werden kann."
+    }
+  ]
+}

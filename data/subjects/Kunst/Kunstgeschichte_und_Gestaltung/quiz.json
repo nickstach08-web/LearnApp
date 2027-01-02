@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Expressionismus”?",
+    "options": [
+      "Moderne Kunstströmung, die subjektiven Ausdruck und expressive Formveränderung betont.",
+      "Kunstströmung, die Gegenstände aus mehreren Blickwinkeln und in geometrisierten Formen darstellt.",
+      "Avantgardistische Bewegung, die Konventionen und traditionelle Kunstbegriffe infrage stellte.",
+      "Kunstströmung, die Traum, Unbewusstes und überraschende Bildverknüpfungen untersucht."
+    ],
+    "answer": "Moderne Kunstströmung, die subjektiven Ausdruck und expressive Formveränderung betont.",
+    "explanation": "Moderne Kunstströmung, die subjektiven Ausdruck und expressive Formveränderung betont."
+  },
+  {
+    "question": "Which description best fits “Kubismus”?",
+    "options": [
+      "Kunstströmung, die Gegenstände aus mehreren Blickwinkeln und in geometrisierten Formen darstellt.",
+      "Moderne Kunstströmung, die subjektiven Ausdruck und expressive Formveränderung betont.",
+      "Avantgardistische Bewegung, die Konventionen und traditionelle Kunstbegriffe infrage stellte.",
+      "Kunstströmung, die Traum, Unbewusstes und überraschende Bildverknüpfungen untersucht."
+    ],
+    "answer": "Kunstströmung, die Gegenstände aus mehreren Blickwinkeln und in geometrisierten Formen darstellt.",
+    "explanation": "Kunstströmung, die Gegenstände aus mehreren Blickwinkeln und in geometrisierten Formen darstellt."
+  },
+  {
+    "question": "Which description best fits “Dada”?",
+    "options": [
+      "Avantgardistische Bewegung, die Konventionen und traditionelle Kunstbegriffe infrage stellte.",
+      "Moderne Kunstströmung, die subjektiven Ausdruck und expressive Formveränderung betont.",
+      "Kunstströmung, die Gegenstände aus mehreren Blickwinkeln und in geometrisierten Formen darstellt.",
+      "Kunstströmung, die Traum, Unbewusstes und überraschende Bildverknüpfungen untersucht."
+    ],
+    "answer": "Avantgardistische Bewegung, die Konventionen und traditionelle Kunstbegriffe infrage stellte.",
+    "explanation": "Avantgardistische Bewegung, die Konventionen und traditionelle Kunstbegriffe infrage stellte."
+  },
+  {
+    "question": "Which description best fits “Surrealismus”?",
+    "options": [
+      "Kunstströmung, die Traum, Unbewusstes und überraschende Bildverknüpfungen untersucht.",
+      "Moderne Kunstströmung, die subjektiven Ausdruck und expressive Formveränderung betont.",
+      "Kunstströmung, die Gegenstände aus mehreren Blickwinkeln und in geometrisierten Formen darstellt.",
+      "Avantgardistische Bewegung, die Konventionen und traditionelle Kunstbegriffe infrage stellte."
+    ],
+    "answer": "Kunstströmung, die Traum, Unbewusstes und überraschende Bildverknüpfungen untersucht.",
+    "explanation": "Kunstströmung, die Traum, Unbewusstes und überraschende Bildverknüpfungen untersucht."
+  },
+  {
+    "question": "Which description best fits “Konzeptkunst”?",
+    "options": [
+      "Kunstform, bei der die Idee oder das Konzept zentraler sein kann als das materielle Objekt.",
+      "Moderne Kunstströmung, die subjektiven Ausdruck und expressive Formveränderung betont.",
+      "Kunstströmung, die Gegenstände aus mehreren Blickwinkeln und in geometrisierten Formen darstellt.",
+      "Avantgardistische Bewegung, die Konventionen und traditionelle Kunstbegriffe infrage stellte."
+    ],
+    "answer": "Kunstform, bei der die Idee oder das Konzept zentraler sein kann als das materielle Objekt.",
+    "explanation": "Kunstform, bei der die Idee oder das Konzept zentraler sein kann als das materielle Objekt."
+  },
+  {
+    "question": "Which description best fits “Portfolio”?",
+    "options": [
+      "Dokumentation von Ausgangsidee, Recherche, Arbeitsschritten, Entscheidungen und Reflexion.",
+      "Moderne Kunstströmung, die subjektiven Ausdruck und expressive Formveränderung betont.",
+      "Kunstströmung, die Gegenstände aus mehreren Blickwinkeln und in geometrisierten Formen darstellt.",
+      "Avantgardistische Bewegung, die Konventionen und traditionelle Kunstbegriffe infrage stellte."
+    ],
+    "answer": "Dokumentation von Ausgangsidee, Recherche, Arbeitsschritten, Entscheidungen und Reflexion.",
+    "explanation": "Dokumentation von Ausgangsidee, Recherche, Arbeitsschritten, Entscheidungen und Reflexion."
+  },
+  {
+    "question": "Was ist für ein künstlerisches Portfolio besonders wichtig?",
+    "options": [
+      "Recherche, Skizzen, Entscheidungen, Zwischenschritte und Reflexion dokumentieren.",
+      "Nur das Endprodukt ohne Prozess zeigen.",
+      "Nur das verwendete Material auflisten.",
+      "Eine Bewertung ohne Begründung abgeben."
+    ],
+    "answer": "Recherche, Skizzen, Entscheidungen, Zwischenschritte und Reflexion dokumentieren.",
+    "explanation": "Ein Portfolio macht den gestalterischen Prozess nachvollziehbar."
+  },
+  {
+    "question": "Warum sind digitale Bilder nicht neutral?",
+    "options": [
+      "Ausschnitt, Perspektive, Retusche und Kontext beeinflussen ihre Aussage.",
+      "Bilder enthalten niemals Informationen.",
+      "Digitale Bilder können nicht bearbeitet werden.",
+      "Bildunterschriften verändern keine Interpretation."
+    ],
+    "answer": "Ausschnitt, Perspektive, Retusche und Kontext beeinflussen ihre Aussage.",
+    "explanation": "Produktion und Verbreitung eines Bildes prägen die Wahrnehmung."
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "title": "Französisch – Grammaire et communication – Zuordnung",
+  "pairs": [
+    {
+      "term": "Passé composé",
+      "definition": "Vergangenheitsform für abgeschlossene Ereignisse und Ereignisfolgen."
+    },
+    {
+      "term": "Imparfait",
+      "definition": "Vergangenheitsform für Hintergründe, Gewohnheiten und andauernde Situationen."
+    },
+    {
+      "term": "Subjonctif",
+      "definition": "Modus, der nach bestimmten Ausdrücken von Wunsch, Notwendigkeit, Gefühl, Zweifel oder Bewertung steht."
+    },
+    {
+      "term": "COD",
+      "definition": "Complément d'objet direct: direktes Objekt ohne Präposition."
+    },
+    {
+      "term": "COI",
+      "definition": "Complément d'objet indirect: indirektes Objekt, häufig mit Präposition."
+    },
+    {
+      "term": "Y",
+      "definition": "Pronomen, das oft Ortsangaben oder à-Ergänzungen ersetzt."
+    },
+    {
+      "term": "En",
+      "definition": "Pronomen, das häufig de-Ergänzungen oder Mengenangaben ersetzt."
+    },
+    {
+      "term": "Konnektor",
+      "definition": "Wort oder Ausdruck, der logische Beziehungen zwischen Aussagen kennzeichnet."
+    }
+  ]
+}

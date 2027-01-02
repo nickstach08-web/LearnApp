@@ -1,0 +1,37 @@
+{
+  "title": "Kunst – Kunstgeschichte, Gestaltung und Reflexion – Zuordnung",
+  "pairs": [
+    {
+      "term": "Expressionismus",
+      "definition": "Moderne Kunstströmung, die subjektiven Ausdruck und expressive Formveränderung betont."
+    },
+    {
+      "term": "Kubismus",
+      "definition": "Kunstströmung, die Gegenstände aus mehreren Blickwinkeln und in geometrisierten Formen darstellt."
+    },
+    {
+      "term": "Dada",
+      "definition": "Avantgardistische Bewegung, die Konventionen und traditionelle Kunstbegriffe infrage stellte."
+    },
+    {
+      "term": "Surrealismus",
+      "definition": "Kunstströmung, die Traum, Unbewusstes und überraschende Bildverknüpfungen untersucht."
+    },
+    {
+      "term": "Konzeptkunst",
+      "definition": "Kunstform, bei der die Idee oder das Konzept zentraler sein kann als das materielle Objekt."
+    },
+    {
+      "term": "Portfolio",
+      "definition": "Dokumentation von Ausgangsidee, Recherche, Arbeitsschritten, Entscheidungen und Reflexion."
+    },
+    {
+      "term": "Bildmanipulation",
+      "definition": "Veränderung eines Bildes, die Wahrnehmung und Aussage beeinflussen kann."
+    },
+    {
+      "term": "Repräsentation",
+      "definition": "Art und Weise, wie Personen, Gruppen oder Wirklichkeit in Bildern dargestellt werden."
+    }
+  ]
+}

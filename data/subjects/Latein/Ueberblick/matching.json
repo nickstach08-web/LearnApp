@@ -1,0 +1,37 @@
+{
+  "title": "Latein – Formenlehre, Satzbau und Übersetzung – Zuordnung",
+  "pairs": [
+    {
+      "term": "Deklination",
+      "definition": "Flexion von Nomen, Pronomen und Adjektiven nach Kasus, Numerus und Genus."
+    },
+    {
+      "term": "AcI",
+      "definition": "Akkusativ mit Infinitiv; abhängige Aussagekonstruktion."
+    },
+    {
+      "term": "Ablativus absolutus",
+      "definition": "Eigenständige Ablativkonstruktion, häufig mit Partizip."
+    },
+    {
+      "term": "Participium coniunctum",
+      "definition": "Partizip, das sich auf ein Satzglied des übergeordneten Satzes bezieht."
+    },
+    {
+      "term": "Gerundivum",
+      "definition": "Verbale Adjektivform, die häufig Notwendigkeit oder Verpflichtung ausdrückt."
+    },
+    {
+      "term": "Konjunktiv",
+      "definition": "Verbmodus mit Funktionen wie Wunsch, Möglichkeit oder abhängiger Aussage."
+    },
+    {
+      "term": "Prädikat",
+      "definition": "Satzkern, der durch das finite Verb gebildet wird."
+    },
+    {
+      "term": "Kasusfunktion",
+      "definition": "Syntaktische Rolle, die durch einen Kasus markiert wird."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Sprachmittlung”?",
+    "options": [
+      "Selektive, adressaten- und zweckorientierte Übertragung relevanter Informationen.",
+      "Situationsabhängige Sprachform, die Beziehung, Medium und Zweck berücksichtigt.",
+      "Sprachliches Mittel, das logische Beziehungen wie Ursache, Gegensatz oder Folge markiert.",
+      "Sinnvoller inhaltlicher Zusammenhang zwischen Sätzen und Textteilen."
+    ],
+    "answer": "Selektive, adressaten- und zweckorientierte Übertragung relevanter Informationen.",
+    "explanation": "Selektive, adressaten- und zweckorientierte Übertragung relevanter Informationen."
+  },
+  {
+    "question": "Which description best fits “Register”?",
+    "options": [
+      "Situationsabhängige Sprachform, die Beziehung, Medium und Zweck berücksichtigt.",
+      "Selektive, adressaten- und zweckorientierte Übertragung relevanter Informationen.",
+      "Sprachliches Mittel, das logische Beziehungen wie Ursache, Gegensatz oder Folge markiert.",
+      "Sinnvoller inhaltlicher Zusammenhang zwischen Sätzen und Textteilen."
+    ],
+    "answer": "Situationsabhängige Sprachform, die Beziehung, Medium und Zweck berücksichtigt.",
+    "explanation": "Situationsabhängige Sprachform, die Beziehung, Medium und Zweck berücksichtigt."
+  },
+  {
+    "question": "Which description best fits “Konnektor”?",
+    "options": [
+      "Sprachliches Mittel, das logische Beziehungen wie Ursache, Gegensatz oder Folge markiert.",
+      "Selektive, adressaten- und zweckorientierte Übertragung relevanter Informationen.",
+      "Situationsabhängige Sprachform, die Beziehung, Medium und Zweck berücksichtigt.",
+      "Sinnvoller inhaltlicher Zusammenhang zwischen Sätzen und Textteilen."
+    ],
+    "answer": "Sprachliches Mittel, das logische Beziehungen wie Ursache, Gegensatz oder Folge markiert.",
+    "explanation": "Sprachliches Mittel, das logische Beziehungen wie Ursache, Gegensatz oder Folge markiert."
+  },
+  {
+    "question": "Which description best fits “Kohärenz”?",
+    "options": [
+      "Sinnvoller inhaltlicher Zusammenhang zwischen Sätzen und Textteilen.",
+      "Selektive, adressaten- und zweckorientierte Übertragung relevanter Informationen.",
+      "Situationsabhängige Sprachform, die Beziehung, Medium und Zweck berücksichtigt.",
+      "Sprachliches Mittel, das logische Beziehungen wie Ursache, Gegensatz oder Folge markiert."
+    ],
+    "answer": "Sinnvoller inhaltlicher Zusammenhang zwischen Sätzen und Textteilen.",
+    "explanation": "Sinnvoller inhaltlicher Zusammenhang zwischen Sätzen und Textteilen."
+  },
+  {
+    "question": "Which description best fits “Perspektive”?",
+    "options": [
+      "Standpunkt und Blickwinkel einer sprechenden oder schreibenden Person.",
+      "Selektive, adressaten- und zweckorientierte Übertragung relevanter Informationen.",
+      "Situationsabhängige Sprachform, die Beziehung, Medium und Zweck berücksichtigt.",
+      "Sprachliches Mittel, das logische Beziehungen wie Ursache, Gegensatz oder Folge markiert."
+    ],
+    "answer": "Standpunkt und Blickwinkel einer sprechenden oder schreibenden Person.",
+    "explanation": "Standpunkt und Blickwinkel einer sprechenden oder schreibenden Person."
+  },
+  {
+    "question": "Which description best fits “Kontextualisierung”?",
+    "options": [
+      "Einordnung einer Aussage in soziale, historische und institutionelle Bedingungen.",
+      "Selektive, adressaten- und zweckorientierte Übertragung relevanter Informationen.",
+      "Situationsabhängige Sprachform, die Beziehung, Medium und Zweck berücksichtigt.",
+      "Sprachliches Mittel, das logische Beziehungen wie Ursache, Gegensatz oder Folge markiert."
+    ],
+    "answer": "Einordnung einer Aussage in soziale, historische und institutionelle Bedingungen.",
+    "explanation": "Einordnung einer Aussage in soziale, historische und institutionelle Bedingungen."
+  },
+  {
+    "question": "Was ist das Ziel der Sprachmittlung?",
+    "options": [
+      "Relevante Inhalte für eine bestimmte Zielperson und Situation verständlich vermitteln.",
+      "Jeden Satz wörtlich übersetzen.",
+      "Alle Informationen unabhängig von der Aufgabe übernehmen.",
+      "Die eigene Meinung an die Stelle des Ausgangstextes setzen."
+    ],
+    "answer": "Relevante Inhalte für eine bestimmte Zielperson und Situation verständlich vermitteln.",
+    "explanation": "Mediation ist selektiv und adressatenorientiert, nicht wortgetreue Übersetzung."
+  },
+  {
+    "question": "Welche Aussage ist interkulturell differenziert?",
+    "options": [
+      "Ein Einzelbericht zeigt eine Perspektive, aber nicht automatisch die gesamte Gesellschaft.",
+      "Ein einzelner Text repräsentiert alle Menschen eines Landes.",
+      "Kulturelle Praktiken sind überall innerhalb eines Staates identisch.",
+      "Unterschiede lassen sich ohne historischen Kontext erklären."
+    ],
+    "answer": "Ein Einzelbericht zeigt eine Perspektive, aber nicht automatisch die gesamte Gesellschaft.",
+    "explanation": "Perspektiven müssen kontextualisiert und dürfen nicht unzulässig verallgemeinert werden."
+  }
+]

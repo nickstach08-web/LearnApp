@@ -1,0 +1,34 @@
+[
+  {
+    "front": "Kasus",
+    "back": "Flexionskategorie, die syntaktische Funktionen eines Nomens oder Pronomens markiert."
+  },
+  {
+    "front": "Aorist",
+    "back": "Griechische Tempusform, die einen Vorgang häufig als Ganzes darstellt."
+  },
+  {
+    "front": "Imperfekt",
+    "back": "Vergangenheitsform, die oft Verlauf oder Wiederholung markiert."
+  },
+  {
+    "front": "Partizip",
+    "back": "Verbform mit adjektivischen Eigenschaften, die eine Handlung oder einen Zustand verdichtet."
+  },
+  {
+    "front": "Genitivus absolutus",
+    "back": "Eigenständige Partizipialkonstruktion im Genitiv, die häufig Umstände angibt."
+  },
+  {
+    "front": "Diathese",
+    "back": "Verbalform, die das Verhältnis des Subjekts zur Handlung ausdrückt, z. B. Aktiv oder Medium/Passiv."
+  },
+  {
+    "front": "Modus",
+    "back": "Verbkategorie, die die Art der Aussage oder Einstellung markiert, z. B. Indikativ oder Konjunktiv."
+  },
+  {
+    "front": "Übersetzungsanalyse",
+    "back": "Schrittweise Bestimmung von Verb, Satzgliedern, Formen und Konstruktionen vor der Übertragung."
+  }
+]

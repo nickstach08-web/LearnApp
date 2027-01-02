@@ -1,0 +1,37 @@
+{
+  "title": "Dänisch – Sprachsystem und Grammatik – Zuordnung",
+  "pairs": [
+    {
+      "term": "Stød",
+      "definition": "Dänisches prosodisches Merkmal mit besonderer Stimm- bzw. Kehlkopfartikulation in bestimmten Wörtern."
+    },
+    {
+      "term": "V2-Regel",
+      "definition": "Im dänischen Hauptsatz steht das finite Verb typischerweise an zweiter Satzgliedposition."
+    },
+    {
+      "term": "Utrum",
+      "definition": "Grammatisches Genus vieler dänischer Nomen, typischerweise mit en."
+    },
+    {
+      "term": "Neutrum",
+      "definition": "Grammatisches Genus vieler dänischer Nomen, typischerweise mit et."
+    },
+    {
+      "term": "Suffigierter Artikel",
+      "definition": "Bestimmtheit wird häufig durch eine Endung am Nomen markiert, z. B. bogen."
+    },
+    {
+      "term": "Hauptsatz",
+      "definition": "Selbstständiger Satz mit der typischen V2-Wortstellung."
+    },
+    {
+      "term": "Nebensatz",
+      "definition": "Untergeordneter Satz mit veränderter Wortstellung, z. B. Position von ikke."
+    },
+    {
+      "term": "Sin/sit/sine",
+      "definition": "Reflexive Possessivformen, die sich auf das Subjekt des Satzes beziehen."
+    }
+  ]
+}

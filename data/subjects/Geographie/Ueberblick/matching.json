@@ -1,0 +1,37 @@
+{
+  "title": "Geographie – Physische Geographie und Klimasystem – Zuordnung",
+  "pairs": [
+    {
+      "term": "Wetter",
+      "definition": "Kurzfristiger Zustand der Atmosphäre an einem Ort."
+    },
+    {
+      "term": "Klima",
+      "definition": "Statistische Beschreibung atmosphärischer Bedingungen über einen langen Zeitraum."
+    },
+    {
+      "term": "Geofaktor",
+      "definition": "Natürlicher oder menschlich beeinflusster Faktor, der Landschaftsprozesse mitprägt."
+    },
+    {
+      "term": "Exposition",
+      "definition": "Ausmaß, in dem Menschen oder Sachwerte einer Gefahr räumlich ausgesetzt sind."
+    },
+    {
+      "term": "Vulnerabilität",
+      "definition": "Verwundbarkeit einer Gesellschaft oder Infrastruktur gegenüber einer Gefahr."
+    },
+    {
+      "term": "Resilienz",
+      "definition": "Fähigkeit eines Systems, Störungen zu bewältigen und Funktionen wiederherzustellen."
+    },
+    {
+      "term": "Klimadiagramm",
+      "definition": "Darstellung von Monatswerten der Temperatur und des Niederschlags."
+    },
+    {
+      "term": "Plattentektonik",
+      "definition": "Bewegung lithosphärischer Platten, die u. a. Erdbeben und Vulkanismus verursacht."
+    }
+  ]
+}

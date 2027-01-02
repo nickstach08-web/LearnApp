@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which description best fits “Varietät”?",
+    "options": [
+      "Regionale oder soziale Ausprägung einer Sprache mit eigenen sprachlichen Merkmalen.",
+      "Adressatenorientierte Übertragung relevanter Informationen aus einer Quelle.",
+      "Gesellschaftliche Formen, in denen Vergangenheit erinnert, gedeutet und öffentlich verhandelt wird.",
+      "Verwendung mehrerer Sprachen in einer Person oder Gesellschaft."
+    ],
+    "answer": "Regionale oder soziale Ausprägung einer Sprache mit eigenen sprachlichen Merkmalen.",
+    "explanation": "Regionale oder soziale Ausprägung einer Sprache mit eigenen sprachlichen Merkmalen."
+  },
+  {
+    "question": "Which description best fits “Mediación”?",
+    "options": [
+      "Adressatenorientierte Übertragung relevanter Informationen aus einer Quelle.",
+      "Regionale oder soziale Ausprägung einer Sprache mit eigenen sprachlichen Merkmalen.",
+      "Gesellschaftliche Formen, in denen Vergangenheit erinnert, gedeutet und öffentlich verhandelt wird.",
+      "Verwendung mehrerer Sprachen in einer Person oder Gesellschaft."
+    ],
+    "answer": "Adressatenorientierte Übertragung relevanter Informationen aus einer Quelle.",
+    "explanation": "Adressatenorientierte Übertragung relevanter Informationen aus einer Quelle."
+  },
+  {
+    "question": "Which description best fits “Erinnerungskultur”?",
+    "options": [
+      "Gesellschaftliche Formen, in denen Vergangenheit erinnert, gedeutet und öffentlich verhandelt wird.",
+      "Regionale oder soziale Ausprägung einer Sprache mit eigenen sprachlichen Merkmalen.",
+      "Adressatenorientierte Übertragung relevanter Informationen aus einer Quelle.",
+      "Verwendung mehrerer Sprachen in einer Person oder Gesellschaft."
+    ],
+    "answer": "Gesellschaftliche Formen, in denen Vergangenheit erinnert, gedeutet und öffentlich verhandelt wird.",
+    "explanation": "Gesellschaftliche Formen, in denen Vergangenheit erinnert, gedeutet und öffentlich verhandelt wird."
+  },
+  {
+    "question": "Which description best fits “Mehrsprachigkeit”?",
+    "options": [
+      "Verwendung mehrerer Sprachen in einer Person oder Gesellschaft.",
+      "Regionale oder soziale Ausprägung einer Sprache mit eigenen sprachlichen Merkmalen.",
+      "Adressatenorientierte Übertragung relevanter Informationen aus einer Quelle.",
+      "Gesellschaftliche Formen, in denen Vergangenheit erinnert, gedeutet und öffentlich verhandelt wird."
+    ],
+    "answer": "Verwendung mehrerer Sprachen in einer Person oder Gesellschaft.",
+    "explanation": "Verwendung mehrerer Sprachen in einer Person oder Gesellschaft."
+  },
+  {
+    "question": "Which description best fits “Massentourismus”?",
+    "options": [
+      "Tourismus mit hohen Besucherzahlen, der regionale Wirtschaft und Umwelt stark beeinflussen kann.",
+      "Regionale oder soziale Ausprägung einer Sprache mit eigenen sprachlichen Merkmalen.",
+      "Adressatenorientierte Übertragung relevanter Informationen aus einer Quelle.",
+      "Gesellschaftliche Formen, in denen Vergangenheit erinnert, gedeutet und öffentlich verhandelt wird."
+    ],
+    "answer": "Tourismus mit hohen Besucherzahlen, der regionale Wirtschaft und Umwelt stark beeinflussen kann.",
+    "explanation": "Tourismus mit hohen Besucherzahlen, der regionale Wirtschaft und Umwelt stark beeinflussen kann."
+  },
+  {
+    "question": "Which description best fits “Saisonarbeit”?",
+    "options": [
+      "Beschäftigung, die an bestimmte Jahreszeiten oder touristische Hochphasen gebunden ist.",
+      "Regionale oder soziale Ausprägung einer Sprache mit eigenen sprachlichen Merkmalen.",
+      "Adressatenorientierte Übertragung relevanter Informationen aus einer Quelle.",
+      "Gesellschaftliche Formen, in denen Vergangenheit erinnert, gedeutet und öffentlich verhandelt wird."
+    ],
+    "answer": "Beschäftigung, die an bestimmte Jahreszeiten oder touristische Hochphasen gebunden ist.",
+    "explanation": "Beschäftigung, die an bestimmte Jahreszeiten oder touristische Hochphasen gebunden ist."
+  },
+  {
+    "question": "Warum sollte man von spanischsprachigen Varietäten sprechen?",
+    "options": [
+      "Weil Aussprache, Wortschatz und Gebrauch regional und sozial variieren.",
+      "Weil alle Länder exakt dieselbe Sprachform verwenden.",
+      "Weil Spanisch nur in Spanien gesprochen wird.",
+      "Weil regionale Varianten grundsätzlich falsch sind."
+    ],
+    "answer": "Weil Aussprache, Wortschatz und Gebrauch regional und sozial variieren.",
+    "explanation": "Spanisch ist weltweit vielfältig; eine einzelne Variante ist nicht repräsentativ für alle."
+  },
+  {
+    "question": "Was ist bei einer Mediation besonders wichtig?",
+    "options": [
+      "Die Relevanz der Information für Empfänger und Zweck sowie die Genauigkeit gegenüber der Quelle.",
+      "Jede Zeile wortwörtlich kopieren.",
+      "Zusätzliche Fakten erfinden, damit der Text vollständiger wirkt.",
+      "Die eigene Position als Quellenaussage darstellen."
+    ],
+    "answer": "Die Relevanz der Information für Empfänger und Zweck sowie die Genauigkeit gegenüber der Quelle.",
+    "explanation": "Mediation ist selektiv und muss den Aussagegehalt der Quelle bewahren."
+  }
+]
