@@ -9,15 +9,15 @@ Your list, sorted by subject. Tick a box when it is done.
 - [x] **Physik:** spezielle Relativität and quantum physics beyond Bohr
 - [x] **Physik:** also added Schwingungen, Bewegungen in Feldern, Astrophysik, Elementarteilchen und Festkörper
 - [x] Missing subjects listed in the app and marked "incomplete"
+- [x] **Biologie:** Humanbiologie / Physiologie und Neurobiologie (combined module)
+- [x] **Informatik:** Netze, Internet, Client-Server und Protokolle
 
 ## High priority (frequently relevant in the Abitur)
 
 ### Biologie
-- [ ] Humanbiologie / Physiologie: Nervensystem, Hormone, Immunsystem, Sinnesorgane
-- [ ] Neurobiologie und Verhalten
+- [ ] Neurobiologie und Verhalten: deeper treatment of learning, memory and behaviour
 
 ### Informatik
-- [ ] Netze, Internet, Client-Server, Protokolle
 - [ ] Theoretische Informatik (Automaten, Berechenbarkeit) or Kryptographie
 
 ### Deutsch
@@ -64,7 +64,7 @@ To finish one: add notes, cards, quiz and matching, then delete `incomplete.txt`
 
 ## Biggest remaining content holes
 
-1. Humanbiologie / Neurobiologie
-2. Netze and some theoretical computer science
-3. Political philosophy and deeper social policy
-4. More language production and grammar depth (Deutsch, Englisch)
+1. Theoretische Informatik (Automaten, Berechenbarkeit) or Kryptographie
+2. Political philosophy and deeper social policy
+3. More language production and grammar depth (Deutsch, Englisch)
+4. Diagrams, full-length Abitur tasks and clear differentiation of course levels
