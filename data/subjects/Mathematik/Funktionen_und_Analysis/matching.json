@@ -24,6 +24,14 @@
     {
       "term": "Ortskurve",
       "definition": "Weg der Extrempunkte einer Schar"
+    },
+    {
+      "term": "Nullstelle",
+      "definition": "Stelle x mit f(x) = 0"
+    },
+    {
+      "term": "Extremstelle",
+      "definition": "Stelle, an der ein lokales Maximum oder Minimum vorliegt"
     }
   ]
 }
