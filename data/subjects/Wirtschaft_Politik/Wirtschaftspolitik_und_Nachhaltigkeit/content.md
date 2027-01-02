@@ -123,3 +123,53 @@ Ziel: Entkopplung von Wirtschaftswachstum und Umweltverbrauch / absolute Redukti
 - Erklären Sie negative und positive externe Effekte und Möglichkeiten der Internalisierung.
 - Beschreiben Sie Funktionsweise und Ziel des Emissionshandels.
 - Was versteht man unter Greenwashing und warum ist es problematisch?
+## 8. Internationale Wirtschaftsbeziehungen und Globalisierung
+
+### Außenhandel und globale Wertschöpfung
+
+Außenhandel ermöglicht Spezialisierung, größere Absatzmärkte und Zugang zu Vorprodukten. Ein Land kann auch dann vom Handel profitieren, wenn es in allen Gütern produktiver ist, sofern sich Spezialisierung nach komparativen Kostenvorteilen lohnt. Diese Aussage beschreibt ein Modell; reale Ergebnisse hängen zusätzlich von Macht, Transportkosten, Anpassungsfähigkeit und Verteilung ab.
+
+Globale Wertschöpfungsketten verteilen Entwicklung, Produktion, Montage und Vertrieb über mehrere Länder. Risiken sind Lieferunterbrechungen, Abhängigkeit von einzelnen Zulieferern, schlechte Arbeitsbedingungen und die Verlagerung ökologischer Kosten.
+
+### Außenwirtschaftliches Gleichgewicht
+
+Die Leistungsbilanz erfasst unter anderem Waren- und Dienstleistungshandel, Primäreinkommen und laufende Übertragungen. Ein Exportüberschuss ist nicht automatisch ein Zeichen wirtschaftlicher Stärke für alle Beteiligten; er kann auch mit schwacher Binnennachfrage oder Ungleichgewichten in Partnerländern verbunden sein. Die Bewertung braucht daher eine gesamtwirtschaftliche Perspektive.
+
+### Internationale Kooperation
+
+WTO-Regeln sollen Handelsbeziehungen berechenbarer machen. Handelsabkommen können Zölle abbauen und Standards vereinbaren, werfen aber Fragen nach demokratischer Kontrolle, Umwelt- und Sozialstandards sowie Verhandlungsmacht auf. Internationale Institutionen können Kooperation ermöglichen, sind aber auf Umsetzung und Akzeptanz durch ihre Mitglieder angewiesen.
+
+## 9. Soziale Sicherung und wirtschaftlicher Strukturwandel
+
+Globalisierung, Digitalisierung und ökologische Transformation verändern Tätigkeiten und Qualifikationsanforderungen. Politische Antworten können Weiterbildung, Vermittlung, regionale Strukturpolitik, Arbeitslosenversicherung und gezielte Unterstützung umfassen.
+
+Ein sozialpolitisches Instrument sollte an seinem Ziel gemessen werden: kurzfristige Einkommenssicherung, Wiedereinstieg in Arbeit, Armutsvermeidung oder langfristige Teilhabe verlangen nicht zwingend dieselbe Maßnahme. Bewerte auch, ob eine Maßnahme zielgenau, finanzierbar und administrativ umsetzbar ist.
+
+### Carbon Leakage genauer
+
+**Carbon Leakage** bezeichnet die mögliche Verlagerung emissionsintensiver Produktion in Staaten mit weniger strengen Klimaschutzauflagen, wodurch Emissionen außerhalb des regulierten Raums steigen und ein Teil der globalen Einsparung verloren gehen kann.
+
+Mögliche Gegenmaßnahmen sind vergleichbare Klimaschutzstandards, internationale Kooperation, Übergangshilfen für betroffene Branchen und CO₂-Grenzausgleichsmechanismen. Ein Grenzausgleich muss methodisch nachvollziehbar, WTO-kompatibel ausgestaltet und so umgesetzt werden, dass er nicht bloß als Protektionismus dient.
+
+## 10. Umweltpolitische Instrumente vergleichen
+
+| Instrument | Steuerungslogik | Stärke | Grenze |
+|---|---|---|---|
+| Grenzwert / Verbot | rechtlich verbindliche Obergrenze | klare Mindeststandards | geringe Flexibilität |
+| Umweltsteuer / CO₂-Preis | verteuert schädliches Verhalten | kontinuierlicher Anreiz | Preisunsicherheit und soziale Belastung |
+| Zertifikatehandel | begrenzt Gesamtmenge, Handel verteilt Vermeidung | Mengenziel und Kosteneffizienz | Preisvolatilität, Ausgestaltung des Caps |
+| Förderung | unterstützt gewünschte Alternativen | beschleunigt Innovation | Mitnahmeeffekte und Haushaltskosten |
+| Information / Label | verändert Entscheidungen durch Transparenz | stärkt informierte Wahl | wirkt schwach ohne glaubwürdige Daten |
+
+Kein Instrument ist allein immer überlegen. Entscheidend sind Ziel, Messbarkeit, Kontrollierbarkeit, Verteilungswirkung und internationale Wechselwirkungen.
+
+## 11. Abiturtraining: Klimapolitik in einer offenen Volkswirtschaft
+
+**Material (fiktiv):** Ein Staat erhöht den CO₂-Preis für energieintensive Produktion. Ein Branchenverband warnt vor Standortverlagerung; ein Umweltverband betont, dass verlässliche Preise Innovationen anstoßen können. Beschäftigte einer betroffenen Region fordern Unterstützung beim Strukturwandel.
+
+1. Erkläre den Begriff Carbon Leakage und stelle die Kausalkette dar. (5 Punkte)
+2. Vergleiche CO₂-Bepreisung und Emissionshandel anhand von Steuerungsziel, Planungssicherheit und Verteilung. (8 Punkte)
+3. Entwickle ein Maßnahmenpaket, das Klimawirkung, Wettbewerbsfähigkeit und soziale Sicherung verbindet. (8 Punkte)
+4. Beurteile, welche Teile des Problems nationale und welche internationale Lösungen erfordern. (7 Punkte)
+
+**Niveauorientierung:** [gA] Instrumente beschreiben und Wirkungen zuordnen; [eA] Zielkonflikte unter Unsicherheit bewerten und ein kohärentes Instrumentenpaket entwickeln.
