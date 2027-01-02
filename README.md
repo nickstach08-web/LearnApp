@@ -52,9 +52,9 @@ Learned flashcards are stored in progress.txt.
 | Mathematik           | 8      | all 8 + Practice tab                                     |
 | Chemie               | 7      | all 7                                                   |
 | Geschichte           | 7      | all 7                                                   |
-| Biologie             | 5      | all 5                                                   |
+| Biologie             | 6      | all 6                                                   |
 | Physik               | 11     | all 11                                                  |
-| Informatik           | 3      | all 3                                                   |
+| Informatik           | 5      | all 5                                                   |
 | Englisch             | 3      | all 3                                                   |
 | Sport                | 3      | all 3                                                   |
 | Theater              | 3      | all 3                                                   |
@@ -62,7 +62,7 @@ Learned flashcards are stored in progress.txt.
 | Wirtschaft / Politik | 3      | all 3                                                   |
 | Deutsch              | 3      | all 3                                                   |
 
-**Total: 12 subjects with 59 themes, plus 12 subjects that are listed but incomplete.**
+**Total: 12 subjects with 61 themes, plus 12 subjects that are listed but incomplete.**
 
 ### Incomplete (outline only, no cards or quiz yet)
 Chinesisch, Dänisch, Evangelische Religion, Französisch, Geographie, Griechisch, Katholische Religion, Kunst, Latein, Musik, Russisch, Spanisch
@@ -94,6 +94,7 @@ See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 - Evolution
 - Ökologie
 - Stoffwechsel und Energie
+- Humanbiologie und Neurobiologie
 
 ### Geschichte themes
 - Antike
@@ -121,6 +122,8 @@ See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 - Algorithmen und Datenstrukturen
 - Programmierung
 - Datenbanken
+- Netze und Internet
+- Theoretische Informatik
 
 ### Englisch themes
 - Grammar and Structures
