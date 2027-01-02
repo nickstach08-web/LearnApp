@@ -1,13 +1,61 @@
 {
   "title": "Analysebegriffe",
   "pairs": [
-    {"term": "auktorial", "definition": "allwissender Erzähler"},
-    {"term": "personal", "definition": "Sicht einer Figur"},
-    {"term": "lyrisches Ich", "definition": "Sprechinstanz im Gedicht"},
-    {"term": "Verfremdung", "definition": "Distanzierung im epischen Theater"},
-    {"term": "Peripetie", "definition": "Umschwung der Handlung"},
-    {"term": "Metapher", "definition": "Übertragung ohne „wie“"},
-    {"term": "Anapher", "definition": "Wiederholung am Anfang"},
-    {"term": "Erzählte Zeit", "definition": "Zeit der Handlung"}
+    {
+      "term": "auktorial",
+      "definition": "allwissender Erzähler"
+    },
+    {
+      "term": "personal",
+      "definition": "Sicht einer Figur"
+    },
+    {
+      "term": "lyrisches Ich",
+      "definition": "Sprechinstanz im Gedicht"
+    },
+    {
+      "term": "Verfremdung",
+      "definition": "Distanzierung im epischen Theater"
+    },
+    {
+      "term": "Peripetie",
+      "definition": "Umschwung der Handlung"
+    },
+    {
+      "term": "Metapher",
+      "definition": "Übertragung ohne „wie“"
+    },
+    {
+      "term": "Anapher",
+      "definition": "Wiederholung am Anfang"
+    },
+    {
+      "term": "Erzählte Zeit",
+      "definition": "Zeit der Handlung"
+    },
+    {
+      "term": "Parataxe",
+      "definition": "Verknüpfung überwiegend gleichrangiger Hauptsätze"
+    },
+    {
+      "term": "Hypotaxe",
+      "definition": "Satzgefüge mit untergeordneten Nebensätzen"
+    },
+    {
+      "term": "Register",
+      "definition": "Situations- und adressatenabhängige Sprachform"
+    },
+    {
+      "term": "Indirekte Rede",
+      "definition": "Wiedergabe fremder Aussagen, häufig mit Konjunktiv"
+    },
+    {
+      "term": "Appellseite",
+      "definition": "Was der Sprecher beim Empfänger erreichen möchte"
+    },
+    {
+      "term": "Sprachwandel",
+      "definition": "Historische Veränderung von Lautung, Wortschatz, Grammatik oder Bedeutung"
+    }
   ]
 }
