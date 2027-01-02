@@ -6,29 +6,41 @@ Last reviewed: 2027-01-02
 
 ## Status summary
 
-| Subject                | Themes | Depth / notes | Full interactive (FC + Quiz + Matching) | Notes |
-|------------------------|--------|---------------|-----------------------------------------|-------|
-| Mathematik             | 8      | broad core + extensions; new graph interpretation and integrated task | all 8 + Practice tab | strongest |
-| Chemie                 | 7      | core coverage; equilibrium diagrams, worked calculation and multi-part task | all 7 | expanded |
-| Geschichte             | 7      | notes across themes; Weimar source criticism and judgement task expanded | all 7 | expanding |
-| Biologie               | 6      | core themes; neurobiology, LTP, experiment evaluation and text schematics | all 6 | expanded |
-| Physik                 | 11     | required content + optional topics; mechanics diagrams and integrated task | all 11 | expanded |
-| Informatik             | 5      | algorithms, databases, networks, theory, cryptography and complexity | all 5 | expanded |
-| Englisch               | 3      | literary periods, comparison, mediation, writing and grammar practice | all 3 | expanded |
-| Sport                  | 3      | biomechanics, tactics, fair play, social context and training plans | all 3 | expanded |
-| Theater                | 3      | Stanislavski/Brecht practice, staging concepts and production analysis | all 3 | expanded |
-| Philosophie            | 3      | political philosophy, anthropology, ethics and epistemology | all 3 | expanded |
-| Wirtschaft / Politik   | 3      | EU, international relations, globalisation, social security and justice | all 3 | expanded |
-| Deutsch                | 3      | grammar, language, communication, writing and literary comparison | all 3 | expanded |
+| Subject | Themes | Depth / notes | Interactive files |
+|---|---:|---|---|
+| Mathematik | 8 | broad core + extensions; graph interpretation and integrated practice | all 8 + Practice |
+| Chemie | 7 | core coverage; equilibrium diagrams, calculations and multi-part practice | all 7 |
+| Geschichte | 7 | notes across themes; source analysis and historical judgement | all 7 |
+| Biologie | 6 | core themes; neurobiology, LTP, genetics, ecology and experimental analysis | all 6 |
+| Physik | 11 | required content + optional topics; mechanics diagrams and integrated tasks | all 11 |
+| Informatik | 5 | algorithms, databases, networks, theory, cryptography and complexity | all 5 |
+| Englisch | 3 | literature, analysis, mediation, writing and grammar; current UK topic context | all 3 |
+| Sport | 3 | biomechanics, tactics, fair play, social context and training plans | all 3 |
+| Theater | 3 | acting methods, staging concepts, production analysis and historical case study | all 3 |
+| Philosophie | 3 | political philosophy, anthropology, ethics and epistemology | all 3 |
+| Wirtschaft / Politik | 3 | EU, international relations, globalisation, welfare and justice | all 3 |
+| Deutsch | 3 | grammar, language, communication, writing and literary comparison | all 3 |
+| Chinesisch | 2 | foundation: script, pronunciation, grammar, communication and culture | both themes |
+| Dänisch | 2 | foundation: grammar, communication and cross-border context | both themes |
+| Evangelische Religion | 2 | foundation: Bible, theology, ethics and religious diversity | both themes |
+| Französisch | 2 | foundation: grammar, communication, texts and Francophonie | both themes |
+| Geographie | 2 | foundation: physical and human geography, climate and sustainability | both themes |
+| Griechisch | 2 | foundation: language, translation, literature and philosophy | both themes |
+| Katholische Religion | 2 | foundation: Bible, Christology, church and social ethics | both themes |
+| Kunst | 2 | foundation: visual language, artwork analysis and art history | both themes |
+| Latein | 2 | foundation: morphology, syntax, translation and Roman literature | both themes |
+| Musik | 2 | foundation: music theory, listening analysis, history and practice | both themes |
+| Russisch | 2 | foundation: Cyrillic, grammar, text work and culture | both themes |
+| Spanisch | 2 | foundation: grammar, communication, texts and cultural diversity | both themes |
 
-**Total: 12 subjects · 62 themes.**
+**Total: 24 subjects · 86 themes · 86 interactive themes.** No theme currently carries an `incomplete.txt` marker.
 
-**Incomplete (outline only):** Chinesisch, Dänisch, Evangelische Religion, Französisch, Geographie, Griechisch, Katholische Religion, Kunst, Latein, Musik, Russisch, Spanisch.
+The 12 subjects added as foundation modules now have two themes each. Their content is substantive but not yet an exhaustive standards-to-content audit. The original 12 subjects have deeper multi-theme coverage.
 
 ## Mathematik – coverage of Fachanforderungen
 
 Source: Fachanforderungen Mathematik Sek I/II (Schleswig-Holstein).  
-The official document marks *erhöhtes Anforderungsniveau* in bold; that distinction is **not** yet reflected in the notes — always check with your own course.
+The notes now include editorial [gA] / [eA] learning guidance across all 8 themes. These labels support study planning; they are not a line-by-line official assignment of every content point. Always check your course and current Fachanforderungen.
 
 | Phase | Requirement                                      | Theme in the app                          |
 |-------|--------------------------------------------------|-------------------------------------------|
@@ -137,6 +149,25 @@ Cardano, Ferrari, complex numbers, determinants, mapping & transition matrices, 
 - Textanalyse-Methoden
 - Wichtige Werke und Deutungen
 
+## Newly added foundation subjects (2 themes each)
+
+These 12 subjects were previously outline-only. Each now has two modules with notes, flashcards, a quiz and matching exercise. They provide a useful starting foundation; they are not an exhaustive coverage claim.
+
+| Subject | Theme 1 | Theme 2 |
+|---|---|---|
+| Chinesisch | Schrift, Aussprache und Grammatik | Kommunikation, Texte und Kultur |
+| Dänisch | Sprachsystem und Grammatik | Textarbeit und deutsch-dänischer Kontext |
+| Evangelische Religion | Bibel, Gottesfrage und Theologie | Ethik, Kirche und Religionen |
+| Französisch | Grammaire et communication | Textes et francophonie |
+| Geographie | Physische Geographie und Klimasystem | Humangeographie, Globalisierung und Nachhaltigkeit |
+| Griechisch | Altgriechisch: Sprache und Übersetzungsmethode | Literatur, Philosophie und Antike |
+| Katholische Religion | Bibel, Christologie und Kirche | Ethik und katholische Soziallehre |
+| Kunst | Bildsprache und Werkanalyse | Kunstgeschichte und Gestaltung |
+| Latein | Formenlehre, Satzbau und Übersetzung | Literatur und römische Kultur |
+| Musik | Musiktheorie und Werkanalyse | Musikgeschichte, Medien und Praxis |
+| Russisch | Kyrillische Schrift und Grammatik | Textarbeit und kulturelle Perspektiven |
+| Spanisch | Gramática y comunicación | Textos, mediación und kulturelle Vielfalt |
+
 ## Informatik – scope notes
 
 The two recent additions broaden the existing Informatik collection:
@@ -149,31 +180,29 @@ These are learning modules and broad topic coverage, not a claim that every poin
 
 The required content (Kinematik, Dynamik, Felder, Schwingungen und Wellen, Quanten) was taken from a Klett planning document that summarises the Fachanforderungen Physik; it was not checked line by line against the official PDF. The optional topics are the ones it lists as possible additions.
 
-## Recent expansions completed in this pass
+## Work completed in this expansion
 
-- **Deutsch:** grammar and syntax, communication models, register and language change, material-based writing, and literary comparison.
-- **Philosophie:** anthropology / conceptions of human nature, responsibility and care ethics, induction, scientific reasoning and epistemology.
-- **Wirtschaft / Politik:** EU institutions and subsidiarity, international relations, globalisation, social security, inequality, Carbon Leakage and environmental-policy instruments.
-- **Englisch:** literary-period orientation, comparative analysis, mediation workflow, writing models and grammar in context.
-- **Sport:** biomechanics, movement analysis, tactics, Fair Play, social context and example training-plan structures.
-- **Theater:** Stanislavski and Brecht in practical exercises, production-analysis methods and contrasting staging concepts.
-- **Informatik:** cryptography, hashes, signatures, certificates and complexity.
-- **Biologie:** synaptic plasticity, LTP experiment evaluation and text schematics.
-- **Mathematik / Physik / Chemie / Geschichte:** graph, force and equilibrium schematics; multi-part calculations and source-analysis practice.
+- **12 previously incomplete subjects:** each now has two substantive interactive foundation themes.
+- **Abitur practice:** `ABITUR_MOCK_EXAMS.md` contains 12 original subject-specific 100-point practice packs for the original core subjects, with fictional material, multi-part tasks, point allocations and suggested time.
+- **Level orientation:** all 62 original theme notes were checked; every theme has [gA] / [eA] guidance. The 24 new foundation themes also include level-orientation notes. These are editorial learning cues, not official IQSH mapping.
+- **Biology experiments and data:** examples now include LTP, PCR / gel electrophoresis, enzyme kinetics, eutrophication and evolutionary allele-frequency data.
+- **English:** the content distinguishes the central UK Abitur theme from the separate 2026 consultation draft for revised Fachanforderungen.
+- **Theater:** a documented Berliner Ensemble *Mutter Courage* production case study is included, with the distinction between archive facts and observations that require direct viewing.
 
-These additions use existing theme folders. The total therefore remains **12 complete subjects and 62 themes**, plus 12 subjects still marked incomplete.
+**Repository inventory:** 24 subjects, 86 themes, 86 interactive themes and zero remaining incomplete markers.
 
 ## Still open / technical limitations
 
-- **12 outline-only subjects:** Chinesisch, Dänisch, Evangelische Religion, Französisch, Geographie, Griechisch, Katholische Religion, Kunst, Latein, Musik, Russisch and Spanisch still need complete course content and their own flashcards, quizzes and matching sets.
-- **Full-length Abitur examinations:** topic-level multi-part practice sets were added, but they are not yet full timed exam papers with complete source material, mark schemes and realistic overall duration.
-- **Course-level differentiation:** new practice sections carry [gA] and [eA] orientation where appropriate. Older material has not yet been audited and labelled line by line.
-- **Diagrams:** the additions are text schematics, not embedded graphical figures. The current renderer is text-oriented.
-- **Further subject-specific practice:** additional biology material analysis and experimental tasks, and broader coverage of less-developed themes, remain worthwhile.
+- **Graphical diagrams:** the current renderer is text-oriented. Text schematics are included, but embedded graphical diagrams require an application-level renderer change.
+- **Exam alignment:** the 12 mock papers are independent practice packs, not official examination papers. Their suggested durations are study guidance; schools and current regulations determine official task format, permitted aids and timing. The 12 foundation subjects do not yet have separate full mock papers.
+- **Course specificity:** required literary works, exact reading selections, course sequence and proficiency path must be checked against each school course.
+- **Theatre production:** archival production metadata is documented; a direct viewing-based performance analysis still depends on access to the recording or a selected live production.
+- **Curriculum depth:** the 12 new subjects now have a meaningful foundation, but their modules need further expansion against the detailed course curriculum.
+- **Standards audit:** level guidance is present, but not every individual learning statement has been mapped line by line to each currently applicable subject standard.
 
 ## Course-level orientation
 
-In this overview, **[gA]** means *grundlegendes Anforderungsniveau* and **[eA]** means *erhöhtes Anforderungsniveau*. The new tasks use these labels to indicate the intended depth of the exercise. They are editorial guidance, not a claim that every existing page has been fully mapped to the official level-specific standards.
+In this overview, **[gA]** means *grundlegendes Anforderungsniveau* and **[eA]** means *erhöhtes Anforderungsniveau*. The labels in the lessons are editorial learning guidance. They do not replace official course decisions or a line-by-line standards mapping.
 
 ## Official curriculum status and accuracy
 

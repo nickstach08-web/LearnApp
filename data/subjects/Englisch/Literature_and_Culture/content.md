@@ -83,20 +83,19 @@ Use a course text about success or social mobility and a second text or short ex
 **Level orientation:** [gA] identify key themes and analyse explicit techniques; [eA] compare ambiguity, unreliable perspectives and competing historical or cultural assumptions.
 
 
-## 10. Current Schleswig-Holstein Abitur focus: 2027/2028
+## 10. Current Schleswig-Holstein examination and curriculum context
 
-For the 2027 and 2028 central Abitur, the current topic corridors are:
+**Central Abitur topic:** The IQSH states that *Politics, culture, society – between tradition and change* (focus culture: UK) is centrally examined from Abitur 2027 through 2032. This is the current UK examination corridor. The exact tasks and course texts must still be checked in the examination regulations and the actual school course.
 
-1. **The Individual and Society** — for example identity, ambitions and obstacles, conformity and individualism, ethnic/cultural/social diversity and gender issues.
-2. **Politics, Culture, Society – between Tradition and Change: the UK** — political institutions and participation, historical traditions, social change, identity, migration, diversity and contemporary debates.
+**Consultation draft for revised Fachanforderungen:** The IQSH reports that a 2026 consultation draft for revised English Fachanforderungen for Sekundarstufe I and II was published in November 2026. Feedback is open until spring 2027; planned introduction is at the start of school year 2027/28, phased in from Year 5 and the E phase. The draft includes **The Individual and Society** as a required topic area and proposes further theme corridors. Because this is a consultation draft, do not describe every draft topic as a binding Abitur requirement for 2027.
 
-The exact examination task and set texts are determined through the current examination arrangements and the school course. Titles sometimes used in classroom preparation (for example *Animal Farm*, *Death of a Salesman* or collections of Nigerian short stories) are possible teaching materials, **not automatically mandatory texts for every student**. Always check the official examination regulations and the texts actually taught in your course.
+The IQSH also indicates that Science and Technology is planned as a new Abitur topic field from 2029, and World of Work plus India-related regional identity content from 2030.
 
-The IQSH English portal reported in September 2026 that revised Fachanforderungen were in a consultation phase, with planned introduction from 2027/28, growing up by cohort. That draft status must not be confused with a final regulation. The portal also identifies Science and Technology as a new Abitur field from 2029 and World of Work plus India-related regional identity content from 2030.
+**Exam preparation workflow:** build topic vocabulary; practise literary and non-literary analysis; compare perspectives; complete mediation for a defined recipient; and rehearse a spoken argument with evidence and follow-up responses.
 
-**Exam preparation workflow:** build a topic vocabulary bank; practise literary and non-literary analysis; compare perspectives; complete mediation for a defined recipient; and rehearse a spoken argument with evidence and follow-up responses.
-
-Official current information: https://fachportal.lernnetz.de/index.php/sh/faecher/englisch.html
+Official information:
+- UK central Abitur topic: https://fachportal.lernnetz.de/sh/faecher/englisch/fortbildungen/abiturthema-uk-allgemeine-informationen.html
+- Revised Fachanforderungen and current subject information: https://fachportal.lernnetz.de/index.php/sh/faecher/englisch.html
 
 ## Anforderungsniveau – Lernorientierung
 

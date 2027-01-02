@@ -4,7 +4,7 @@ Desktop learning app for the German Abitur (Schleswig-Holstein Fachanforderungen
 Written in Blood. Fully offline — no browser, no server.
 
 **UI language:** English  
-**Learning content:** German (English subject content is in English)
+**Learning content:** mostly German; English subject content is in English, and language subjects include target-language examples
 
 ## Features
 
@@ -13,7 +13,7 @@ Written in Blood. Fully offline — no browser, no server.
 - Multiple-choice quizzes (up to 10 random questions per round)
 - Matching exercises
 - Practice tab for Mathematik (generated tasks)
-- Unfinished subjects are marked "(incomplete)"
+- Individual unfinished themes can be marked "(incomplete)" when content is not ready
 - LaTeX support for formulas
 - Highlighted “remember” boxes
 
@@ -47,27 +47,52 @@ Learned flashcards are stored in progress.txt.
 
 ## Subjects currently available
 
-| Subject              | Themes | Full interactive (notes + flashcards + quiz + matching) |
-|----------------------|--------|---------------------------------------------------------|
-| Mathematik           | 8      | all 8 + Practice tab                                     |
-| Chemie               | 7      | all 7                                                   |
-| Geschichte           | 7      | all 7                                                   |
-| Biologie             | 6      | all 6                                                   |
-| Physik               | 11     | all 11                                                  |
-| Informatik           | 5      | all 5                                                   |
-| Englisch             | 3      | all 3                                                   |
-| Sport                | 3      | all 3                                                   |
-| Theater              | 3      | all 3                                                   |
-| Philosophie          | 3      | all 3                                                   |
-| Wirtschaft / Politik | 3      | all 3                                                   |
-| Deutsch              | 3      | all 3                                                   |
+| Subject | Themes | Interactive content |
+|---|---:|---|
+| Mathematik | 8 | all 8 + Practice tab |
+| Chemie | 7 | all 7 |
+| Geschichte | 7 | all 7 |
+| Biologie | 6 | all 6 |
+| Physik | 11 | all 11 |
+| Informatik | 5 | all 5 |
+| Englisch | 3 | all 3 |
+| Sport | 3 | all 3 |
+| Theater | 3 | all 3 |
+| Philosophie | 3 | all 3 |
+| Wirtschaft / Politik | 3 | all 3 |
+| Deutsch | 3 | all 3 |
+| Chinesisch | 2 | both foundation themes |
+| Dänisch | 2 | both foundation themes |
+| Evangelische Religion | 2 | both foundation themes |
+| Französisch | 2 | both foundation themes |
+| Geographie | 2 | both foundation themes |
+| Griechisch | 2 | both foundation themes |
+| Katholische Religion | 2 | both foundation themes |
+| Kunst | 2 | both foundation themes |
+| Latein | 2 | both foundation themes |
+| Musik | 2 | both foundation themes |
+| Russisch | 2 | both foundation themes |
+| Spanisch | 2 | both foundation themes |
 
-**Total: 12 subjects with 62 themes, plus 12 subjects that are listed but incomplete.**
+**Total: 24 subjects · 86 themes · 0 themes currently marked incomplete.** All 86 themes have notes, flashcards, quizzes and matching exercises; Mathematik also has a generated Practice tab.
 
-### Incomplete (outline only, no cards or quiz yet)
-Chinesisch, Dänisch, Evangelische Religion, Französisch, Geographie, Griechisch, Katholische Religion, Kunst, Latein, Musik, Russisch, Spanisch
+### Newly added foundation themes
 
-See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
+The 12 subjects that were previously outline-only now each have two interactive foundation themes:
+- **Chinesisch:** Schrift, Aussprache and grammar; communication and culture.
+- **Dänisch:** language system and grammar; communication and Danish / cross-border culture.
+- **Evangelische Religion:** Bible, God and theology; ethics, church and religious diversity.
+- **Französisch:** grammar and communication; texts and the Francophone world.
+- **Geographie:** physical geography and climate; human geography, globalisation and sustainability.
+- **Griechisch:** Ancient Greek forms and translation; literature, philosophy and antiquity.
+- **Katholische Religion:** Bible, Christology and church; ethics and Catholic social teaching.
+- **Kunst:** visual language and artwork analysis; art history and creative process.
+- **Latein:** morphology, syntax and translation; Roman literature and culture.
+- **Musik:** music theory and listening analysis; music history, media and practice.
+- **Russisch:** Cyrillic script and grammar; text work and cultural perspectives.
+- **Spanisch:** grammar and communication; texts and cultural diversity.
+
+These are substantive starting modules, not a claim that every possible course topic has been exhaustively covered or checked line by line against every current syllabus. See `CURRICULUM_OVERVIEW.md` for scope and `WORKING_ON.md` for remaining work.
 
 ### Mathematik themes
 1. Zahlen und Zahlbereiche
@@ -158,7 +183,7 @@ See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 
 ## Recent curriculum expansions
 
-The existing 62 themes have been deepened without changing the theme count:
+The original 62 themes have been deepened, and 24 interactive foundation themes have been added across 12 previously incomplete subjects:
 
 - **Deutsch:** grammar and syntax, communication models, register and language change, material-based writing and literary comparison.
 - **Philosophie:** anthropology and conceptions of human nature, responsibility and care ethics, epistemology and scientific reasoning.
@@ -170,11 +195,14 @@ The existing 62 themes have been deepened without changing the theme count:
 - **Biologie:** synaptic plasticity, LTP experiment evaluation and text-based diagrams.
 - **Mathematik, Physik, Chemie and Geschichte:** graph and force schematics, equilibrium/energy diagrams, worked examples and source-analysis practice.
 
-### Practice and scope limitations
+### Abitur practice and scope limitations
 
-Newer sections include multi-part practice tasks, point allocations, expected results or assessment criteria, and explicit **[gA]** / **[eA]** orientation where appropriate. These are topic-level practice sets, **not complete timed Abitur examinations**. Existing material has not yet been audited line by line for gA/eA differentiation.
+- `ABITUR_MOCK_EXAMS.md` contains 12 original subject-specific mock examination packs for the established core subjects. Each uses fictional practice materials, multi-part tasks, point allocations and suggested study time. They are practice papers, not official examination papers or a guarantee of official timing.
+- All 62 original theme notes have been checked for explicit **[gA]** / **[eA]** learning orientation. All 24 new foundation themes also include level guidance. These are editorial study aids, not an official IQSH classification of every individual topic.
+- New subject modules provide a foundation. The exact course, proficiency path, required works and local syllabus still need to be checked with the school.
+- The app's current content renderer is text-based. Diagrams are readable text schematics, not embedded graphical illustrations.
 
-The app's current content renderer is text-based. Diagrams added in this update are readable text schematics, not embedded graphical illustrations. The 12 subjects listed as incomplete below remain outline-only; they have not been presented as finished courses.
+The app's current content renderer is text-based. Diagrams are readable text schematics, not embedded graphical illustrations. The 12 newly completed subjects have two interactive foundation themes each; further course-specific depth and a line-by-line standards audit remain open.
 
 ## Not carried over from the earlier Python/Streamlit version
 

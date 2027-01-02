@@ -80,7 +80,7 @@ A UK student council asks for a briefing about a German school project offering 
 ### Part C – Speaking rehearsal (15 points)
 Prepare a three-minute statement on whether schools should focus more on equal rules or on different forms of support. Answer two follow-up questions challenging your position.
 
-**Assessment:** evidence-based analysis, coherent argument, audience-aware mediation, preserved source nuance and responsive speaking. The 2027/28 topic corridors concern The Individual and Society and Politics, Culture, Society – between Tradition and Change: the UK. Specific reading lists are course-dependent, not automatically mandatory for every student.
+**Assessment:** evidence-based analysis, coherent argument, audience-aware mediation, preserved source nuance and responsive speaking. The IQSH states that the UK topic *Politics, culture, society – between tradition and change* is centrally examined from Abitur 2027 through 2032. Separately, the 2026 consultation draft for revised Fachanforderungen proposes *The Individual and Society* as a required topic area and plans introduction from 2027/28; this draft is not yet a final regulation. Specific reading lists are course-dependent, not automatically mandatory for every student. See the IQSH pages: https://fachportal.lernnetz.de/sh/faecher/englisch/fortbildungen/abiturthema-uk-allgemeine-informationen.html and https://fachportal.lernnetz.de/index.php/sh/faecher/englisch.html.
 
 ## 4. Biologie – Experimente, Genetik und Ökologie
 **Suggested practice time:** 240 minutes
