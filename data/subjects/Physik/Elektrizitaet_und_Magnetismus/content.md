@@ -105,3 +105,10 @@ Die Zeitkonstante ist τ = R C, die Halbwertszeit \( T_{1/2} = R C \ln 2 \). Die
 - **Generator:** \( U(t) = N B A \omega \sin(\omega t) \)
 - **Transformator** (ideal): \( \frac{U_1}{U_2} = \frac{N_1}{N_2} = \frac{I_2}{I_1} \)
 - **Induktivität** einer langen Spule: \( L = \mu_0 \mu_r N^2 \frac{A}{l} \)
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Grundgesetze und Standardmodelle auswählen, Größen berechnen und Einheiten kontrollieren. Nutze dieses Thema insbesondere für elektrizitaet und magnetismus.
+- **[eA]** Mehrere Modelle und Energie-/Feld-/Bewegungsansätze kombinieren, Annahmen prüfen und Messdaten kritisch interpretieren. Übertrage die Inhalte aus elektrizitaet und magnetismus auf ungewohnte Materialien und begründe deine Entscheidungen.

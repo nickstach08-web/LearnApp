@@ -45,3 +45,10 @@ In Festkörpern werden aus einzelnen Energieniveaus **Bänder**.
 ## 5. Supraleitung
 
 Unterhalb einer Sprungtemperatur verschwindet der elektrische Widerstand; Magnetfelder werden verdrängt (Meißner-Ochsenfeld-Effekt). Anwendung: starke Magnete in MRT und Beschleunigern.
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Grundgesetze und Standardmodelle auswählen, Größen berechnen und Einheiten kontrollieren. Nutze dieses Thema insbesondere für elementarteilchen und festkoerper.
+- **[eA]** Mehrere Modelle und Energie-/Feld-/Bewegungsansätze kombinieren, Annahmen prüfen und Messdaten kritisch interpretieren. Übertrage die Inhalte aus elementarteilchen und festkoerper auf ungewohnte Materialien und begründe deine Entscheidungen.

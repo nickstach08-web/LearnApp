@@ -93,3 +93,10 @@ b \sin \alpha_n = n \lambda
 - **Emissionslinien:** leuchtende dünne Gase
 - **Absorptionslinien:** dunkle Linien, wenn weißes Licht ein kühleres Gas durchquert
 - **Dopplereffekt** (bewegte Schallquelle): \( f' = \frac{f}{1 \mp \frac{v}{c}} \), Minus beim Annähern
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Grundgesetze und Standardmodelle auswählen, Größen berechnen und Einheiten kontrollieren. Nutze dieses Thema insbesondere für optik und wellen.
+- **[eA]** Mehrere Modelle und Energie-/Feld-/Bewegungsansätze kombinieren, Annahmen prüfen und Messdaten kritisch interpretieren. Übertrage die Inhalte aus optik und wellen auf ungewohnte Materialien und begründe deine Entscheidungen.
