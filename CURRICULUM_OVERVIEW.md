@@ -11,7 +11,7 @@ Last reviewed: 2027-01-02
 | Mathematik             | 8      | full (gA + eA + extensions)    | all 8 + Practice tab                    | strongest |
 | Chemie                 | 7      | good coverage                  | all 7                                   | solid |
 | Geschichte             | 7      | notes for all themes           | all 7                                   | |
-| Biologie               | 6      | core themes plus human biology | all 6                                   | expanding |
+| Biologie               | 6      | core themes; expanded neurobiology, learning and memory | all 6                    | expanded |
 | Physik                 | 11     | required content + optional    | all 11                                  | solid |
 | Informatik             | 5      | core themes plus networks and theory | all 5                              | expanding |
 | Englisch               | 3      | short outlines                 | all 3                                   | expandable |
@@ -76,7 +76,7 @@ Cardano, Ferrari, complex numbers, determinants, mapping & transition matrices, 
 - Evolution
 - Ökologie
 - Stoffwechsel und Energie
-- Humanbiologie und Neurobiologie
+- Humanbiologie und Neurobiologie (homeostasis, nervous and endocrine systems, immunity, sensory organs, circulation and respiration; expanded with synaptic plasticity, memory systems, conditioning, observational learning and behavioural biology)
 
 ### Geschichte (7)
 - Antike
@@ -153,7 +153,7 @@ The required content (Kinematik, Dynamik, Felder, Schwingungen und Wellen, Quant
 
 These themes are common in SH Abitur courses but not yet present or need deeper treatment:
 
-- **Biologie:** deeper neurobiology of learning, memory and behaviour
+- **Biologie:** core learning, memory and behaviour coverage has been expanded; further additions can focus on material-based experiments and diagrams
 - **Philosophie:** Politische Philosophie, Anthropologie und Menschenbild
 - **Wirtschaft/Politik:** Internationale Beziehungen, Soziale Sicherung und Gerechtigkeit, Europäische Integration
 - **Deutsch:** Grammatik und Rechtschreibung, Schreiben, Sprache und Kommunikation
