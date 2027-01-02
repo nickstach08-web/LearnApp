@@ -46,3 +46,49 @@
 - Always analyse the task carefully (text type, purpose, audience, length)
 - Support opinions with reasons and examples
 - Check register and accuracy in the final read-through
+## 7. Mediation: a reliable workflow
+
+Mediation is not word-for-word translation. You select and convey the information that a specific recipient needs in a specific situation.
+
+1. Read the task first: identify recipient, purpose, context, language and required format.
+2. Read the German source for meaning, not sentence structure.
+3. Select relevant facts; leave out details that do not help the recipient.
+4. Explain culture-specific references briefly where necessary.
+5. Reorganise information so the English text reads naturally.
+6. Check accuracy, register, names, figures and whether any important qualification was lost.
+
+Do not add facts that are absent from the source. When the source is uncertain or cautious, preserve that uncertainty.
+
+### Model plan: email mediation
+- Subject line that identifies the topic.
+- Brief opening that explains why you are writing.
+- Two or three logically ordered paragraphs containing the relevant information.
+- Short closing that offers a next step only when appropriate.
+
+### Model plan: article or briefing
+- Heading that signals the topic.
+- Lead paragraph with the most relevant information.
+- Sections organised by theme, not by the order of the source.
+- Final paragraph explaining implications or remaining questions.
+
+## 8. Exam writing models
+
+**Comment / opinion essay:** Establish the issue and state a clear position. Develop distinct arguments, each with a claim, reasoning, example and link to the question. Address a serious counterargument. Conclude by answering the question directly and explaining the limits of the judgement.
+
+**Speech:** Address the audience, define the issue, build an evidence-based argument and use signposting. Rhetorical questions and repetition help only when they clarify the message. Do not invent personal experiences or statistics.
+
+**Review:** Identify the work or event, establish criteria, discuss strengths and limitations with examples, and make a recommendation suited to the target audience.
+
+**Analysis:** Move from observation to effect and interpretation: identify a feature, explain what it does in context, then connect it to purpose and audience. Naming a metaphor without explaining its effect is insufficient.
+
+## 9. Abitur-style mediation and writing task
+
+**Situation (fictitious):** Your English partner school is preparing a project about youth participation in local decision-making. A German municipality's information sheet explains a youth council, a public consultation and an online survey. Your partner asks what opportunities students have and what limitations remain.
+
+1. Select the information that is relevant to the partner's question. (5 marks)
+2. Write an English email that explains the three participation channels and their differences. (10 marks)
+3. Add a short evaluation of which channel may be most accessible to students and justify your view without claiming that one option suits everyone. (10 marks)
+
+**Assessment focus:** relevance and accuracy of selected information, natural English, audience awareness, clear organisation, appropriate register and a reasoned evaluation.
+
+**Level orientation:** [gA] convey central information accurately and organise a clear text; [eA] adapt nuance to audience and purpose, synthesise information and evaluate limitations independently.
