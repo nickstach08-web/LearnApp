@@ -5,7 +5,7 @@ fn all_themes() -> Vec<Theme> needs { std.sys.Fs } { load("data/subjects") }
 test "every theme loads, and every tab can be used" {
     provide { std.sys.Host } {
         let themes = all_themes()
-        assert themes.len() == 71
+        assert themes.len() == 86
         for t in themes { assert t.problem.is_empty() }
         let s = State.new(move themes, 7, "")
         for i in 0..s.themes.len() {
@@ -16,9 +16,30 @@ test "every theme loads, and every tab can be used" {
     }
 }
 
+test "subject visibility defaults to all and supports individual and bulk changes" {
+    provide { std.sys.Host } {
+        let s = State.new(all_themes(), 7, "", "")
+        let total = s.subjects.len()
+        assert s.irrelevant.len() == 0
+        assert total > 0
+        on(mut s, .ToggleRelevant(0))
+        assert s.irrelevant.len() == 1
+        on(mut s, .AddAllSubjects)
+        assert s.irrelevant.len() == 0
+        on(mut s, .RemoveAllSubjects)
+        assert s.irrelevant.len() == total
+        on(mut s, .ToggleRelevant(0))
+        assert s.irrelevant.len() == total - 1
+        on(mut s, .ToggleIrrelevantList)
+        assert s.show_irrelevant
+        on(mut s, .ToggleIrrelevantList)
+        assert !s.show_irrelevant
+    }
+}
+
 test "a missed card comes back and a known card is remembered" {
     provide { std.sys.Host } {
-        let s = State.new(all_themes(), 7, "")
+        let s = State.new(all_themes(), 7, "", "")
         for i in 0..s.themes.len() { if s.themes[i].cards.len() > 1 { on(mut s, .Open(i)); break } }
         let n = s.deck.len()
         let first = s.deck[0]
@@ -32,7 +53,7 @@ test "a missed card comes back and a known card is remembered" {
 
 test "quiz counts one answer per question and matching checks pairs" {
     provide { std.sys.Host } {
-        let s = State.new(all_themes(), 7, "")
+        let s = State.new(all_themes(), 7, "", "")
         for i in 0..s.themes.len() { if s.themes[i].questions.len() > 0 { on(mut s, .Open(i)); break } }
         let q = s.order[0]
         let right: u64 = 0
@@ -51,7 +72,7 @@ test "quiz counts one answer per question and matching checks pairs" {
 
 test "every page draws in a window without a screen" {
     provide { std.sys.Host } {
-        let s = State.new(all_themes(), 7, "")
+        let s = State.new(all_themes(), 7, "", "")
         let w = ui.Scene.open<Msg>(4096, 1100.0, 760.0)
         let sh = ui.FakeShell {}
         for i in 0..s.themes.len() {
