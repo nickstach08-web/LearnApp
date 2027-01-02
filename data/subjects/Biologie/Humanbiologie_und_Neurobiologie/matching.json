@@ -48,6 +48,58 @@
     {
       "term": "Alveole",
       "definition": "Ort des Gasaustauschs in der Lunge"
+    },
+    {
+      "term": "Neuronale Plastizität",
+      "definition": "Erfahrungsabhängige Anpassung von Aktivität und Verbindungen neuronaler Netzwerke"
+    },
+    {
+      "term": "Langzeitpotenzierung (LTP)",
+      "definition": "Anhaltende Verstärkung der synaptischen Übertragung"
+    },
+    {
+      "term": "Hippocampus",
+      "definition": "Wichtig für Bildung und Konsolidierung neuer deklarativer Erinnerungen"
+    },
+    {
+      "term": "Arbeitsgedächtnis",
+      "definition": "Hält Informationen kurzfristig aktiv und verarbeitet sie"
+    },
+    {
+      "term": "Semantisches Gedächtnis",
+      "definition": "Speichert Fakten, Begriffe und Bedeutungen"
+    },
+    {
+      "term": "Episodisches Gedächtnis",
+      "definition": "Speichert persönliche Erlebnisse und Ereignisse"
+    },
+    {
+      "term": "Habituation",
+      "definition": "Abnahme einer Reaktion auf wiederholte bedeutungslose Reize"
+    },
+    {
+      "term": "Sensitivierung",
+      "definition": "Verstärkung einer Reaktion nach einem starken oder wiederholten Reiz"
+    },
+    {
+      "term": "Klassische Konditionierung",
+      "definition": "Verknüpfung eines zunächst neutralen Reizes mit einem biologisch bedeutsamen Reiz"
+    },
+    {
+      "term": "Negative Verstärkung",
+      "definition": "Entfernung eines unangenehmen Reizes erhöht die Auftretenswahrscheinlichkeit eines Verhaltens"
+    },
+    {
+      "term": "Beobachtungslernen",
+      "definition": "Erwerb oder Veränderung von Verhalten durch Beobachtung anderer"
+    },
+    {
+      "term": "Proximale Ursache",
+      "definition": "Unmittelbarer Mechanismus eines Verhaltens; beantwortet die Wie-Frage"
+    },
+    {
+      "term": "Ultimative Ursache",
+      "definition": "Evolutionsbiologische Funktion und Entstehung eines Verhaltens"
     }
   ]
 }
