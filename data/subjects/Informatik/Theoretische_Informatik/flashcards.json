@@ -66,5 +66,29 @@
   {
     "front": "Ist P = NP bewiesen?",
     "back": "Nein. Ob P = NP gilt, ist ein offenes Problem."
+  },
+  {
+    "front": "What is the difference between symmetric and asymmetric encryption?",
+    "back": "Symmetric encryption uses the same secret key for encryption and decryption. Asymmetric methods use a public/private key pair."
+  },
+  {
+    "front": "Why is a cryptographic hash not encryption?",
+    "back": "A hash maps data to a fixed-length digest and is not designed to be decrypted back into the original message."
+  },
+  {
+    "front": "What does a digital signature help establish?",
+    "back": "It supports integrity and authenticity: a signature made with a private key can be checked with the corresponding public key."
+  },
+  {
+    "front": "What does a digital certificate do?",
+    "back": "It binds a public key to an identity through a trusted issuer, provided the certificate chain and validity are checked."
+  },
+  {
+    "front": "What is a polynomial-time reduction?",
+    "back": "An efficient transformation from instances of problem A to problem B that preserves the answer, allowing complexity comparisons."
+  },
+  {
+    "front": "Why is Caesar encryption insecure?",
+    "back": "It has a tiny key space and preserves language patterns, so it is only a teaching example, not real protection."
   }
 ]
