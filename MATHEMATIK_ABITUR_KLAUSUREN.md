@@ -1,6 +1,6 @@
-# Mathematik – zwei vollständige Abitur-Übungsarbeiten
+# Mathematik – zwei zweiteilige Abitur-Übungssätze
 
-**Status:** Originale Übungsmaterialien, keine offiziellen Prüfungsaufgaben. Die Struktur trennt einen hilfsmittelfreien Teil von einem Teil mit zugelassenen Hilfsmitteln. Die konkrete Prüfungsdauer und zugelassene Hilfsmittel richten sich nach den jeweils geltenden Landesregelungen.
+**Status:** Zwei strukturierte, zweiteilige Übungssätze als Ausbau der Abiturvorbereitung; noch keine vollständigen Prüfungssimulationen und keine offiziellen Prüfungsaufgaben. Die Struktur trennt einen hilfsmittelfreien Teil von einem Teil mit zugelassenen Hilfsmitteln. Die konkrete Prüfungsdauer und zugelassene Hilfsmittel richten sich nach den jeweils geltenden Landesregelungen.
 
 ---
 
