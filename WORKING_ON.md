@@ -12,11 +12,12 @@ Your list, sorted by subject. Tick a box when it is done.
 - [x] **Biologie:** Humanbiologie / Physiologie und Neurobiologie (combined module)
 - [x] **Informatik:** Netze, Internet, Client-Server und Protokolle
 - [x] **Informatik:** Theoretische Informatik (formale Sprachen, DFA/NFA, Grammatiken, Turingmaschinen, Berechenbarkeit)
+- [x] **Biologie:** Neurobiologie und Verhalten vertieft (synaptische Plastizität, LTP, Gedächtnissysteme, Schlaf, Konditionierung, Beobachtungslernen und Verhaltensbiologie)
 
 ## High priority (frequently relevant in the Abitur)
 
 ### Biologie
-- [ ] Neurobiologie und Verhalten: deeper treatment of learning, memory and behaviour
+- [x] Neurobiologie und Verhalten: learning, memory and behaviour (expanded in the existing Humanbiologie module)
 
 ### Deutsch
 - [ ] Systematic language work: Grammatik, Stil, Sprachwandel, Kommunikation
@@ -62,8 +63,8 @@ To finish one: add notes, cards, quiz and matching, then delete `incomplete.txt`
 
 ## Biggest remaining content holes
 
-1. Deeper neurobiology and behaviour (learning and memory)
-2. Political philosophy and deeper social policy
-3. More language production and grammar depth (Deutsch, Englisch)
-4. Diagrams, full-length Abitur tasks and clear differentiation of course levels
-5. Kryptographie and more advanced theoretical-informatics exercises
+1. Political philosophy and deeper social policy
+2. More language production and grammar depth (Deutsch, Englisch)
+3. Diagrams, full-length Abitur tasks and clear differentiation of course levels
+4. Kryptographie and more advanced theoretical-informatics exercises
+5. More material-based biology experiments and diagrams
