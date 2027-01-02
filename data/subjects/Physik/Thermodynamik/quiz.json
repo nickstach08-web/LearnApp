@@ -1,0 +1,22 @@
+[
+  {"question": "0 °C entsprechen:", "options": ["273,15 K", "0 K", "100 K", "−273,15 K"], "answer": "273,15 K", "explanation": "Kelvinskala."},
+  {"question": "Die Temperatur ist ein Maß für:", "options": ["die mittlere kinetische Energie der Teilchen", "die Teilchenzahl", "die Masse", "den Druck allein"], "answer": "die mittlere kinetische Energie der Teilchen", "explanation": "Teilchenmodell."},
+  {"question": "Ideale Gasgleichung:", "options": ["pV = nRT", "p = nRTV", "pT = nRV", "V = pRT"], "answer": "pV = nRT", "explanation": "Zustandsgleichung."},
+  {"question": "Bei konstanter Temperatur gilt:", "options": ["p·V = konstant", "p/V = konstant", "V/T steigt", "p = 0"], "answer": "p·V = konstant", "explanation": "Boyle-Mariotte."},
+  {"question": "Isochor bedeutet:", "options": ["konstantes Volumen", "konstanter Druck", "konstante Temperatur", "kein Wärmeaustausch"], "answer": "konstantes Volumen", "explanation": "Gegenstück: isobar."},
+  {"question": "Adiabatisch bedeutet:", "options": ["kein Wärmeaustausch", "konstante Temperatur", "konstanter Druck", "konstantes Volumen"], "answer": "kein Wärmeaustausch", "explanation": "Q = 0."},
+  {"question": "Erwärmungsformel:", "options": ["Q = c·m·ΔT", "Q = m/ΔT", "Q = c/m", "Q = p·T"], "answer": "Q = c·m·ΔT", "explanation": "Wärmekapazität."},
+  {"question": "Während des Schmelzens bleibt:", "options": ["die Temperatur konstant", "die Energie null", "das Volumen stets gleich", "der Druck null"], "answer": "die Temperatur konstant", "explanation": "Schmelzwärme."},
+  {"question": "Erster Hauptsatz:", "options": ["ΔU = Q + W", "ΔS = 0 immer", "Q = W·T", "U = pV²"], "answer": "ΔU = Q + W", "explanation": "Energieerhaltung."},
+  {"question": "Zweiter Hauptsatz:", "options": ["Wärme fließt nicht von selbst von kalt nach warm", "Energie entsteht neu", "Entropie nimmt immer ab", "Wirkungsgrad ist immer 1"], "answer": "Wärme fließt nicht von selbst von kalt nach warm", "explanation": "Richtung der Prozesse."},
+  {"question": "Carnot-Wirkungsgrad:", "options": ["1 − T_kalt/T_warm", "T_kalt/T_warm", "1 + T_warm", "T_warm − T_kalt"], "answer": "1 − T_kalt/T_warm", "explanation": "In Kelvin."},
+  {"question": "η_Carnot bei 500 K und 300 K:", "options": ["0,4", "0,6", "0,2", "1,0"], "answer": "0,4", "explanation": "1 − 0,6."},
+  {"question": "Wärmetransport ohne Materie erfolgt durch:", "options": ["Strahlung", "Leitung", "Konvektion", "Diffusion"], "answer": "Strahlung", "explanation": "Sonne zur Erde."},
+  {"question": "Eine Wärmepumpe:", "options": ["transportiert Wärme mit Arbeitsaufwand von kalt nach warm", "erzeugt Energie aus nichts", "kühlt nie", "braucht keine Arbeit"], "answer": "transportiert Wärme mit Arbeitsaufwand von kalt nach warm", "explanation": "Rückwärts laufender Kreisprozess."},
+  {"question": "Mittlere kinetische Energie eines Gasteilchens:", "options": ["3/2 k_B T", "k_B/T", "1/2 R T²", "k_B T²"], "answer": "3/2 k_B T", "explanation": "Gleichverteilung."},
+  {"question": "Verdoppelt man T (in K) bei konstantem V, wird p:", "options": ["verdoppelt", "halbiert", "gleich", "vervierfacht"], "answer": "verdoppelt", "explanation": "Amontons."},
+  {"question": "Die Entropie eines abgeschlossenen Systems:", "options": ["nimmt nicht ab", "nimmt stets ab", "ist null", "ist negativ"], "answer": "nimmt nicht ab", "explanation": "2. Hauptsatz."},
+  {"question": "S = k_B ln W: W ist die:", "options": ["Zahl der Mikrozustände", "Arbeit", "Wärme", "Wellenlänge"], "answer": "Zahl der Mikrozustände", "explanation": "Boltzmann."},
+  {"question": "Der absolute Nullpunkt liegt bei:", "options": ["−273,15 °C", "−100 °C", "0 °C", "−459 °C"], "answer": "−273,15 °C", "explanation": "0 K."},
+  {"question": "Die Fläche im p-V-Diagramm entspricht:", "options": ["der Volumenarbeit", "der Temperatur", "der Entropie", "der Teilchenzahl"], "answer": "der Volumenarbeit", "explanation": "W = ∫ p dV."}
+]

@@ -99,3 +99,19 @@ Kreisbahnen: Zentripetalkraft = Gravitationskraft → \(v = \sqrt{\frac{G M}{r}}
 - Energiebilanz mit und ohne Reibung
 - Elastische und unelastische Stöße berechnen
 - Zentripetalkraft und Gravitationsprobleme
+
+## 7. Ergänzung: Waagerechter Wurf
+
+\[
+x = v_0 t, \quad y = \frac{1}{2} g t^2, \quad y = \frac{g}{2 v_0^2} x^2
+\]
+Fallzeit aus der Höhe h: \( t = \sqrt{\frac{2h}{g}} \), Wurfweite \( x_W = v_0 \sqrt{\frac{2h}{g}} \).
+
+> Merke: Die Fallzeit hängt nicht von der Abwurfgeschwindigkeit ab.
+
+## 8. Ergänzung: Drehimpuls und schiefe Ebene
+
+- Drehimpuls eines Massenpunkts auf der Kreisbahn: \( L = m r^2 \omega \), erhalten ohne äußeres Drehmoment.
+- Schiefe Ebene mit Winkel α: Hangabtriebskraft \( F_H = m g \sin \alpha \), Normalkraft \( F_N = m g \cos \alpha \).
+- Beschleunigung mit Gleitreibung: \( a = g (\sin \alpha - \mu \cos \alpha) \)
+- Trägheitskräfte wie die Zentrifugalkraft treten nur im beschleunigten Bezugssystem auf.

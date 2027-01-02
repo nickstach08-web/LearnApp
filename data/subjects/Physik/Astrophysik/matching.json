@@ -1,0 +1,13 @@
+{
+  "title": "Astrophysik – Grundbegriffe",
+  "pairs": [
+    {"term": "Hauptreihe", "definition": "Wasserstofffusion"},
+    {"term": "Weißer Zwerg", "definition": "Rest massearmer Sterne"},
+    {"term": "Supernova", "definition": "Explosion massereicher Sterne"},
+    {"term": "Parallaxe", "definition": "Entfernungsmessung"},
+    {"term": "Rotverschiebung", "definition": "Expansion"},
+    {"term": "Lichtjahr", "definition": "Strecke des Lichts in einem Jahr"},
+    {"term": "Neutronenstern", "definition": "extrem dichter Sternrest"},
+    {"term": "Fraunhoferlinien", "definition": "Absorption im Sonnenlicht"}
+  ]
+}

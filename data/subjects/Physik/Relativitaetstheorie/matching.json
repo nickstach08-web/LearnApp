@@ -1,0 +1,13 @@
+{
+  "title": "Relativitätstheorie – Grundbegriffe",
+  "pairs": [
+    {"term": "Zeitdilatation", "definition": "bewegte Uhren langsamer"},
+    {"term": "Längenkontraktion", "definition": "kürzer in Bewegungsrichtung"},
+    {"term": "Eigenzeit", "definition": "Zeit im Ruhesystem"},
+    {"term": "Ruheenergie", "definition": "m₀c²"},
+    {"term": "Inertialsystem", "definition": "unbeschleunigtes Bezugssystem"},
+    {"term": "Gravitationslinse", "definition": "Licht wird abgelenkt"},
+    {"term": "Äther", "definition": "widerlegtes Trägermedium"},
+    {"term": "Lorentzfaktor", "definition": "γ"}
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {"front": "Die zwei Postulate?", "back": "Relativitätsprinzip; c ist konstant."},
+  {"front": "Lorentzfaktor?", "back": "γ = 1/√(1 − v²/c²)"},
+  {"front": "Zeitdilatation?", "back": "Δt = γ Δt₀"},
+  {"front": "Längenkontraktion?", "back": "l = l₀/γ"},
+  {"front": "Ruheenergie?", "back": "E = m₀c²"},
+  {"front": "Äquivalenzprinzip?", "back": "Gravitation wirkt lokal wie Beschleunigung."},
+  {"front": "Geschwindigkeitsaddition?", "back": "(u+v)/(1+uv/c²)"},
+  {"front": "Myonen?", "back": "Beleg für Zeitdilatation."}
+]

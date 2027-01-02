@@ -1,0 +1,22 @@
+[
+  {"question": "Das Proton besteht aus:", "options": ["uud", "udd", "uuu", "ud"], "answer": "uud", "explanation": "Ladung +1."},
+  {"question": "Das Neutron besteht aus:", "options": ["udd", "uud", "ddd", "uu"], "answer": "udd", "explanation": "Ladung 0."},
+  {"question": "Ladung des Up-Quarks:", "options": ["+2/3 e", "−1/3 e", "+1 e", "0"], "answer": "+2/3 e", "explanation": "Down: −1/3 e."},
+  {"question": "Welches ist ein Lepton?", "options": ["Myon", "Proton", "Neutron", "Pion"], "answer": "Myon", "explanation": "Leptonen spüren keine starke Wechselwirkung."},
+  {"question": "Austauschteilchen der starken Wechselwirkung:", "options": ["Gluonen", "Photonen", "W-Bosonen", "Higgs"], "answer": "Gluonen", "explanation": "Bindet Quarks."},
+  {"question": "Austauschteilchen der elektromagnetischen Wechselwirkung:", "options": ["Photon", "Gluon", "Z-Boson", "Graviton nachgewiesen"], "answer": "Photon", "explanation": "Masselos."},
+  {"question": "Der β-Zerfall wird vermittelt durch:", "options": ["die schwache Wechselwirkung", "die starke", "die Gravitation", "die elektromagnetische"], "answer": "die schwache Wechselwirkung", "explanation": "W-Bosonen."},
+  {"question": "Das Higgs-Boson wurde nachgewiesen:", "options": ["2012", "1990", "2020", "1932"], "answer": "2012", "explanation": "CERN."},
+  {"question": "Mindestenergie für Elektron-Positron-Paarbildung:", "options": ["1,022 MeV", "511 eV", "13,6 eV", "1 GeV"], "answer": "1,022 MeV", "explanation": "Zweimal Ruheenergie."},
+  {"question": "Beim Zusammentreffen von Teilchen und Antiteilchen kommt es zur:", "options": ["Annihilation", "Fusion zu Eisen", "Polarisation", "Influenz"], "answer": "Annihilation", "explanation": "Energie als Strahlung."},
+  {"question": "Ein Meson besteht aus:", "options": ["Quark und Antiquark", "drei Quarks", "zwei Elektronen", "drei Leptonen"], "answer": "Quark und Antiquark", "explanation": "Z. B. Pion."},
+  {"question": "Ein Halbleiter hat:", "options": ["eine kleine Bandlücke", "keine Bandlücke", "eine sehr große Bandlücke", "keine Elektronen"], "answer": "eine kleine Bandlücke", "explanation": "Silizium etwa 1,1 eV."},
+  {"question": "Die Eigenleitung eines Halbleiters mit steigender Temperatur:", "options": ["nimmt zu", "nimmt ab", "bleibt gleich", "verschwindet"], "answer": "nimmt zu", "explanation": "Mehr Elektronen im Leitungsband."},
+  {"question": "Für n-Dotierung von Silizium eignet sich:", "options": ["Phosphor", "Bor", "Aluminium", "Neon"], "answer": "Phosphor", "explanation": "Fünf Außenelektronen."},
+  {"question": "Für p-Dotierung eignet sich:", "options": ["Bor", "Phosphor", "Arsen", "Argon"], "answer": "Bor", "explanation": "Drei Außenelektronen."},
+  {"question": "Eine Diode leitet:", "options": ["nur in Durchlassrichtung gut", "in beide gleich", "nie", "nur Wechselstrom"], "answer": "nur in Durchlassrichtung gut", "explanation": "pn-Übergang."},
+  {"question": "Eine Solarzelle wandelt:", "options": ["Lichtenergie in elektrische Energie", "Wärme in Masse", "Strom in Licht", "Schall in Licht"], "answer": "Lichtenergie in elektrische Energie", "explanation": "Innerer Photoeffekt."},
+  {"question": "Eine LED:", "options": ["sendet bei Stromfluss Licht aus", "speichert Ladung", "misst Magnetfelder", "ist ein Transformator"], "answer": "sendet bei Stromfluss Licht aus", "explanation": "Rekombination."},
+  {"question": "Supraleitung bedeutet:", "options": ["verschwindender Widerstand unter der Sprungtemperatur", "unendlicher Widerstand", "Leitung nur bei Hitze", "Isolation"], "answer": "verschwindender Widerstand unter der Sprungtemperatur", "explanation": "Auch Meißner-Effekt."},
+  {"question": "In einem Leiter:", "options": ["ist das Leitungsband teilweise besetzt oder die Bänder überlappen", "ist die Bandlücke riesig", "gibt es keine beweglichen Elektronen", "ist nur das Valenzband voll"], "answer": "ist das Leitungsband teilweise besetzt oder die Bänder überlappen", "explanation": "Daher gute Leitfähigkeit."}
+]

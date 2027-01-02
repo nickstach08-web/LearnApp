@@ -13,6 +13,7 @@ Written in Blood. Fully offline — no browser, no server.
 - Multiple-choice quizzes (up to 10 random questions per round)
 - Matching exercises
 - Practice tab for Mathematik (generated tasks)
+- Unfinished subjects are marked "(incomplete)"
 - LaTeX support for formulas
 - Highlighted “remember” boxes
 
@@ -52,16 +53,19 @@ Learned flashcards are stored in progress.txt.
 | Chemie               | 7      | all 7                                                   |
 | Geschichte           | 7      | all 7                                                   |
 | Biologie             | 5      | all 5                                                   |
-| Physik               | 4      | all 4                                                   |
+| Physik               | 11     | all 11                                                  |
 | Informatik           | 3      | all 3                                                   |
-| English              | 3      | all 3                                                   |
+| Englisch             | 3      | all 3                                                   |
 | Sport                | 3      | all 3                                                   |
 | Theater              | 3      | all 3                                                   |
 | Philosophie          | 3      | all 3                                                   |
 | Wirtschaft / Politik | 3      | all 3                                                   |
 | Deutsch              | 3      | all 3                                                   |
 
-**Total: 12 subjects, 52 themes.**
+**Total: 12 subjects with 59 themes, plus 12 subjects that are listed but incomplete.**
+
+### Incomplete (outline only, no cards or quiz yet)
+Chinesisch, Dänisch, Evangelische Religion, Französisch, Geographie, Griechisch, Katholische Religion, Kunst, Latein, Musik, Russisch, Spanisch
 
 See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 
@@ -102,16 +106,23 @@ See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 
 ### Physik themes
 - Mechanik
+- Schwingungen
+- Bewegungen in Feldern
 - Elektrizität und Magnetismus
 - Optik und Wellen
+- Quantenphysik
 - Atom- und Kernphysik
+- Thermodynamik *(optional topic)*
+- Relativitätstheorie *(optional topic)*
+- Astrophysik *(optional topic)*
+- Elementarteilchen und Festkörper *(optional topic)*
 
 ### Informatik themes
 - Algorithmen und Datenstrukturen
 - Programmierung
 - Datenbanken
 
-### English themes
+### Englisch themes
 - Grammar and Structures
 - Literature and Culture
 - Text Types and Analysis
@@ -144,6 +155,10 @@ See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 ## Not carried over from the earlier Python/Streamlit version
 
 - AI content generation (Ollama)
+
+## What is next
+
+See `WORKING_ON.md`.
 
 ## Contributing
 

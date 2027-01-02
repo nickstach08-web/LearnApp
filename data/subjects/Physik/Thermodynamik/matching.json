@@ -1,0 +1,13 @@
+{
+  "title": "Thermodynamik – Grundbegriffe",
+  "pairs": [
+    {"term": "isotherm", "definition": "Temperatur konstant"},
+    {"term": "isobar", "definition": "Druck konstant"},
+    {"term": "isochor", "definition": "Volumen konstant"},
+    {"term": "adiabatisch", "definition": "kein Wärmeaustausch"},
+    {"term": "Konvektion", "definition": "Transport durch Strömung"},
+    {"term": "Entropie", "definition": "Maß für Mikrozustände"},
+    {"term": "Carnot", "definition": "maximaler Wirkungsgrad"},
+    {"term": "Kelvin", "definition": "absolute Temperatur"}
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {"front": "Harmonische Schwingung?", "back": "Rückstellkraft proportional zur Auslenkung; sinusförmig."},
+  {"front": "T beim Federpendel?", "back": "T = 2π √(m/D)"},
+  {"front": "T beim Fadenpendel?", "back": "T = 2π √(l/g), kleine Winkel."},
+  {"front": "Thomson-Gleichung?", "back": "T = 2π √(LC)"},
+  {"front": "Resonanz?", "back": "Große Amplitude bei Erregung nahe der Eigenfrequenz."},
+  {"front": "Energie der Schwingung?", "back": "E = ½ D A²"},
+  {"front": "Schwingungsgleichung?", "back": "m·s''(t) + D·s(t) = 0"},
+  {"front": "Dämpfung?", "back": "Amplitude sinkt durch Energieabgabe."}
+]

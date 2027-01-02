@@ -1,0 +1,10 @@
+[
+  {"front": "3. Keplersches Gesetz?", "back": "T₁²/T₂² = a₁³/a₂³"},
+  {"front": "Wien?", "back": "λ_max·T = konstant"},
+  {"front": "Stefan-Boltzmann?", "back": "P = σAT⁴"},
+  {"front": "Hubble?", "back": "v = H₀ d"},
+  {"front": "HRD?", "back": "Leuchtkraft gegen Temperatur."},
+  {"front": "Parsec?", "back": "etwa 3,26 Lichtjahre"},
+  {"front": "Schwarzschildradius?", "back": "r = 2GM/c²"},
+  {"front": "Ende der Sonne?", "back": "Roter Riese, dann Weißer Zwerg."}
+]

@@ -188,6 +188,14 @@ fn on(mut s: State, move msg: Msg) {
 
 fn nice(name: str) -> str { name.replace("_", " ") }
 
+fn mark(incomplete: bool) -> str { if incomplete { "  (incomplete)" } else { "" } }
+
+/// A subject is incomplete when none of its themes is finished.
+fn unfinished(s: State, subject: str) -> bool {
+    for t in s.themes { if t.subject == subject && !t.incomplete { return false } }
+    true
+}
+
 /// Lower case for searching, German umlauts included.
 fn fold(text: str) -> str {
     std.text.ascii_lower_str(text).replace("Ä", "ä").replace("Ö", "ö").replace("Ü", "ü")
@@ -257,12 +265,12 @@ fn sidebar(s: State, mut v: ui.View<Msg>, k: Look) {
         v.field("search", "Search notes", s.search, ui.FieldSpec {}) { move q => .Search(move q) }
         v.scroll("tree", ui.Box { h: .Fill, gap: 4.0 }) { mut v =>
             for i in 0..s.subjects.len() {
-                v.button_styled("s${i}", nice(s.subjects[i]), if i == s.subject { k.sub } else { k.item }, .Subject(i))
+                v.button_styled("s${i}", "${nice(s.subjects[i])}${mark(unfinished(s, s.subjects[i]))}", if i == s.subject { k.sub } else { k.item }, .Subject(i))
                 if i != s.subject { continue }
                 for j in 0..s.themes.len() {
                     if s.themes[j].subject != s.subjects[i] { continue }
                     let style = if j == s.theme { k.active } else { k.muted }
-                    v.button_styled("t${j}", "   ${nice(s.themes[j].name)}", style, .Open(j))
+                    v.button_styled("t${j}", "   ${nice(s.themes[j].name)}${mark(s.themes[j].incomplete)}", style, .Open(j))
                 }
             }
         }
@@ -278,7 +286,7 @@ fn search_page(s: State, mut v: ui.View<Msg>, k: Look) {
             let text = fold(s.themes[j].content)
             if !text.contains(needle) && !fold(s.themes[j].name).contains(needle) { continue }
             hits += 1
-            v.button_styled("r${j}", "${nice(s.themes[j].subject)}  ·  ${nice(s.themes[j].name)}", k.item, .Open(j))
+            v.button_styled("r${j}", "${nice(s.themes[j].subject)}  ·  ${nice(s.themes[j].name)}${mark(s.themes[j].incomplete)}", k.item, .Open(j))
         }
         if hits == 0 { v.text("none", "No matches.", k.muted) }
     }
@@ -289,7 +297,8 @@ fn tab_button(s: State, mut v: ui.View<Msg>, k: Look, key: str, label: str, tab:
 }
 
 fn theme_page(s: State, mut v: ui.View<Msg>, k: Look) {
-    v.text("h", "${nice(s.themes[s.theme].subject)}  ·  ${nice(s.themes[s.theme].name)}", k.title)
+    v.text("h", "${nice(s.themes[s.theme].subject)}  ·  ${nice(s.themes[s.theme].name)}${mark(s.themes[s.theme].incomplete)}", k.title)
+    if s.themes[s.theme].incomplete { v.text("todo", "Incomplete: this subject has no learning content yet.", k.note) }
     v.row("tabs", ui.Box { gap: 8.0 }) { mut v =>
         tab_button(s, mut v, k, "n", "Notes", .Notes)
         if s.themes[s.theme].cards.len() > 0 { tab_button(s, mut v, k, "c", "Flashcards", .Cards) }

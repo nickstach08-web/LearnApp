@@ -66,3 +66,30 @@ Zusammenhang \(c = \lambda f\) und \(E = h f\) (Übergang zur Quantenphysik).
 - Linsengleichung und Strahlengang
 - Brechung und Totalreflexion
 - Doppelspalt / Gitter: Lage der Maxima und Minima
+
+## 8. Ergänzung: Huygens, Kohärenz und Interferenz
+
+**Huygenssches Prinzip:** Jeder Punkt einer Wellenfront ist Ausgangspunkt einer Elementarwelle. Daraus folgen Reflexion, Brechung und Beugung.
+
+**Kohärenz:** Dauerhafte Interferenz braucht eine feste Phasenbeziehung der Wellen.
+
+**Doppelspalt und Gitter**, Maxima:
+\[
+g \sin \alpha_n = n \lambda
+\]
+**Einfachspalt** der Breite b, Minima (n = 1, 2, 3, …):
+\[
+b \sin \alpha_n = n \lambda
+\]
+**Dünne Schichten** (senkrechter Einfall): Gangunterschied 2 n d, dazu ein Phasensprung von λ/2 bei Reflexion am optisch dichteren Medium. Beispiele: Seifenblase, Entspiegelung.
+
+> Merke: Beim Gitter liefert die Formel Maxima, beim Einfachspalt Minima.
+
+## 9. Ergänzung: Polarisation und Spektren
+
+- Polarisierbar sind nur Transversalwellen. Gesetz von Malus: \( I = I_0 \cos^2 \alpha \)
+- **Brewster-Winkel:** \( \tan \alpha_B = \frac{n_2}{n_1} \), das reflektierte Licht ist vollständig polarisiert.
+- **Kontinuierliches Spektrum:** glühende feste Körper
+- **Emissionslinien:** leuchtende dünne Gase
+- **Absorptionslinien:** dunkle Linien, wenn weißes Licht ein kühleres Gas durchquert
+- **Dopplereffekt** (bewegte Schallquelle): \( f' = \frac{f}{1 \mp \frac{v}{c}} \), Minus beim Annähern

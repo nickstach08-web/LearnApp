@@ -1,0 +1,13 @@
+{
+  "title": "Quantenphysik – Grundbegriffe",
+  "pairs": [
+    {"term": "Photoeffekt", "definition": "Licht löst Elektronen aus"},
+    {"term": "Compton-Effekt", "definition": "Photon stößt Elektron"},
+    {"term": "Materiewelle", "definition": "λ = h/p"},
+    {"term": "Grenzfrequenz", "definition": "kleinste wirksame Frequenz"},
+    {"term": "Orbital", "definition": "Aufenthaltsbereich des Elektrons"},
+    {"term": "Spin", "definition": "Eigendrehimpuls"},
+    {"term": "Laser", "definition": "stimulierte Emission"},
+    {"term": "Bragg-Reflexion", "definition": "Beugung am Kristall"}
+  ]
+}

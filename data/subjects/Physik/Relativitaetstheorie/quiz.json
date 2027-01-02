@@ -1,0 +1,22 @@
+[
+  {"question": "Ein Postulat der speziellen Relativitätstheorie:", "options": ["c ist in allen Inertialsystemen gleich", "Zeit ist absolut", "es gibt einen Äther", "Längen sind absolut"], "answer": "c ist in allen Inertialsystemen gleich", "explanation": "Einstein 1905."},
+  {"question": "Lorentzfaktor:", "options": ["1/√(1 − v²/c²)", "√(1 − v²/c²)", "1 − v/c", "v²/c²"], "answer": "1/√(1 − v²/c²)", "explanation": "Stets mindestens 1."},
+  {"question": "γ bei v = 0,6 c:", "options": ["1,25", "1,6", "0,8", "2,0"], "answer": "1,25", "explanation": "1/√0,64."},
+  {"question": "γ bei v = 0,8 c:", "options": ["5/3", "5/4", "3/5", "1,8"], "answer": "5/3", "explanation": "1/√0,36."},
+  {"question": "Bewegte Uhren:", "options": ["gehen langsamer", "gehen schneller", "bleiben stehen stets", "gehen rückwärts"], "answer": "gehen langsamer", "explanation": "Zeitdilatation."},
+  {"question": "Längenkontraktion wirkt:", "options": ["in Bewegungsrichtung", "quer zur Bewegung", "in alle Richtungen", "gar nicht"], "answer": "in Bewegungsrichtung", "explanation": "l = l₀/γ."},
+  {"question": "Ruheenergie:", "options": ["E = m₀c²", "E = ½m₀v²", "E = m₀c", "E = m₀/c²"], "answer": "E = m₀c²", "explanation": "Äquivalenz."},
+  {"question": "Relativistische kinetische Energie:", "options": ["(γ − 1) m₀c²", "½ γ m₀v²", "γ m₀c²", "m₀c²/γ"], "answer": "(γ − 1) m₀c²", "explanation": "Gesamt minus Ruheenergie."},
+  {"question": "Ein Körper mit Ruhemasse kann c:", "options": ["nie erreichen", "leicht überschreiten", "genau erreichen", "doppelt erreichen"], "answer": "nie erreichen", "explanation": "Energie würde unendlich."},
+  {"question": "0,9 c und 0,9 c relativistisch addiert ergeben:", "options": ["weniger als c", "1,8 c", "genau c", "0"], "answer": "weniger als c", "explanation": "Etwa 0,994 c."},
+  {"question": "Der Myonenversuch belegt:", "options": ["Zeitdilatation und Längenkontraktion", "den Photoeffekt", "die Ladungsquantelung", "Brechung"], "answer": "Zeitdilatation und Längenkontraktion", "explanation": "Myonen erreichen den Boden."},
+  {"question": "Das Michelson-Morley-Experiment fand:", "options": ["keinen Ätherwind", "den Äther", "die Elementarladung", "Gravitationswellen"], "answer": "keinen Ätherwind", "explanation": "Nullresultat."},
+  {"question": "Das Äquivalenzprinzip besagt:", "options": ["Gravitation und Beschleunigung sind lokal nicht unterscheidbar", "Masse ist Ladung", "Zeit ist Länge", "Licht hat Ruhemasse"], "answer": "Gravitation und Beschleunigung sind lokal nicht unterscheidbar", "explanation": "Grundlage der ART."},
+  {"question": "Nach der ART gehen Uhren im stärkeren Gravitationsfeld:", "options": ["langsamer", "schneller", "gleich", "gar nicht"], "answer": "langsamer", "explanation": "Gravitative Zeitdilatation."},
+  {"question": "Gravitationslinsen entstehen durch:", "options": ["Krümmung der Raumzeit", "Brechung in Glas", "Magnetfelder", "Polarisation"], "answer": "Krümmung der Raumzeit", "explanation": "Lichtablenkung."},
+  {"question": "Gleichzeitigkeit ist:", "options": ["vom Bezugssystem abhängig", "absolut", "nie messbar", "nur für Schall relevant"], "answer": "vom Bezugssystem abhängig", "explanation": "Relativität der Gleichzeitigkeit."},
+  {"question": "GPS muss berücksichtigen:", "options": ["Effekte der SRT und ART", "nur den Dopplereffekt von Schall", "gar keine Relativität", "nur Reibung"], "answer": "Effekte der SRT und ART", "explanation": "Uhren im Satelliten."},
+  {"question": "Energie-Impuls-Beziehung:", "options": ["E² = (pc)² + (m₀c²)²", "E = pc²", "E² = p + m", "E = m₀v"], "answer": "E² = (pc)² + (m₀c²)²", "explanation": "Für Photonen E = pc."},
+  {"question": "Die Eigenzeit ist die Zeit:", "options": ["im Ruhesystem der Uhr", "eines beliebigen Beobachters", "immer die längste", "in Lichtjahren"], "answer": "im Ruhesystem der Uhr", "explanation": "Δt₀."},
+  {"question": "Gravitationswellen wurden direkt nachgewiesen:", "options": ["2015", "1905", "1969", "1887"], "answer": "2015", "explanation": "LIGO, veröffentlicht 2016."}
+]

@@ -1,0 +1,22 @@
+[
+  {"question": "Wann ist eine Schwingung harmonisch?", "options": ["wenn die Rückstellkraft proportional zur Auslenkung ist", "wenn die Kraft konstant ist", "wenn sie gedämpft ist", "wenn die Masse klein ist"], "answer": "wenn die Rückstellkraft proportional zur Auslenkung ist", "explanation": "Lineares Kraftgesetz F = −Ds."},
+  {"question": "Zusammenhang von Frequenz und Periodendauer:", "options": ["f = 1/T", "f = T", "f = 2πT", "f = T²"], "answer": "f = 1/T", "explanation": "Kehrwert."},
+  {"question": "Kreisfrequenz:", "options": ["ω = 2πf", "ω = f/2π", "ω = πT", "ω = 1/f"], "answer": "ω = 2πf", "explanation": "Auch 2π/T."},
+  {"question": "Periodendauer des Federpendels:", "options": ["2π √(m/D)", "2π √(D/m)", "2π √(l/g)", "π m/D"], "answer": "2π √(m/D)", "explanation": "Große Masse, langsame Schwingung."},
+  {"question": "Periodendauer des Fadenpendels:", "options": ["2π √(l/g)", "2π √(g/l)", "2π √(m/l)", "l/g"], "answer": "2π √(l/g)", "explanation": "Nur für kleine Winkel."},
+  {"question": "Vervierfacht man die Pendellänge, wird T:", "options": ["verdoppelt", "vervierfacht", "halbiert", "nicht verändert"], "answer": "verdoppelt", "explanation": "Wurzelabhängigkeit."},
+  {"question": "Vervierfacht man beim Federpendel die Masse, wird T:", "options": ["verdoppelt", "vervierfacht", "halbiert", "nicht verändert"], "answer": "verdoppelt", "explanation": "T ~ √m."},
+  {"question": "Wo ist die Geschwindigkeit maximal?", "options": ["in der Ruhelage", "in den Umkehrpunkten", "überall gleich", "nirgends"], "answer": "in der Ruhelage", "explanation": "Dort ist die ganze Energie kinetisch."},
+  {"question": "Wo ist der Betrag der Beschleunigung maximal?", "options": ["in den Umkehrpunkten", "in der Ruhelage", "bei halber Periode in der Mitte", "nirgends"], "answer": "in den Umkehrpunkten", "explanation": "a ~ Auslenkung."},
+  {"question": "Die Gesamtenergie ist proportional zu:", "options": ["A²", "A", "1/A", "√A"], "answer": "A²", "explanation": "E = ½DA²."},
+  {"question": "Resonanz tritt auf, wenn:", "options": ["die Erregerfrequenz nahe der Eigenfrequenz liegt", "die Dämpfung sehr stark ist", "keine Erregung wirkt", "die Masse null ist"], "answer": "die Erregerfrequenz nahe der Eigenfrequenz liegt", "explanation": "Große Amplitude."},
+  {"question": "Dämpfung bewirkt vor allem:", "options": ["abnehmende Amplitude", "wachsende Amplitude", "doppelte Frequenz", "Energiezunahme"], "answer": "abnehmende Amplitude", "explanation": "Energie geht an die Umgebung."},
+  {"question": "Thomsonsche Gleichung:", "options": ["T = 2π √(LC)", "T = 2π √(L/C)", "T = LC", "T = 1/(2πLC)"], "answer": "T = 2π √(LC)", "explanation": "Schwingkreis."},
+  {"question": "Beim Schwingkreis entspricht die Induktivität L in der Mechanik:", "options": ["der Masse", "der Federkonstante", "der Auslenkung", "der Reibung"], "answer": "der Masse", "explanation": "Trägheit."},
+  {"question": "Beim Schwingkreis entspricht die Ladung Q:", "options": ["der Auslenkung", "der Geschwindigkeit", "der Masse", "der Kraft"], "answer": "der Auslenkung", "explanation": "I entspricht v."},
+  {"question": "Eine Schwebung hat die Frequenz:", "options": ["der Betrag der Differenz f1 − f2", "die Summe f1 + f2", "das Produkt f1 · f2", "die Summe halbiert"], "answer": "der Betrag der Differenz f1 − f2", "explanation": "Lautstärkeschwankung."},
+  {"question": "Bei s(t) = 3 cm · sin(4π/s · t) ist f:", "options": ["2 Hz", "4 Hz", "3 Hz", "0,5 Hz"], "answer": "2 Hz", "explanation": "ω = 2πf."},
+  {"question": "Die Aussage „T hängt nicht von der Amplitude ab“ gilt für:", "options": ["harmonische Schwingungen", "jede Schwingung", "nur gedämpfte mit Kriechfall", "keine Schwingung"], "answer": "harmonische Schwingungen", "explanation": "Isochronie."},
+  {"question": "Die rücktreibende Kraft beim Fadenpendel ist:", "options": ["m g sin α", "m g cos α", "m g", "m v"], "answer": "m g sin α", "explanation": "Tangentialkomponente."},
+  {"question": "Im aperiodischen Grenzfall:", "options": ["kehrt das System schnellstmöglich ohne Überschwingen zurück", "schwingt es ungedämpft", "wächst die Amplitude", "bleibt es ausgelenkt"], "answer": "kehrt das System schnellstmöglich ohne Überschwingen zurück", "explanation": "Stoßdämpfer."}
+]

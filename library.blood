@@ -14,6 +14,8 @@ pub struct Theme {
     questions: Vec<Question>
     pairs: Vec<Pair>
     problem: str
+    /// The folder has an `incomplete.txt`: the theme is listed but not written yet.
+    incomplete: bool
 }
 
 /// Text of an optional file, empty if it is missing or unreadable. Drops a UTF-8 BOM.
@@ -67,7 +69,8 @@ pub fn load(root: str) -> Vec<Theme> needs { std.sys.Fs } {
                     std.json.Bad { .. } => problem.push("matching.json is not valid. ")
                 }
             }
-            out.push(Theme { subject: subject.clone(), name: name.clone(), content, cards, questions, pairs, problem })
+            let incomplete = !read_optional(std.path.join(base, "incomplete.txt")).is_empty()
+            out.push(Theme { subject: subject.clone(), name: name.clone(), content, cards, questions, pairs, problem, incomplete })
         }
     }
     out

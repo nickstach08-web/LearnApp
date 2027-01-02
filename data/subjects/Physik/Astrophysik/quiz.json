@@ -1,0 +1,22 @@
+[
+  {"question": "Nach dem 1. Keplerschen Gesetz sind Planetenbahnen:", "options": ["Ellipsen", "Parabeln", "exakte Kreise stets", "Geraden"], "answer": "Ellipsen", "explanation": "Sonne im Brennpunkt."},
+  {"question": "Nach dem 2. Gesetz ist ein Planet in Sonnennähe:", "options": ["schneller", "langsamer", "gleich schnell", "in Ruhe"], "answer": "schneller", "explanation": "Flächensatz."},
+  {"question": "Ein Lichtjahr ist:", "options": ["eine Entfernung", "eine Zeit", "eine Geschwindigkeit", "eine Helligkeit"], "answer": "eine Entfernung", "explanation": "9,46·10¹⁵ m."},
+  {"question": "Die Astronomische Einheit ist etwa:", "options": ["der Abstand Erde–Sonne", "der Abstand Erde–Mond", "ein Lichtjahr", "der Sonnendurchmesser"], "answer": "der Abstand Erde–Sonne", "explanation": "1,5·10¹¹ m."},
+  {"question": "Parallaxe 0,5 Bogensekunden bedeutet:", "options": ["2 pc", "0,5 pc", "5 pc", "20 pc"], "answer": "2 pc", "explanation": "d = 1/p."},
+  {"question": "Wien: Ein heißerer Stern hat sein Maximum bei:", "options": ["kürzerer Wellenlänge", "längerer Wellenlänge", "gleicher Wellenlänge", "keiner Wellenlänge"], "answer": "kürzerer Wellenlänge", "explanation": "λ_max ~ 1/T."},
+  {"question": "Stefan-Boltzmann: Leistung ist proportional zu:", "options": ["T⁴", "T", "T²", "1/T"], "answer": "T⁴", "explanation": "Bei gleicher Fläche."},
+  {"question": "Die Sonne steht im HRD:", "options": ["auf der Hauptreihe", "bei den Weißen Zwergen", "bei den Roten Riesen", "außerhalb"], "answer": "auf der Hauptreihe", "explanation": "Wasserstofffusion."},
+  {"question": "Die Sonne endet voraussichtlich als:", "options": ["Weißer Zwerg", "Schwarzes Loch", "Neutronenstern", "Supernova"], "answer": "Weißer Zwerg", "explanation": "Zu wenig Masse."},
+  {"question": "Massereiche Sterne leben:", "options": ["kürzer", "länger", "ewig", "genauso lange"], "answer": "kürzer", "explanation": "Verbrauchen Brennstoff schneller."},
+  {"question": "Fraunhoferlinien sind:", "options": ["Absorptionslinien im Sonnenspektrum", "Beugungsringe", "Polarisationsfilter", "Bahnen der Planeten"], "answer": "Absorptionslinien im Sonnenspektrum", "explanation": "Zeigen Elemente."},
+  {"question": "Hubble-Gesetz:", "options": ["v = H₀·d", "v = d²/H₀", "d = H₀·c²", "v = G·d"], "answer": "v = H₀·d", "explanation": "Expansion."},
+  {"question": "Die Rotverschiebung ferner Galaxien zeigt:", "options": ["sie entfernen sich", "sie nähern sich alle", "sie sind kalt", "sie drehen sich nicht"], "answer": "sie entfernen sich", "explanation": "Ausdehnung des Raums."},
+  {"question": "Die kosmische Hintergrundstrahlung hat etwa:", "options": ["2,7 K", "270 K", "2700 K", "0 K"], "answer": "2,7 K", "explanation": "Relikt des frühen Universums."},
+  {"question": "Alter des Universums etwa:", "options": ["13,8 Milliarden Jahre", "4,6 Milliarden Jahre", "100 Millionen Jahre", "1 Billion Jahre"], "answer": "13,8 Milliarden Jahre", "explanation": "Die Sonne ist etwa 4,6 Mrd. Jahre alt."},
+  {"question": "Der Schwarzschildradius ist:", "options": ["2GM/c²", "GM/c", "c²/(GM)", "2G/Mc²"], "answer": "2GM/c²", "explanation": "Ereignishorizont."},
+  {"question": "Sterne gewinnen ihre Energie durch:", "options": ["Kernfusion", "chemische Verbrennung", "Reibung", "Kernspaltung vor allem"], "answer": "Kernfusion", "explanation": "E = Δm c²."},
+  {"question": "Die Fusion liefert im Sterninneren Energie bis zum Element:", "options": ["Eisen", "Uran", "Helium nur", "Blei"], "answer": "Eisen", "explanation": "Maximale Bindungsenergie pro Nukleon."},
+  {"question": "Das heliozentrische Weltbild vertrat:", "options": ["Kopernikus", "Ptolemäus", "Aristoteles", "Thales"], "answer": "Kopernikus", "explanation": "Sonne im Zentrum."},
+  {"question": "Im HRD ist die Temperaturachse:", "options": ["nach links ansteigend", "nach rechts ansteigend", "senkrecht", "logarithmisch in Jahren"], "answer": "nach links ansteigend", "explanation": "Historische Konvention."}
+]

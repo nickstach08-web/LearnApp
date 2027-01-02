@@ -1,0 +1,13 @@
+{
+  "title": "Schwingungen – Grundbegriffe",
+  "pairs": [
+    {"term": "Amplitude", "definition": "größte Auslenkung"},
+    {"term": "Periodendauer", "definition": "Zeit für eine Schwingung"},
+    {"term": "Frequenz", "definition": "Schwingungen pro Sekunde"},
+    {"term": "Richtgröße D", "definition": "Kraft pro Auslenkung"},
+    {"term": "Resonanz", "definition": "große Amplitude nahe der Eigenfrequenz"},
+    {"term": "Schwingkreis", "definition": "Spule und Kondensator"},
+    {"term": "Schwebung", "definition": "Überlagerung ähnlicher Frequenzen"},
+    {"term": "Dämpfung", "definition": "Energieverlust"}
+  ]
+}

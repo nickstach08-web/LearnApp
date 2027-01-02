@@ -1,0 +1,10 @@
+[
+  {"front": "Gasgleichung?", "back": "pV = nRT"},
+  {"front": "1. Hauptsatz?", "back": "ΔU = Q + W"},
+  {"front": "2. Hauptsatz?", "back": "Wärme fließt von selbst nur von warm nach kalt."},
+  {"front": "Carnot?", "back": "η = 1 − T_k/T_w"},
+  {"front": "Isotherm, isobar, isochor?", "back": "T, p bzw. V konstant."},
+  {"front": "Adiabatisch?", "back": "Ohne Wärmeaustausch."},
+  {"front": "Wärmemenge?", "back": "Q = c m ΔT"},
+  {"front": "Entropie?", "back": "Maß für die Zahl der Mikrozustände."}
+]

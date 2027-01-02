@@ -1,0 +1,10 @@
+[
+  {"front": "Photoeffekt-Gleichung?", "back": "hf = W_A + E_kin"},
+  {"front": "Photonenimpuls?", "back": "p = h/λ"},
+  {"front": "De Broglie?", "back": "λ = h/p"},
+  {"front": "Bragg?", "back": "2d sin θ = nλ"},
+  {"front": "Unschärfe?", "back": "Δx·Δp ≥ h/4π"},
+  {"front": "Potentialtopf?", "back": "E_n = h²n²/(8mL²)"},
+  {"front": "Pauli-Prinzip?", "back": "Nie zwei Elektronen mit gleichen vier Quantenzahlen."},
+  {"front": "Franck-Hertz?", "back": "Nachweis diskreter Energieniveaus."}
+]

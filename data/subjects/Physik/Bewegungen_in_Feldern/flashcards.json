@@ -1,0 +1,10 @@
+[
+  {"front": "Lorentzkraft?", "back": "F = qvB sin α, senkrecht zu v und B."},
+  {"front": "Bahnradius im B-Feld?", "back": "r = mv/(qB)"},
+  {"front": "Wien-Filter?", "back": "v = E/B"},
+  {"front": "Fluchtgeschwindigkeit?", "back": "√(2GM/r)"},
+  {"front": "3. Keplersches Gesetz?", "back": "T²/r³ = 4π²/(GM)"},
+  {"front": "Hall-Spannung?", "back": "U_H = IB/(ned)"},
+  {"front": "Zyklotronfrequenz?", "back": "f = qB/(2πm)"},
+  {"front": "Millikan?", "back": "Ladung ist ein Vielfaches von e."}
+]

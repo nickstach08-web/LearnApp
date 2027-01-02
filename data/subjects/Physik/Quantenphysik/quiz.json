@@ -1,0 +1,22 @@
+[
+  {"question": "Beim Photoeffekt gibt es eine:", "options": ["Grenzfrequenz", "Grenzintensität", "Grenzfläche ohne Bedeutung", "Mindestbestrahlungszeit von Stunden"], "answer": "Grenzfrequenz", "explanation": "Darunter keine Elektronen."},
+  {"question": "Höhere Lichtintensität bewirkt beim Photoeffekt:", "options": ["mehr Elektronen", "schnellere Elektronen", "kleinere Austrittsarbeit", "höhere Grenzfrequenz"], "answer": "mehr Elektronen", "explanation": "Mehr Photonen."},
+  {"question": "Die Einstein-Gleichung lautet:", "options": ["hf = W_A + E_kin", "E = mc²/h", "hf = W_A − E_kin", "E_kin = W_A·hf"], "answer": "hf = W_A + E_kin", "explanation": "Energiebilanz."},
+  {"question": "Die Steigung der Geraden U_G über f ist:", "options": ["h/e", "h·e", "e/h", "W_A"], "answer": "h/e", "explanation": "Gegenfeldmethode."},
+  {"question": "Impuls eines Photons:", "options": ["h/λ", "hλ", "mc²", "λ/h"], "answer": "h/λ", "explanation": "Auch hf/c."},
+  {"question": "Der Compton-Effekt zeigt:", "options": ["den Teilchencharakter des Lichts", "die Quantelung der Ladung", "die Brechung", "die Polarisation"], "answer": "den Teilchencharakter des Lichts", "explanation": "Stoß mit Elektronen."},
+  {"question": "Die kurzwellige Grenze des Röntgenspektrums ist:", "options": ["hc/(eU)", "eU/(hc)", "h/(mv)", "hf·U"], "answer": "hc/(eU)", "explanation": "Ganze Elektronenenergie in ein Photon."},
+  {"question": "Bragg-Bedingung:", "options": ["2d sin θ = nλ", "d sin θ = nλ/2π", "d = nλ²", "2d cos λ = n"], "answer": "2d sin θ = nλ", "explanation": "Reflexion am Kristall."},
+  {"question": "De-Broglie-Wellenlänge:", "options": ["h/p", "p/h", "hp", "h/E²"], "answer": "h/p", "explanation": "Materiewellen."},
+  {"question": "Bei höherer Beschleunigungsspannung wird die Elektronenwellenlänge:", "options": ["kleiner", "größer", "gleich bleiben", "null"], "answer": "kleiner", "explanation": "λ ~ 1/√U."},
+  {"question": "Einzelne Elektronen am Doppelspalt ergeben nach vielen Treffern:", "options": ["ein Interferenzmuster", "genau zwei Streifen immer", "einen Punkt", "gar nichts"], "answer": "ein Interferenzmuster", "explanation": "Stochastik mit Interferenz."},
+  {"question": "Misst man, durch welchen Spalt das Objekt geht, dann:", "options": ["verschwindet die Interferenz", "wird sie stärker", "ändert sich nichts", "entsteht ein Photoeffekt"], "answer": "verschwindet die Interferenz", "explanation": "Komplementarität."},
+  {"question": "|Ψ|² beschreibt:", "options": ["die Wahrscheinlichkeitsdichte", "die Ladung", "die Masse", "die Geschwindigkeit"], "answer": "die Wahrscheinlichkeitsdichte", "explanation": "Bornsche Deutung."},
+  {"question": "Die Unschärferelation verknüpft:", "options": ["Ort und Impuls", "Masse und Ladung", "Druck und Volumen", "Strom und Spannung"], "answer": "Ort und Impuls", "explanation": "Δx·Δp ≥ h/4π."},
+  {"question": "Die Energien im linearen Potentialtopf sind proportional zu:", "options": ["n²", "n", "1/n²", "√n"], "answer": "n²", "explanation": "E = h²n²/(8mL²)."},
+  {"question": "Der Franck-Hertz-Versuch belegt:", "options": ["diskrete Energieniveaus", "die Elementarladung", "die Lichtgeschwindigkeit", "das Gravitationsgesetz"], "answer": "diskrete Energieniveaus", "explanation": "Quecksilber, 4,9 eV."},
+  {"question": "Die Balmer-Serie endet auf dem Niveau:", "options": ["n = 2", "n = 1", "n = 3", "n = 4"], "answer": "n = 2", "explanation": "Teilweise sichtbar."},
+  {"question": "Für n = 3 passen in die Schale:", "options": ["18 Elektronen", "8 Elektronen", "6 Elektronen", "32 Elektronen"], "answer": "18 Elektronen", "explanation": "2n²."},
+  {"question": "Die Nebenquantenzahl l läuft von:", "options": ["0 bis n − 1", "1 bis n", "−n bis n", "0 bis n"], "answer": "0 bis n − 1", "explanation": "Bestimmt die Orbitalform."},
+  {"question": "Ein Laser beruht auf:", "options": ["stimulierter Emission", "spontaner Absorption allein", "Kernspaltung", "Reibung"], "answer": "stimulierter Emission", "explanation": "Nach Besetzungsinversion."}
+]

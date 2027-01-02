@@ -84,3 +84,24 @@ Energie im Magnetfeld: \(E = \frac{1}{2} L I^2\)
 - Lorentz-Kraft und Bahn von Teilchen
 - Induktionsspannung berechnen
 - Energie und Leistung in elektrischen Systemen
+
+## 6. Ergänzung: Materie im elektrischen Feld
+
+- **Influenz:** In Leitern verschieben sich freie Elektronen, bis das Innere feldfrei ist.
+- **Dielektrische Polarisation:** In Isolatoren richten sich Ladungen in den Molekülen aus; die Kapazität wächst um den Faktor ε_r.
+- **Abschirmung:** Faradayscher Käfig.
+- **Äquipotentiallinien** stehen überall senkrecht auf den Feldlinien; auf ihnen wird beim Verschieben keine Arbeit verrichtet.
+
+## 7. Ergänzung: Kondensator laden und entladen
+
+\[
+Q(t) = Q_0 e^{-\frac{t}{R C}}, \quad U_C(t) = U_0 \left(1 - e^{-\frac{t}{R C}}\right)
+\]
+Die Zeitkonstante ist τ = R C, die Halbwertszeit \( T_{1/2} = R C \ln 2 \). Die erste Formel gilt beim Entladen, die zweite beim Laden.
+
+## 8. Ergänzung: Induktion in der Anwendung
+
+- **Wirbelströme:** Wirbelstrombremse, Induktionsherd; in Trafokernen durch Bleche verringert.
+- **Generator:** \( U(t) = N B A \omega \sin(\omega t) \)
+- **Transformator** (ideal): \( \frac{U_1}{U_2} = \frac{N_1}{N_2} = \frac{I_2}{I_1} \)
+- **Induktivität** einer langen Spule: \( L = \mu_0 \mu_r N^2 \frac{A}{l} \)

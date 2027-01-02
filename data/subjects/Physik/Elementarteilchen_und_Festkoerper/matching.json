@@ -1,0 +1,13 @@
+{
+  "title": "Elementarteilchen und Festkörper – Grundbegriffe",
+  "pairs": [
+    {"term": "Gluon", "definition": "starke Wechselwirkung"},
+    {"term": "Photon", "definition": "elektromagnetische Wechselwirkung"},
+    {"term": "W-Boson", "definition": "schwache Wechselwirkung"},
+    {"term": "Lepton", "definition": "z. B. Elektron"},
+    {"term": "Meson", "definition": "Quark und Antiquark"},
+    {"term": "Bandlücke", "definition": "Energiebereich ohne Zustände"},
+    {"term": "Positron", "definition": "Antiteilchen des Elektrons"},
+    {"term": "Diode", "definition": "Stromventil"}
+  ]
+}

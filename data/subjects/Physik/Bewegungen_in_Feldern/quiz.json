@@ -1,0 +1,22 @@
+[
+  {"question": "Welche Arbeit verrichtet die Lorentzkraft?", "options": ["keine", "q v B · s", "stets positive", "stets negative"], "answer": "keine", "explanation": "Sie steht senkrecht zur Bewegung."},
+  {"question": "Bahnradius im homogenen Magnetfeld:", "options": ["r = mv/(qB)", "r = qB/(mv)", "r = mvqB", "r = v/B²"], "answer": "r = mv/(qB)", "explanation": "Aus Lorentz- gleich Zentripetalkraft."},
+  {"question": "Die Umlaufdauer im Magnetfeld (nichtrelativistisch) ist:", "options": ["unabhängig von v", "proportional zu v", "proportional zu v²", "umgekehrt zu v"], "answer": "unabhängig von v", "explanation": "T = 2πm/(qB)."},
+  {"question": "Bahn einer Ladung, die quer in ein homogenes E-Feld eintritt:", "options": ["Parabel", "Kreis", "Gerade", "Schraube"], "answer": "Parabel", "explanation": "Wie beim waagerechten Wurf."},
+  {"question": "Geschwindigkeit nach der Beschleunigungsspannung U:", "options": ["√(2qU/m)", "2qU/m", "√(qU m)", "qU/(2m)"], "answer": "√(2qU/m)", "explanation": "Energieerhaltung."},
+  {"question": "Im Wien-Filter fliegen unabgelenkt Teilchen mit:", "options": ["v = E/B", "v = B/E", "v = E·B", "v = qE"], "answer": "v = E/B", "explanation": "Kräfte heben sich auf."},
+  {"question": "Der Millikan-Versuch zeigt:", "options": ["Ladung ist gequantelt", "Licht ist eine Welle", "Atome sind leer", "Masse ist konstant"], "answer": "Ladung ist gequantelt", "explanation": "Vielfache von e."},
+  {"question": "Der Hall-Effekt dient oft zur Messung von:", "options": ["Magnetfeldern", "Temperaturen allein", "Massen", "Zeiten"], "answer": "Magnetfeldern", "explanation": "Hall-Sonde."},
+  {"question": "Beim Fadenstrahlrohr bestimmt man:", "options": ["e/m", "h", "G", "die Lichtgeschwindigkeit"], "answer": "e/m", "explanation": "Aus U, B und r."},
+  {"question": "Im Zyklotron beschleunigt die Teilchen:", "options": ["das elektrische Feld im Spalt", "das Magnetfeld", "die Gravitation", "die Reibung"], "answer": "das elektrische Feld im Spalt", "explanation": "B lenkt nur."},
+  {"question": "Das Gravitations- und das Coulombfeld einer Punktquelle nehmen ab wie:", "options": ["1/r²", "1/r", "r²", "1/r³"], "answer": "1/r²", "explanation": "Radialfelder."},
+  {"question": "Kreisbahngeschwindigkeit um die Masse M:", "options": ["√(GM/r)", "√(2GM/r)", "GM/r²", "√(Gr/M)"], "answer": "√(GM/r)", "explanation": "Gravitation als Zentripetalkraft."},
+  {"question": "Fluchtgeschwindigkeit im Abstand r:", "options": ["√(2GM/r)", "√(GM/r)", "2GM/r", "√(GM r)"], "answer": "√(2GM/r)", "explanation": "Gesamtenergie null."},
+  {"question": "3. Keplersches Gesetz:", "options": ["T² ~ r³", "T ~ r", "T³ ~ r²", "T² ~ 1/r"], "answer": "T² ~ r³", "explanation": "Für dieselbe Zentralmasse."},
+  {"question": "Ein geostationärer Satellit hat die Umlaufdauer:", "options": ["etwa ein Tag", "eine Stunde", "ein Monat", "ein Jahr"], "answer": "etwa ein Tag", "explanation": "Über dem Äquator."},
+  {"question": "Der Drehimpuls ist erhalten, wenn:", "options": ["kein äußeres Drehmoment wirkt", "keine Masse da ist", "die Bahn eine Gerade ist mit Reibung", "die Energie null ist"], "answer": "kein äußeres Drehmoment wirkt", "explanation": "2. Keplersches Gesetz."},
+  {"question": "Die potentielle Energie im Gravitationsfeld (Nullpunkt unendlich) ist:", "options": ["negativ", "positiv", "immer null", "unabhängig von r"], "answer": "negativ", "explanation": "−GmM/r."},
+  {"question": "Im Massenspektrometer trennt man Teilchen nach:", "options": ["Masse pro Ladung", "Farbe", "Temperatur", "Spin allein"], "answer": "Masse pro Ladung", "explanation": "Über den Bahnradius."},
+  {"question": "Die Richtung der Kraft auf ein Elektron bestimmt man mit:", "options": ["der linken Hand", "der rechten Hand", "der Knotenregel", "dem Huygens-Prinzip"], "answer": "der linken Hand", "explanation": "Negative Ladung."},
+  {"question": "Ionisationsenergie von Wasserstoff aus dem Grundzustand:", "options": ["13,6 eV", "1,6 eV", "4,9 eV", "511 keV"], "answer": "13,6 eV", "explanation": "Von n = 1 nach unendlich."}
+]

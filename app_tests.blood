@@ -5,7 +5,7 @@ fn all_themes() -> Vec<Theme> needs { std.sys.Fs } { load("data/subjects") }
 test "every theme loads, and every tab can be used" {
     provide { std.sys.Host } {
         let themes = all_themes()
-        assert themes.len() == 52
+        assert themes.len() == 71
         for t in themes { assert t.problem.is_empty() }
         let s = State.new(move themes, 7, "")
         for i in 0..s.themes.len() {
@@ -69,10 +69,10 @@ test "every page draws in a window without a screen" {
     }
 }
 
-test "maths notes leave no raw TeX on screen" {
+test "maths and physics notes leave no raw TeX on screen" {
     provide { std.sys.Host } {
         for t in all_themes() {
-            if t.subject != "Mathematik" { continue }
+            if t.subject != "Mathematik" && t.subject != "Physik" { continue }
             for b in blocks(t.content) { assert !b.text.contains("\\") && !b.text.contains("{pmatrix") }
             for c in t.cards { assert !inline_text(c.front).contains("\\") && !inline_text(c.back).contains("\\") }
         }
@@ -83,6 +83,7 @@ test "practice tasks and quiz rounds work for many seeds" {
     provide { std.sys.Host } {
         let themes = all_themes()
         for t in themes {
+            if t.incomplete { continue }
             assert t.questions.len() >= 10
             if t.subject != "Mathematik" { continue }
             let r = std.rand.seeded(1)

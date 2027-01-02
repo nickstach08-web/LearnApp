@@ -1,0 +1,13 @@
+{
+  "title": "Bewegungen in Feldern – Grundbegriffe",
+  "pairs": [
+    {"term": "Lorentzkraft", "definition": "Kraft auf bewegte Ladung"},
+    {"term": "Wien-Filter", "definition": "wählt Geschwindigkeit aus"},
+    {"term": "Zyklotron", "definition": "Kreisbeschleuniger"},
+    {"term": "Hall-Sonde", "definition": "misst Magnetfelder"},
+    {"term": "Fadenstrahlrohr", "definition": "bestimmt e/m"},
+    {"term": "Fluchtgeschwindigkeit", "definition": "Feld für immer verlassen"},
+    {"term": "Millikan-Versuch", "definition": "Elementarladung"},
+    {"term": "Drehimpuls", "definition": "m r² ω"}
+  ]
+}

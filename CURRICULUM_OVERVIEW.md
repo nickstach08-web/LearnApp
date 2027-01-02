@@ -2,7 +2,7 @@
 
 **UI:** English · **Content:** German (English subject in English) · **Basis:** Fachanforderungen Schleswig-Holstein (allgemeinbildendes Gymnasium, Sek I + II)
 
-Last reviewed: 2027-01-01
+Last reviewed: 2027-01-02
 
 ## Status summary
 
@@ -12,16 +12,18 @@ Last reviewed: 2027-01-01
 | Chemie                 | 7      | good coverage                  | all 7                                   | solid |
 | Geschichte             | 7      | notes for all themes           | all 7                                   |                     |
 | Biologie               | 5      | core themes present            | all 5                                   | solid |
-| Physik                 | 4      | core themes present            | all 4                                   | solid |
+| Physik                 | 11     | required content + optional    | all 11                                  | solid |
 | Informatik             | 3      | core themes present            | all 3                                   | good |
-| English                | 3      | short outlines                 | all 3                                   | expandable |
+| Englisch               | 3      | short outlines                 | all 3                                   | expandable |
 | Sport                  | 3      | short outlines                 | all 3                                   | expandable |
 | Theater                | 3      | short outlines                 | all 3                                   | expandable |
 | Philosophie            | 3      | overview                       | all 3                                   | expandable |
 | Wirtschaft / Politik   | 3      | overview                       | all 3                                   | expandable |
 | Deutsch                | 3      | overview                       | all 3                                   | expandable |
 
-**Total: 12 subjects · 52 themes.**
+**Total: 12 subjects · 59 themes.**
+
+**Incomplete (outline only):** Chinesisch, Dänisch, Evangelische Religion, Französisch, Geographie, Griechisch, Katholische Religion, Kunst, Latein, Musik, Russisch, Spanisch.
 
 ## Mathematik – coverage of Fachanforderungen
 
@@ -84,18 +86,25 @@ Cardano, Ferrari, complex numbers, determinants, mapping & transition matrices, 
 - Kalter Krieg und Deutsche Teilung  
 - Menschenrechte und Frauenrechte  
 
-### Physik (4)
-- Mechanik  
-- Elektrizität und Magnetismus  
-- Optik und Wellen  
-- Atom- und Kernphysik  
+### Physik (11)
+- Mechanik
+- Schwingungen
+- Bewegungen in Feldern
+- Elektrizität und Magnetismus
+- Optik und Wellen
+- Quantenphysik
+- Atom- und Kernphysik
+- Thermodynamik *(optional topic)*
+- Relativitätstheorie *(optional topic)*
+- Astrophysik *(optional topic)*
+- Elementarteilchen und Festkörper *(optional topic)*
 
 ### Informatik (3)
 - Algorithmen und Datenstrukturen  
 - Programmierung  
 - Datenbanken  
 
-### English (3)
+### Englisch (3)
 - Grammar and Structures  
 - Literature and Culture  
 - Text Types and Analysis  
@@ -125,11 +134,14 @@ Cardano, Ferrari, complex numbers, determinants, mapping & transition matrices, 
 - Textanalyse-Methoden
 - Wichtige Werke und Deutungen  
 
+## Physik – basis
+
+The required content (Kinematik, Dynamik, Felder, Schwingungen und Wellen, Quanten) was taken from a Klett planning document that summarises the Fachanforderungen Physik; it was not checked line by line against the official PDF. The optional topics are the ones it lists as possible additions.
+
 ## Possible future expansions
 
 These themes are common in SH Abitur courses but not yet present:
 
-- **Physik:** Thermodynamik, Relativität / Quantenphysik  
 - **Biologie:** Humanbiologie, Neurobiologie und Verhalten  
 - **Philosophie:** Politische Philosophie, Anthropologie und Menschenbild  
 - **Wirtschaft/Politik:** Internationale Beziehungen, Soziale Sicherung und Gerechtigkeit  
