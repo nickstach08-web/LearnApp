@@ -171,6 +171,10 @@ These additions use existing theme folders. The total therefore remains **12 com
 - **Diagrams:** the additions are text schematics, not embedded graphical figures. The current renderer is text-oriented.
 - **Further subject-specific practice:** additional biology material analysis and experimental tasks, and broader coverage of less-developed themes, remain worthwhile.
 
+## Course-level orientation
+
+In this overview, **[gA]** means *grundlegendes Anforderungsniveau* and **[eA]** means *erhöhtes Anforderungsniveau*. The new tasks use these labels to indicate the intended depth of the exercise. They are editorial guidance, not a claim that every existing page has been fully mapped to the official level-specific standards.
+
 ## Official curriculum status and accuracy
 
 The app is a learning aid, not a certified line-by-line transcription of every Fachanforderung. The following distinctions matter when checking it against Schleswig-Holstein's current framework:
