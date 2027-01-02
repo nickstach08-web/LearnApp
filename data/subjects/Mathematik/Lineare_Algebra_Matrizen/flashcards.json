@@ -1,22 +1,10 @@
 [
-  {
-    "front": "Wann ist AB definiert?",
-    "back": "Spaltenzahl von A = Zeilenzahl von B"
-  },
-  {
-    "front": "Determinante 2×2?",
-    "back": "ad − bc"
-  },
-  {
-    "front": "Wann ist A invertierbar?",
-    "back": "wenn det A ≠ 0"
-  },
-  {
-    "front": "Eigenwertgleichung?",
-    "back": "Av = λv mit v ≠ 0"
-  },
-  {
-    "front": "Spalten einer Abbildungsmatrix?",
-    "back": "Bilder der Einheitsvektoren"
-  }
+  {"front":"Wann ist AB definiert?","back":"Spaltenzahl von A = Zeilenzahl von B"},
+  {"front":"Determinante 2×2?","back":"ad − bc"},
+  {"front":"Wann ist A invertierbar?","back":"wenn det A ≠ 0"},
+  {"front":"Eigenwertgleichung?","back":"Av = λv mit v ≠ 0"},
+  {"front":"Spalten einer Abbildungsmatrix?","back":"Bilder der Einheitsvektoren"},
+  {"front":"Was ist der Rang einer Matrix?","back":"Die maximale Anzahl linear unabhängiger Zeilen oder Spalten"},
+  {"front":"Was beschreibt eine Übergangsmatrix?","back":"Übergangswahrscheinlichkeiten zwischen Zuständen"},
+  {"front":"Was ergibt A · A⁻¹?","back":"Die Einheitsmatrix E"}
 ]

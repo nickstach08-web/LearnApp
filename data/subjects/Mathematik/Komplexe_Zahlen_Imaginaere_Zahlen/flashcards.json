@@ -1,26 +1,10 @@
 [
-  {
-    "front": "Was ist i²?",
-    "back": "−1"
-  },
-  {
-    "front": "Betrag von a + bi?",
-    "back": "\\( \\sqrt{a^2+b^2} \\)"
-  },
-  {
-    "front": "Konjugiert komplexe Zahl zu a + bi?",
-    "back": "a − bi"
-  },
-  {
-    "front": "Eulersche Formel?",
-    "back": "\\( e^{i\\varphi} = \\cos\\varphi + i\\sin\\varphi \\)"
-  },
-  {
-    "front": "Multiplizieren in Polarform?",
-    "back": "Beträge multiplizieren, Winkel addieren"
-  },
-  {
-    "front": "Wie viele Lösungen hat zⁿ = w (w ≠ 0)?",
-    "back": "genau n verschiedene"
-  }
+  {"front":"Was ist i²?","back":"−1"},
+  {"front":"Betrag von a + bi?","back":"\\( \\sqrt{a^2+b^2} \\)"},
+  {"front":"Konjugiert komplexe Zahl zu a + bi?","back":"a − bi"},
+  {"front":"Eulersche Formel?","back":"\\( e^{i\\varphi} = \\cos\\varphi + i\\sin\\varphi \\)"},
+  {"front":"Multiplizieren in Polarform?","back":"Beträge multiplizieren, Winkel addieren"},
+  {"front":"Wie viele Lösungen hat zⁿ = w (w ≠ 0)?","back":"genau n verschiedene"},
+  {"front":"Wie dividiert man komplexe Zahlen in Polarform?","back":"Beträge dividieren, Argumente subtrahieren"},
+  {"front":"Wie liegen die n-ten Wurzeln einer komplexen Zahl in der Gaußschen Zahlenebene?","back":"Gleichmäßig verteilt auf einem Kreis"}
 ]

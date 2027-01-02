@@ -1,21 +1,13 @@
 {
-  "title": "Matrizen",
-  "pairs": [
-    {
-      "term": "Einheitsmatrix",
-      "definition": "ändert nichts"
-    },
-    {
-      "term": "Transponieren",
-      "definition": "Zeilen und Spalten tauschen"
-    },
-    {
-      "term": "Inverse",
-      "definition": "A · B = E"
-    },
-    {
-      "term": "Stochastische Matrix",
-      "definition": "Spaltensummen 1"
-    }
+  "title":"Matrizen",
+  "pairs":[
+    {"term":"Einheitsmatrix","definition":"ändert nichts"},
+    {"term":"Transponieren","definition":"Zeilen und Spalten tauschen"},
+    {"term":"Inverse","definition":"A · B = E"},
+    {"term":"Stochastische Matrix","definition":"Spaltensummen 1"},
+    {"term":"Nullmatrix","definition":"Alle Einträge sind 0"},
+    {"term":"Rang","definition":"Maximale Anzahl linear unabhängiger Zeilen oder Spalten"},
+    {"term":"Matrixprodukt AB","definition":"Zeilen von A mit Spalten von B verrechnen"},
+    {"term":"Übergangsmatrix","definition":"Beschreibt Zustandswechsel in einem Modell"}
   ]
 }

@@ -1,25 +1,13 @@
 {
-  "title": "Zahlen",
-  "pairs": [
-    {
-      "term": "ℕ",
-      "definition": "natürliche Zahlen"
-    },
-    {
-      "term": "ℤ",
-      "definition": "ganze Zahlen"
-    },
-    {
-      "term": "ℚ",
-      "definition": "rationale Zahlen"
-    },
-    {
-      "term": "ℝ",
-      "definition": "reelle Zahlen"
-    },
-    {
-      "term": "ℂ",
-      "definition": "komplexe Zahlen"
-    }
+  "title":"Zahlen",
+  "pairs":[
+    {"term":"ℕ","definition":"natürliche Zahlen"},
+    {"term":"ℤ","definition":"ganze Zahlen"},
+    {"term":"ℚ","definition":"rationale Zahlen"},
+    {"term":"ℝ","definition":"reelle Zahlen"},
+    {"term":"ℂ","definition":"komplexe Zahlen"},
+    {"term":"Primzahl","definition":"Natürliche Zahl größer als 1 mit genau zwei positiven Teilern"},
+    {"term":"Betrag |x|","definition":"Abstand der Zahl x von 0 auf der Zahlengeraden"},
+    {"term":"Irrationale Zahl","definition":"Reelle Zahl, die sich nicht als Quotient ganzer Zahlen darstellen lässt"}
   ]
 }

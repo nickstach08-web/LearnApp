@@ -1,30 +1,10 @@
 [
-  {
-    "front": "Ist 1 eine Primzahl?",
-    "back": "Nein"
-  },
-  {
-    "front": "Ist 0,999… gleich 1?",
-    "back": "Ja, exakt"
-  },
-  {
-    "front": "Woran erkennt man eine irrationale Zahl dezimal?",
-    "back": "nicht abbrechend und nicht periodisch"
-  },
-  {
-    "front": "Zinseszinsformel?",
-    "back": "\\( K_n = K_0 (1+\\frac{p}{100})^n \\)"
-  },
-  {
-    "front": "Summe 1 bis n?",
-    "back": "\\( \\frac{n(n+1)}{2} \\)"
-  },
-  {
-    "front": "Unendliche geometrische Reihe (|q| < 1)?",
-    "back": "\\( \\frac{a_1}{1-q} \\)"
-  },
-  {
-    "front": "Schritte der vollständigen Induktion?",
-    "back": "Induktionsanfang und Induktionsschritt"
-  }
+  {"front":"Ist 1 eine Primzahl?","back":"Nein"},
+  {"front":"Ist 0,999… gleich 1?","back":"Ja, exakt"},
+  {"front":"Woran erkennt man eine irrationale Zahl dezimal?","back":"nicht abbrechend und nicht periodisch"},
+  {"front":"Zinseszinsformel?","back":"\\( K_n = K_0 (1+\\frac{p}{100})^n \\)"},
+  {"front":"Summe 1 bis n?","back":"\\( \\frac{n(n+1)}{2} \\)"},
+  {"front":"Unendliche geometrische Reihe (|q| < 1)?","back":"\\( \\frac{a_1}{1-q} \\)"},
+  {"front":"Schritte der vollständigen Induktion?","back":"Induktionsanfang und Induktionsschritt"},
+  {"front":"Wie lässt sich jede rationale Zahl darstellen?","back":"Als Quotient a/b ganzer Zahlen mit b ≠ 0"}
 ]

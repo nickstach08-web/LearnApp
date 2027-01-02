@@ -1,29 +1,13 @@
 {
-  "title": "Gleichungen",
-  "pairs": [
-    {
-      "term": "Vieta",
-      "definition": "x₁ · x₂ = q"
-    },
-    {
-      "term": "Diskriminante",
-      "definition": "b² − 4ac"
-    },
-    {
-      "term": "Substitution",
-      "definition": "z = x²"
-    },
-    {
-      "term": "Nullprodukt",
-      "definition": "ein Faktor ist 0"
-    },
-    {
-      "term": "Cardano",
-      "definition": "Gleichungen 3. Grades"
-    },
-    {
-      "term": "Gauß",
-      "definition": "Stufenform"
-    }
+  "title":"Gleichungen",
+  "pairs":[
+    {"term":"Vieta","definition":"x₁ · x₂ = q"},
+    {"term":"Diskriminante","definition":"b² − 4ac"},
+    {"term":"Substitution","definition":"z = x²"},
+    {"term":"Nullprodukt","definition":"ein Faktor ist 0"},
+    {"term":"Cardano","definition":"Gleichungen 3. Grades"},
+    {"term":"Gauß","definition":"Stufenform"},
+    {"term":"Äquivalenzumformung","definition":"Umformung, die die Lösungsmenge unverändert lässt"},
+    {"term":"Definitionsmenge","definition":"Alle Werte, für die ein Term oder eine Gleichung sinnvoll definiert ist"}
   ]
 }

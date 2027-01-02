@@ -1,29 +1,13 @@
 {
-  "title": "Stochastik",
-  "pairs": [
-    {
-      "term": "Erwartungswert",
-      "definition": "langfristiger Durchschnitt"
-    },
-    {
-      "term": "Varianz",
-      "definition": "mittlere quadratische Abweichung"
-    },
-    {
-      "term": "Laplace",
-      "definition": "alle Ergebnisse gleich wahrscheinlich"
-    },
-    {
-      "term": "Bayes",
-      "definition": "Bedingung umkehren"
-    },
-    {
-      "term": "Median",
-      "definition": "mittlerer Wert der sortierten Liste"
-    },
-    {
-      "term": "Verwerfungsbereich",
-      "definition": "Ergebnisse gegen H₀"
-    }
+  "title":"Stochastik",
+  "pairs":[
+    {"term":"Erwartungswert","definition":"langfristiger Durchschnitt"},
+    {"term":"Varianz","definition":"mittlere quadratische Abweichung"},
+    {"term":"Laplace","definition":"alle Ergebnisse gleich wahrscheinlich"},
+    {"term":"Bayes","definition":"Bedingung umkehren"},
+    {"term":"Median","definition":"mittlerer Wert der sortierten Liste"},
+    {"term":"Verwerfungsbereich","definition":"Ergebnisse gegen H₀"},
+    {"term":"Binomialverteilung","definition":"Anzahl der Erfolge bei n unabhängigen Bernoulli-Versuchen mit gleicher Erfolgswahrscheinlichkeit"},
+    {"term":"Bedingte Wahrscheinlichkeit","definition":"Wahrscheinlichkeit von A unter der Voraussetzung, dass B eingetreten ist"}
   ]
 }
