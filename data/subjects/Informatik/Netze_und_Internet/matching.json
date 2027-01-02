@@ -1,0 +1,53 @@
+{
+  "title": "Netzwerkbegriffe zuordnen",
+  "pairs": [
+    {
+      "term": "Router",
+      "definition": "Verbindet IP-Netze und leitet IP-Pakete weiter"
+    },
+    {
+      "term": "Switch",
+      "definition": "Leitet Frames im LAN anhand von MAC-Adressen weiter"
+    },
+    {
+      "term": "DNS",
+      "definition": "Löst Domainnamen in IP-Adressen bzw. DNS-Datensätze auf"
+    },
+    {
+      "term": "TCP",
+      "definition": "Verbindungsorientierte, zuverlässige und geordnete Übertragung"
+    },
+    {
+      "term": "UDP",
+      "definition": "Verbindungsloses Protokoll ohne Zustell- und Reihenfolgegarantie"
+    },
+    {
+      "term": "HTTPS",
+      "definition": "HTTP über TLS zum Schutz der Kommunikation"
+    },
+    {
+      "term": "IP-Adresse",
+      "definition": "Logische Adresse für Kommunikation und Routing"
+    },
+    {
+      "term": "MAC-Adresse",
+      "definition": "Adresse zur lokalen Zustellung auf der Sicherungsschicht"
+    },
+    {
+      "term": "Firewall",
+      "definition": "Kontrolliert Netzwerkverkehr anhand von Regeln"
+    },
+    {
+      "term": "Latenz",
+      "definition": "Verzögerung bei der Datenübertragung"
+    },
+    {
+      "term": "SMTP",
+      "definition": "Protokoll zum Versenden und Weiterleiten von E-Mails"
+    },
+    {
+      "term": "Client-Server",
+      "definition": "Server stellt Dienste bereit, Clients fordern sie an"
+    }
+  ]
+}
