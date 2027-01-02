@@ -124,3 +124,26 @@ Sources:
 - Akademie der Künste / Bertolt-Brecht-Archiv background: https://adk.de/news/2020/05-11/die-couragefigur-hellis-jetzt-herrlich-von-grosser-kuhnheit
 
 **Niveauorientierung:** [gA] documented production facts and observable stage devices describe; [eA] the interplay of concept, performance, historical context and audience effect evaluate using direct evidence.
+
+
+## 8. Inszenierungsanalyse: Beobachtung vor Interpretation
+
+Eine Inszenierung wird als Zusammenspiel mehrerer Zeichensysteme untersucht:
+- Körper und Bewegung: Haltung, Gestik, Mimik, Tempo, Raumwege;
+- Stimme und Sprache: Lautstärke, Rhythmus, Pausen, Artikulation;
+- Raum und Bühnenbild: Anordnung, Distanzen, Ebenen, Requisiten;
+- Licht, Klang und Musik: Atmosphäre, Strukturierung, Kontrast;
+- Kostüm und Maske: Figurenzeichnung, soziale oder symbolische Hinweise.
+
+Beschreibe zuerst konkret, was wahrnehmbar ist. Deute anschließend die Wirkung im Zusammenhang mit Szene, Figurenkonstellation und Regiekonzept. Trenne eigene Reaktion von begründeter Analyse.
+
+## 9. Abiturtraining: zwei Inszenierungskonzepte vergleichen
+
+**Fiktive Szenenbeschreibung:** In Konzept A stehen die Figuren weit auseinander; Licht und Musik erzeugen eine geschlossene, bedrückende Atmosphäre. In Konzept B spielen dieselben Figuren auf einer fast leeren Bühne, sprechen teilweise direkt zum Publikum und wechseln sichtbar Rollen.
+
+1. Beschreibe die wesentlichen Unterschiede der beiden Konzepte. (4 P)
+2. Analysiere, wie Raum, Spielweise und Zuschaueransprache die Wirkung verändern. (6 P)
+3. Ordne die Verfahren vorsichtig möglichen Theaterkonzepten zu und begründe die Zuordnung anhand konkreter Merkmale. (4 P)
+4. Entwickle eine eigene Inszenierungsidee für einen kurzen Szenenausschnitt und begründe drei gestalterische Entscheidungen. (6 P)
+
+**Praktische Reflexion:** Dokumentiere bei eigener Arbeit Ziel, eingesetzte Mittel, Reaktion der Gruppe, Abweichungen vom Plan und mögliche Überarbeitung. Ohne konkrete Aufführung oder Video ist keine echte Aufführungsanalyse möglich.

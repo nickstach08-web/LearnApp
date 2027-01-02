@@ -98,3 +98,35 @@ Instrumente sind progressive Besteuerung, Transfers, Bildungszugang, Mindeststan
 4. Entwickle ein begründetes Reformurteil und nenne einen Zielkonflikt. (8 Punkte)
 
 **Niveauorientierung:** [gA] Sicherungssysteme und Prinzipien erklären; [eA] Verteilungswirkungen und langfristige Finanzierungsoptionen eigenständig abwägen.
+
+
+## 8. Materialgestützte wirtschaftspolitische Urteilsbildung
+
+Eine wirtschaftspolitische Bewertung sollte mindestens diese Dimensionen trennen:
+- Effizienz: Wie werden knappe Ressourcen eingesetzt?
+- Verteilung: Wer trägt Kosten und wer erhält Nutzen?
+- Freiheit: Welche Wahl- und Handlungsmöglichkeiten bleiben?
+- Stabilität: Welche Folgen entstehen kurz- und langfristig?
+- Nachhaltigkeit: Welche ökologischen und sozialen Folgekosten entstehen?
+
+Unterscheide positive Aussagen („was geschieht?“) von normativen Aussagen („was soll geschehen?“). Eine Kennzahl wie das BIP misst nicht allein Lebensqualität oder Verteilung.
+
+## 9. Abiturtraining: Mindestlohn und Beschäftigung
+
+**Fiktives Material:** Nach einer Erhöhung des Mindestlohns steigen die Stundenlöhne im unteren Einkommensbereich. In einer regionalen Stichprobe bleibt die Beschäftigung zunächst nahezu konstant; zugleich berichten einzelne Betriebe von höheren Personalkosten.
+
+1. Beschreibe die Informationen und trenne Beobachtung von Bewertung. (3 P)
+2. Erkläre mit einem geeigneten Arbeitsmarktmodell mögliche Wirkungen eines Mindestlohns. (5 P)
+3. Nenne mindestens drei Faktoren, die erklären können, weshalb die Beschäftigungswirkung unterschiedlich ausfällt. (4 P)
+4. Beurteile die Aussagekraft der regionalen Stichprobe. (3 P)
+5. Entwickle ein kriteriengeleitetes Urteil zur Maßnahme und berücksichtige Zielkonflikte. (6 P)
+
+## 10. Datenkompetenz in WiPo
+
+Bei Statistiken prüfen:
+- Wer hat die Daten erhoben und mit welchem Interesse?
+- Welche Grundgesamtheit und Stichprobe liegen vor?
+- Wie wurden Begriffe operationalisiert?
+- Welche Bezugsgröße und welcher Zeitraum werden verwendet?
+- Sind Achsen abgeschnitten oder Kategorien zusammengefasst?
+- Belegt die Statistik tatsächlich die behauptete Ursache oder nur einen Zusammenhang?

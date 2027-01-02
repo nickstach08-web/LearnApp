@@ -339,3 +339,55 @@ Eine negative Rückkopplung wirkt der ursprünglichen Abweichung entgegen. In ei
 4. Nenne zwei Verbesserungen des Versuchsdesigns. (4 Punkte)
 
 **Niveauorientierung:** [gA] Signalübertragung und Versuchsaufbau erklären; [eA] Daten kritisch auswerten, Modellgrenzen reflektieren und alternative Einflussfaktoren berücksichtigen.
+
+
+## 10. Synaptische Plastizität und Lernen
+
+**Synaptische Plastizität** bezeichnet eine erfahrungsabhängige Veränderung der Wirksamkeit von Synapsen. Sie kann kurzfristig oder langfristig sein.
+
+**Langzeitpotenzierung (LTP)** ist eine länger anhaltende Verstärkung der synaptischen Übertragung. In einem vereinfachten Modell glutamaterger Synapsen:
+1. Eine starke bzw. wiederholte Aktivierung führt zur Depolarisation der postsynaptischen Membran.
+2. Dadurch kann der Mg²⁺-Block von NMDA-Rezeptoren gelöst werden.
+3. Ca²⁺ strömt in die postsynaptische Zelle.
+4. Intrazelluläre Signalketten fördern unter anderem den Einbau zusätzlicher AMPA-Rezeptoren.
+5. Die gleiche präsynaptische Aktivität kann danach eine stärkere postsynaptische Antwort auslösen.
+
+LTP ist ein wichtiges Modell für zelluläre Lernprozesse. Sie ist nicht mit einer vollständigen Erklärung von Lernen oder Gedächtnis gleichzusetzen.
+
+### Experimentelle Auswertung
+
+| Messung | Vor hochfrequenter Reizung | Danach |
+|---|---:|---:|
+| mittlere postsynaptische Antwort (mV) | 2,1 | 4,0 |
+| Kontrollsynapse (mV) | 2,0 | 2,1 |
+
+1. Beschreibe die Unterschiede zwischen untersuchter und Kontrollsynapse. (3 P)
+2. Erkläre, weshalb die Kontrollsynapse wichtig ist. (3 P)
+3. Formuliere eine begründete Aussage zur LTP-Hypothese. Nenne eine Grenze der Daten. (4 P)
+
+## 11. Informationsverarbeitung und Sinnesphysiologie
+
+Reizaufnahme, Transduktion, Codierung und Verarbeitung sind getrennte Schritte:
+- **Reizaufnahme:** Ein adäquater Reiz wirkt auf einen Rezeptor.
+- **Transduktion:** Der Reiz wird in eine Änderung des Membranpotenzials übersetzt.
+- **Codierung:** Reizstärke wird häufig über Frequenz und Muster von Aktionspotenzialen abgebildet.
+- **Verarbeitung:** Verschaltungen im Nervensystem vergleichen, filtern und integrieren Signale.
+
+Bei Sinnesdaten ist zwischen Rezeptorpotenzial (graduell) und Aktionspotenzial (Alles-oder-nichts) zu unterscheiden.
+
+## 12. Abiturtraining: Neurobiologische Daten
+
+Ein Experiment vergleicht die Reizantwort eines Sinnesrezeptors bei drei Reizstärken:
+
+| Reizstärke (rel. Einheiten) | Aktionspotenziale pro Sekunde |
+|---:|---:|
+| 1 | 5 |
+| 2 | 12 |
+| 3 | 21 |
+
+1. Beschreibe den Zusammenhang zwischen Reizstärke und Entladungsfrequenz. (3 P)
+2. Erkläre, weshalb die Amplitude einzelner Aktionspotenziale dabei nicht proportional zunimmt. (4 P)
+3. Nenne zwei Kontrollbedingungen für einen fairen Vergleich. (3 P)
+4. Beurteile, ob die Tabelle allein die Wahrnehmung eines Menschen vollständig erklärt. (3 P)
+
+**Methodenhinweis:** Bei biologischen Experimenten immer Stichprobengröße, Streuung, Kontrollbedingungen und Operationalisierung der Messgröße prüfen.

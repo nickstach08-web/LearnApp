@@ -99,3 +99,40 @@ Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthem
 
 - **[gA]** Kernaussagen sicher erschließen, bekannte Textsorten verfassen und relevante Belege verwenden. Nutze dieses Thema insbesondere für text types and analysis.
 - **[eA]** Stil, Perspektive und kulturellen Kontext differenziert analysieren, vergleichen und adressatengerecht argumentieren. Übertrage die Inhalte aus text types and analysis auf ungewohnte Materialien und begründe deine Entscheidungen.
+
+
+## 10. Evidence-based analysis: from feature to interpretation
+
+A strong analysis follows a chain:
+1. **Observation:** identify a precise feature in the material.
+2. **Evidence:** quote or refer to a specific detail.
+3. **Effect:** explain how it shapes tone, emphasis or the reader's response.
+4. **Purpose:** connect the effect to the writer's communicative intention and audience.
+5. **Evaluation:** consider whether the strategy is convincing and acknowledge limitations.
+
+Do not list stylistic devices without explaining their function. Distinguish the writer's claim from evidence and from your own evaluation.
+
+## 11. Abitur-style two-part task: analysis and writing
+
+**Fictional material:** A short online editorial argues that schools should offer one project-based learning day each month. It uses a student anecdote, a survey of 120 volunteers and a comparison with two schools.
+
+### Part A – Analysis
+1. Summarise the editorial's central claim and line of argument. (4 marks)
+2. Analyse how the anecdote and survey are used to persuade the audience. (8 marks)
+3. Evaluate the reliability and representativeness of the evidence. (5 marks)
+
+### Part B – Writing
+4. Write a response for the school magazine. Present a clear position, engage with at least one counterargument and propose a realistic implementation. (13 marks)
+
+**Assessment focus:** accurate comprehension, evidence-based analysis, awareness of audience and register, coherent argument, idiomatic language and grammatical accuracy.
+
+## 12. Listening and viewing: transferable method
+
+For audio/video materials:
+- first listening/viewing: identify topic, situation, speakers and overall purpose;
+- second pass: record claims, examples, changes in tone and relevant details;
+- distinguish what is explicitly stated from what is inferred;
+- note sound, image, editing and camera choices only when they contribute to meaning;
+- evaluate reliability, perspective and omissions.
+
+When no recording is supplied, use this as a method checklist rather than pretending a listening task has been completed.

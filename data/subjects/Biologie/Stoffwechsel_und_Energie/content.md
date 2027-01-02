@@ -154,3 +154,51 @@ Bei steigender Temperatur nimmt die Teilchenbewegung zunächst zu, wodurch mehr 
 4. Bewerte zwei mögliche Fehlerquellen und erkläre, wie sie kontrolliert werden können. (6 Punkte)
 
 **Niveauorientierung:** [gA] Einflussfaktoren und Enzymwirkung erklären; [eA] Messdesign, Kontrollvariablen und Modellgrenzen beurteilen.
+
+
+## 10. Abiturtraining: Stoffwechsel als vernetztes System
+
+### Material A: Lichtabhängige Reaktion und Calvin-Zyklus
+
+Eine Pflanze wird bei gleichbleibender Temperatur unterschiedlich stark beleuchtet. Bei niedriger Lichtintensität steigt die Netto-Photosyntheserate mit zunehmender Beleuchtung deutlich. Bei hoher Lichtintensität flacht der Anstieg ab. Wird die CO₂-Konzentration erhöht, steigt die Rate im Bereich der Lichtsättigung erneut.
+
+1. Beschreibe den Verlauf der Photosyntheserate in Abhängigkeit von der Lichtintensität. (3 P)
+2. Erkläre die Lichtsättigung mithilfe limitierender Faktoren und der lichtabhängigen Reaktion. (5 P)
+3. Begründe, weshalb eine Erhöhung der CO₂-Konzentration bei hoher Lichtintensität noch eine Steigerung bewirken kann. (4 P)
+
+### Material B: Zellatmung
+
+| Bedingung | Sauerstoffverbrauch (rel. Einheiten/min) |
+|---|---:|
+| Kontrollansatz | 12 |
+| Hemmung der Atmungskette | 1 |
+| Zugabe eines zusätzlichen energiereichen Substrats | 16 |
+
+4. Werte die Messreihe aus und trenne Beobachtung und Deutung. (4 P)
+5. Erkläre, weshalb eine Hemmung der Atmungskette auch die ATP-Bildung durch oxidative Phosphorylierung stark reduziert. (5 P)
+6. Beurteile, welche zusätzlichen Messgrößen nötig wären, um die Wirkung des Hemmstoffs eindeutig zu charakterisieren. (4 P)
+
+**Erwartungshorizont:** Aussagen müssen Datenbezüge enthalten. Eine Korrelation allein beweist keine Ursache. Für eine belastbare Bewertung sind Wiederholungen, Kontrollansätze, konstante Temperatur und gleiche Probenmengen erforderlich.
+
+## 11. Experimentelles Arbeiten: Versuchsplanung und Auswertung
+
+Ein sauberer Versuchsplan enthält:
+- Fragestellung und begründete Hypothese,
+- unabhängige und abhängige Variable,
+- mindestens drei kontrollierte Einflussgrößen,
+- Kontrollansatz und Wiederholungen,
+- Messmethode mit Einheit und Zeitintervall,
+- erwartetes Ergebnis und mögliche Störgrößen.
+
+**Auswertung in der richtigen Reihenfolge:**
+1. Daten mit Größen, Einheiten und auffälligen Mustern beschreiben.
+2. Ergebnisse mit einem biologischen Mechanismus erklären.
+3. Unsicherheiten, Ausreißer und alternative Erklärungen benennen.
+4. Aussagekraft der Daten begrenzen: Was wird tatsächlich gezeigt, was nicht?
+
+## 12. Vernetzung von Stoffwechselwegen
+
+- Photosynthese liefert energiereiche organische Stoffe und Sauerstoff; Zellatmung setzt die darin gespeicherte chemische Energie kontrolliert frei.
+- ATP koppelt exergonische und endergonische Prozesse, ist aber kein langfristiger Energiespeicher.
+- NADH und NADPH sind unterschiedliche Elektronenüberträger mit unterschiedlichen Schwerpunkten: NADPH vor allem in aufbauenden Prozessen, NADH vor allem im Energiestoffwechsel.
+- Stoff- und Energiefluss nicht verwechseln: Atome werden in Stoffkreisläufen umgeordnet; Energie wird umgewandelt und letztlich als Wärme abgegeben.

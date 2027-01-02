@@ -168,3 +168,46 @@ Modelle sind Deutungswerkzeuge, keine vollständigen Abbilder jeder Gesprächssi
 **Erwartungshorizont:** Die Zusammenfassung nennt Erprobung und Evaluation als Kompromiss. Die Analyse erkennt eine Kombination aus Gegenargument-Konzession („Natürlich …“) und anschließender Forderung, wertende Ausdrücke („ernsthaft“) sowie einen konkreten Lösungsvorschlag. Beim Kommunikationsmodell sind verschiedene Beziehungs- und Appell-Deutungen zu begründen. Die Stellungnahme entwickelt eine klare These, stützt sie mit Gründen und Beispielen, behandelt einen Gegenstandpunkt fair und schließt mit einem abgewogenen Urteil.
 
 **Niveauorientierung:** [gA] Sprachliche Mittel und Argumentationsschritte erklären; [eA] alternative Deutungen, implizite Voraussetzungen und die Grenzen des Kommunikationsmodells kritisch beurteilen.
+
+
+## 12. Materialgestütztes Schreiben und Erörtern
+
+Beim materialgestützten Schreiben ist nicht die bloße Zusammenfassung mehrerer Materialien gefragt. Die Materialien liefern Belege und Perspektiven für eine eigenständige, adressaten- und aufgabenbezogene Argumentation.
+
+### Arbeitsprozess
+
+1. Schreibauftrag, Textsorte, Adressat und Kommunikationssituation markieren.
+2. Materialien nach Position, Aussage, Datenbasis und Interessen ordnen.
+3. Gemeinsamkeiten, Widersprüche und Leerstellen erkennen.
+4. Eine eigene Leitthese und eine nachvollziehbare Gliederung entwickeln.
+5. Belege korrekt und funktional einbauen; Materialangaben nicht verfälschen.
+6. Gegenargumente fair darstellen und gewichten.
+7. Schlussfolgerung aus der Argumentation ableiten.
+
+### Argumentationsabsatz
+
+- These: Welche Aussage wird vertreten?
+- Begründung: Warum ist sie plausibel?
+- Beleg: Welche Textstelle oder welches Material stützt sie?
+- Schluss: Was folgt daraus für die Leitfrage?
+
+## 13. Abiturtraining: materialgestützte Erörterung
+
+**Material A (fiktive Umfrage, n=500):** 62 % der Befragten wünschen sich mehr digitale Lernangebote; 28 % bevorzugen überwiegend gedruckte Materialien; 10 % sind unentschieden.
+
+**Material B (fiktiver Kommentar):** „Digitale Angebote können Lernwege flexibler machen. Ohne klare Auswahl und verlässliche Technik drohen jedoch Ablenkung und ungleiche Zugangsmöglichkeiten.“
+
+1. Fasse die Positionen und Daten der Materialien sachgerecht zusammen. (4 P)
+2. Untersuche, welche Aussagekraft die Umfrage besitzt und welche Informationen fehlen. (4 P)
+3. Erörtere, unter welchen Bedingungen digitale Lernangebote den Unterricht sinnvoll ergänzen. Nutze beide Materialien und entwickle eine eigene Gewichtung. (12 P)
+
+**Bewertung:** Aufgabenbezug, Materialintegration, nachvollziehbare Argumentationsstruktur, sprachliche Präzision und eigenständiges Urteil.
+
+## 14. Überarbeiten statt nur korrigieren
+
+Prüfe einen Text in getrennten Durchgängen:
+- Inhalt: Leitfrage beantwortet, keine unbelegten Behauptungen?
+- Aufbau: Absätze mit klarer Funktion, sinnvolle Übergänge?
+- Argumentation: Begründung und Beleg vorhanden, Gegenposition fair?
+- Sprache: präzise Verben, passende Fachbegriffe, angemessener Satzbau?
+- Form: Rechtschreibung, Zeichensetzung, Zitate und Quellenangaben?

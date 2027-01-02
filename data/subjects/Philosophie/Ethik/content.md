@@ -129,3 +129,28 @@ Eine Theorie ist nicht schon angewendet, wenn ihr Name genannt wird. Zeige, welc
 **Erwartungshorizont:** Die Lösung berücksichtigt Effizienz und Gleichbehandlung, aber auch Transparenz, Datenqualität und reale Benachteiligung. Kant verlangt, Betroffene als Zweck zu achten und sie nicht bloß einer undurchsichtigen Entscheidung auszusetzen. Jonas lenkt den Blick auf langfristige Abhängigkeit vom System. Ein tragfähiges Urteil kann menschliche Kontrolle, Einspruchsmöglichkeiten, regelmäßige Prüfung und nachvollziehbare Kriterien verlangen.
 
 **Niveauorientierung:** [gA] bekannte Theorien auf den Fall anwenden; [eA] konkurrierende Gerechtigkeitsmaßstäbe abwägen und Grenzen der Theorien reflektieren.
+
+
+## 8. Philosophisch argumentieren
+
+Eine philosophische Erörterung prüft nicht nur, welche Position plausibel klingt, sondern welche Gründe sie tragen.
+
+1. Problem und zentrale Begriffe klären.
+2. Eine präzise These formulieren.
+3. Argumente in Prämissen und Schlussfolgerung rekonstruieren.
+4. Voraussetzungen und mögliche Fehlschlüsse prüfen.
+5. Ein starkes Gegenargument entwickeln.
+6. Positionen anhand offengelegter Kriterien abwägen.
+7. Ein begründetes, gegebenenfalls eingeschränktes Urteil formulieren.
+
+**Begriffsarbeit:** Definiere zentrale Begriffe so, dass sie für die Fragestellung brauchbar sind. Vermeide Zirkelschlüsse, bei denen die These lediglich in anderen Worten wiederholt wird.
+
+## 9. Abiturtraining: Verantwortung und Freiheit
+
+**Gedankenexperiment:** Eine Stadt setzt ein algorithmisches System ein, das öffentliche Ressourcen nach prognostiziertem Bedarf verteilt. Das System arbeitet effizient, seine Kriterien sind für Betroffene jedoch schwer nachvollziehbar.
+
+1. Formuliere das philosophische Problem und kläre den Begriff Verantwortung. (3 P)
+2. Entwickle ein Argument für den Einsatz des Systems. (4 P)
+3. Rekonstruiere ein starkes Gegenargument aus einer autonomie- oder gerechtigkeitstheoretischen Perspektive. (5 P)
+4. Prüfe, ob Transparenz und menschliche Kontrolle das Problem lösen. (5 P)
+5. Formuliere ein abgewogenes Urteil mit klaren Kriterien. (5 P)

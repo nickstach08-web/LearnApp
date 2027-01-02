@@ -146,3 +146,44 @@ Die Einheit hängt von der stöchiometrischen Reaktionsgleichung und der verwend
 **Kontrollergebnisse:** Kc = 0,40²/(0,20 · 0,60³) ≈ 3,70 L²/mol² (bei Konzentrationen in mol/L). Höherer Druck begünstigt die Produktseite mit weniger Gasteilchen; höhere Temperatur verschiebt bei exothermer Hinreaktion nach links; zusätzliche H₂-Zugabe verschiebt zunächst nach rechts. Ein Katalysator beschleunigt Hin- und Rückreaktion.
 
 **Niveauorientierung:** [gA] MWG und Prinzip von Le Chatelier anwenden; [eA] kinetische und thermodynamische Aussagen unterscheiden und Modellannahmen erläutern.
+
+
+## 10. Diagramme fachlich lesen
+
+Bei einem Konzentrations-Zeit-Diagramm ist ein Plateau nicht gleichbedeutend mit Stillstand: Im dynamischen Gleichgewicht laufen Hin- und Rückreaktion weiter, aber gleich schnell. Bei einem Energieprofil sind zwei Größen getrennt zu betrachten:
+- **Reaktionsenthalpie ΔH:** Energiedifferenz zwischen Produkten und Edukten.
+- **Aktivierungsenergie EA:** Energiebarriere des Reaktionswegs.
+
+Ein Katalysator verändert den Reaktionsweg und senkt die Barriere für Hin- und Rückreaktion. Er ändert weder ΔH noch die Gleichgewichtskonstante.
+
+## 11. Abiturtraining: Messdaten und Modellbewertung
+
+Für eine Reaktion A → Produkte wird bei drei Temperaturen die Anfangsgeschwindigkeit gemessen:
+
+| Temperatur (°C) | Anfangsgeschwindigkeit (mmol/L·min) |
+|---:|---:|
+| 20 | 1,8 |
+| 30 | 3,1 |
+| 40 | 5,2 |
+
+1. Beschreibe den Trend mit konkreten Zahlen. (3 P)
+2. Erkläre den Trend mithilfe des Teilchenmodells und der Aktivierungsenergie. (4 P)
+3. Begründe, weshalb diese drei Messpunkte allein kein vollständiges Geschwindigkeitsgesetz liefern. (3 P)
+4. Plane eine Messreihe, mit der die Reaktionsordnung bezüglich A untersucht werden kann. (5 P)
+
+### Gleichgewichtsauswertung
+
+Für A + B ⇌ C gilt im Gleichgewicht: c(A)=0,20 mol/L, c(B)=0,40 mol/L und c(C)=0,32 mol/L.
+
+5. Stelle Kc auf und berechne den Wert. (4 P)
+6. Erkläre die unmittelbare Reaktion auf die Zugabe von A und unterscheide diese von der Änderung der Gleichgewichtskonstante. (4 P)
+
+**Kontrollwert:** Kc = 0,32/(0,20 · 0,40) = 4,0 L/mol bei der üblichen Konzentrationsschreibweise.
+
+## 12. Labor- und Modellkompetenz
+
+- Beobachtung und Deutung getrennt protokollieren.
+- Messgeräte, Kalibrierung, Blindwert und Messunsicherheit berücksichtigen.
+- Reaktionsgleichungen vor stöchiometrischen Rechnungen ausgleichen.
+- Bei Diagrammen Achsen, Einheiten, Skalierung, Messpunkte und Ausgleichskurve prüfen.
+- Ein Modell ist nur innerhalb seiner Annahmen gültig; eine gute Anpassung an wenige Daten beweist nicht, dass der Mechanismus eindeutig ist.

@@ -111,3 +111,28 @@ Prüfe:
 4. Begründe, wie Erholung und individuelle Unterschiede berücksichtigt werden. (6 Punkte)
 
 **Niveauorientierung:** [gA] Trainingsprinzipien und Belastungsnormative beschreiben; [eA] einen Plan anhand von Zielen, Lernprogression und Nebenbedingungen begründet optimieren.
+
+
+## 8. Trainingsplanung: Belastung, Anpassung und Evaluation
+
+Ein Trainingsplan muss Ziel, Ausgangslage, Belastungssteuerung und Erfolgskriterien verbinden.
+
+- **Belastungsnormative:** Intensität, Dauer, Umfang, Dichte und Häufigkeit.
+- **Progression:** Belastungen werden schrittweise und passend zum Leistungsstand angepasst.
+- **Regeneration:** Anpassungsprozesse benötigen Erholung; mehr Belastung ist nicht automatisch besser.
+- **Individualisierung:** Alter, Erfahrung, Gesundheit, Tagesform und Trainingsziel beeinflussen die Planung.
+- **Evaluation:** Vorher festgelegte Kriterien und vergleichbare Messbedingungen verwenden.
+
+Eine einzelne Messung beweist keine Trainingsanpassung. Messfehler, Tagesform und ungewohnte Tests können Ergebnisse beeinflussen.
+
+## 9. Abiturtraining: Trainingsplan beurteilen
+
+**Fiktives Fallbeispiel:** Eine Schul-AG plant über sechs Wochen ein Ausdauertraining. Die Gruppe trainiert zweimal wöchentlich. Zu Beginn und am Ende wird ein standardisierter Ausdauertest durchgeführt.
+
+1. Formuliere ein messbares Trainingsziel. (2 P)
+2. Begründe, welche Belastungsnormative im Plan dokumentiert werden müssen. (4 P)
+3. Erkläre das Verhältnis von Belastung und Regeneration. (4 P)
+4. Beurteile, welche Aussage ein Vorher-Nachher-Vergleich erlaubt und welche Störfaktoren bleiben. (5 P)
+5. Schlage eine sinnvolle Anpassung für unterschiedliche Leistungsstände vor, ohne eine Einheitsbelastung zu unterstellen. (4 P)
+
+**Transfer:** Verknüpfe Trainingslehre mit einer konkreten Bewegungsanalyse oder einer praktischen Übung aus dem eigenen Kurs. Eine Textaufgabe ersetzt keine praktische Leistung.

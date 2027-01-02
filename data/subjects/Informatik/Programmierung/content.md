@@ -68,3 +68,45 @@ Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthem
 
 - **[gA]** Begriffe, Datenstrukturen und bekannte Algorithmen erklären und anwenden. Nutze dieses Thema insbesondere für programmierung.
 - **[eA]** Abstraktionen begründen, Komplexität analysieren, Modelle vergleichen und Sicherheits- bzw. Systemgrenzen beurteilen. Übertrage die Inhalte aus programmierung auf ungewohnte Materialien und begründe deine Entscheidungen.
+
+
+## 8. Projektzyklus: von der Problemstellung zum getesteten Programm
+
+Ein Informatikprojekt wird nicht mit dem Schreiben von Code begonnen. Ein nachvollziehbarer Zyklus umfasst:
+
+1. **Problem analysieren:** Auftrag, Nutzergruppen, Randbedingungen und Begriffe klären.
+2. **Anforderungen formulieren:** funktionale Anforderungen (was das System tun soll) und nicht-funktionale Anforderungen (z. B. Bedienbarkeit, Zuverlässigkeit) trennen.
+3. **Modellieren:** Daten, Zustände, Abläufe und Schnittstellen darstellen.
+4. **Entwerfen:** Teilprobleme zerlegen, Algorithmen auswählen und Datenstrukturen begründen.
+5. **Implementieren:** schrittweise entwickeln und Änderungen nachvollziehbar halten.
+6. **Testen:** Normalfälle, Grenzfälle und ungültige Eingaben prüfen.
+7. **Bewerten:** Anforderungen gegen Testergebnisse prüfen; Grenzen und mögliche Verbesserungen benennen.
+8. **Dokumentieren:** Entscheidungen, Schnittstellen und bekannte Einschränkungen festhalten.
+
+### Testfallklassen
+
+- Normalfall: gültige Eingabe im typischen Bereich.
+- Grenzfall: kleinster/größter erlaubter Wert, leere Liste, ein Element.
+- Fehlerfall: falscher Typ, fehlender Wert, ungültiges Format.
+- Regression: bereits behobene Fehler bleiben behoben.
+
+## 9. Abiturtraining: Entwurf und Test
+
+Eine Schule möchte eine Anwendung, die Kursanmeldungen verwaltet. Eine Person darf sich nur anmelden, wenn der Kurs noch freie Plätze hat und sie nicht bereits eingetragen ist.
+
+1. Formuliere drei funktionale und zwei nicht-funktionale Anforderungen. (4 P)
+2. Entwickle eine geeignete Datenstruktur für Kurse und Teilnehmende. Begründe sie. (4 P)
+3. Beschreibe einen Algorithmus für die Anmeldung in präzisen Schritten oder Pseudocode. (5 P)
+4. Nenne vier Testfälle, darunter einen Grenz- und einen Fehlerfall. (4 P)
+5. Beurteile eine mögliche Schwäche deiner Lösung hinsichtlich gleichzeitiger Anmeldungen. (3 P)
+
+## 10. Algorithmische Qualität
+
+Laufzeit nicht nur mit „schnell“ oder „langsam“ beschreiben:
+- O(1): unabhängig von der Eingabegröße (z. B. direkter Array-Zugriff).
+- O(log n): logarithmisch, z. B. binäre Suche in sortierten Daten.
+- O(n): linear, z. B. vollständige Suche.
+- O(n log n): typische effiziente Vergleichssortierung.
+- O(n²): verschachtelte Vergleiche über alle Paare.
+
+Bei der Bewertung zusätzlich Speicherbedarf, Vorverarbeitung, Eingabestruktur und Korrektheit beachten. Ein asymptotischer Vergleich sagt nicht automatisch aus, welcher Algorithmus bei sehr kleinen Datenmengen schneller ist.

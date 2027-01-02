@@ -66,3 +66,43 @@ Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthem
 
 - **[gA]** Quellen einordnen, zentrale Entwicklungen erklären und Ursachen/Folgen unterscheiden. Nutze dieses Thema insbesondere für kalter krieg und deutsche teilung.
 - **[eA]** Quellenperspektiven vergleichen, Kontinuität und Wandel verknüpfen und ein differenziertes historisches Urteil entwickeln. Übertrage die Inhalte aus kalter krieg und deutsche teilung auf ungewohnte Materialien und begründe deine Entscheidungen.
+
+
+## 8. Quellenanalyse: ein belastbares Verfahren
+
+Eine historische Quelle ist eine zeitgenössische Überlieferung. Sie ist nicht mit einer späteren Darstellung (Sekundärliteratur) gleichzusetzen.
+
+### Schrittfolge
+
+1. **Einordnung:** Quellengattung, Autor/Urheber, Datum, Ort, Adressaten und Anlass.
+2. **Inhaltsanalyse:** zentrale Aussagen, Argumentationsgang, Begriffe und erkennbare Interessen.
+3. **Kontextualisierung:** Was geschah vor und nach dem Entstehungszeitpunkt? Welche Bedingungen erklären die Quelle?
+4. **Perspektive und Intention:** Welche Position vertritt der Urheber? Was wird betont, verschwiegen oder vorausgesetzt?
+5. **Beurteilung:** Aussagewert und Grenzen anhand von Entstehungssituation, Adressaten und Überlieferung prüfen.
+6. **Historisches Urteil:** eine begründete Antwort auf die Leitfrage entwickeln und Gegenargumente einbeziehen.
+
+**Wichtig:** Eine Quelle ist nicht einfach „objektiv“ oder „subjektiv“. Auch interessengeleitete Quellen sind wertvoll, wenn ihre Perspektive methodisch berücksichtigt wird.
+
+## 9. Sachurteil und Werturteil
+
+- **Sachurteil:** beurteilt historische Handlungen und Entwicklungen aus dem damaligen Kontext und mit historischen Kriterien.
+- **Werturteil:** bewertet unter Bezug auf offengelegte Maßstäbe und heutige Wertvorstellungen.
+
+Ein gutes Urteil nennt Kriterien, wägt Argumente ab und begründet sein Ergebnis. Moralische Empörung ersetzt keine historische Erklärung.
+
+## 10. Abiturtraining: Kalter Krieg
+
+**Material (fiktiver, eigens für diese Übung verfasster Auszug):**
+
+„Unsere Regierung bezeichnet die neue Sicherheitsordnung als Schutz des Friedens. Die Nachbarstaaten sehen darin dagegen eine Ausweitung unseres Einflusses. Beide Seiten erklären ihre Maßnahmen als Reaktion auf die Schritte der anderen.“
+
+1. Ordne den Auszug als Quelle oder Darstellung ein und begründe deine Entscheidung. (2 P)
+2. Arbeite die zwei unterschiedlichen Perspektiven und die jeweilige Legitimationsstrategie heraus. (4 P)
+3. Erkläre den Zusammenhang mit dem Sicherheitsdilemma im Kalten Krieg. (5 P)
+4. Beurteile, welche zusätzlichen Quellen nötig wären, um die tatsächlichen Motive der beteiligten Regierungen zu untersuchen. (4 P)
+
+**Bewertungskriterien:** präzise Belege, Kontextwissen, Perspektivbewusstsein, Unterscheidung zwischen Aussage und Schlussfolgerung sowie ein abgewogenes Urteil.
+
+## 11. Materialtypen
+
+Bei Karikaturen zusätzlich prüfen: dargestellte Personen/Symbole, Übertreibung, Beschriftung, Bildkomposition und Pointe. Bei Statistiken: Quelle, Erhebungszeitraum, Grundgesamtheit, Bezugsgröße, Achsenskalierung und fehlende Daten. Bei Plakaten: Auftraggeber, Zielgruppe, Bild-Text-Verhältnis und propagandistische Mittel.

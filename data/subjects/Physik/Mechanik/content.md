@@ -159,3 +159,53 @@ Diese Skizze zeigt schematisch eine gleichmäßig zunehmende Geschwindigkeit.
 **Kontrollergebnisse:** a = F/m = 1,5 m/s²; v = v0 + at = 8,0 m/s; s = v0t + 0,5at² = 20 m; ΔEkin = 0,5m(v² − v0²) = 90 J; W = Fs = 90 J. Abweichungen können durch Reibung, Luftwiderstand oder Messunsicherheit entstehen.
 
 **Niveauorientierung:** [gA] Bewegungsgesetze und Energiebilanz anwenden; [eA] Modellannahmen, Kräftebild und Energieerhaltung verknüpfen und die Gültigkeit beurteilen.
+
+
+## 8. Graphen, Messdaten und Modellierung
+
+Für Bewegungen gilt:
+- Steigung im s(t)-Diagramm = Geschwindigkeit v(t).
+- Steigung im v(t)-Diagramm = Beschleunigung a(t).
+- Fläche unter v(t) = Ortsänderung Δs.
+- Fläche unter a(t) = Geschwindigkeitsänderung Δv.
+
+Bei gekrümmten Graphen ist die Momentangeschwindigkeit die Tangentensteigung. Eine mittlere Steigung über ein Intervall liefert dagegen nur die Durchschnittsgeschwindigkeit.
+
+### Iteratives Modell einer Fallbewegung
+
+Bei kleinen Zeitschritten Δt kann eine Bewegung näherungsweise schrittweise berechnet werden:
+- v(neu) = v(alt) + a(alt) · Δt
+- s(neu) = s(alt) + v(alt) · Δt
+
+Bei Luftwiderstand hängt a von der Geschwindigkeit ab. Die Beschleunigung ist dann nicht konstant. Das Modell muss mit Messdaten verglichen und die Schrittweite auf ihren Einfluss geprüft werden.
+
+## 9. Abiturtraining: Bremsvorgang
+
+Ein Fahrzeug fährt mit 20 m/s. Die Reaktionszeit beträgt 0,8 s. Während des Bremsens wirkt eine konstante Verzögerung von 5,0 m/s².
+
+1. Berechne den Reaktionsweg. (2 P)
+2. Berechne die Bremszeit. (2 P)
+3. Berechne den Bremsweg mit einer geeigneten Bewegungsformel. (3 P)
+4. Bestimme den Anhalteweg und erläutere, weshalb er bei doppelter Anfangsgeschwindigkeit nicht einfach doppelt so groß ist. (4 P)
+5. Nenne zwei Modellannahmen und bewerte ihre Realitätsnähe. (4 P)
+
+**Kontrollergebnisse:** Reaktionsweg 16 m; Bremszeit 4 s; Bremsweg 40 m; Anhalteweg 56 m. Bei gleicher konstanter Verzögerung wächst der Bremsweg quadratisch mit der Anfangsgeschwindigkeit.
+
+## 10. Impuls und Energie bei Stößen
+
+Ein Wagen der Masse 0,40 kg fährt mit 2,0 m/s auf einen ruhenden Wagen der Masse 0,60 kg. Beide verhaken sich nach dem Stoß.
+
+1. Bestimme die gemeinsame Geschwindigkeit nach dem Stoß. (3 P)
+2. Berechne die kinetische Energie vor und nach dem Stoß. (4 P)
+3. Erkläre, weshalb Impuls erhalten bleibt, obwohl kinetische Energie nicht erhalten bleibt. (4 P)
+
+**Kontrollergebnis:** v = (0,40·2,0)/(0,40+0,60) = 0,80 m/s. Vorher 0,80 J, nachher 0,32 J. Die Differenz wird unter anderem in innere Energie und Verformung umgewandelt.
+
+## 11. Fehleranalyse
+
+Bei Messwerten stets unterscheiden:
+- zufällige Streuung: beeinflusst Präzision und wird durch Wiederholungen sichtbar;
+- systematischer Fehler: verschiebt Messwerte in eine Richtung, z. B. falscher Nullpunkt;
+- Modellfehler: die angenommene Beschreibung passt nicht zur realen Situation, z. B. vernachlässigter Luftwiderstand.
+
+Eine sinnvolle Auswertung nennt Messunsicherheit, Einheiten, signifikante Stellen und die Grenzen der Schlussfolgerung.
