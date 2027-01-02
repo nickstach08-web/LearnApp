@@ -273,5 +273,60 @@
     ],
     "answer": "Proximale Ursachen erklären Mechanismen, ultimative Ursachen die evolutionsbiologische Funktion und Entstehung",
     "explanation": "Die proximale Frage lautet Wie?, die ultimative Frage Warum im evolutionsbiologischen Sinn?"
+  },
+  {
+    "question": "Welche Aussage beschreibt LTP am besten?",
+    "options": [
+      "Eine länger anhaltende Verstärkung synaptischer Übertragung",
+      "Ein vollständiger Ausfall aller postsynaptischen Rezeptoren",
+      "Eine kurzfristige Hemmung jeder Nervenzelle",
+      "Die Umwandlung von DNA in RNA"
+    ],
+    "answer": "Eine länger anhaltende Verstärkung synaptischer Übertragung",
+    "explanation": "LTP ist ein Modell synaptischer Plastizität und wird häufig mit Lernen und Gedächtnis in Verbindung gebracht."
+  },
+  {
+    "question": "Welche Rolle spielt Ca²⁺ im vereinfachten NMDA-Modell?",
+    "options": [
+      "Der Einstrom löst intrazelluläre Signalwege aus",
+      "Ca²⁺ blockiert dauerhaft alle AMPA-Rezeptoren",
+      "Ca²⁺ ersetzt die Neurotransmitter im synaptischen Spalt",
+      "Ca²⁺ verhindert jede Depolarisation"
+    ],
+    "answer": "Der Einstrom löst intrazelluläre Signalwege aus",
+    "explanation": "Der Ca²⁺-Einstrom über NMDA-Rezeptoren kann Signalwege aktivieren, die die synaptische Wirksamkeit verändern."
+  },
+  {
+    "question": "Was ist eine geeignete Kontrollbedingung?",
+    "options": [
+      "Eine vergleichbare Messung ohne das untersuchte Aktivierungsmuster",
+      "Eine zweite Messung mit allen Bedingungen gleichzeitig verändert",
+      "Nur die Messung mit dem stärksten Effekt",
+      "Eine Messung ohne Dokumentation der Bedingungen"
+    ],
+    "answer": "Eine vergleichbare Messung ohne das untersuchte Aktivierungsmuster",
+    "explanation": "Die Kontrollbedingung hilft, den Effekt der unabhängigen Variable zu beurteilen."
+  },
+  {
+    "question": "Welche Aussage ist eine korrekte Beobachtung statt einer Deutung?",
+    "options": [
+      "Die gemessene Antwort der Versuchsgruppe liegt am Ende höher als zu Beginn",
+      "Das Tier hat deshalb sicher besser gelernt",
+      "Der NMDA-Rezeptor ist definitiv die einzige Ursache",
+      "Die Versuchsgruppe ist biologisch überlegen"
+    ],
+    "answer": "Die gemessene Antwort der Versuchsgruppe liegt am Ende höher als zu Beginn",
+    "explanation": "Die Messwertbeschreibung trennt Beobachtung von einer kausalen Interpretation."
+  },
+  {
+    "question": "Was bedeutet negative Rückkopplung?",
+    "options": [
+      "Die Reaktion wirkt der ursprünglichen Abweichung entgegen",
+      "Die Reaktion verstärkt immer die Abweichung",
+      "Der Sollwert wird zufällig neu festgelegt",
+      "Ein Regelkreis besitzt keinen Effektor"
+    ],
+    "answer": "Die Reaktion wirkt der ursprünglichen Abweichung entgegen",
+    "explanation": "Negative Rückkopplung stabilisiert Regelgrößen, indem sie Abweichungen entgegenwirkt."
   }
 ]
