@@ -115,3 +115,47 @@ Fallzeit aus der Höhe h: \( t = \sqrt{\frac{2h}{g}} \), Wurfweite \( x_W = v_0 
 - Schiefe Ebene mit Winkel α: Hangabtriebskraft \( F_H = m g \sin \alpha \), Normalkraft \( F_N = m g \cos \alpha \).
 - Beschleunigung mit Gleitreibung: \( a = g (\sin \alpha - \mu \cos \alpha) \)
 - Trägheitskräfte wie die Zentrifugalkraft treten nur im beschleunigten Bezugssystem auf.
+## 9. Textschemata: Freikörperbild und Bewegungsdiagramme
+
+Ein **Freikörperbild** zeigt nur die Kräfte, die auf den ausgewählten Körper wirken. Wechselwirkungskräfte auf andere Körper gehören nicht in dasselbe Diagramm.
+
+                F_Zug  --->
+          +----------------+
+          |     Kiste      |
+          +----------------+
+             ^ F_N
+             |
+          ========= Boden
+             |
+             v F_G
+
+Auf einer waagerechten Fläche ohne vertikale Beschleunigung gleichen sich Normalkraft und Gewichtskraft aus. Horizontal bestimmt die resultierende Kraft die Beschleunigung. Reibung ist zusätzlich einzuzeichnen, wenn sie im Modell berücksichtigt wird.
+
+### Bewegungsdiagramme
+
+- Im s-t-Diagramm entspricht die Steigung der Geschwindigkeit.
+- Im v-t-Diagramm entspricht die Steigung der Beschleunigung.
+- Die Fläche unter einem v-t-Graphen entspricht der Ortsänderung.
+- Eine waagerechte Linie im v-t-Diagramm bedeutet konstante Geschwindigkeit, nicht Stillstand (außer v = 0).
+
+    v
+    |       /
+    |      /
+    |_____/
+    +------------ t
+
+Diese Skizze zeigt schematisch eine gleichmäßig zunehmende Geschwindigkeit.
+
+## 10. Abiturtraining: Bewegung und Energie
+
+**Material:** Ein Wagen der Masse 3,0 kg bewegt sich auf einer horizontalen Bahn. Seine Anfangsgeschwindigkeit beträgt 2,0 m/s. Eine konstante horizontale Kraft von 4,5 N wirkt 4,0 s lang. Reibung wird im Modell vernachlässigt.
+
+1. Berechne die Beschleunigung und die Geschwindigkeit nach 4,0 s. (5 Punkte)
+2. Bestimme die in dieser Zeit zurückgelegte Strecke. (5 Punkte)
+3. Berechne die Änderung der kinetischen Energie. (5 Punkte)
+4. Vergleiche die Änderung der kinetischen Energie mit der verrichteten Arbeit und erkläre die Übereinstimmung. (5 Punkte)
+5. Nenne zwei Gründe, weshalb ein realer Versuch vom Modell abweichen könnte. (4 Punkte)
+
+**Kontrollergebnisse:** a = F/m = 1,5 m/s²; v = v0 + at = 8,0 m/s; s = v0t + 0,5at² = 20 m; ΔEkin = 0,5m(v² − v0²) = 90 J; W = Fs = 90 J. Abweichungen können durch Reibung, Luftwiderstand oder Messunsicherheit entstehen.
+
+**Niveauorientierung:** [gA] Bewegungsgesetze und Energiebilanz anwenden; [eA] Modellannahmen, Kräftebild und Energieerhaltung verknüpfen und die Gültigkeit beurteilen.
