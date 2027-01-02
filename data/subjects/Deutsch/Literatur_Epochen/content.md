@@ -152,3 +152,41 @@ Lehrplanbezug: Literarische Epochen vom 18. Jahrhundert bis zur Gegenwart, Merkm
 - **Epik:** Erzähler (auktorial, personal, neutral), Erzählperspektive, Zeitgestaltung, Figurenkonzeption
 - **Lyrik:** lyrisches Ich, Bildlichkeit, Metrik, Reim, rhetorische Figuren
 - **Dramatik:** Exposition, erregendes Moment, Höhepunkt, Peripetie, Katastrophe / offenes Ende; offenes vs. geschlossenes Drama; episches Theater
+## 11. Literatur nach 1945 und Gegenwart: Vertiefung
+
+Die Literatur nach 1945 ist keine einheitliche Epoche. Unterschiedliche politische Systeme, Generationserfahrungen, ästhetische Programme und gesellschaftliche Debatten prägen die Texte.
+
+- **Trümmer- und Kahlschlagliteratur:** kurze, reduzierte Sprache; Alltag nach Krieg und Zusammenbruch; Versuch eines sprachlichen und moralischen Neubeginns.
+- **Literatur der DDR:** Spannung zwischen antifaschistischem Anspruch, sozialistischer Staatsideologie, Zensur, Anpassung und kritischer Gegenöffentlichkeit. Werke können nicht auf ein einziges „DDR-Merkmal“ reduziert werden.
+- **BRD-Literatur der 1950er/60er Jahre:** Auseinandersetzung mit Verdrängung, Wohlstand, Schuld und gesellschaftlicher Restauration.
+- **Literatur der 1960er/70er Jahre:** politische Beteiligung, Protest, neue Erzählformen und feministische Perspektiven.
+- **Postmoderne und Gegenwart:** Intertextualität, Mehrstimmigkeit, Erinnerung, Migration, Identität, Medienwandel und globale Verflechtungen.
+
+**Wichtig:** Autor, Werk, Entstehungszeit und Veröffentlichungszeit können unterschiedlichen historischen Kontexten angehören. Eine Deutung darf den Text nicht auf die Biografie des Autors reduzieren.
+
+## 12. Epochenvergleich als Methode
+
+Vergleiche nicht nur Motive, sondern auch die literarische Form und das jeweilige Menschen- und Gesellschaftsbild.
+
+| Vergleichsdimension | Leitfrage |
+|---|---|
+| Menschenbild | Ist der Mensch frei, durch Herkunft geprägt, vernunftfähig oder entfremdet? |
+| Gesellschaft | Wird Ordnung bestätigt, reformiert oder kritisiert? |
+| Natur und Gefühl | Ideal, Gegenwelt, Bedrohung oder wissenschaftlicher Gegenstand? |
+| Sprache | Regelhaft, emotional, realistisch, fragmentiert oder experimentell? |
+| Gattung und Form | Geschlossen, offen, subjektiv, dokumentarisch oder mehrstimmig? |
+
+Ein Vergleich braucht eine gemeinsame Fragestellung. Zwei Texte nur nacheinander zusammenzufassen, ist noch kein Vergleich.
+
+## 13. Abiturtraining: Epochenvergleich
+
+**Aufgabe:** Vergleiche zwei im Unterricht behandelte Texte aus unterschiedlichen Epochen hinsichtlich ihres Menschenbildes und ihrer Darstellung gesellschaftlicher Erwartungen.
+
+1. Formuliere eine gemeinsame Vergleichsfrage. (3 Punkte)
+2. Untersuche an je zwei Textbelegen, wie die Hauptfigur gesellschaftliche Erwartungen erlebt. (8 Punkte)
+3. Vergleiche Erzähl- oder Dramengestaltung und erläutere, wie die Form die Aussage beeinflusst. (8 Punkte)
+4. Entwickle ein begründetes Fazit, das Gemeinsamkeiten und historische Unterschiede gewichtet. (6 Punkte)
+
+**Erwartungshorizont:** Die Lösung verwendet gemeinsame Vergleichskategorien, passende Belege und erklärt die Wirkung von Form und Sprache. Historischer Kontext wird als Erklärungshilfe genutzt, nicht als Ersatz für die Textanalyse.
+
+**Niveauorientierung:** [gA] Epochenmerkmale und Textbelege sicher zuordnen; [eA] epochentypische Erwartungen kritisch relativieren und Mehrdeutigkeit bzw. Brüche innerhalb einer Epoche herausarbeiten.
