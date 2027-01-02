@@ -64,3 +64,10 @@ Bindungsenergie pro Nukleon – Maximum bei Eisen/Nickel → Fusion leichter und
 - Zerfallsgesetz und Halbwertszeit
 - Massendefekt und freigesetzte Energie
 - Vergleich α-, β-, γ-Strahlung (Durchdringungsvermögen, Ionisation)
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Grundgesetze und Standardmodelle auswählen, Größen berechnen und Einheiten kontrollieren. Nutze dieses Thema insbesondere für atom und kernphysik.
+- **[eA]** Mehrere Modelle und Energie-/Feld-/Bewegungsansätze kombinieren, Annahmen prüfen und Messdaten kritisch interpretieren. Übertrage die Inhalte aus atom und kernphysik auf ungewohnte Materialien und begründe deine Entscheidungen.

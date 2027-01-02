@@ -55,3 +55,10 @@ Elemente bis Eisen entstehen durch Fusion, schwerere vor allem in Explosionen un
 r_S = \frac{2 G M}{c^2}
 \]
 Für die Sonnenmasse etwa 3 km.
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Grundgesetze und Standardmodelle auswählen, Größen berechnen und Einheiten kontrollieren. Nutze dieses Thema insbesondere für astrophysik.
+- **[eA]** Mehrere Modelle und Energie-/Feld-/Bewegungsansätze kombinieren, Annahmen prüfen und Messdaten kritisch interpretieren. Übertrage die Inhalte aus astrophysik auf ungewohnte Materialien und begründe deine Entscheidungen.

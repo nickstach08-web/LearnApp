@@ -112,3 +112,10 @@ n ist die Ladungsträgerdichte, d die Dicke in Richtung von B. Anwendung: Hall-S
 - Satellitenbahn, geostationäre Höhe, Fluchtgeschwindigkeit
 - Gravitations- und Coulombfeld vergleichen
 - Massenspektrometer oder Hall-Sonde erklären
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Grundgesetze und Standardmodelle auswählen, Größen berechnen und Einheiten kontrollieren. Nutze dieses Thema insbesondere für bewegungen in feldern.
+- **[eA]** Mehrere Modelle und Energie-/Feld-/Bewegungsansätze kombinieren, Annahmen prüfen und Messdaten kritisch interpretieren. Übertrage die Inhalte aus bewegungen in feldern auf ungewohnte Materialien und begründe deine Entscheidungen.
