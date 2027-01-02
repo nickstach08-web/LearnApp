@@ -137,3 +137,10 @@ Mitochondrien und Chloroplasten stammen von freilebenden Prokaryoten ab, die von
 **Aufgabe 3:** Eine Zelle wird in eine hypertone Lösung gelegt. Was passiert und warum?
 
 **Aufgabe 4:** Vergleiche Mitose und Meiose hinsichtlich Zweck, Chromosomenzahl und genetischer Identität der Tochterzellen.
+
+## Anforderungsniveau – Lernorientierung
+
+Die folgenden Hinweise sind eine redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung des einzelnen Themas.
+
+- **[gA]** Fachbegriffe, Prozesse und Zusammenhänge korrekt erklären sowie einfache Abbildungen und Daten auswerten. Nutze dieses Thema insbesondere für zelle und zellbiologie.
+- **[eA]** Molekulare, organismische und ökologische Ebenen verbinden, Experimente planen und alternative Erklärungen prüfen. Übertrage die Inhalte aus zelle und zellbiologie auf ungewohnte Materialien und begründe deine Entscheidungen.

@@ -85,3 +85,10 @@ Gasvolumen bei Normbedingungen: 1 mol ≈ 22,4 L
 **Aufgabe 3:** In der Reaktion \( \mathrm{N_2 + 3\,H_2 \rightarrow 2\,NH_3} \) werden 2 mol N₂ und 3 mol H₂ eingesetzt. Welches ist das begrenzende Edukt und wie viel NH₃ entsteht maximal?
 
 **Aufgabe 4:** Erkläre den Unterschied zwischen exothermer und endothermer Reaktion und zeichne qualitative Energieprofile.
+
+## Anforderungsniveau – Lernorientierung
+
+Die folgenden Hinweise sind eine redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung des einzelnen Themas.
+
+- **[gA]** Stoffeigenschaften, Reaktionsgleichungen, Grundmodelle und Standardberechnungen sicher anwenden. Nutze dieses Thema insbesondere für reaktionen und stoechiometrie.
+- **[eA]** Kinetik, Thermodynamik, Gleichgewicht und Teilchenmodell vernetzen; Versuchsdaten und Modellgrenzen beurteilen. Übertrage die Inhalte aus reaktionen und stoechiometrie auf ungewohnte Materialien und begründe deine Entscheidungen.

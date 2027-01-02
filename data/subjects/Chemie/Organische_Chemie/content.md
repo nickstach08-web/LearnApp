@@ -79,3 +79,10 @@ Recycling und Umweltaspekte.
 **Aufgabe 3:** Warum ist Benzol besonders stabil und geht eher Substitutions- als Additionsreaktionen ein?
 
 **Aufgabe 4:** Vergleiche Polymerisation und Polykondensation und gib je ein Beispiel.
+
+## Anforderungsniveau – Lernorientierung
+
+Die folgenden Hinweise sind eine redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung des einzelnen Themas.
+
+- **[gA]** Stoffeigenschaften, Reaktionsgleichungen, Grundmodelle und Standardberechnungen sicher anwenden. Nutze dieses Thema insbesondere für organische chemie.
+- **[eA]** Kinetik, Thermodynamik, Gleichgewicht und Teilchenmodell vernetzen; Versuchsdaten und Modellgrenzen beurteilen. Übertrage die Inhalte aus organische chemie auf ungewohnte Materialien und begründe deine Entscheidungen.

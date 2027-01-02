@@ -74,3 +74,10 @@ Polarität eines Moleküls hängt zusätzlich von der Geometrie ab (Dipolmoment)
 **Aufgabe 3:** Warum hat Wasser einen deutlich höheren Siedepunkt als H₂S?
 
 **Aufgabe 4:** Vergleiche Ionenbindung, Atombindung und Metallbindung hinsichtlich Bildungsweise und Eigenschaften.
+
+## Anforderungsniveau – Lernorientierung
+
+Die folgenden Hinweise sind eine redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung des einzelnen Themas.
+
+- **[gA]** Stoffeigenschaften, Reaktionsgleichungen, Grundmodelle und Standardberechnungen sicher anwenden. Nutze dieses Thema insbesondere für chemische bindung.
+- **[eA]** Kinetik, Thermodynamik, Gleichgewicht und Teilchenmodell vernetzen; Versuchsdaten und Modellgrenzen beurteilen. Übertrage die Inhalte aus chemische bindung auf ungewohnte Materialien und begründe deine Entscheidungen.
