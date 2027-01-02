@@ -1,22 +1,277 @@
 [
-  {"question": "Volkssouveränität bedeutet:", "options": ["alle Staatsgewalt geht vom Volke aus", "der König entscheidet allein", "nur Parteien haben Macht", "Gerichte regieren"], "answer": "alle Staatsgewalt geht vom Volke aus", "explanation": "Demokratisches Grundprinzip."},
-  {"question": "In einem parlamentarischen System hängt die Regierung ab vom:", "options": ["Vertrauen des Parlaments", "nur vom Präsidenten", "nur von den Gerichten", "der Zentralbank"], "answer": "Vertrauen des Parlaments", "explanation": "z. B. Deutschland."},
-  {"question": "Das Bundesverfassungsgericht ist vor allem:", "options": ["Hüter der Verfassung", "Gesetzgeber", "Regierung", "Zentralbank"], "answer": "Hüter der Verfassung", "explanation": "Kontrollinstanz."},
-  {"question": "Gewaltenteilung umfasst:", "options": ["Legislative, Exekutive, Judikative", "nur Legislative und Exekutive", "nur Parteien", "nur Bund und Länder"], "answer": "Legislative, Exekutive, Judikative", "explanation": "Klassische Teilung."},
-  {"question": "Deutschland ist ein:", "options": ["Bundesstaat", "Einheitsstaat ohne Länder", "reiner Staatenbund", "Präsidialsystem nach US-Vorbild"], "answer": "Bundesstaat", "explanation": "Bund und Länder."},
-  {"question": "Die Zweitstimme bei der Bundestagswahl ist vor allem entscheidend für:", "options": ["die proportionale Verteilung der Sitze", "nur die Direktmandate", "die Wahl des Bundespräsidenten", "die Zusammensetzung des Bundesrats"], "answer": "die proportionale Verteilung der Sitze", "explanation": "Verhältniswahlrecht."},
-  {"question": "Eine aktuelle Herausforderung für Demokratien ist:", "options": ["Desinformation und Polarisierung", "zu viel Gewaltenteilung", "zu wenige Wahlen", "das Fehlen von Parteien"], "answer": "Desinformation und Polarisierung", "explanation": "Weit diskutiertes Problem."},
-  {"question": "Der Politikzyklus beginnt typischerweise mit:", "options": ["der Wahrnehmung eines Problems", "der Evaluation", "der Implementation", "der Auflösung des Parlaments"], "answer": "der Wahrnehmung eines Problems", "explanation": "Agenda Setting folgt."},
-  {"question": "Wer wählt in Deutschland den Bundeskanzler?", "options": ["der Bundestag", "der Bundesrat", "das Volk direkt", "der Bundespräsident allein"], "answer": "der Bundestag", "explanation": "Auf Vorschlag des Bundespräsidenten."},
-  {"question": "Die Gewaltenteilung umfasst:", "options": ["Legislative, Exekutive, Judikative", "Bund, Länder, Gemeinden allein", "Parteien, Verbände, Medien", "König, Adel, Volk"], "answer": "Legislative, Exekutive, Judikative", "explanation": "Horizontale Teilung."},
-  {"question": "Der Bundesrat vertritt:", "options": ["die Länder", "die Parteien direkt", "die Gerichte", "die Gemeinden"], "answer": "die Länder", "explanation": "Mitwirkung an der Gesetzgebung."},
-  {"question": "Die Ewigkeitsklausel steht in:", "options": ["Art. 79 Abs. 3 GG", "Art. 1 BGB", "Art. 38 GG", "Art. 146 GG"], "answer": "Art. 79 Abs. 3 GG", "explanation": "Kernprinzipien sind unabänderlich."},
-  {"question": "Das Bundesverfassungsgericht sitzt in:", "options": ["Karlsruhe", "Berlin", "Bonn", "Leipzig"], "answer": "Karlsruhe", "explanation": "Hüter der Verfassung."},
-  {"question": "Die Sperrklausel bei Bundestagswahlen liegt bei:", "options": ["5 Prozent", "3 Prozent", "10 Prozent", "1 Prozent"], "answer": "5 Prozent", "explanation": "Mit Ausnahmen, etwa für Parteien nationaler Minderheiten."},
-  {"question": "Ein konstruktives Misstrauensvotum:", "options": ["wählt zugleich einen neuen Kanzler", "löst nur die Regierung auf", "wird vom Bundesrat beschlossen", "ist eine Volksabstimmung"], "answer": "wählt zugleich einen neuen Kanzler", "explanation": "Art. 67 GG."},
-  {"question": "Wahlgrundsätze nach Art. 38 GG sind:", "options": ["allgemein, unmittelbar, frei, gleich, geheim", "öffentlich und namentlich", "nach Vermögen gestuft", "nur für Parteimitglieder"], "answer": "allgemein, unmittelbar, frei, gleich, geheim", "explanation": "Bundestagswahl."},
-  {"question": "Pluralismus bedeutet:", "options": ["Vielfalt von Interessen und Meinungen im Wettbewerb", "eine einzige Staatspartei", "Verbot von Verbänden", "Herrschaft der Experten"], "answer": "Vielfalt von Interessen und Meinungen im Wettbewerb", "explanation": "Merkmal offener Demokratien."},
-  {"question": "Die EU-Institution, die direkt gewählt wird, ist:", "options": ["das Europäische Parlament", "die Europäische Kommission", "der Europäische Rat", "die Europäische Zentralbank"], "answer": "das Europäische Parlament", "explanation": "Wahl alle fünf Jahre."},
-  {"question": "Gesetze der EU schlägt in der Regel vor:", "options": ["die Europäische Kommission", "der Europäische Gerichtshof", "die EZB", "der Rechnungshof"], "answer": "die Europäische Kommission", "explanation": "Initiativrecht."},
-  {"question": "Die Richtlinienkompetenz hat:", "options": ["der Bundeskanzler", "der Bundespräsident", "der Bundestagspräsident", "jeder Minister allein"], "answer": "der Bundeskanzler", "explanation": "Art. 65 GG."}
+  {
+    "question": "Volkssouveränität bedeutet:",
+    "options": [
+      "alle Staatsgewalt geht vom Volke aus",
+      "der König entscheidet allein",
+      "nur Parteien haben Macht",
+      "Gerichte regieren"
+    ],
+    "answer": "alle Staatsgewalt geht vom Volke aus",
+    "explanation": "Demokratisches Grundprinzip."
+  },
+  {
+    "question": "In einem parlamentarischen System hängt die Regierung ab vom:",
+    "options": [
+      "Vertrauen des Parlaments",
+      "nur vom Präsidenten",
+      "nur von den Gerichten",
+      "der Zentralbank"
+    ],
+    "answer": "Vertrauen des Parlaments",
+    "explanation": "z. B. Deutschland."
+  },
+  {
+    "question": "Das Bundesverfassungsgericht ist vor allem:",
+    "options": [
+      "Hüter der Verfassung",
+      "Gesetzgeber",
+      "Regierung",
+      "Zentralbank"
+    ],
+    "answer": "Hüter der Verfassung",
+    "explanation": "Kontrollinstanz."
+  },
+  {
+    "question": "Gewaltenteilung umfasst:",
+    "options": [
+      "Legislative, Exekutive, Judikative",
+      "nur Legislative und Exekutive",
+      "nur Parteien",
+      "nur Bund und Länder"
+    ],
+    "answer": "Legislative, Exekutive, Judikative",
+    "explanation": "Klassische Teilung."
+  },
+  {
+    "question": "Deutschland ist ein:",
+    "options": [
+      "Bundesstaat",
+      "Einheitsstaat ohne Länder",
+      "reiner Staatenbund",
+      "Präsidialsystem nach US-Vorbild"
+    ],
+    "answer": "Bundesstaat",
+    "explanation": "Bund und Länder."
+  },
+  {
+    "question": "Die Zweitstimme bei der Bundestagswahl ist vor allem entscheidend für:",
+    "options": [
+      "die proportionale Verteilung der Sitze",
+      "nur die Direktmandate",
+      "die Wahl des Bundespräsidenten",
+      "die Zusammensetzung des Bundesrats"
+    ],
+    "answer": "die proportionale Verteilung der Sitze",
+    "explanation": "Verhältniswahlrecht."
+  },
+  {
+    "question": "Eine aktuelle Herausforderung für Demokratien ist:",
+    "options": [
+      "Desinformation und Polarisierung",
+      "zu viel Gewaltenteilung",
+      "zu wenige Wahlen",
+      "das Fehlen von Parteien"
+    ],
+    "answer": "Desinformation und Polarisierung",
+    "explanation": "Weit diskutiertes Problem."
+  },
+  {
+    "question": "Der Politikzyklus beginnt typischerweise mit:",
+    "options": [
+      "der Wahrnehmung eines Problems",
+      "der Evaluation",
+      "der Implementation",
+      "der Auflösung des Parlaments"
+    ],
+    "answer": "der Wahrnehmung eines Problems",
+    "explanation": "Agenda Setting folgt."
+  },
+  {
+    "question": "Wer wählt in Deutschland den Bundeskanzler?",
+    "options": [
+      "der Bundestag",
+      "der Bundesrat",
+      "das Volk direkt",
+      "der Bundespräsident allein"
+    ],
+    "answer": "der Bundestag",
+    "explanation": "Auf Vorschlag des Bundespräsidenten."
+  },
+  {
+    "question": "Die Gewaltenteilung umfasst:",
+    "options": [
+      "Legislative, Exekutive, Judikative",
+      "Bund, Länder, Gemeinden allein",
+      "Parteien, Verbände, Medien",
+      "König, Adel, Volk"
+    ],
+    "answer": "Legislative, Exekutive, Judikative",
+    "explanation": "Horizontale Teilung."
+  },
+  {
+    "question": "Der Bundesrat vertritt:",
+    "options": [
+      "die Länder",
+      "die Parteien direkt",
+      "die Gerichte",
+      "die Gemeinden"
+    ],
+    "answer": "die Länder",
+    "explanation": "Mitwirkung an der Gesetzgebung."
+  },
+  {
+    "question": "Die Ewigkeitsklausel steht in:",
+    "options": [
+      "Art. 79 Abs. 3 GG",
+      "Art. 1 BGB",
+      "Art. 38 GG",
+      "Art. 146 GG"
+    ],
+    "answer": "Art. 79 Abs. 3 GG",
+    "explanation": "Kernprinzipien sind unabänderlich."
+  },
+  {
+    "question": "Das Bundesverfassungsgericht sitzt in:",
+    "options": [
+      "Karlsruhe",
+      "Berlin",
+      "Bonn",
+      "Leipzig"
+    ],
+    "answer": "Karlsruhe",
+    "explanation": "Hüter der Verfassung."
+  },
+  {
+    "question": "Die Sperrklausel bei Bundestagswahlen liegt bei:",
+    "options": [
+      "5 Prozent",
+      "3 Prozent",
+      "10 Prozent",
+      "1 Prozent"
+    ],
+    "answer": "5 Prozent",
+    "explanation": "Mit Ausnahmen, etwa für Parteien nationaler Minderheiten."
+  },
+  {
+    "question": "Ein konstruktives Misstrauensvotum:",
+    "options": [
+      "wählt zugleich einen neuen Kanzler",
+      "löst nur die Regierung auf",
+      "wird vom Bundesrat beschlossen",
+      "ist eine Volksabstimmung"
+    ],
+    "answer": "wählt zugleich einen neuen Kanzler",
+    "explanation": "Art. 67 GG."
+  },
+  {
+    "question": "Wahlgrundsätze nach Art. 38 GG sind:",
+    "options": [
+      "allgemein, unmittelbar, frei, gleich, geheim",
+      "öffentlich und namentlich",
+      "nach Vermögen gestuft",
+      "nur für Parteimitglieder"
+    ],
+    "answer": "allgemein, unmittelbar, frei, gleich, geheim",
+    "explanation": "Bundestagswahl."
+  },
+  {
+    "question": "Pluralismus bedeutet:",
+    "options": [
+      "Vielfalt von Interessen und Meinungen im Wettbewerb",
+      "eine einzige Staatspartei",
+      "Verbot von Verbänden",
+      "Herrschaft der Experten"
+    ],
+    "answer": "Vielfalt von Interessen und Meinungen im Wettbewerb",
+    "explanation": "Merkmal offener Demokratien."
+  },
+  {
+    "question": "Die EU-Institution, die direkt gewählt wird, ist:",
+    "options": [
+      "das Europäische Parlament",
+      "die Europäische Kommission",
+      "der Europäische Rat",
+      "die Europäische Zentralbank"
+    ],
+    "answer": "das Europäische Parlament",
+    "explanation": "Wahl alle fünf Jahre."
+  },
+  {
+    "question": "Gesetze der EU schlägt in der Regel vor:",
+    "options": [
+      "die Europäische Kommission",
+      "der Europäische Gerichtshof",
+      "die EZB",
+      "der Rechnungshof"
+    ],
+    "answer": "die Europäische Kommission",
+    "explanation": "Initiativrecht."
+  },
+  {
+    "question": "Die Richtlinienkompetenz hat:",
+    "options": [
+      "der Bundeskanzler",
+      "der Bundespräsident",
+      "der Bundestagspräsident",
+      "jeder Minister allein"
+    ],
+    "answer": "der Bundeskanzler",
+    "explanation": "Art. 65 GG."
+  },
+  {
+    "question": "Welche Institution gibt vor allem die politischen Leitlinien der EU vor?",
+    "options": [
+      "Europäischer Rat",
+      "Europäisches Parlament",
+      "Gerichtshof der Europäischen Union",
+      "Europäische Zentralbank"
+    ],
+    "answer": "Europäischer Rat",
+    "explanation": "Der Europäische Rat legt die allgemeinen politischen Zielvorstellungen und Prioritäten fest; er ist grundsätzlich kein Gesetzgeber."
+  },
+  {
+    "question": "Welche Aussage zum Rat der Europäischen Union ist richtig?",
+    "options": [
+      "Dort treffen sich die Fachministerinnen und Fachminister der Mitgliedstaaten",
+      "Er wird direkt von allen EU-Bürgern gewählt",
+      "Er ist identisch mit dem Europarat",
+      "Er besteht aus den Richterinnen und Richtern des EuGH"
+    ],
+    "answer": "Dort treffen sich die Fachministerinnen und Fachminister der Mitgliedstaaten",
+    "explanation": "Der Rat der EU vertritt die Regierungen der Mitgliedstaaten auf Ministerebene."
+  },
+  {
+    "question": "Was verlangt das Subsidiaritätsprinzip?",
+    "options": [
+      "EU-Handeln in Bereichen geteilter Zuständigkeit nur, wenn die Ziele auf EU-Ebene besser erreichbar sind",
+      "Dass die EU alle nationalen Zuständigkeiten übernimmt",
+      "Dass jede Entscheidung einstimmig in allen Mitgliedstaaten getroffen wird",
+      "Dass nationale Parlamente keine Rolle mehr spielen"
+    ],
+    "answer": "EU-Handeln in Bereichen geteilter Zuständigkeit nur, wenn die Ziele auf EU-Ebene besser erreichbar sind",
+    "explanation": "Subsidiarität begrenzt EU-Handeln und begründet es dort, wo die Ziele auf Unionsebene besser erreicht werden."
+  },
+  {
+    "question": "Welche Theorie betont Macht und Sicherheit von Staaten?",
+    "options": [
+      "Realismus",
+      "Konstruktivismus",
+      "Liberal-institutionalismus",
+      "Funktionalismus"
+    ],
+    "answer": "Realismus",
+    "explanation": "Realistische Ansätze sehen Staaten in einem internationalen System ohne übergeordnete Weltregierung als sicherheits- und machtorientiert."
+  },
+  {
+    "question": "Welche Aussage beschreibt Globalisierung am treffendsten?",
+    "options": [
+      "Zunehmende grenzüberschreitende Verflechtung verschiedener Lebens- und Wirtschaftsbereiche",
+      "Vollständige Abschaffung aller Nationalstaaten",
+      "Ausschließlich die Zunahme von Warenexporten",
+      "Einheitliche Kultur und identische Lebensbedingungen weltweit"
+    ],
+    "answer": "Zunehmende grenzüberschreitende Verflechtung verschiedener Lebens- und Wirtschaftsbereiche",
+    "explanation": "Globalisierung umfasst wirtschaftliche, politische, soziale und kulturelle Verflechtungen."
+  }
 ]
