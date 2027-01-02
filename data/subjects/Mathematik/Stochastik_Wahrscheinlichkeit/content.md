@@ -175,3 +175,10 @@ Lösung: 3,5.
 
 **Aufgabe 3:** Zwei Würfe, Summe 7.
 Lösung: 6 von 36, also \( \frac{1}{6} \).
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Standardverfahren und bekannte Modelltypen sicher auswählen, sauber rechnen und Ergebnisse im Kontext deuten. Nutze dieses Thema insbesondere für stochastik wahrscheinlichkeit.
+- **[eA]** Mehrere Themen verknüpfen, Modellannahmen kritisch prüfen und Lösungswege oder Verallgemeinerungen begründen. Übertrage die Inhalte aus stochastik wahrscheinlichkeit auf ungewohnte Materialien und begründe deine Entscheidungen.

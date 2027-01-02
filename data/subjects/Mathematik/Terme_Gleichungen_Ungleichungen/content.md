@@ -276,3 +276,10 @@ Lösung: \( D = k^2-36 = 0 \), also \( k = \pm 6 \).
 
 **Aufgabe 3:** Löse \( e^{x}(x^2-4)=0 \).
 Lösung: \( e^x \) ist nie 0, also \( x=\pm 2 \).
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Standardverfahren und bekannte Modelltypen sicher auswählen, sauber rechnen und Ergebnisse im Kontext deuten. Nutze dieses Thema insbesondere für terme gleichungen ungleichungen.
+- **[eA]** Mehrere Themen verknüpfen, Modellannahmen kritisch prüfen und Lösungswege oder Verallgemeinerungen begründen. Übertrage die Inhalte aus terme gleichungen ungleichungen auf ungewohnte Materialien und begründe deine Entscheidungen.

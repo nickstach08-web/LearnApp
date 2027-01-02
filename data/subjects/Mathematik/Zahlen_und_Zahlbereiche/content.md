@@ -91,3 +91,10 @@ Lösung: 1060,90 €.
 
 **Aufgabe 3:** Berechne \( 1+2+\dots+100 \).
 Lösung: 5050.
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Standardverfahren und bekannte Modelltypen sicher auswählen, sauber rechnen und Ergebnisse im Kontext deuten. Nutze dieses Thema insbesondere für zahlen und zahlbereiche.
+- **[eA]** Mehrere Themen verknüpfen, Modellannahmen kritisch prüfen und Lösungswege oder Verallgemeinerungen begründen. Übertrage die Inhalte aus zahlen und zahlbereiche auf ungewohnte Materialien und begründe deine Entscheidungen.
