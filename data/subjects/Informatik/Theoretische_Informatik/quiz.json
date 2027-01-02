@@ -163,5 +163,60 @@
     ],
     "answer": "Ob P = NP gilt, ist offen",
     "explanation": "Bekannt ist P ⊆ NP; die Gleichheit ist nicht geklärt."
+  },
+  {
+    "question": "Which statement about a cryptographic hash is correct?",
+    "options": [
+      "It maps data to a fixed-length digest and is not decrypted like ciphertext",
+      "It always allows the original message to be recovered with a public key",
+      "It is identical to symmetric encryption",
+      "It guarantees a message is secret"
+    ],
+    "answer": "It maps data to a fixed-length digest and is not decrypted like ciphertext",
+    "explanation": "Hashing and encryption serve different purposes; a hash is not reversible decryption."
+  },
+  {
+    "question": "Which key is used to create a digital signature in a standard public-key scheme?",
+    "options": [
+      "The signer's private key",
+      "The recipient's public key",
+      "A shared public key",
+      "No key is used"
+    ],
+    "answer": "The signer's private key",
+    "explanation": "The corresponding public key is used to verify the signature."
+  },
+  {
+    "question": "What is a main purpose of a digital certificate?",
+    "options": [
+      "To bind a public key to an identity through a trusted issuer",
+      "To encrypt every file automatically",
+      "To replace all passwords",
+      "To prove that software has no vulnerabilities"
+    ],
+    "answer": "To bind a public key to an identity through a trusted issuer",
+    "explanation": "Certificates support trust in the identity associated with a public key."
+  },
+  {
+    "question": "Which order correctly describes increasing asymptotic growth for the listed functions?",
+    "options": [
+      "O(1), O(log n), O(n), O(n log n), O(n²), O(2ⁿ)",
+      "O(2ⁿ), O(n²), O(n), O(log n), O(1), O(n log n)",
+      "O(n), O(1), O(n²), O(log n), O(2ⁿ), O(n log n)",
+      "O(log n), O(2ⁿ), O(1), O(n), O(n²), O(n log n)"
+    ],
+    "answer": "O(1), O(log n), O(n), O(n log n), O(n²), O(2ⁿ)",
+    "explanation": "This is the standard asymptotic order for large n among the given classes."
+  },
+  {
+    "question": "Why is Caesar encryption only a teaching example?",
+    "options": [
+      "Its small key space and preserved language patterns make it easy to break",
+      "It requires too much computing power",
+      "It uses a public and private key pair",
+      "It is a cryptographic hash"
+    ],
+    "answer": "Its small key space and preserved language patterns make it easy to break",
+    "explanation": "A Caesar shift is not suitable for protecting real data."
   }
 ]
