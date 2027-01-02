@@ -138,6 +138,15 @@ test "interactive content has complete non-empty data" {
     provide { std.sys.Host } {
         for t in all_themes() {
             if t.incomplete { continue }
+            if t.cards.len() < 8 {
+                std.sys.Stdio.eprintln("LOW FLASHCARDS: ${t.subject}/${t.name} = ${t.cards.len()}")
+            }
+            if t.questions.len() < 8 {
+                std.sys.Stdio.eprintln("LOW QUIZ: ${t.subject}/${t.name} = ${t.questions.len()}")
+            }
+            if t.pairs.len() < 8 {
+                std.sys.Stdio.eprintln("LOW MATCHING: ${t.subject}/${t.name} = ${t.pairs.len()}")
+            }
             assert t.cards.len() >= 8
             assert t.questions.len() >= 8
             assert t.pairs.len() >= 8
