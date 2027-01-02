@@ -27,7 +27,7 @@ pub fn blocks(source: str) -> Vec<Block> {
             continue
         }
         if line.starts_with("```") { in_code = !in_code; continue }
-        if line.starts_with(":::diagram ") { add(mut out, .Diagram, line[10..line.len()]); continue }
+        if line.starts_with(":::diagram ") { add(mut out, .Diagram, line[11..line.len()]); continue }
         if line == ":::" { continue }
         if in_code { add(mut out, .Formula, raw.clone()); continue }
         if line == "\\[" || line.starts_with("\\begin{align") { in_formula = true; formula = ""; continue }

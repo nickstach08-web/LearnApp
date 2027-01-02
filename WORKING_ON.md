@@ -158,7 +158,7 @@ Themes cover the main epochs. Still needed:
 
 ## Cross-cutting / Technical / Exam readiness
 
-- [ ] Graphical diagrams: current renderer is text-only. Real vector/image diagrams still missing (high priority for Mathe, Physik, Bio, Chemie)
+- [~] Native offline vector-diagram support added to the renderer; first Biology figures cover neuron, action potential, chemical synapse and chloroplast. Expand with accurate diagrams for Mathematics, Physics and Chemistry, plus labelled axes and accessible text alternatives.
 - [ ] Full exam-length multi-part tasks across all core subjects that match current IQB pool style and operator lists
 - [ ] Mock packs exist for the 12 core subjects → quality-check against recent real papers and expand where thin
 - [ ] Run full `blood test` after content changes and verify runtime behaviour
@@ -182,7 +182,7 @@ These are project-quality tasks in addition to curriculum expansion. They apply 
 
 ## Priority order (suggested)
 
-1. Graphical diagram support (blocks many subjects)
+1. Expand and validate native vector diagrams across Mathematics, Physics and Chemistry
 2. Mathematik eA depth + realistic two-part exam tasks
 3. Biologie Stoffwechsel + Neurobiologie + experimental analysis
 4. Physik quantitative depth + practice for experiments and data interpretation

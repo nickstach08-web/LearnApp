@@ -172,3 +172,12 @@ test "practice tasks and quiz rounds work for many seeds" {
         assert s.order.len() == 10
     }
 }
+
+
+test "biology diagram markers become renderable diagram blocks" {
+    let b = blocks("Before\n:::diagram neuron\n:::\nAfter\n")
+    assert b.len() == 3
+    assert b[0].kind == .Text && b[0].text == "Before"
+    assert b[1].kind == .Diagram && b[1].text == "neuron"
+    assert b[2].kind == .Text && b[2].text == "After"
+}
