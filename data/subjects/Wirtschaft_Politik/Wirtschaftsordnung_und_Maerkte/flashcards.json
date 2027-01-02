@@ -1,10 +1,58 @@
 [
-  {"front": "Soziale Marktwirtschaft – Kern?", "back": "Marktwirtschaft + sozialer Ausgleich + Ordnungsrahmen (Wettbewerb, Sozialversicherung)."},
-  {"front": "Marktversagen – Beispiele?", "back": "Öffentliche Güter, externe Effekte, Naturmonopole, Informationsasymmetrien, Marktmacht."},
-  {"front": "Gleichgewichtspreis?", "back": "Preis, bei dem angebotene und nachgefragte Menge übereinstimmen."},
-  {"front": "Öffentliche Güter – Eigenschaften?", "back": "Nicht-Rivalität und Nicht-Ausschließbarkeit."},
-  {"front": "Funktionen des Geldes?", "back": "Tauschmittel, Recheneinheit, Wertaufbewahrungsmittel."},
-  {"front": "Inflation?", "back": "Anhaltender Anstieg des allgemeinen Preisniveaus."},
-  {"front": "Polypol vs. Monopol?", "back": "Polypol: viele Anbieter, Preisnehmer. Monopol: ein Anbieter, Preissetzungsspielraum."},
-  {"front": "Was steuert in der Marktwirtschaft die Allokation?", "back": "Vor allem Preise (Angebot und Nachfrage)."}
+  {
+    "front": "Soziale Marktwirtschaft – Kern?",
+    "back": "Marktwirtschaft + sozialer Ausgleich + Ordnungsrahmen (Wettbewerb, Sozialversicherung)."
+  },
+  {
+    "front": "Marktversagen – Beispiele?",
+    "back": "Öffentliche Güter, externe Effekte, Naturmonopole, Informationsasymmetrien, Marktmacht."
+  },
+  {
+    "front": "Gleichgewichtspreis?",
+    "back": "Preis, bei dem angebotene und nachgefragte Menge übereinstimmen."
+  },
+  {
+    "front": "Öffentliche Güter – Eigenschaften?",
+    "back": "Nicht-Rivalität und Nicht-Ausschließbarkeit."
+  },
+  {
+    "front": "Funktionen des Geldes?",
+    "back": "Tauschmittel, Recheneinheit, Wertaufbewahrungsmittel."
+  },
+  {
+    "front": "Inflation?",
+    "back": "Anhaltender Anstieg des allgemeinen Preisniveaus."
+  },
+  {
+    "front": "Polypol vs. Monopol?",
+    "back": "Polypol: viele Anbieter, Preisnehmer. Monopol: ein Anbieter, Preissetzungsspielraum."
+  },
+  {
+    "front": "Was steuert in der Marktwirtschaft die Allokation?",
+    "back": "Vor allem Preise (Angebot und Nachfrage)."
+  },
+  {
+    "front": "What is the insurance principle in social security?",
+    "back": "Benefits are tied to insured risks and usually to prior contributions; details differ between insurance branches."
+  },
+  {
+    "front": "What is the difference between provision and welfare?",
+    "back": "Provision is granted due to a particular public responsibility, while welfare is needs-based support subject to eligibility conditions."
+  },
+  {
+    "front": "What are the five main branches of German statutory social insurance?",
+    "back": "Health, long-term care, pension, unemployment and accident insurance."
+  },
+  {
+    "front": "What is the Gini coefficient?",
+    "back": "A measure of inequality in a distribution, often scaled from 0 (complete equality) to 1 (maximum concentration). It does not by itself determine fairness."
+  },
+  {
+    "front": "What is the difference between income and wealth?",
+    "back": "Income is a flow over a period; wealth is the accumulated value of assets minus liabilities at a point in time."
+  },
+  {
+    "front": "What does the subsidiarity principle mean in social policy?",
+    "back": "Support should strengthen personal and smaller-community responsibility, with higher-level institutions providing assistance where needed."
+  }
 ]
