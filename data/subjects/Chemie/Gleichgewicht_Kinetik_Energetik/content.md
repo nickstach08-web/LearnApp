@@ -93,3 +93,56 @@ Eine thermodynamisch mögliche Reaktion kann kinetisch gehemmt sein (große \(E_
 **Aufgabe 3:** Erkläre mit der Arrhenius-Gleichung, warum Temperaturerhöhung die Reaktionsgeschwindigkeit stark erhöht.
 
 **Aufgabe 4:** Wann kann eine endotherme Reaktion spontan ablaufen?
+## 7. Textdiagramme zu Energie und Gleichgewicht
+
+### Energieprofil einer exothermen Reaktion
+
+    Energie
+      ^
+      |             /       Aktivierungsenergie
+      |            /        <------------>
+      | Edukte ___/    \____
+      |                       \____ Produkte
+      |             Reaktionskoordinate --->
+
+Die Produkte liegen energetisch tiefer als die Edukte; ΔH ist negativ. Ein Katalysator senkt die Aktivierungsenergie, verändert aber nicht die Energiedifferenz zwischen Edukten und Produkten.
+
+### Dynamisches Gleichgewicht
+
+    Reaktionsgeschwindigkeit
+      ^
+      | Hinreaktion  ______
+      |                    ─────────
+      | Rückreaktion ____/
+      |____________________________> Zeit
+                     Gleichgewicht
+
+Im dynamischen Gleichgewicht sind die Geschwindigkeiten von Hin- und Rückreaktion gleich. Konzentrationen bleiben konstant, müssen aber nicht gleich groß sein.
+
+## 8. Rechnen mit dem Massenwirkungsgesetz
+
+Für aA + bB ⇌ cC + dD gilt:
+
+Kc = c(C)^c · c(D)^d / (c(A)^a · c(B)^b)
+
+Die Koeffizienten der ausgeglichenen Reaktionsgleichung werden zu Exponenten. Reine Feststoffe und reine Flüssigkeiten werden in der üblichen Schreibweise nicht in den Ausdruck aufgenommen.
+
+**Beispiel:** Für A + 2B ⇌ C seien im Gleichgewicht c(A)=0,20 mol/L, c(B)=0,30 mol/L und c(C)=0,40 mol/L. Dann:
+
+Kc = 0,40 / (0,20 · 0,30²) = 22,2 L/mol
+
+Die Einheit hängt von der stöchiometrischen Reaktionsgleichung und der verwendeten Konvention ab. In thermodynamisch exakter Behandlung werden dimensionslose Aktivitäten verwendet.
+
+## 9. Abiturtraining: Gleichgewicht und Energetik
+
+**Material:** In einem geschlossenen Reaktionsgefäß läuft N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g) exotherm ab. Im Gleichgewicht gelten beispielhaft c(N₂)=0,20 mol/L, c(H₂)=0,60 mol/L und c(NH₃)=0,40 mol/L.
+
+1. Formuliere den Ausdruck für Kc und berechne den Zahlenwert. (5 Punkte)
+2. Erkläre, wie eine Druckerhöhung das Gleichgewicht beeinflusst. Begründe mit der Anzahl gasförmiger Teilchen. (4 Punkte)
+3. Erkläre die Wirkung einer Temperaturerhöhung und einer Zugabe von Wasserstoff. (5 Punkte)
+4. Erläutere, weshalb ein Katalysator die Gleichgewichtslage nicht verändert. (4 Punkte)
+5. Unterscheide anhand von Aktivierungsenergie und ΔG, ob eine Reaktion schnell bzw. thermodynamisch begünstigt ist. (6 Punkte)
+
+**Kontrollergebnisse:** Kc = 0,40²/(0,20 · 0,60³) ≈ 3,70 (bei Konzentrationen in mol/L mit entsprechender Einheit nach Konvention). Höherer Druck begünstigt die Produktseite mit weniger Gasteilchen; höhere Temperatur verschiebt bei exothermer Hinreaktion nach links; zusätzliche H₂-Zugabe verschiebt zunächst nach rechts. Ein Katalysator beschleunigt Hin- und Rückreaktion.
+
+**Niveauorientierung:** [gA] MWG und Prinzip von Le Chatelier anwenden; [eA] kinetische und thermodynamische Aussagen unterscheiden und Modellannahmen erläutern.
