@@ -1,0 +1,66 @@
+[
+  {
+    "front": "Was ist ein Rechnernetz?",
+    "back": "Ein Verbund digitaler Geräte zum Datenaustausch und zur gemeinsamen Ressourcennutzung."
+  },
+  {
+    "front": "LAN vs. WAN?",
+    "back": "LAN ist ein lokales Netzwerk; WAN verbindet Netzwerke über große geografische Entfernungen."
+  },
+  {
+    "front": "Was ist das Client-Server-Modell?",
+    "back": "Ein Server stellt Dienste bereit; Clients fordern diese an."
+  },
+  {
+    "front": "Was ist Peer-to-Peer?",
+    "back": "Rechner kommunizieren direkt und können Dienste anfordern und bereitstellen."
+  },
+  {
+    "front": "Was macht ein Switch?",
+    "back": "Er verbindet Geräte im LAN und leitet Ethernet-Frames anhand von MAC-Adressen weiter."
+  },
+  {
+    "front": "Was macht ein Router?",
+    "back": "Er verbindet IP-Netze und leitet Pakete anhand von Routinginformationen weiter."
+  },
+  {
+    "front": "Wofür wird DNS verwendet?",
+    "back": "Es löst Domainnamen in IP-Adressen und andere DNS-Datensätze auf."
+  },
+  {
+    "front": "TCP vs. UDP?",
+    "back": "TCP ist verbindungsorientiert und zuverlässig/geordnet; UDP garantiert weder Zustellung noch Reihenfolge."
+  },
+  {
+    "front": "Wofür wird HTTPS verwendet?",
+    "back": "Für HTTP über TLS; schützt Vertraulichkeit und Integrität und ermöglicht Serverauthentifizierung."
+  },
+  {
+    "front": "Was ist eine IP-Adresse?",
+    "back": "Eine logische Adresse einer Netzwerkschnittstelle zur Kommunikation und Weiterleitung in IP-Netzen."
+  },
+  {
+    "front": "Was ist eine MAC-Adresse?",
+    "back": "Eine Adresse der Sicherungsschicht zur lokalen Zustellung in Ethernet/WLAN."
+  },
+  {
+    "front": "Was ist ein Port?",
+    "back": "Eine Nummer, die einen Kommunikationsendpunkt bzw. Dienst auf einem Gerät zuordnet."
+  },
+  {
+    "front": "Was bedeutet NAT?",
+    "back": "Network Address Translation; Umsetzung von IP-Adressen, häufig zwischen privaten und öffentlichen IPv4-Adressen."
+  },
+  {
+    "front": "Was ist Latenz?",
+    "back": "Die Verzögerung zwischen dem Senden und dem Empfang von Daten."
+  },
+  {
+    "front": "Internet vs. World Wide Web?",
+    "back": "Internet ist die Netzinfrastruktur; das Web ist ein Dienst, der darauf aufbaut."
+  },
+  {
+    "front": "Welche drei klassischen Schutzziele gibt es?",
+    "back": "Vertraulichkeit, Integrität und Verfügbarkeit."
+  }
+]
