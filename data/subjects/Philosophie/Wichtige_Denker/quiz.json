@@ -1,22 +1,332 @@
 [
-  {"question": "„Cogito, ergo sum“ ist der Leitsatz von:", "options": ["Descartes", "Kant", "Aristoteles", "Nietzsche"], "answer": "Descartes", "explanation": "Fundament nach dem methodischen Zweifel."},
-  {"question": "Das Höhlengleichnis stammt von:", "options": ["Platon", "Aristoteles", "Sokrates", "Locke"], "answer": "Platon", "explanation": "Veranschaulichung der Ideenlehre und des Aufstiegs zur Erkenntnis."},
-  {"question": "Die Mesotes-Lehre gehört zu:", "options": ["Aristoteles", "Kant", "Bentham", "Sartre"], "answer": "Aristoteles", "explanation": "Tugend als Mitte."},
-  {"question": "Kant ist vor allem bekannt für:", "options": ["den kategorischen Imperativ und die Transzendentalphilosophie", "den Utilitarismus", "den Willen zur Macht", "die tabula rasa"], "answer": "den kategorischen Imperativ und die Transzendentalphilosophie", "explanation": "Zentrale Beiträge."},
-  {"question": "„Existenz geht der Essenz voraus“ ist ein Satz von:", "options": ["Sartre", "Descartes", "Platon", "Mill"], "answer": "Sartre", "explanation": "Existenzphilosophie."},
-  {"question": "Die Banalität des Bösen ist ein Konzept von:", "options": ["Hannah Arendt", "Kant", "Nietzsche", "Hume"], "answer": "Hannah Arendt", "explanation": "Analyse im Kontext von Eichmann."},
-  {"question": "Nietzsche diagnostiziert den:", "options": ["Tod Gottes und den Nihilismus", "Sieg der Vernunft", "endgültigen Utilitarismus", "reinen Empirismus"], "answer": "Tod Gottes und den Nihilismus", "explanation": "Zentrale Diagnose."},
-  {"question": "Locke vertritt in der Erkenntnistheorie:", "options": ["Empirismus und tabula rasa", "angeborene Ideen", "den kategorischen Imperativ", "den Willen zur Macht"], "answer": "Empirismus und tabula rasa", "explanation": "Klassischer Empirismus."},
-  {"question": "Habermas ist verbunden mit der:", "options": ["Diskursethik", "reinen Pflichtethik", "Tugendethik der Antike", "Existenzphilosophie"], "answer": "Diskursethik", "explanation": "Kommunikative Vernunft."},
-  {"question": "Sokrates’ Haltung zum Wissen ist vor allem:", "options": ["Wissen des Nichtwissens", "Besitz absoluter Wahrheit", "reiner Skeptizismus ohne Methode", "Utilitarismus"], "answer": "Wissen des Nichtwissens", "explanation": "Ausgangspunkt der sokratischen Methode."},
-  {"question": "Wer schrieb die „Nikomachische Ethik“?", "options": ["Aristoteles", "Platon", "Epikur", "Seneca"], "answer": "Aristoteles", "explanation": "Lehre vom gelingenden Leben."},
-  {"question": "Wer war Platons Lehrer?", "options": ["Sokrates", "Aristoteles", "Thales", "Zenon"], "answer": "Sokrates", "explanation": "Sokrates hinterließ keine Schriften."},
-  {"question": "Wer machte den Satz „Der Mensch ist dem Menschen ein Wolf“ in der Staatstheorie bekannt?", "options": ["Thomas Hobbes", "Rousseau", "Locke", "Marx"], "answer": "Thomas Hobbes", "explanation": "Naturzustand als Krieg aller."},
-  {"question": "Wer schrieb die „Kritik der reinen Vernunft“?", "options": ["Kant", "Hegel", "Fichte", "Leibniz"], "answer": "Kant", "explanation": "1781."},
-  {"question": "Hegels Denken ist bekannt für:", "options": ["die Dialektik", "den methodischen Zweifel allein", "das Nützlichkeitsprinzip", "die Atomlehre"], "answer": "die Dialektik", "explanation": "Bewegung durch Widersprüche."},
-  {"question": "Karl Marx kritisiert besonders:", "options": ["die Entfremdung im Kapitalismus", "die Ideenlehre als Naturgesetz", "den Schleier des Nichtwissens", "die Falsifikation"], "answer": "die Entfremdung im Kapitalismus", "explanation": "Materialistische Geschichtsauffassung."},
-  {"question": "Wittgenstein befasst sich vor allem mit:", "options": ["Sprache und ihren Grenzen", "Astronomie", "Genetik", "Zunftrecht"], "answer": "Sprache und ihren Grenzen", "explanation": "„Sprachspiele“."},
-  {"question": "Epikur sieht das Ziel des Lebens in:", "options": ["Lust im Sinne von Seelenruhe und Schmerzfreiheit", "maximalem Reichtum", "politischer Macht", "blindem Gehorsam"], "answer": "Lust im Sinne von Seelenruhe und Schmerzfreiheit", "explanation": "Maßvolle Lebensführung."},
-  {"question": "Simone de Beauvoir schrieb:", "options": ["Das andere Geschlecht", "Das Kapital", "Leviathan", "Zarathustra"], "answer": "Das andere Geschlecht", "explanation": "Grundlagentext des Feminismus."},
-  {"question": "Popper schrieb auch:", "options": ["Die offene Gesellschaft und ihre Feinde", "Sein und Zeit", "Der Gesellschaftsvertrag", "Die Republik"], "answer": "Die offene Gesellschaft und ihre Feinde", "explanation": "Verteidigung liberaler Demokratie."}
+  {
+    "question": "„Cogito, ergo sum“ ist der Leitsatz von:",
+    "options": [
+      "Descartes",
+      "Kant",
+      "Aristoteles",
+      "Nietzsche"
+    ],
+    "answer": "Descartes",
+    "explanation": "Fundament nach dem methodischen Zweifel."
+  },
+  {
+    "question": "Das Höhlengleichnis stammt von:",
+    "options": [
+      "Platon",
+      "Aristoteles",
+      "Sokrates",
+      "Locke"
+    ],
+    "answer": "Platon",
+    "explanation": "Veranschaulichung der Ideenlehre und des Aufstiegs zur Erkenntnis."
+  },
+  {
+    "question": "Die Mesotes-Lehre gehört zu:",
+    "options": [
+      "Aristoteles",
+      "Kant",
+      "Bentham",
+      "Sartre"
+    ],
+    "answer": "Aristoteles",
+    "explanation": "Tugend als Mitte."
+  },
+  {
+    "question": "Kant ist vor allem bekannt für:",
+    "options": [
+      "den kategorischen Imperativ und die Transzendentalphilosophie",
+      "den Utilitarismus",
+      "den Willen zur Macht",
+      "die tabula rasa"
+    ],
+    "answer": "den kategorischen Imperativ und die Transzendentalphilosophie",
+    "explanation": "Zentrale Beiträge."
+  },
+  {
+    "question": "„Existenz geht der Essenz voraus“ ist ein Satz von:",
+    "options": [
+      "Sartre",
+      "Descartes",
+      "Platon",
+      "Mill"
+    ],
+    "answer": "Sartre",
+    "explanation": "Existenzphilosophie."
+  },
+  {
+    "question": "Die Banalität des Bösen ist ein Konzept von:",
+    "options": [
+      "Hannah Arendt",
+      "Kant",
+      "Nietzsche",
+      "Hume"
+    ],
+    "answer": "Hannah Arendt",
+    "explanation": "Analyse im Kontext von Eichmann."
+  },
+  {
+    "question": "Nietzsche diagnostiziert den:",
+    "options": [
+      "Tod Gottes und den Nihilismus",
+      "Sieg der Vernunft",
+      "endgültigen Utilitarismus",
+      "reinen Empirismus"
+    ],
+    "answer": "Tod Gottes und den Nihilismus",
+    "explanation": "Zentrale Diagnose."
+  },
+  {
+    "question": "Locke vertritt in der Erkenntnistheorie:",
+    "options": [
+      "Empirismus und tabula rasa",
+      "angeborene Ideen",
+      "den kategorischen Imperativ",
+      "den Willen zur Macht"
+    ],
+    "answer": "Empirismus und tabula rasa",
+    "explanation": "Klassischer Empirismus."
+  },
+  {
+    "question": "Habermas ist verbunden mit der:",
+    "options": [
+      "Diskursethik",
+      "reinen Pflichtethik",
+      "Tugendethik der Antike",
+      "Existenzphilosophie"
+    ],
+    "answer": "Diskursethik",
+    "explanation": "Kommunikative Vernunft."
+  },
+  {
+    "question": "Sokrates’ Haltung zum Wissen ist vor allem:",
+    "options": [
+      "Wissen des Nichtwissens",
+      "Besitz absoluter Wahrheit",
+      "reiner Skeptizismus ohne Methode",
+      "Utilitarismus"
+    ],
+    "answer": "Wissen des Nichtwissens",
+    "explanation": "Ausgangspunkt der sokratischen Methode."
+  },
+  {
+    "question": "Wer schrieb die „Nikomachische Ethik“?",
+    "options": [
+      "Aristoteles",
+      "Platon",
+      "Epikur",
+      "Seneca"
+    ],
+    "answer": "Aristoteles",
+    "explanation": "Lehre vom gelingenden Leben."
+  },
+  {
+    "question": "Wer war Platons Lehrer?",
+    "options": [
+      "Sokrates",
+      "Aristoteles",
+      "Thales",
+      "Zenon"
+    ],
+    "answer": "Sokrates",
+    "explanation": "Sokrates hinterließ keine Schriften."
+  },
+  {
+    "question": "Wer machte den Satz „Der Mensch ist dem Menschen ein Wolf“ in der Staatstheorie bekannt?",
+    "options": [
+      "Thomas Hobbes",
+      "Rousseau",
+      "Locke",
+      "Marx"
+    ],
+    "answer": "Thomas Hobbes",
+    "explanation": "Naturzustand als Krieg aller."
+  },
+  {
+    "question": "Wer schrieb die „Kritik der reinen Vernunft“?",
+    "options": [
+      "Kant",
+      "Hegel",
+      "Fichte",
+      "Leibniz"
+    ],
+    "answer": "Kant",
+    "explanation": "1781."
+  },
+  {
+    "question": "Hegels Denken ist bekannt für:",
+    "options": [
+      "die Dialektik",
+      "den methodischen Zweifel allein",
+      "das Nützlichkeitsprinzip",
+      "die Atomlehre"
+    ],
+    "answer": "die Dialektik",
+    "explanation": "Bewegung durch Widersprüche."
+  },
+  {
+    "question": "Karl Marx kritisiert besonders:",
+    "options": [
+      "die Entfremdung im Kapitalismus",
+      "die Ideenlehre als Naturgesetz",
+      "den Schleier des Nichtwissens",
+      "die Falsifikation"
+    ],
+    "answer": "die Entfremdung im Kapitalismus",
+    "explanation": "Materialistische Geschichtsauffassung."
+  },
+  {
+    "question": "Wittgenstein befasst sich vor allem mit:",
+    "options": [
+      "Sprache und ihren Grenzen",
+      "Astronomie",
+      "Genetik",
+      "Zunftrecht"
+    ],
+    "answer": "Sprache und ihren Grenzen",
+    "explanation": "„Sprachspiele“."
+  },
+  {
+    "question": "Epikur sieht das Ziel des Lebens in:",
+    "options": [
+      "Lust im Sinne von Seelenruhe und Schmerzfreiheit",
+      "maximalem Reichtum",
+      "politischer Macht",
+      "blindem Gehorsam"
+    ],
+    "answer": "Lust im Sinne von Seelenruhe und Schmerzfreiheit",
+    "explanation": "Maßvolle Lebensführung."
+  },
+  {
+    "question": "Simone de Beauvoir schrieb:",
+    "options": [
+      "Das andere Geschlecht",
+      "Das Kapital",
+      "Leviathan",
+      "Zarathustra"
+    ],
+    "answer": "Das andere Geschlecht",
+    "explanation": "Grundlagentext des Feminismus."
+  },
+  {
+    "question": "Popper schrieb auch:",
+    "options": [
+      "Die offene Gesellschaft und ihre Feinde",
+      "Sein und Zeit",
+      "Der Gesellschaftsvertrag",
+      "Die Republik"
+    ],
+    "answer": "Die offene Gesellschaft und ihre Feinde",
+    "explanation": "Verteidigung liberaler Demokratie."
+  },
+  {
+    "question": "Warum rechtfertigt Hobbes einen starken Souverän?",
+    "options": [
+      "Er soll Unsicherheit und gewaltsame Konflikte verhindern",
+      "Er soll jede private Entscheidung ersetzen",
+      "Er soll Eigentum vollständig abschaffen",
+      "Er soll alle Menschen gleich reich machen"
+    ],
+    "answer": "Er soll Unsicherheit und gewaltsame Konflikte verhindern",
+    "explanation": "Für Hobbes ist eine durchsetzungsfähige gemeinsame Staatsgewalt nötig, um Frieden und Sicherheit zu gewährleisten."
+  },
+  {
+    "question": "Welche Rechte stehen bei Locke im Zentrum?",
+    "options": [
+      "Leben, Freiheit und Eigentum",
+      "Ruhm, Macht und Gehorsam",
+      "Gleiches Einkommen und gleiche Berufe",
+      "Nur das Recht zu wählen"
+    ],
+    "answer": "Leben, Freiheit und Eigentum",
+    "explanation": "Locke begründet politische Herrschaft mit dem Schutz dieser Naturrechte."
+  },
+  {
+    "question": "Wann kann nach Locke Widerstand gerechtfertigt sein?",
+    "options": [
+      "Wenn die Regierung ihren Auftrag dauerhaft verletzt und Naturrechte missachtet",
+      "Bei jeder unpopulären Einzelentscheidung",
+      "Wenn eine Regierung Steuern erhebt",
+      "Wenn eine Mehrheit eine andere Meinung hat"
+    ],
+    "answer": "Wenn die Regierung ihren Auftrag dauerhaft verletzt und Naturrechte missachtet",
+    "explanation": "Regierung ist an den Schutz der Naturrechte gebunden; systematischer Machtmissbrauch kann Widerstand rechtfertigen."
+  },
+  {
+    "question": "Was meint Rousseau mit Gemeinwillen?",
+    "options": [
+      "Den auf das gemeinsame Wohl gerichteten Willen",
+      "Die Summe aller privaten Wünsche",
+      "Immer die Meinung der größten Gruppe",
+      "Den Willen eines Monarchen"
+    ],
+    "answer": "Den auf das gemeinsame Wohl gerichteten Willen",
+    "explanation": "Der Gemeinwille ist nicht mit der bloßen Summe der Einzelinteressen oder jeder Mehrheitsentscheidung gleichzusetzen."
+  },
+  {
+    "question": "Was bedeutet Volkssouveränität bei Rousseau?",
+    "options": [
+      "Die höchste legitime Gesetzgebungsgewalt liegt beim Volk",
+      "Ein König besitzt dauerhaft die Gesetzgebung",
+      "Gerichte bestimmen allein alle Gesetze",
+      "Politische Macht wird vollständig privatisiert"
+    ],
+    "answer": "Die höchste legitime Gesetzgebungsgewalt liegt beim Volk",
+    "explanation": "Das Volk ist als politisches Gemeinwesen Träger der Souveränität."
+  },
+  {
+    "question": "Welche Funktion hat der Schleier des Nichtwissens bei Rawls?",
+    "options": [
+      "Er soll verhindern, dass Gerechtigkeitsgrundsätze auf die eigene bekannte Position zugeschnitten werden",
+      "Er soll Wissen grundsätzlich verbieten",
+      "Er soll Unterschiede zwischen Menschen leugnen",
+      "Er soll die Macht eines Souveräns stärken"
+    ],
+    "answer": "Er soll verhindern, dass Gerechtigkeitsgrundsätze auf die eigene bekannte Position zugeschnitten werden",
+    "explanation": "Im Urzustand kennen die Beteiligten ihre spätere soziale Position nicht und wählen so unparteiischere Grundsätze."
+  },
+  {
+    "question": "Was fordert Rawls' Differenzprinzip?",
+    "options": [
+      "Ungleichheiten müssen den am wenigsten Begünstigten den größtmöglichen Vorteil bringen",
+      "Alle müssen exakt dasselbe Einkommen haben",
+      "Ungleichheiten sind immer gerecht",
+      "Nur die wirtschaftlich Erfolgreichsten sollen profitieren"
+    ],
+    "answer": "Ungleichheiten müssen den am wenigsten Begünstigten den größtmöglichen Vorteil bringen",
+    "explanation": "Ungleichheiten sind nur unter den Bedingungen der Gerechtigkeitsgrundsätze zulässig; faire Chancengleichheit ist ebenfalls erforderlich."
+  },
+  {
+    "question": "Worauf zielt Habermas' deliberative Demokratie?",
+    "options": [
+      "Auf demokratische Legitimität durch öffentliche Beratung und begründeten Austausch",
+      "Auf Entscheidungen ohne öffentliche Rechtfertigung",
+      "Auf Herrschaft durch Experten ohne Beteiligung",
+      "Auf die Abschaffung politischer Diskussion"
+    ],
+    "answer": "Auf demokratische Legitimität durch öffentliche Beratung und begründeten Austausch",
+    "explanation": "Öffentliche Meinungs- und Willensbildung sowie faire Verfahren sind zentral."
+  },
+  {
+    "question": "Welche Aussage unterscheidet Hobbes und Locke zutreffend?",
+    "options": [
+      "Hobbes betont Konfliktgefahr im Naturzustand; Locke betont Naturrechte, deren Schutz eine neutrale Instanz sichern soll",
+      "Beide fordern einen unbegrenzten Souverän",
+      "Locke lehnt Naturrechte ab, Hobbes begründet Volkssouveränität",
+      "Hobbes und Locke vertreten identische Staatsmodelle"
+    ],
+    "answer": "Hobbes betont Konfliktgefahr im Naturzustand; Locke betont Naturrechte, deren Schutz eine neutrale Instanz sichern soll",
+    "explanation": "Beide nutzen den Naturzustand als Gedankenmodell, ziehen daraus aber unterschiedliche Konsequenzen für die Staatsgewalt."
+  },
+  {
+    "question": "Was ist ein zentraler Unterschied zwischen Rawls und Habermas?",
+    "options": [
+      "Rawls formuliert Grundsätze gerechter Institutionen; Habermas betont faire demokratische Diskursverfahren",
+      "Rawls lehnt Freiheit ab; Habermas lehnt Demokratie ab",
+      "Rawls fordert Monarchie; Habermas fordert Anarchie",
+      "Beide beschäftigen sich ausschließlich mit Eigentum"
+    ],
+    "answer": "Rawls formuliert Grundsätze gerechter Institutionen; Habermas betont faire demokratische Diskursverfahren",
+    "explanation": "Beide befassen sich mit Gerechtigkeit und Legitimität, setzen aber unterschiedliche theoretische Schwerpunkte."
+  }
 ]
