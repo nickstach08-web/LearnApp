@@ -420,8 +420,86 @@ fn notes_page(s: State, mut v: ui.View<Msg>, k: Look) {
             .Bullet => v.text(key, "   •  $text", ui.StyleId.none())
             .Formula | .Table => v.text(key, text, k.formula)
             .Note => v.text(key, text, k.note)
+            .Diagram => draw_diagram(s, mut v, k, key, text)
         }
     }
+}
+
+
+/// Draws a compact, offline vector figure for a biology note marker.
+fn draw_diagram(s: State, mut v: ui.View<Msg>, k: Look, key: str, kind: str) {
+    let white = ui.Color.srgb(225u8, 231u8, 240u8, 1.0)
+    let muted = ui.Color.srgb(130u8, 145u8, 165u8, 1.0)
+    let blue = ui.Color.srgb(76u8, 160u8, 235u8, 1.0)
+    let green = ui.Color.srgb(80u8, 190u8, 135u8, 1.0)
+    let orange = ui.Color.srgb(235u8, 160u8, 75u8, 1.0)
+    let pink = ui.Color.srgb(220u8, 115u8, 155u8, 1.0)
+    let thin = ui.canvas.StrokeStyle { width: 2.0, ink: white, caps: ui.CAP_ROUND }
+    let soft = ui.canvas.StrokeStyle { width: 2.5, ink: muted, caps: ui.CAP_ROUND }
+    let accent = ui.canvas.StrokeStyle { width: 3.0, ink: blue, caps: ui.CAP_ROUND }
+    let size = ui.Size { w: 720.0, h: 190.0 }
+    v.canvas_static(key, size, |mut c| {
+        if kind == "neuron" {
+            c.arc(ui.canvas.Pt.new(175.0, 94.0), 31.0, 0.0, 6.2831853, ui.canvas.StrokeStyle { width: 3.0, ink: orange })
+            c.arc(ui.canvas.Pt.new(175.0, 94.0), 8.0, 0.0, 6.2831853, ui.canvas.StrokeStyle { width: 2.0, ink: orange })
+            c.quad_bezier(ui.canvas.Pt.new(147.0, 82.0), ui.canvas.Pt.new(110.0, 48.0), ui.canvas.Pt.new(72.0, 35.0), soft)
+            c.quad_bezier(ui.canvas.Pt.new(146.0, 101.0), ui.canvas.Pt.new(104.0, 116.0), ui.canvas.Pt.new(66.0, 145.0), soft)
+            c.quad_bezier(ui.canvas.Pt.new(163.0, 65.0), ui.canvas.Pt.new(150.0, 35.0), ui.canvas.Pt.new(137.0, 20.0), soft)
+            c.quad_bezier(ui.canvas.Pt.new(165.0, 122.0), ui.canvas.Pt.new(145.0, 150.0), ui.canvas.Pt.new(130.0, 169.0), soft)
+            c.quad_bezier(ui.canvas.Pt.new(185.0, 65.0), ui.canvas.Pt.new(195.0, 36.0), ui.canvas.Pt.new(213.0, 22.0), soft)
+            c.line(ui.canvas.Pt.new(206.0, 94.0), ui.canvas.Pt.new(615.0, 94.0), accent)
+            for i in 0..5 {
+                let x = 245.0 + i.to_f32() * 65.0
+                c.arc(ui.canvas.Pt.new(x, 94.0), 13.0, 0.0, 6.2831853, ui.canvas.StrokeStyle { width: 7.0, ink: green })
+            }
+            c.quad_bezier(ui.canvas.Pt.new(615.0, 94.0), ui.canvas.Pt.new(650.0, 75.0), ui.canvas.Pt.new(672.0, 55.0), soft)
+            c.quad_bezier(ui.canvas.Pt.new(615.0, 94.0), ui.canvas.Pt.new(650.0, 110.0), ui.canvas.Pt.new(675.0, 132.0), soft)
+        } else if kind == "action-potential" {
+            c.line(ui.canvas.Pt.new(62.0, 18.0), ui.canvas.Pt.new(62.0, 160.0), thin)
+            c.line(ui.canvas.Pt.new(62.0, 112.0), ui.canvas.Pt.new(680.0, 112.0), thin)
+            c.line(ui.canvas.Pt.new(62.0, 55.0), ui.canvas.Pt.new(680.0, 55.0), soft)
+            c.quad_bezier(ui.canvas.Pt.new(62.0, 112.0), ui.canvas.Pt.new(145.0, 112.0), ui.canvas.Pt.new(195.0, 112.0), accent)
+            c.quad_bezier(ui.canvas.Pt.new(195.0, 112.0), ui.canvas.Pt.new(240.0, 112.0), ui.canvas.Pt.new(235.0, 15.0), accent)
+            c.quad_bezier(ui.canvas.Pt.new(235.0, 15.0), ui.canvas.Pt.new(250.0, 4.0), ui.canvas.Pt.new(270.0, 18.0), accent)
+            c.quad_bezier(ui.canvas.Pt.new(270.0, 18.0), ui.canvas.Pt.new(315.0, 50.0), ui.canvas.Pt.new(330.0, 140.0), accent)
+            c.quad_bezier(ui.canvas.Pt.new(330.0, 140.0), ui.canvas.Pt.new(380.0, 168.0), ui.canvas.Pt.new(420.0, 112.0), accent)
+            c.quad_bezier(ui.canvas.Pt.new(420.0, 112.0), ui.canvas.Pt.new(510.0, 112.0), ui.canvas.Pt.new(680.0, 112.0), accent)
+        } else if kind == "synapse" {
+            c.arc(ui.canvas.Pt.new(300.0, 58.0), 65.0, 3.14159, 6.28318, ui.canvas.StrokeStyle { width: 3.0, ink: blue })
+            c.line(ui.canvas.Pt.new(235.0, 58.0), ui.canvas.Pt.new(365.0, 58.0), accent)
+            for i in 0..5 {
+                let x = 255.0 + (i % 3).to_f32() * 43.0
+                let y = 22.0 + (i / 3).to_f32() * 25.0
+                c.arc(ui.canvas.Pt.new(x, y), 8.0, 0.0, 6.2831853, ui.canvas.StrokeStyle { width: 2.0, ink: orange })
+            }
+            for i in 0..5 {
+                let x = 260.0 + i.to_f32() * 20.0
+                c.arc(ui.canvas.Pt.new(x, 82.0), 3.0, 0.0, 6.2831853, ui.canvas.StrokeStyle { width: 4.0, ink: pink })
+            }
+            c.line(ui.canvas.Pt.new(220.0, 116.0), ui.canvas.Pt.new(380.0, 116.0), soft)
+            c.line(ui.canvas.Pt.new(220.0, 125.0), ui.canvas.Pt.new(380.0, 125.0), soft)
+            for i in 0..4 {
+                let x = 245.0 + i.to_f32() * 32.0
+                c.line(ui.canvas.Pt.new(x, 116.0), ui.canvas.Pt.new(x, 138.0), ui.canvas.StrokeStyle { width: 4.0, ink: green })
+            }
+        } else if kind == "chloroplast" {
+            c.arc(ui.canvas.Pt.new(360.0, 95.0), 90.0, 0.0, 6.2831853, ui.canvas.StrokeStyle { width: 3.0, ink: green })
+            for stack in 0..3 {
+                let x = 285.0 + stack.to_f32() * 65.0
+                for disk in 0..4 {
+                    let y = 55.0 + disk.to_f32() * 20.0
+                    c.line(ui.canvas.Pt.new(x, y), ui.canvas.Pt.new(x + 36.0, y), ui.canvas.StrokeStyle { width: 5.0, ink: green, caps: ui.CAP_ROUND })
+                }
+            }
+            c.quad_bezier(ui.canvas.Pt.new(250.0, 110.0), ui.canvas.Pt.new(360.0, 155.0), ui.canvas.Pt.new(470.0, 110.0), ui.canvas.StrokeStyle { width: 1.5, ink: muted })
+        }
+    })
+    let caption = if kind == "neuron" { "Dendriten → Zellkörper → Axon → Endverzweigungen" }
+        else if kind == "action-potential" { "Ruhepotenzial · Depolarisation · Repolarisation · Hyperpolarisation" }
+        else if kind == "synapse" { "Vesikel · Neurotransmitter · synaptischer Spalt · Rezeptoren" }
+        else if kind == "chloroplast" { "Chloroplast: Thylakoidstapel (Grana) im Stroma" }
+        else { "Abbildung" }
+    v.text("\${key}-caption", caption, k.muted)
 }
 
 fn cards_page(s: State, mut v: ui.View<Msg>, k: Look) {

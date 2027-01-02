@@ -202,3 +202,23 @@ Ein sauberer Versuchsplan enthält:
 - ATP koppelt exergonische und endergonische Prozesse, ist aber kein langfristiger Energiespeicher.
 - NADH und NADPH sind unterschiedliche Elektronenüberträger mit unterschiedlichen Schwerpunkten: NADPH vor allem in aufbauenden Prozessen, NADH vor allem im Energiestoffwechsel.
 - Stoff- und Energiefluss nicht verwechseln: Atome werden in Stoffkreisläufen umgeordnet; Energie wird umgewandelt und letztlich als Wärme abgegeben.
+
+## 13. Chloroplast und Kompartimentierung der Photosynthese
+
+:::diagram chloroplast
+:::
+
+Die Photosynthese ist räumlich gegliedert:
+- **Thylakoidmembran:** Hier laufen die lichtabhängigen Reaktionen ab. Fotosysteme absorbieren Licht; der Elektronentransport trägt zum Aufbau eines Protonengradienten bei. Die ATP-Synthase nutzt diesen Gradienten zur ATP-Bildung.
+- **Thylakoidlumen:** Hier sammeln sich Protonen während des Elektronentransports an.
+- **Stroma:** Hier findet der Calvin-Zyklus statt. CO₂ wird fixiert; ATP und NADPH aus der Lichtreaktion liefern Energie und Reduktionsäquivalente.
+
+### Materialgestützte Aufgabe: Lichtreaktion und Calvin-Zyklus
+Ein Experiment vergleicht isolierte Chloroplasten bei Licht und Dunkelheit. Bei Beleuchtung steigt die ATP-Konzentration zunächst an. Wird ein Stoff zugesetzt, der den Protonengradienten über der Thylakoidmembran aufhebt, sinkt die ATP-Bildung deutlich.
+
+1. Beschreibe den Unterschied zwischen beleuchteter Kontrollprobe und Probe mit Zusatzstoff. (3 P)
+2. Erkläre die Rolle des Protonengradienten für die ATP-Synthase. (4 P)
+3. Begründe, weshalb die Aufhebung des Gradienten die ATP-Bildung beeinträchtigt, auch wenn Licht weiterhin absorbiert wird. (4 P)
+4. Nenne eine zusätzliche Messgröße, mit der die Wirkung auf den Elektronentransport untersucht werden könnte. (3 P)
+
+**Wichtig:** Die Lichtreaktion und der Calvin-Zyklus sind voneinander abhängig, aber nicht identisch. Der Calvin-Zyklus benötigt kein Licht als direkten Reaktionspartner; er ist jedoch auf ATP und NADPH angewiesen, die normalerweise in der Lichtreaktion bereitgestellt werden.

@@ -391,3 +391,45 @@ Ein Experiment vergleicht die Reizantwort eines Sinnesrezeptors bei drei Reizst�
 4. Beurteile, ob die Tabelle allein die Wahrnehmung eines Menschen vollständig erklärt. (3 P)
 
 **Methodenhinweis:** Bei biologischen Experimenten immer Stichprobengröße, Streuung, Kontrollbedingungen und Operationalisierung der Messgröße prüfen.
+
+## 17. Abbildungen verstehen: Nervenzelle und Aktionspotenzial
+
+:::diagram neuron
+:::
+
+Die Abbildung zeigt eine typische Nervenzelle schematisch. Dendriten nehmen Signale auf. Am Zellkörper werden eingehende Signale verarbeitet. Wird am Axonhügel der Schwellenwert erreicht, entsteht ein Aktionspotenzial. Dieses breitet sich entlang des Axons aus. An den Endknöpfchen kann es die Ausschüttung von Neurotransmittern auslösen.
+
+:::diagram action-potential
+:::
+
+**Phasen des Aktionspotenzials:**
+1. **Ruhepotenzial:** Die Membran ist polarisiert; die Verteilung von Ionen und die selektive Permeabilität tragen dazu bei.
+2. **Depolarisation:** Spannungsabhängige Na⁺-Kanäle öffnen sich; Na⁺ strömt ein.
+3. **Repolarisation:** Na⁺-Kanäle werden inaktiviert, K⁺-Kanäle öffnen sich; K⁺ strömt aus.
+4. **Hyperpolarisation:** K⁺-Kanäle schließen verzögert; das Membranpotenzial wird kurz negativer als das Ruhepotenzial.
+5. **Rückkehr zum Ruhepotenzial:** Ionenverteilung und Membranpotenzial stabilisieren sich. Die Na⁺/K⁺-ATPase erhält langfristig die Konzentrationsgradienten aufrecht.
+
+Die Erregungsleitung ist unter physiologischen Bedingungen entlang eines Axons nicht einfach eine passive Weiterleitung desselben Ionenstroms: Benachbarte Membranabschnitte werden nacheinander erregt. Bei myelinisierten Axonen erfolgt die Weiterleitung saltatorisch von Ranvier-Schnürring zu Ranvier-Schnürring.
+
+## 18. Chemische Synapse – Ablauf und Regulation
+
+:::diagram synapse
+:::
+
+1. Ein Aktionspotenzial erreicht das präsynaptische Endknöpfchen.
+2. Spannungsabhängige Ca²⁺-Kanäle öffnen sich; Ca²⁺ strömt ein.
+3. Vesikel verschmelzen mit der präsynaptischen Membran und setzen Neurotransmitter frei.
+4. Neurotransmitter diffundieren durch den synaptischen Spalt und binden an passende Rezeptoren.
+5. Ionenkanäle oder intrazelluläre Signalwege verändern das postsynaptische Potenzial.
+6. Transmitter werden enzymatisch abgebaut, wiederaufgenommen oder diffundieren weg.
+
+**Erregend oder hemmend?** Das hängt vom Rezeptor und den betroffenen Ionenströmen ab, nicht allein vom Namen des Transmitters. Die räumliche und zeitliche Summation postsynaptischer Potenziale beeinflusst, ob am Axonhügel ein Aktionspotenzial ausgelöst wird.
+
+### Abiturtraining
+Ein Wirkstoff blockiert präsynaptische spannungsabhängige Ca²⁺-Kanäle.
+1. Beschreibe, welche Veränderung unmittelbar nach Eintreffen eines Aktionspotenzials zu erwarten ist. (3 P)
+2. Erkläre die Folgen für Vesikelfusion und Transmitterfreisetzung. (4 P)
+3. Leite eine mögliche Veränderung des postsynaptischen Potenzials ab. (3 P)
+4. Nenne eine Kontrollmessung, mit der sich eine direkte postsynaptische Wirkung des Wirkstoffs ausschließen lässt. (3 P)
+
+**Niveauorientierung:** [gA] Ablauf der chemischen Synapse; [eA] experimentelle Prüfung einer pharmakologischen Wirkung.
