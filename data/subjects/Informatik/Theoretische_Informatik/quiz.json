@@ -1,0 +1,167 @@
+[
+  {
+    "question": "Was ist eine formale Sprache über einem Alphabet Σ?",
+    "options": [
+      "Eine Teilmenge von Σ*",
+      "Eine einzelne Variable",
+      "Eine Menge von Zuständen",
+      "Ein Programmierparadigma"
+    ],
+    "answer": "Eine Teilmenge von Σ*",
+    "explanation": "Eine Sprache besteht aus Wörtern über dem zugrunde liegenden Alphabet."
+  },
+  {
+    "question": "Wann akzeptiert ein DFA ein Eingabewort?",
+    "options": [
+      "Wenn der Endzustand nach der gesamten Eingabe akzeptierend ist",
+      "Sobald ein beliebiger Zustand erreicht wird",
+      "Wenn kein Zeichen gelesen wurde",
+      "Wenn er mindestens zwei Übergänge benutzt"
+    ],
+    "answer": "Wenn der Endzustand nach der gesamten Eingabe akzeptierend ist",
+    "explanation": "Entscheidend ist der Zustand nach dem vollständigen Lesen der Eingabe."
+  },
+  {
+    "question": "Was kennzeichnet einen deterministischen endlichen Automaten?",
+    "options": [
+      "Genau ein Folgezustand je Zustand und Eingabesymbol",
+      "Beliebig viele Bänder",
+      "Unbegrenzter Speicher",
+      "Mehrere Startzustände"
+    ],
+    "answer": "Genau ein Folgezustand je Zustand und Eingabesymbol",
+    "explanation": "Die Übergangsfunktion eines DFA ordnet jedem Zustand-Symbol-Paar genau einen Zustand zu."
+  },
+  {
+    "question": "Welche Aussage über DFA und NFA stimmt?",
+    "options": [
+      "Sie erkennen dieselben regulären Sprachen",
+      "NFA erkennen grundsätzlich mehr Sprachen",
+      "DFA benötigen ein unendliches Band",
+      "NFA können keine Endzustände haben"
+    ],
+    "answer": "Sie erkennen dieselben regulären Sprachen",
+    "explanation": "Jeder NFA kann in einen äquivalenten DFA umgewandelt werden."
+  },
+  {
+    "question": "Was beschreibt der reguläre Ausdruck 1*?",
+    "options": [
+      "Beliebig viele Einsen, auch keine",
+      "Genau eine Eins",
+      "Nur die leere Eingabe",
+      "Alle Wörter mit einer Null"
+    ],
+    "answer": "Beliebig viele Einsen, auch keine",
+    "explanation": "Der Kleene-Stern erlaubt null oder mehr Wiederholungen."
+  },
+  {
+    "question": "Welche Sprache ist ein klassisches Beispiel für eine nichtreguläre Sprache?",
+    "options": [
+      "{0ⁿ1ⁿ | n ≥ 0}",
+      "Alle Wörter über {0,1}",
+      "Alle Wörter, die auf 1 enden",
+      "Die Sprache mit nur dem leeren Wort"
+    ],
+    "answer": "{0ⁿ1ⁿ | n ≥ 0}",
+    "explanation": "Ein endlicher Automat kann nicht beliebig viele Nullen speichern, um danach dieselbe Anzahl Einsen zu prüfen."
+  },
+  {
+    "question": "Was enthält eine kontextfreie Grammatik?",
+    "options": [
+      "Nichtterminale, Terminale, Startsymbol und Produktionsregeln",
+      "Nur IP-Adressen",
+      "Ausschließlich Zustandsübergänge",
+      "Nur Zahlen und Operatoren"
+    ],
+    "answer": "Nichtterminale, Terminale, Startsymbol und Produktionsregeln",
+    "explanation": "Diese Bestandteile definieren, wie Wörter der Sprache abgeleitet werden."
+  },
+  {
+    "question": "Wofür wird eine kontextfreie Grammatik häufig verwendet?",
+    "options": [
+      "Zur Beschreibung der Syntax von Programmiersprachen",
+      "Zur Übertragung von Ethernet-Frames",
+      "Zur Verschlüsselung von Festplatten",
+      "Zur Steuerung eines Routers"
+    ],
+    "answer": "Zur Beschreibung der Syntax von Programmiersprachen",
+    "explanation": "Programmiersprachen-Syntax lässt sich häufig durch kontextfreie Grammatiken beschreiben."
+  },
+  {
+    "question": "Was ist eine Turingmaschine?",
+    "options": [
+      "Ein abstraktes Modell allgemeiner Berechnung",
+      "Ein bestimmter Prozessor",
+      "Ein endlicher Automat ohne Zustände",
+      "Ein Netzwerkprotokoll"
+    ],
+    "answer": "Ein abstraktes Modell allgemeiner Berechnung",
+    "explanation": "Sie modelliert Berechnungen mit einem Steuerwerk und einem beschreibbaren Band."
+  },
+  {
+    "question": "Wann ist ein Entscheidungsproblem entscheidbar?",
+    "options": [
+      "Ein korrekter Algorithmus hält für jede Eingabe mit Ja oder Nein an",
+      "Es gibt für einige Eingaben eine Antwort",
+      "Es kann nur von Menschen gelöst werden",
+      "Es benötigt immer Polynomialzeit"
+    ],
+    "answer": "Ein korrekter Algorithmus hält für jede Eingabe mit Ja oder Nein an",
+    "explanation": "Entscheidbarkeit verlangt eine korrekte, immer terminierende Entscheidung für alle Eingaben."
+  },
+  {
+    "question": "Was besagt das Halteproblem?",
+    "options": [
+      "Es gibt keinen allgemeinen Algorithmus, der für jedes Programm und jede Eingabe dessen Anhalten entscheidet",
+      "Jedes Programm hält irgendwann an",
+      "Nur fehlerhafte Programme können endlos laufen",
+      "Ein Programm kann nicht auf Eingaben reagieren"
+    ],
+    "answer": "Es gibt keinen allgemeinen Algorithmus, der für jedes Programm und jede Eingabe dessen Anhalten entscheidet",
+    "explanation": "Das allgemeine Halteproblem ist unentscheidbar."
+  },
+  {
+    "question": "Was ist der Unterschied zwischen Berechenbarkeit und Komplexität?",
+    "options": [
+      "Berechenbarkeit fragt, ob eine Lösung algorithmisch existiert; Komplexität untersucht den Ressourcenbedarf",
+      "Beide Begriffe sind identisch",
+      "Komplexität fragt nur nach der Programmiersprache",
+      "Berechenbarkeit misst ausschließlich Speicher"
+    ],
+    "answer": "Berechenbarkeit fragt, ob eine Lösung algorithmisch existiert; Komplexität untersucht den Ressourcenbedarf",
+    "explanation": "Ein lösbares Problem kann trotzdem sehr hohe Laufzeit benötigen."
+  },
+  {
+    "question": "Was gehört zur Klasse P?",
+    "options": [
+      "Entscheidungsprobleme, die deterministisch in Polynomialzeit lösbar sind",
+      "Alle unentscheidbaren Probleme",
+      "Alle Probleme ohne Eingabe",
+      "Nur Probleme mit konstanter Laufzeit"
+    ],
+    "answer": "Entscheidungsprobleme, die deterministisch in Polynomialzeit lösbar sind",
+    "explanation": "P umfasst die in Polynomialzeit deterministisch lösbaren Entscheidungsprobleme."
+  },
+  {
+    "question": "Was bedeutet die Zugehörigkeit eines Problems zu NP?",
+    "options": [
+      "Eine vorgeschlagene Lösung kann in Polynomialzeit überprüft werden",
+      "Das Problem ist sicher nicht lösbar",
+      "Das Problem benötigt exponentielle Zeit",
+      "Es gibt keinen Algorithmus zur Prüfung"
+    ],
+    "answer": "Eine vorgeschlagene Lösung kann in Polynomialzeit überprüft werden",
+    "explanation": "NP kann über polynomialzeitliche Verifikation von Lösungsvorschlägen beschrieben werden."
+  },
+  {
+    "question": "Welche Aussage zu P und NP ist korrekt?",
+    "options": [
+      "Ob P = NP gilt, ist offen",
+      "P = NP ist bewiesen",
+      "P und NP haben keinen Zusammenhang",
+      "NP ist nachweislich eine Teilmenge von P"
+    ],
+    "answer": "Ob P = NP gilt, ist offen",
+    "explanation": "Bekannt ist P ⊆ NP; die Gleichheit ist nicht geklärt."
+  }
+]
