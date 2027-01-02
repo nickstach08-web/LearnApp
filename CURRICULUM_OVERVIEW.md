@@ -21,7 +21,7 @@ Last reviewed: 2027-01-02
 | Wirtschaft / Politik   | 3      | EU, international relations, globalisation, social security and justice | all 3 | expanded |
 | Deutsch                | 3      | grammar, language, communication, writing and literary comparison | all 3 | expanded |
 
-**Total: 12 subjects · 61 themes.**
+**Total: 12 subjects · 62 themes.**
 
 **Incomplete (outline only):** Chinesisch, Dänisch, Evangelische Religion, Französisch, Geographie, Griechisch, Katholische Religion, Kunst, Latein, Musik, Russisch, Spanisch.
 
@@ -161,7 +161,7 @@ The required content (Kinematik, Dynamik, Felder, Schwingungen und Wellen, Quant
 - **Biologie:** synaptic plasticity, LTP experiment evaluation and text schematics.
 - **Mathematik / Physik / Chemie / Geschichte:** graph, force and equilibrium schematics; multi-part calculations and source-analysis practice.
 
-These additions use existing theme folders. The total therefore remains **12 complete subjects and 61 themes**, plus 12 subjects still marked incomplete.
+These additions use existing theme folders. The total therefore remains **12 complete subjects and 62 themes**, plus 12 subjects still marked incomplete.
 
 ## Still open / technical limitations
 
