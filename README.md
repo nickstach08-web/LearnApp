@@ -3,8 +3,8 @@
 Desktop learning app for the German Abitur (Schleswig-Holstein Fachanforderungen).  
 Written in Blood. Fully offline — no browser, no server.
 
-**UI language:** English  
-**Learning content:** mostly German; English subject content is in English, and language subjects include target-language examples
+**UI language:** English (all navigation, tabs, buttons, status messages and other interface labels).  
+**Learning content:** German by default, including generated maths practice questions and solutions. English subject content is in English, and language subjects include target-language examples where appropriate.
 
 ## Curriculum and exam references
 
@@ -18,7 +18,7 @@ Written in Blood. Fully offline — no browser, no server.
 - Flashcards with progress tracking
 - Multiple-choice quizzes (up to 10 random questions per round)
 - Matching exercises
-- Practice tab for Mathematik (generated tasks)
+- Practice tab for Mathematik (generated tasks and worked solutions are in German; the tab and controls remain in English)
 - Individual unfinished themes can be marked "(incomplete)" when content is not ready
 - Subject relevance checkboxes, bulk Add all / Remove all actions, and a collapsible Irrelevant subjects section
 - LaTeX support for formulas

@@ -1,10 +1,10 @@
-/// Random maths tasks with worked answers. Every task is built backwards from its
-/// solution, so the numbers always come out clean.
+/// Zufällige Mathematikaufgaben mit ausführlichen Lösungen. Jede Aufgabe wird
+/// rückwärts aus ihrer Lösung konstruiert, damit die Ergebnisse glatt aufgehen.
 namespace lernapp
 
 pub struct Task { question: str, solution: str }
 
-/// A whole number from `lo` to `hi`, both included.
+/// Eine ganze Zahl von lo bis hi, einschließlich beider Grenzen.
 fn pick(mut r: std.rand.Rng, lo: i64, hi: i64) -> i64 { r.range_i64(lo, hi + 1) }
 
 fn nonzero(mut r: std.rand.Rng, lo: i64, hi: i64) -> i64 {
@@ -23,13 +23,13 @@ fn gcd(a: i64, b: i64) -> i64 {
     if x == 0 { 1 } else { x }
 }
 
-/// `n/d` in lowest terms; `d` must be positive.
+/// n/d vollständig gekürzt; d muss positiv sein.
 fn frac(n: i64, d: i64) -> str {
     let g = gcd(n, d)
     if d / g == 1 { "${n / g}" } else { "${n / g}/${d / g}" }
 }
 
-/// Adds `coefficient * part` to a sum such as `x² - 3x + 2`.
+/// Fügt coefficient * part zu einer Summe wie x² - 3x + 2 hinzu.
 fn term(mut out: str, c: i64, part: str) {
     if c == 0 { return }
     let size = if c < 0 { -c } else { c }
@@ -42,7 +42,7 @@ fn term(mut out: str, c: i64, part: str) {
     out.push(part)
 }
 
-/// `a·x³ + b·x² + c·x + d`
+/// a·x³ + b·x² + c·x + d
 fn poly(a: i64, b: i64, c: i64, d: i64) -> str {
     let out = ""
     term(mut out, a, "x³")
@@ -64,7 +64,7 @@ fn complex(a: i64, b: i64) -> str {
 fn analysis(mut r: std.rand.Rng) -> Task {
     let kind = pick(mut r, 0, 3)
     if kind == 0 {
-        // A parabola and a line that meet at two whole numbers.
+        // Eine Parabel und eine Gerade mit zwei ganzzahligen Schnittstellen.
         let lo = pick(mut r, -4, 1)
         let hi = lo + pick(mut r, 2, 5)
         let m = nonzero(mut r, -4, 4)
@@ -72,16 +72,16 @@ fn analysis(mut r: std.rand.Rng) -> Task {
         let n = -lo * hi
         let w = hi - lo
         return Task {
-            question: "Given f(x) = ${poly(0, 1, p, 0)} and g(x) = ${poly(0, 0, m, n)}.\na) Find f'(x).\nb) At which point is the tangent to f parallel to the graph of g?\nc) Where do the two graphs intersect?\nd) Find the area enclosed between them.",
-            solution: "a) f'(x) = ${poly(0, 0, 2, p)}\nb) f'(x) = $m gives x = ${frac(m - p, 2)}\nc) f(x) - g(x) = ${poly(0, 1, -(lo + hi), lo * hi)} = 0, so x = $lo or x = $hi\nd) The integral of g - f from $lo to $hi is ${frac(w * w * w, 6)}.\nNotice: the x from b) lies exactly halfway between the intersections.",
+            question: "Gegeben sind f(x) = ${poly(0, 1, p, 0)} und g(x) = ${poly(0, 0, m, n)}.\na) Bestimme f'(x).\nb) An welcher Stelle ist die Tangente an f parallel zum Graphen von g?\nc) Wo schneiden sich die beiden Graphen?\nd) Berechne den eingeschlossenen Flächeninhalt.",
+            solution: "a) f'(x) = ${poly(0, 0, 2, p)}\nb) f'(x) = $m ergibt x = ${frac(m - p, 2)}\nc) f(x) - g(x) = ${poly(0, 1, -(lo + hi), lo * hi)} = 0, also x = $lo oder x = $hi\nd) Das Integral von g - f von $lo bis $hi beträgt ${frac(w * w * w, 6)}.\nHinweis: Der Wert aus Teilaufgabe b) liegt genau in der Mitte der beiden Schnittstellen.",
         }
     }
     if kind == 1 {
         let a = pick(mut r, 1, 5)
         let k = nonzero(mut r, -4, 4)
         return Task {
-            question: "Given f(x) = ${poly(0, a, 0, 0)} and g(x) = ${poly(0, 0, 0, 2 * a * k)}.\na) Find f'(x).\nb) Where is f'(x) = g(x)?\nc) Give the equation of the tangent to f at that point.",
-            solution: "a) f'(x) = ${poly(0, 0, 2 * a, 0)}\nb) ${poly(0, 0, 2 * a, 0)} = ${2 * a * k}, so x = $k\nc) f($k) = ${a * k * k}, so t(x) = ${poly(0, 0, 2 * a * k, -a * k * k)}",
+            question: "Gegeben sind f(x) = ${poly(0, a, 0, 0)} und g(x) = ${poly(0, 0, 0, 2 * a * k)}.\na) Bestimme f'(x).\nb) Für welches x gilt f'(x) = g(x)?\nc) Gib die Gleichung der Tangente an f an dieser Stelle an.",
+            solution: "a) f'(x) = ${poly(0, 0, 2 * a, 0)}\nb) ${poly(0, 0, 2 * a, 0)} = ${2 * a * k}, also x = $k\nc) f($k) = ${a * k * k}, also t(x) = ${poly(0, 0, 2 * a * k, -a * k * k)}",
         }
     }
     if kind == 2 {
@@ -95,8 +95,8 @@ fn analysis(mut r: std.rand.Rng) -> Task {
         let y_high = high * high * high + b * high * high + c * high
         let y_mid = mid * mid * mid + b * mid * mid + c * mid
         return Task {
-            question: "Given f(x) = ${poly(1, b, c, 0)}.\na) Find f'(x) and f''(x).\nb) Find the maximum and the minimum.\nc) Find the inflection point.\nd) Compare it with the midpoint of the two extrema.",
-            solution: "a) f'(x) = ${poly(0, 3, 2 * b, c)}, f''(x) = ${poly(0, 0, 6, 2 * b)}\nb) Maximum ($low | $y_low), minimum ($high | $y_high)\nc) Inflection point ($mid | $y_mid)\nd) It is exactly the midpoint of the two extrema.",
+            question: "Gegeben ist f(x) = ${poly(1, b, c, 0)}.\na) Bestimme f'(x) und f''(x).\nb) Berechne den Hoch- und Tiefpunkt.\nc) Bestimme den Wendepunkt.\nd) Vergleiche ihn mit dem Mittelpunkt der beiden Extrempunkte.",
+            solution: "a) f'(x) = ${poly(0, 3, 2 * b, c)}, f''(x) = ${poly(0, 0, 6, 2 * b)}\nb) Hochpunkt ($low | $y_low), Tiefpunkt ($high | $y_high)\nc) Wendepunkt ($mid | $y_mid)\nd) Er ist genau der Mittelpunkt der beiden Extrempunkte.",
         }
     }
     let a = pick(mut r, 1, 4)
@@ -104,7 +104,7 @@ fn analysis(mut r: std.rand.Rng) -> Task {
     let k = pick(mut r, 2, 5)
     let area = a * k * k + b * k
     Task {
-        question: "Given h(x) = ${poly(0, 0, 2 * a, b)}.\na) Find the antiderivative H with H(0) = 0.\nb) Compute the integral of h from 0 to $k.\nc) Find the mean value of h on [0; $k].",
+        question: "Gegeben ist h(x) = ${poly(0, 0, 2 * a, b)}.\na) Bestimme eine Stammfunktion H mit H(0) = 0.\nb) Berechne das Integral von h von 0 bis $k.\nc) Bestimme den Mittelwert von h auf dem Intervall [0; $k].",
         solution: "a) H(x) = ${poly(0, a, b, 0)}\nb) H($k) - H(0) = $area\nc) $area / $k = ${frac(area, k)}",
     }
 }
@@ -115,8 +115,8 @@ fn equations(mut r: std.rand.Rng) -> Task {
     let y = pick(mut r, -6, 6)
     if kind == 0 {
         return Task {
-            question: "Solve: ${poly(0, 1, -(x + y), x * y)} = 0",
-            solution: "Vieta: sum ${x + y}, product ${x * y}.\nx = $x or x = $y",
+            question: "Löse die Gleichung: ${poly(0, 1, -(x + y), x * y)} = 0",
+            solution: "Satz von Vieta: Summe = ${x + y}, Produkt = ${x * y}.\nx = $x oder x = $y",
         }
     }
     if kind == 1 {
@@ -130,29 +130,29 @@ fn equations(mut r: std.rand.Rng) -> Task {
         term(mut second, c, "x")
         term(mut second, -1, "y")
         return Task {
-            question: "Solve the system:\nI:  $first = ${a * x + b * y}\nII: $second = ${c * x - y}",
-            solution: "Solve II for y and insert it into I.\nx = $x, y = $y",
+            question: "Löse das Gleichungssystem:\nI:  $first = ${a * x + b * y}\nII: $second = ${c * x - y}",
+            solution: "Stelle Gleichung II nach y um und setze den Ausdruck in Gleichung I ein.\nx = $x, y = $y",
         }
     }
     if kind == 2 {
         let z = pick(mut r, -4, 4)
         return Task {
-            question: "Solve: ${poly(1, -(x + y + z), x * y + x * z + y * z, -x * y * z)} = 0",
-            solution: "Guess one root among the divisors of the constant term, then use polynomial division.\nRoots: $x, $y, $z (repeated values count once)",
+            question: "Löse die Gleichung: ${poly(1, -(x + y + z), x * y + x * z + y * z, -x * y * z)} = 0",
+            solution: "Vermutung: Eine Nullstelle unter den Teilern des Absolutglieds suchen und anschließend eine Polynomdivision durchführen.\nNullstellen: $x, $y, $z (mehrfach vorkommende Werte nur einmal)",
         }
     }
     let p = pick(mut r, 2, 4)
     let q = p + pick(mut r, 1, 4)
     Task {
-        question: "Solve: e^(2x) - ${p + q}·e^x + ${p * q} = 0",
-        solution: "Substitute z = e^x: z = $p or z = $q.\nx = ln $p or x = ln $q",
+        question: "Löse die Gleichung: e^(2x) - ${p + q}·e^x + ${p * q} = 0",
+        solution: "Substitution z = e^x: z = $p oder z = $q.\nx = ln $p oder x = ln $q",
     }
 }
 
 fn vectors(mut r: std.rand.Rng) -> Task {
     let kind = pick(mut r, 0, 2)
     if kind == 0 {
-        // Start from the intersection point, then walk back along the line.
+        // Vom Schnittpunkt aus rückwärts entlang der Geraden gehen.
         let sx = pick(mut r, -4, 4)
         let sy = pick(mut r, -4, 4)
         let sz = pick(mut r, -4, 4)
@@ -170,8 +170,8 @@ fn vectors(mut r: std.rand.Rng) -> Task {
             term(mut plane, b, "y")
             term(mut plane, c, "z")
             return Task {
-                question: "Line g: x = ${vector(sx - t * u, sy - t * v, sz - t * w)} + t · ${vector(u, v, w)}\nPlane E: $plane = ${a * sx + b * sy + c * sz}\nFind the intersection point.",
-                solution: "Insert the general point of g into E and solve for t: t = $t.\nS = ${vector(sx, sy, sz)}",
+                question: "Gerade g: x = ${vector(sx - t * u, sy - t * v, sz - t * w)} + t · ${vector(u, v, w)}\nEbene E: $plane = ${a * sx + b * sy + c * sz}\nBestimme den Schnittpunkt.",
+                solution: "Setze den allgemeinen Punkt von g in E ein und löse nach t auf: t = $t.\nS = ${vector(sx, sy, sz)}",
             }
         }
     }
@@ -183,7 +183,7 @@ fn vectors(mut r: std.rand.Rng) -> Task {
         let value = 2 * px + py + 2 * pz - d
         let size = if value < 0 { -value } else { value }
         return Task {
-            question: "Find the distance of P${vector(px, py, pz)} from the plane E: 2x + y + 2z = $d.",
+            question: "Berechne den Abstand des Punktes P${vector(px, py, pz)} von der Ebene E: 2x + y + 2z = $d.",
             solution: "|n| = 3.\nd = |$value| / 3 = ${frac(size, 3)}",
         }
     }
@@ -191,14 +191,14 @@ fn vectors(mut r: std.rand.Rng) -> Task {
     let b = pick(mut r, -4, 4)
     let k = pick(mut r, -5, 5)
     let m = nonzero(mut r, -3, 3)
-    // a·k + b·m + c = 0 makes the vectors orthogonal exactly for this k.
+    // a·k + b·m + c = 0 macht die Vektoren genau für dieses k orthogonal.
     let c = -(a * k + b * m)
     let equation = ""
     term(mut equation, a, "k")
     term(mut equation, b * m + c, "")
     Task {
-        question: "For which k are (k | $m | 1) and ${vector(a, b, c)} orthogonal?",
-        solution: "Set the dot product to 0: $equation = 0, so k = $k.",
+        question: "Für welches k sind (k | $m | 1) und ${vector(a, b, c)} orthogonal?",
+        solution: "Skalarprodukt gleich 0 setzen: $equation = 0, also k = $k.",
     }
 }
 
@@ -209,17 +209,17 @@ fn stochastics(mut r: std.rand.Rng) -> Task {
         let blue = pick(mut r, 2, 6)
         let n = red + blue
         return Task {
-            question: "An urn holds $red red and $blue blue balls. Two are drawn without replacement.\na) P(both red)?\nb) P(one of each colour)?",
+            question: "Eine Urne enthält $red rote und $blue blaue Kugeln. Es werden zwei Kugeln ohne Zurücklegen gezogen.\na) Wie groß ist die Wahrscheinlichkeit, dass beide rot sind?\nb) Wie groß ist die Wahrscheinlichkeit, dass eine Kugel jeder Farbe gezogen wird?",
             solution: "a) $red/$n · ${red - 1}/${n - 1} = ${frac(red * (red - 1), n * (n - 1))}\nb) 2 · $red/$n · $blue/${n - 1} = ${frac(2 * red * blue, n * (n - 1))}",
         }
     }
     if kind == 1 {
         let s = pick(mut r, 2, 8)
-        // p = 0.2 and n = 25·k² give a whole-number standard deviation of 2k.
+        // p = 0.2 und n = 25·k² ergeben eine ganzzahlige Standardabweichung 2k.
         let n = 25 * s * s
         return Task {
-            question: "X is binomially distributed with n = $n and p = 0.2.\nFind μ, σ and the interval [μ - 2σ; μ + 2σ].",
-            solution: "μ = np = ${5 * s * s}\nσ = √(np(1-p)) = ${2 * s}\nInterval: [${5 * s * s - 4 * s}; ${5 * s * s + 4 * s}], about 95 % of all results",
+            question: "X ist binomialverteilt mit n = $n und p = 0,2.\nBestimme den Erwartungswert μ, die Standardabweichung σ und das Intervall [μ - 2σ; μ + 2σ].",
+            solution: "μ = np = ${5 * s * s}\nσ = √(np(1-p)) = ${2 * s}\nIntervall: [${5 * s * s - 4 * s}; ${5 * s * s + 4 * s}], ungefähr 95 % aller Ergebnisse",
         }
     }
     let sick = pick(mut r, 1, 5)
@@ -228,8 +228,8 @@ fn stochastics(mut r: std.rand.Rng) -> Task {
     let hit = sick * sens
     let wrong = (100 - sick) * false_positive
     Task {
-        question: "$sick % of people are ill. A test finds $sens % of the ill and wrongly reports $false_positive % of the healthy.\nA person tests positive. How likely are they ill?",
-        solution: "Of 10000 people: $hit true positives and $wrong false positives.\nP = ${frac(hit, hit + wrong)}",
+        question: "$sick % der Menschen sind krank. Ein Test erkennt $sens % der Kranken und zeigt bei $false_positive % der Gesunden fälschlicherweise ein positives Ergebnis an.\nEine Person wird positiv getestet. Wie wahrscheinlich ist es, dass sie tatsächlich krank ist?",
+        solution: "Von 10.000 Menschen sind $hit tatsächlich krank und positiv getestet; $wrong sind gesund und erhalten ein falsch positives Ergebnis.\nP = ${frac(hit, hit + wrong)}",
     }
 }
 
@@ -238,15 +238,15 @@ fn geometry(mut r: std.rand.Rng) -> Task {
     if kind == 0 {
         let k = pick(mut r, 1, 7)
         return Task {
-            question: "A right triangle has legs ${3 * k} cm and ${4 * k} cm.\nFind the hypotenuse, the area and the height on the hypotenuse.",
+            question: "Ein rechtwinkliges Dreieck hat die Kathetenlängen ${3 * k} cm und ${4 * k} cm.\nBerechne die Hypotenuse, den Flächeninhalt und die Höhe auf die Hypotenuse.",
             solution: "c = ${5 * k} cm\nA = ${6 * k * k} cm²\nh = 2A / c = ${frac(12 * k, 5)} cm",
         }
     }
     let radius = pick(mut r, 2, 6)
     let h = 3 * pick(mut r, 1, 5)
     Task {
-        question: "A cylinder and a cone both have r = $radius cm and h = $h cm.\nFind both volumes as multiples of π and compare them.",
-        solution: "Cylinder: ${radius * radius * h}π cm³\nCone: ${radius * radius * h / 3}π cm³\nThe cone holds one third.",
+        question: "Ein Zylinder und ein Kegel haben beide den Radius r = $radius cm und die Höhe h = $h cm.\nBerechne beide Volumina als Vielfache von π und vergleiche sie.",
+        solution: "Zylinder: ${radius * radius * h}π cm³\nKegel: ${radius * radius * h / 3}π cm³\nDer Kegel fasst ein Drittel des Zylindervolumens.",
     }
 }
 
@@ -258,8 +258,8 @@ fn numbers_task(mut r: std.rand.Rng) -> Task {
         let b = g * pick(mut r, 2, 9)
         let d = gcd(a, b)
         return Task {
-            question: "Find the greatest common divisor and least common multiple of $a and $b.",
-            solution: "gcd = $d\nlcm = $a · $b / $d = ${a * b / d}",
+            question: "Bestimme den größten gemeinsamen Teiler (ggT) und das kleinste gemeinsame Vielfache (kgV) von $a und $b.",
+            solution: "ggT = $d\nkgV = $a · $b / $d = ${a * b / d}",
         }
     }
     let first = pick(mut r, 1, 9)
@@ -267,8 +267,8 @@ fn numbers_task(mut r: std.rand.Rng) -> Task {
     let n = 2 * pick(mut r, 5, 20)
     let last = first + (n - 1) * step
     Task {
-        question: "An arithmetic sequence starts at $first with difference $step.\nFind term number $n and the sum of the first $n terms.",
-        solution: "a_$n = $first + ${n - 1} · $step = $last\nSum = $n/2 · ($first + $last) = ${n / 2 * (first + last)}",
+        question: "Eine arithmetische Folge beginnt mit dem Wert $first und hat die Differenz $step.\nBestimme das $n. Glied und die Summe der ersten $n Glieder.",
+        solution: "a_$n = $first + ${n - 1} · $step = $last\nSumme = $n/2 · ($first + $last) = ${n / 2 * (first + last)}",
     }
 }
 
@@ -280,8 +280,8 @@ fn matrices(mut r: std.rand.Rng) -> Task {
     let x = pick(mut r, -4, 4)
     let y = pick(mut r, -4, 4)
     Task {
-        question: "A = ($a  $b ; $c  $d), v = ($x | $y)\na) Compute A·v.\nb) Compute det A.\nc) Is A invertible?",
-        solution: "a) (${a * x + b * y} | ${c * x + d * y})\nb) ${a * d - b * c}\nc) ${if a * d - b * c == 0 { "No, because det A = 0." } else { "Yes, because det A is not 0." }}",
+        question: "Gegeben sind A = ($a  $b ; $c  $d) und v = ($x | $y).\na) Berechne A·v.\nb) Berechne det(A).\nc) Ist A invertierbar?",
+        solution: "a) (${a * x + b * y} | ${c * x + d * y})\nb) ${a * d - b * c}\nc) ${if a * d - b * c == 0 { "Nein, denn det(A) = 0." } else { "Ja, denn det(A) ist ungleich 0." }}",
     }
 }
 
@@ -293,17 +293,17 @@ fn complex_task(mut r: std.rand.Rng) -> Task {
         let c = nonzero(mut r, -5, 5)
         let d = nonzero(mut r, -5, 5)
         return Task {
-            question: "z = ${complex(a, b)}, w = ${complex(c, d)}\nCompute z + w, z · w and |z|².",
+            question: "Gegeben sind z = ${complex(a, b)} und w = ${complex(c, d)}.\nBerechne z + w, z · w und |z|².",
             solution: "z + w = ${complex(a + c, b + d)}\nz · w = ${complex(a * c - b * d, a * d + b * c)}\n|z|² = ${a * a + b * b}",
         }
     }
     Task {
-        question: "Solve in ℂ: ${poly(0, 1, -2 * a, a * a + b * b)} = 0",
-        solution: "Complete the square: (x - ($a))² = -${b * b}\nx = ${complex(a, b)} or x = ${complex(a, -b)}",
+        question: "Löse in ℂ: ${poly(0, 1, -2 * a, a * a + b * b)} = 0",
+        solution: "Quadratische Ergänzung: (x - ($a))² = -${b * b}\nx = ${complex(a, b)} oder x = ${complex(a, -b)}",
     }
 }
 
-/// A task for a maths theme, or `None` if the theme has no generator.
+/// Eine Aufgabe für ein Mathematikthema oder None, falls kein Generator existiert.
 pub fn task_for(theme: str, mut r: std.rand.Rng) -> Option<Task> {
     match theme {
         "Funktionen_und_Analysis" => .Some(analysis(mut r)),
