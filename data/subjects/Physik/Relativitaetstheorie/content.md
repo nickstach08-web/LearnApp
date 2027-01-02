@@ -60,3 +60,10 @@ p = \gamma m_0 v, \quad E^2 = (p c)^2 + (m_0 c^2)^2
 - γ, Zeitdilatation und Längenkontraktion berechnen
 - Myonenversuch aus beiden Bezugssystemen erklären
 - Energie beim Massendefekt
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Grundgesetze und Standardmodelle auswählen, Größen berechnen und Einheiten kontrollieren. Nutze dieses Thema insbesondere für relativitaetstheorie.
+- **[eA]** Mehrere Modelle und Energie-/Feld-/Bewegungsansätze kombinieren, Annahmen prüfen und Messdaten kritisch interpretieren. Übertrage die Inhalte aus relativitaetstheorie auf ungewohnte Materialien und begründe deine Entscheidungen.

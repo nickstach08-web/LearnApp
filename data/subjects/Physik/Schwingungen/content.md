@@ -107,3 +107,10 @@ Zwei Schwingungen mit ähnlicher Frequenz ergeben eine **Schwebung** mit \( f_S 
 - Energiebilanz beim Pendel
 - Analogie zwischen Federpendel und Schwingkreis erklären
 - Resonanzkurven deuten
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Grundgesetze und Standardmodelle auswählen, Größen berechnen und Einheiten kontrollieren. Nutze dieses Thema insbesondere für schwingungen.
+- **[eA]** Mehrere Modelle und Energie-/Feld-/Bewegungsansätze kombinieren, Annahmen prüfen und Messdaten kritisch interpretieren. Übertrage die Inhalte aus schwingungen auf ungewohnte Materialien und begründe deine Entscheidungen.

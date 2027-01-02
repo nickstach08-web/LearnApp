@@ -72,3 +72,10 @@ W ist die Zahl der Mikrozustände. Unordentliche Zustände sind schlicht viel wa
 - Mischungstemperatur berechnen
 - Wirkungsgrade vergleichen
 - Treibhauseffekt mit Strahlungsbilanz erklären
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Grundgesetze und Standardmodelle auswählen, Größen berechnen und Einheiten kontrollieren. Nutze dieses Thema insbesondere für thermodynamik.
+- **[eA]** Mehrere Modelle und Energie-/Feld-/Bewegungsansätze kombinieren, Annahmen prüfen und Messdaten kritisch interpretieren. Übertrage die Inhalte aus thermodynamik auf ungewohnte Materialien und begründe deine Entscheidungen.
