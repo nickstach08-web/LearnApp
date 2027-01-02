@@ -10,7 +10,8 @@ Written in Blood. Fully offline — no browser, no server.
 
 - `CURRICULUM_AUDIT.md` maps the 12 relevant subjects against the current Schleswig-Holstein framework and identifies remaining work.
 - `CURRICULUM_OVERVIEW.md` lists the available themes.
-- `ABITUR_MOCK_EXAMS.md` contains original practice papers; `ABITUR_RESOURCES.md` links to official past papers and annual examination rules.
+- `ABITUR_MOCK_EXAMS.md` contains original practice papers; `MATHEMATIK_ABITUR_KLAUSUREN.md` contains two additional two-part Mathematics papers; `ABITUR_RESOURCES.md` links to official past papers and annual examination rules.
+- `PHYSIK_CURRICULUM_CROSSWALK.md` maps the official Schleswig-Holstein Sek-II Physics requirements to the app's themes and identifies remaining competency gaps.
 
 ## Features
 
