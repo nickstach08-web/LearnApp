@@ -1,22 +1,277 @@
 [
-  {"question": "Intrinsische Motivation bedeutet:", "options": ["Handeln aus Interesse an der Sache selbst", "Handeln nur für Geld", "Handeln aus Angst vor Strafe", "Fehlende Motivation"], "answer": "Handeln aus Interesse an der Sache selbst", "explanation": "Extrinsisch: äußere Anreize."},
-  {"question": "Das Yerkes-Dodson-Gesetz beschreibt:", "options": ["den Zusammenhang von Aktivierung und Leistung", "das Muskelwachstum", "die Laktatbildung", "die Regeln eines Teamsports"], "answer": "den Zusammenhang von Aktivierung und Leistung", "explanation": "Mittlere Aktivierung ist oft günstig."},
-  {"question": "Bei komplexen Aufgaben ist nach Yerkes-Dodson das optimale Aktivierungsniveau:", "options": ["eher niedriger", "eher maximal", "gleich null", "unabhängig von der Aufgabe"], "answer": "eher niedriger", "explanation": "Feinmotorik leidet unter Übererregung."},
-  {"question": "Ein Prozessziel ist:", "options": ["auf die eigene Ausführung gerichtet", "auf den Turniersieg gerichtet", "auf das Preisgeld gerichtet", "auf den Gegner gerichtet"], "answer": "auf die eigene Ausführung gerichtet", "explanation": "Es ist gut kontrollierbar."},
-  {"question": "Das S in SMART steht für:", "options": ["spezifisch", "sozial", "spontan", "sicher"], "answer": "spezifisch", "explanation": "Dazu messbar, attraktiv, realistisch, terminiert."},
-  {"question": "Attribution bezeichnet:", "options": ["die Zuschreibung von Ursachen für Erfolg und Misserfolg", "eine Entspannungstechnik", "eine Trainingsmethode", "eine Wettkampfregel"], "answer": "die Zuschreibung von Ursachen für Erfolg und Misserfolg", "explanation": "Dimensionen: intern/extern, stabil/variabel."},
-  {"question": "\"Ich habe verloren, weil ich zu wenig geübt habe\" ist eine Attribution:", "options": ["intern und veränderbar", "extern und stabil", "extern und unkontrollierbar", "intern und unveränderbar"], "answer": "intern und veränderbar", "explanation": "Förderlich, weil beeinflussbar."},
-  {"question": "Die Selbstbestimmungstheorie nennt als Grundbedürfnisse:", "options": ["Autonomie, Kompetenz, soziale Eingebundenheit", "Geld, Ruhm, Macht", "Kraft, Ausdauer, Schnelligkeit", "Angst, Stress, Ruhe"], "answer": "Autonomie, Kompetenz, soziale Eingebundenheit", "explanation": "Deci und Ryan."},
-  {"question": "Problemorientiertes Coping bedeutet:", "options": ["die Ursache des Stresses aktiv verändern", "nur Gefühle unterdrücken", "den Wettkampf absagen", "die Situation ignorieren"], "answer": "die Ursache des Stresses aktiv verändern", "explanation": "Emotionsorientiert: die eigene Reaktion regulieren."},
-  {"question": "Progressive Muskelrelaxation beruht auf:", "options": ["abwechselndem Anspannen und Lösen von Muskelgruppen", "Maximalkrafttraining", "schnellem Atmen", "Sprints"], "answer": "abwechselndem Anspannen und Lösen von Muskelgruppen", "explanation": "Nach Jacobson."},
-  {"question": "Mentales Training (Imagery) ist:", "options": ["das intensive Vorstellen einer Bewegung ohne Ausführung", "Training mit Gewichten", "eine Form des Dopings", "das Anschauen von Werbung"], "answer": "das intensive Vorstellen einer Bewegung ohne Ausführung", "explanation": "Ergänzt das praktische Üben."},
-  {"question": "Eine Pre-Performance-Routine hilft:", "options": ["Konzentration und Sicherheit vor der Aktion zu stabilisieren", "die Muskelmasse zu erhöhen", "die Regeln zu ändern", "den Puls zu verdoppeln"], "answer": "Konzentration und Sicherheit vor der Aktion zu stabilisieren", "explanation": "Z. B. vor dem Freiwurf."},
-  {"question": "Social Loafing ist:", "options": ["geringerer Einsatz des Einzelnen in der Gruppe", "bessere Leistung vor Publikum", "ein Aufwärmspiel", "Führung durch den Trainer"], "answer": "geringerer Einsatz des Einzelnen in der Gruppe", "explanation": "Beitrag wird weniger sichtbar."},
-  {"question": "Social Facilitation bedeutet, dass Zuschauer:", "options": ["gut beherrschte Leistungen eher verbessern", "jede Leistung verschlechtern", "nie eine Wirkung haben", "nur den Schiedsrichter beeinflussen"], "answer": "gut beherrschte Leistungen eher verbessern", "explanation": "Bei neuen Aufgaben kann es stören."},
-  {"question": "Gruppenkohäsion beschreibt:", "options": ["den Zusammenhalt einer Gruppe", "die Größe des Spielfelds", "die Zahl der Auswechslungen", "die Muskelspannung"], "answer": "den Zusammenhalt einer Gruppe", "explanation": "Aufgaben- und soziale Kohäsion."},
-  {"question": "Ein enger, externer Aufmerksamkeitsfokus richtet sich z. B. auf:", "options": ["den Ball", "das gesamte Spielfeld", "den eigenen Herzschlag", "die Gesamttaktik im Kopf"], "answer": "den Ball", "explanation": "Eng = wenige Reize, extern = Umwelt."},
-  {"question": "Resilienz ist:", "options": ["die Fähigkeit, mit Rückschlägen gut umzugehen", "eine Art von Muskelfaser", "ein Dehnverfahren", "die Reaktionszeit"], "answer": "die Fähigkeit, mit Rückschlägen gut umzugehen", "explanation": "Teil mentaler Stärke."},
-  {"question": "Welche Motivation wirkt meist nachhaltiger?", "options": ["intrinsische", "rein extrinsische", "erzwungene", "keine von beiden jemals"], "answer": "intrinsische", "explanation": "Sie hängt nicht von Belohnungen ab."},
-  {"question": "Zu starker Wettkampfdruck kann führen zu:", "options": ["Leistungseinbruch durch Übererregung", "automatisch besserer Technik", "mehr Muskelmasse", "weniger Herzschlag"], "answer": "Leistungseinbruch durch Übererregung", "explanation": "„Choking under pressure“."},
-  {"question": "Gute Rückmeldung eines Trainers ist vor allem:", "options": ["konkret, zeitnah und auf Verhalten bezogen", "pauschal und verspätet", "nur abwertend", "auf die Person statt das Handeln gerichtet"], "answer": "konkret, zeitnah und auf Verhalten bezogen", "explanation": "So kann man etwas ändern."}
+  {
+    "question": "Intrinsische Motivation bedeutet:",
+    "options": [
+      "Handeln aus Interesse an der Sache selbst",
+      "Handeln nur für Geld",
+      "Handeln aus Angst vor Strafe",
+      "Fehlende Motivation"
+    ],
+    "answer": "Handeln aus Interesse an der Sache selbst",
+    "explanation": "Extrinsisch: äußere Anreize."
+  },
+  {
+    "question": "Das Yerkes-Dodson-Gesetz beschreibt:",
+    "options": [
+      "den Zusammenhang von Aktivierung und Leistung",
+      "das Muskelwachstum",
+      "die Laktatbildung",
+      "die Regeln eines Teamsports"
+    ],
+    "answer": "den Zusammenhang von Aktivierung und Leistung",
+    "explanation": "Mittlere Aktivierung ist oft günstig."
+  },
+  {
+    "question": "Bei komplexen Aufgaben ist nach Yerkes-Dodson das optimale Aktivierungsniveau:",
+    "options": [
+      "eher niedriger",
+      "eher maximal",
+      "gleich null",
+      "unabhängig von der Aufgabe"
+    ],
+    "answer": "eher niedriger",
+    "explanation": "Feinmotorik leidet unter Übererregung."
+  },
+  {
+    "question": "Ein Prozessziel ist:",
+    "options": [
+      "auf die eigene Ausführung gerichtet",
+      "auf den Turniersieg gerichtet",
+      "auf das Preisgeld gerichtet",
+      "auf den Gegner gerichtet"
+    ],
+    "answer": "auf die eigene Ausführung gerichtet",
+    "explanation": "Es ist gut kontrollierbar."
+  },
+  {
+    "question": "Das S in SMART steht für:",
+    "options": [
+      "spezifisch",
+      "sozial",
+      "spontan",
+      "sicher"
+    ],
+    "answer": "spezifisch",
+    "explanation": "Dazu messbar, attraktiv, realistisch, terminiert."
+  },
+  {
+    "question": "Attribution bezeichnet:",
+    "options": [
+      "die Zuschreibung von Ursachen für Erfolg und Misserfolg",
+      "eine Entspannungstechnik",
+      "eine Trainingsmethode",
+      "eine Wettkampfregel"
+    ],
+    "answer": "die Zuschreibung von Ursachen für Erfolg und Misserfolg",
+    "explanation": "Dimensionen: intern/extern, stabil/variabel."
+  },
+  {
+    "question": "\"Ich habe verloren, weil ich zu wenig geübt habe\" ist eine Attribution:",
+    "options": [
+      "intern und veränderbar",
+      "extern und stabil",
+      "extern und unkontrollierbar",
+      "intern und unveränderbar"
+    ],
+    "answer": "intern und veränderbar",
+    "explanation": "Förderlich, weil beeinflussbar."
+  },
+  {
+    "question": "Die Selbstbestimmungstheorie nennt als Grundbedürfnisse:",
+    "options": [
+      "Autonomie, Kompetenz, soziale Eingebundenheit",
+      "Geld, Ruhm, Macht",
+      "Kraft, Ausdauer, Schnelligkeit",
+      "Angst, Stress, Ruhe"
+    ],
+    "answer": "Autonomie, Kompetenz, soziale Eingebundenheit",
+    "explanation": "Deci und Ryan."
+  },
+  {
+    "question": "Problemorientiertes Coping bedeutet:",
+    "options": [
+      "die Ursache des Stresses aktiv verändern",
+      "nur Gefühle unterdrücken",
+      "den Wettkampf absagen",
+      "die Situation ignorieren"
+    ],
+    "answer": "die Ursache des Stresses aktiv verändern",
+    "explanation": "Emotionsorientiert: die eigene Reaktion regulieren."
+  },
+  {
+    "question": "Progressive Muskelrelaxation beruht auf:",
+    "options": [
+      "abwechselndem Anspannen und Lösen von Muskelgruppen",
+      "Maximalkrafttraining",
+      "schnellem Atmen",
+      "Sprints"
+    ],
+    "answer": "abwechselndem Anspannen und Lösen von Muskelgruppen",
+    "explanation": "Nach Jacobson."
+  },
+  {
+    "question": "Mentales Training (Imagery) ist:",
+    "options": [
+      "das intensive Vorstellen einer Bewegung ohne Ausführung",
+      "Training mit Gewichten",
+      "eine Form des Dopings",
+      "das Anschauen von Werbung"
+    ],
+    "answer": "das intensive Vorstellen einer Bewegung ohne Ausführung",
+    "explanation": "Ergänzt das praktische Üben."
+  },
+  {
+    "question": "Eine Pre-Performance-Routine hilft:",
+    "options": [
+      "Konzentration und Sicherheit vor der Aktion zu stabilisieren",
+      "die Muskelmasse zu erhöhen",
+      "die Regeln zu ändern",
+      "den Puls zu verdoppeln"
+    ],
+    "answer": "Konzentration und Sicherheit vor der Aktion zu stabilisieren",
+    "explanation": "Z. B. vor dem Freiwurf."
+  },
+  {
+    "question": "Social Loafing ist:",
+    "options": [
+      "geringerer Einsatz des Einzelnen in der Gruppe",
+      "bessere Leistung vor Publikum",
+      "ein Aufwärmspiel",
+      "Führung durch den Trainer"
+    ],
+    "answer": "geringerer Einsatz des Einzelnen in der Gruppe",
+    "explanation": "Beitrag wird weniger sichtbar."
+  },
+  {
+    "question": "Social Facilitation bedeutet, dass Zuschauer:",
+    "options": [
+      "gut beherrschte Leistungen eher verbessern",
+      "jede Leistung verschlechtern",
+      "nie eine Wirkung haben",
+      "nur den Schiedsrichter beeinflussen"
+    ],
+    "answer": "gut beherrschte Leistungen eher verbessern",
+    "explanation": "Bei neuen Aufgaben kann es stören."
+  },
+  {
+    "question": "Gruppenkohäsion beschreibt:",
+    "options": [
+      "den Zusammenhalt einer Gruppe",
+      "die Größe des Spielfelds",
+      "die Zahl der Auswechslungen",
+      "die Muskelspannung"
+    ],
+    "answer": "den Zusammenhalt einer Gruppe",
+    "explanation": "Aufgaben- und soziale Kohäsion."
+  },
+  {
+    "question": "Ein enger, externer Aufmerksamkeitsfokus richtet sich z. B. auf:",
+    "options": [
+      "den Ball",
+      "das gesamte Spielfeld",
+      "den eigenen Herzschlag",
+      "die Gesamttaktik im Kopf"
+    ],
+    "answer": "den Ball",
+    "explanation": "Eng = wenige Reize, extern = Umwelt."
+  },
+  {
+    "question": "Resilienz ist:",
+    "options": [
+      "die Fähigkeit, mit Rückschlägen gut umzugehen",
+      "eine Art von Muskelfaser",
+      "ein Dehnverfahren",
+      "die Reaktionszeit"
+    ],
+    "answer": "die Fähigkeit, mit Rückschlägen gut umzugehen",
+    "explanation": "Teil mentaler Stärke."
+  },
+  {
+    "question": "Welche Motivation wirkt meist nachhaltiger?",
+    "options": [
+      "intrinsische",
+      "rein extrinsische",
+      "erzwungene",
+      "keine von beiden jemals"
+    ],
+    "answer": "intrinsische",
+    "explanation": "Sie hängt nicht von Belohnungen ab."
+  },
+  {
+    "question": "Zu starker Wettkampfdruck kann führen zu:",
+    "options": [
+      "Leistungseinbruch durch Übererregung",
+      "automatisch besserer Technik",
+      "mehr Muskelmasse",
+      "weniger Herzschlag"
+    ],
+    "answer": "Leistungseinbruch durch Übererregung",
+    "explanation": "„Choking under pressure“."
+  },
+  {
+    "question": "Gute Rückmeldung eines Trainers ist vor allem:",
+    "options": [
+      "konkret, zeitnah und auf Verhalten bezogen",
+      "pauschal und verspätet",
+      "nur abwertend",
+      "auf die Person statt das Handeln gerichtet"
+    ],
+    "answer": "konkret, zeitnah und auf Verhalten bezogen",
+    "explanation": "So kann man etwas ändern."
+  },
+  {
+    "question": "Which example best illustrates informal Fair Play?",
+    "options": [
+      "Helping an opponent up and showing respect beyond what rules require",
+      "Only avoiding actions that lead to a penalty",
+      "Deliberately distracting an opponent while staying within the rules",
+      "Ignoring a teammate who needs assistance"
+    ],
+    "answer": "Helping an opponent up and showing respect beyond what rules require",
+    "explanation": "Informal Fair Play includes respect and consideration beyond strict rule compliance."
+  },
+  {
+    "question": "Which is a possible effect of commercialisation in sport?",
+    "options": [
+      "Financial support can increase, while commercial interests may influence scheduling and priorities",
+      "All sport becomes free of sponsorship",
+      "Media rights have no influence on professional sport",
+      "Commercialisation automatically guarantees equal access"
+    ],
+    "answer": "Financial support can increase, while commercial interests may influence scheduling and priorities",
+    "explanation": "Commercialisation can create resources while also creating conflicts of interest."
+  },
+  {
+    "question": "What distinguishes tactics from technique?",
+    "options": [
+      "Tactics involve choosing an action in a situation; technique concerns executing the movement",
+      "Tactics are only about physical fitness",
+      "Technique is a team strategy; tactics are muscle physiology",
+      "There is no meaningful distinction"
+    ],
+    "answer": "Tactics involve choosing an action in a situation; technique concerns executing the movement",
+    "explanation": "Technique is the execution of movement; tactics are situation-dependent decisions."
+  },
+  {
+    "question": "What is social loafing?",
+    "options": [
+      "Reduced individual effort when group contribution is less visible",
+      "Improved performance because others are watching",
+      "A type of aerobic energy supply",
+      "A rule violation in team sport"
+    ],
+    "answer": "Reduced individual effort when group contribution is less visible",
+    "explanation": "Diffused responsibility and low visibility can reduce individual effort."
+  },
+  {
+    "question": "Which statement is a good starting point for analysing a team conflict?",
+    "options": [
+      "Describe the situation and interests before assigning blame",
+      "Decide immediately who is at fault",
+      "Assume everyone has the same goal",
+      "Ignore rules and safety"
+    ],
+    "answer": "Describe the situation and interests before assigning blame",
+    "explanation": "A fair conflict analysis begins with observable facts and the perspectives of those involved."
+  }
 ]
