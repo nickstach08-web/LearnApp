@@ -146,3 +146,10 @@ Lösung: \( \frac{1}{\sqrt{3}} \).
 
 **Aufgabe 3:** Sind \( (1|2|2) \) und \( (2|1|-2) \) orthogonal?
 Lösung: \( 2+2-4=0 \), also ja.
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Standardverfahren und bekannte Modelltypen sicher auswählen, sauber rechnen und Ergebnisse im Kontext deuten. Nutze dieses Thema insbesondere für analytische geometrie vektoren.
+- **[eA]** Mehrere Themen verknüpfen, Modellannahmen kritisch prüfen und Lösungswege oder Verallgemeinerungen begründen. Übertrage die Inhalte aus analytische geometrie vektoren auf ungewohnte Materialien und begründe deine Entscheidungen.

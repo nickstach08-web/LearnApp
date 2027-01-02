@@ -107,3 +107,10 @@ Lösung: \( 20\pi \approx 62{,}8 \).
 
 **Aufgabe 3:** \( a=5 \), \( b=8 \), \( \gamma=60° \). Seite \( c \)?
 Lösung: \( c^2=25+64-40=49 \), also \( c=7 \).
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Standardverfahren und bekannte Modelltypen sicher auswählen, sauber rechnen und Ergebnisse im Kontext deuten. Nutze dieses Thema insbesondere für geometrie ebene raum.
+- **[eA]** Mehrere Themen verknüpfen, Modellannahmen kritisch prüfen und Lösungswege oder Verallgemeinerungen begründen. Übertrage die Inhalte aus geometrie ebene raum auf ungewohnte Materialien und begründe deine Entscheidungen.

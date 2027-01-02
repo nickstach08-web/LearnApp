@@ -163,3 +163,10 @@ mit \( k = 0, \dots, n-1 \). Sie bilden ein regelmäßiges n-Eck.
 > **Merke:** \( \sqrt{ab} = \sqrt{a}\sqrt{b} \) gilt nicht für negative a und b: \( i \cdot i = -1 \), nicht 1.
 
 ---
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Standardverfahren und bekannte Modelltypen sicher auswählen, sauber rechnen und Ergebnisse im Kontext deuten. Nutze dieses Thema insbesondere für komplexe zahlen imaginaere zahlen.
+- **[eA]** Mehrere Themen verknüpfen, Modellannahmen kritisch prüfen und Lösungswege oder Verallgemeinerungen begründen. Übertrage die Inhalte aus komplexe zahlen imaginaere zahlen auf ungewohnte Materialien und begründe deine Entscheidungen.
