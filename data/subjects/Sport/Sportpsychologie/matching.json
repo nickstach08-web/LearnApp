@@ -1,13 +1,61 @@
 {
   "title": "Sport – Sportpsychologie",
   "pairs": [
-    {"term": "Attribution", "definition": "Ursachenzuschreibung"},
-    {"term": "Prozessziel", "definition": "Fokus auf die Ausführung"},
-    {"term": "Resilienz", "definition": "Umgang mit Rückschlägen"},
-    {"term": "Kohäsion", "definition": "Zusammenhalt"},
-    {"term": "Social Facilitation", "definition": "Wirkung von Zuschauern"},
-    {"term": "Imagery", "definition": "Bewegung vorstellen"},
-    {"term": "Muskelrelaxation", "definition": "Anspannen und Lösen"},
-    {"term": "extrinsisch", "definition": "Anreiz von außen"}
+    {
+      "term": "Attribution",
+      "definition": "Ursachenzuschreibung"
+    },
+    {
+      "term": "Prozessziel",
+      "definition": "Fokus auf die Ausführung"
+    },
+    {
+      "term": "Resilienz",
+      "definition": "Umgang mit Rückschlägen"
+    },
+    {
+      "term": "Kohäsion",
+      "definition": "Zusammenhalt"
+    },
+    {
+      "term": "Social Facilitation",
+      "definition": "Wirkung von Zuschauern"
+    },
+    {
+      "term": "Imagery",
+      "definition": "Bewegung vorstellen"
+    },
+    {
+      "term": "Muskelrelaxation",
+      "definition": "Anspannen und Lösen"
+    },
+    {
+      "term": "extrinsisch",
+      "definition": "Anreiz von außen"
+    },
+    {
+      "term": "Formal Fair Play",
+      "definition": "Following the official rules of a sport"
+    },
+    {
+      "term": "Informal Fair Play",
+      "definition": "Respect and consideration beyond the minimum rules"
+    },
+    {
+      "term": "Commercialisation",
+      "definition": "Influence of money, sponsorship, advertising and media rights on sport"
+    },
+    {
+      "term": "Social loafing",
+      "definition": "Reduced effort when individual contributions are less visible in a group"
+    },
+    {
+      "term": "Technique",
+      "definition": "How a movement is executed"
+    },
+    {
+      "term": "Tactics",
+      "definition": "Choosing an appropriate action in a changing game situation"
+    }
   ]
 }
