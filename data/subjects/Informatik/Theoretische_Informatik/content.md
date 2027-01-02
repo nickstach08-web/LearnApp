@@ -102,3 +102,60 @@ Beispielidee: Eine vorgeschlagene Sudoku-Lösung lässt sich relativ effizient a
 - **Regulär ≠ kontextfrei:** Jede reguläre Sprache ist kontextfrei, aber nicht jede kontextfreie Sprache ist regulär.
 - **Unentscheidbar ≠ schwierig:** Ein schwieriges Problem kann lösbar sein; unentscheidbar bedeutet, dass kein allgemeiner immer-anhaltender Entscheider existiert.
 - **P ≠ NP als bewiesene Tatsache:** Ob P = NP gilt, ist weiterhin offen.
+## 11. Kryptographie und Informationssicherheit
+
+Kryptographie beschäftigt sich mit Verfahren, die Informationen gegen unberechtigte Einsicht oder Manipulation schützen. Sie ist ein Teilbereich der Informationssicherheit; Sicherheit hängt zusätzlich von Implementierung, Schlüsselverwaltung, Zugriffsrechten und menschlichen Entscheidungen ab.
+
+### Schutzziele
+
+- **Vertraulichkeit:** Nur Berechtigte können Inhalte lesen.
+- **Integrität:** Unbemerkte Veränderungen sollen erkannt werden.
+- **Authentizität:** Die Identität eines Kommunikationspartners oder die Herkunft einer Nachricht kann geprüft werden.
+- **Verbindlichkeit / Nichtabstreitbarkeit:** Eine Handlung oder Signatur kann einer Identität zugeordnet werden, wobei technische und rechtliche Grenzen zu beachten sind.
+
+### Symmetrische Verschlüsselung
+
+Beim symmetrischen Verfahren verwenden Sender und Empfänger denselben geheimen Schlüssel zum Ver- und Entschlüsseln. Es ist effizient, setzt aber voraus, dass der Schlüssel sicher geteilt und aufbewahrt wird.
+
+### Asymmetrische Verschlüsselung
+
+Ein Schlüsselpaar besteht aus einem öffentlichen und einem privaten Schlüssel. Je nach Verfahren kann eine Nachricht mit dem öffentlichen Schlüssel verschlüsselt und mit dem passenden privaten Schlüssel entschlüsselt werden. Das löst das Problem des geheimen Schlüsselaustauschs nicht vollständig: Die Zuordnung zwischen öffentlichem Schlüssel und Identität muss vertrauenswürdig geprüft werden.
+
+### Hashfunktionen und digitale Signaturen
+
+- Eine kryptographische Hashfunktion bildet Daten auf einen Wert fester Länge ab. Kleine Änderungen an der Eingabe sollen den Hashwert stark verändern.
+- Ein Hash ist keine Verschlüsselung: Er lässt sich nicht mit einem Schlüssel zurück in die ursprüngliche Nachricht entschlüsseln.
+- Eine digitale Signatur wird mit dem privaten Schlüssel erzeugt und mit dem zugehörigen öffentlichen Schlüssel geprüft. Sie dient der Integritäts- und Herkunftsprüfung, nicht der Geheimhaltung.
+- Zertifikate und Vertrauensketten helfen, öffentliche Schlüssel Identitäten zuzuordnen.
+
+### Historische und didaktische Verschlüsselung
+
+Die Caesar-Verschiebung ersetzt jeden Buchstaben durch einen Buchstaben mit festem Abstand im Alphabet. Sie ist als Lernbeispiel gut geeignet, aber nicht sicher: Der Schlüsselraum ist sehr klein und Sprachmuster bleiben erkennbar. Sie darf nicht als Schutz für echte Daten verwendet werden.
+
+## 12. Komplexität und Reduktionen: Vertiefung
+
+Die Laufzeit eines Algorithmus wird häufig asymptotisch in Abhängigkeit von der Eingabegröße beschrieben:
+- O(1): konstant
+- O(log n): logarithmisch
+- O(n): linear
+- O(n log n): typisch für effiziente Vergleichssortierung
+- O(n²): quadratisch
+- O(2ⁿ): exponentiell
+
+Eine polynomielle Laufzeit gilt im theoretischen Modell als effizienter skalierend als eine exponentielle Laufzeit. Konstanten, Speicherbedarf und praktische Eingabegrößen bleiben trotzdem relevant.
+
+Eine **polynomielle Reduktion** übersetzt Instanzen eines Problems A effizient in Instanzen eines Problems B, sodass eine Lösung für B auch eine Lösung für A liefert. Wenn A auf B reduziert werden kann und B effizient lösbar wäre, wäre auch A effizient lösbar. Reduktionen helfen, die Schwierigkeit von Problemen systematisch zu vergleichen.
+
+## 13. Mehrteilige Abitur-Übungsaufgabe: Sicherheit und Komplexität
+
+**Material:** Eine Schulplattform speichert Passwörter und möchte prüfen, ob die Architektur Vertraulichkeit und Integrität ausreichend schützt.
+
+1. Erkläre den Unterschied zwischen symmetrischer und asymmetrischer Verschlüsselung. (5 Punkte)
+2. Begründe, warum ein Hashwert nicht dasselbe wie eine verschlüsselte Nachricht ist. (4 Punkte)
+3. Beschreibe, wie eine digitale Signatur Integrität und Authentizität unterstützen kann und welche Rolle ein Zertifikat spielt. (6 Punkte)
+4. Ordne O(n), O(n log n) und O(2ⁿ) nach asymptotischem Wachstum und erkläre, warum die Eingabegröße wichtig ist. (5 Punkte)
+5. Beurteile die Aussage: „Wenn ein System Verschlüsselung nutzt, ist es automatisch sicher.“ (6 Punkte)
+
+**Erwartungshorizont:** Verschlüsselung und Hashing werden korrekt unterschieden; bei Signaturen wird der private Schlüssel zum Erzeugen und der öffentliche Schlüssel zum Prüfen verwendet. Ein Zertifikat bindet einen Schlüssel an eine Identität, sofern die Vertrauenskette überprüft wird. Eine vollständige Bewertung nennt auch sichere Speicherung, Schlüsselverwaltung, Zugriffskontrolle, Updates und menschliche Faktoren.
+
+**Niveauorientierung:** [gA] Grundbegriffe und einfache Laufzeitklassen erklären; [eA] Verfahren vergleichen, Annahmen hinter Sicherheitsmodellen erkennen und Reduktionen auf neue Probleme übertragen.
