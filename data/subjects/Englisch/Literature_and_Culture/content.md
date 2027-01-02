@@ -43,3 +43,41 @@
 - Discuss the significance of …
 - Compare the presentation of … in text A and text B
 - To what extent do you agree …?
+## 7. Literary periods and representative works
+
+The following works are examples for literary-historical orientation, not a binding Schleswig-Holstein examination list. The set text for a course depends on the teacher's curriculum and current examination arrangements.
+
+### Britain and Ireland
+- **Renaissance / Early Modern:** Shakespeare's tragedies and comedies explore power, ambition, identity, gender roles and social order. Analyse dramatic structure, soliloquies, imagery and audience knowledge.
+- **Romanticism:** William Wordsworth and Samuel Taylor Coleridge connect nature, imagination, memory and the individual. Romanticism is not simply a celebration of nature; it also questions reason and social conventions.
+- **Victorian literature:** Charles Dickens addresses class, industrialisation, education and poverty; the Brontë novels explore gender, social constraint and individual desire.
+- **Modernism:** Virginia Woolf and James Joyce experiment with perspective, time, consciousness and fragmented form.
+- **Post-war and postcolonial writing:** Samuel Beckett, George Orwell, Chinua Achebe and Kazuo Ishiguro raise questions about power, memory, empire, language and belonging.
+- **Contemporary writing:** Zadie Smith and other contemporary writers explore multicultural identity, urban life and social change.
+
+### United States
+- **19th century:** Mark Twain uses regional voice and satire; Emily Dickinson experiments with poetic form and compressed expression.
+- **Harlem Renaissance:** writers such as Langston Hughes explore African American identity, culture and structural exclusion.
+- **20th century:** F. Scott Fitzgerald examines wealth, status and the American Dream; Arthur Miller connects individual conflict with social expectations.
+- **Contemporary literature:** themes include migration, race, class, gender, technology, environment and contested national narratives.
+
+Historical context can explain why a text engages with particular conflicts, but it does not determine the only possible interpretation. Use context to illuminate details in the text, not to replace close reading.
+
+## 8. Comparative literary analysis
+
+A strong comparison uses shared dimensions: narrative perspective and reliability; characterisation and agency; setting and social hierarchy; imagery, symbolism and tone; structure, chronology and genre; historical context and implied audience.
+
+Avoid the formula “Text A is about X, whereas Text B is about Y.” Establish a common analytical question, compare evidence directly and explain why formal differences matter.
+
+## 9. Abitur-style task: the idea of success
+
+Use a course text about success or social mobility and a second text or short extract selected by your teacher.
+
+1. Summarise the central conflict in the first text. (4 marks)
+2. Analyse how narrative perspective and setting shape the reader's view of success. (8 marks)
+3. Compare the presentation of social mobility in the second text. (8 marks)
+4. Evaluate whether the texts support or challenge the idea that success is mainly an individual achievement. (10 marks)
+
+**Assessment focus:** accurate understanding, well-selected textual evidence, analysis of form and effect, direct comparison, a differentiated judgement and clear written English.
+
+**Level orientation:** [gA] identify key themes and analyse explicit techniques; [eA] compare ambiguity, unreliable perspectives and competing historical or cultural assumptions.
