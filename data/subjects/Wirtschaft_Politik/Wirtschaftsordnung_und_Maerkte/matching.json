@@ -1,13 +1,61 @@
 {
   "title": "Wirtschaftsordnung und Märkte",
   "pairs": [
-    {"term": "Soziale Marktwirtschaft", "definition": "Markt + sozialer Ausgleich + Ordnung"},
-    {"term": "Marktversagen", "definition": "Markt führt nicht zu effizientem Ergebnis"},
-    {"term": "öffentliche Güter", "definition": "Nicht-Rivalität und Nicht-Ausschließbarkeit"},
-    {"term": "Gleichgewichtspreis", "definition": "Angebot = Nachfrage"},
-    {"term": "Inflation", "definition": "steigendes Preisniveau"},
-    {"term": "Polypol", "definition": "viele Anbieter, Preisnehmer"},
-    {"term": "Monopol", "definition": "ein Anbieter, Marktmacht"},
-    {"term": "EZB", "definition": "Preisstabilität im Euroraum"}
+    {
+      "term": "Soziale Marktwirtschaft",
+      "definition": "Markt + sozialer Ausgleich + Ordnung"
+    },
+    {
+      "term": "Marktversagen",
+      "definition": "Markt führt nicht zu effizientem Ergebnis"
+    },
+    {
+      "term": "öffentliche Güter",
+      "definition": "Nicht-Rivalität und Nicht-Ausschließbarkeit"
+    },
+    {
+      "term": "Gleichgewichtspreis",
+      "definition": "Angebot = Nachfrage"
+    },
+    {
+      "term": "Inflation",
+      "definition": "steigendes Preisniveau"
+    },
+    {
+      "term": "Polypol",
+      "definition": "viele Anbieter, Preisnehmer"
+    },
+    {
+      "term": "Monopol",
+      "definition": "ein Anbieter, Marktmacht"
+    },
+    {
+      "term": "EZB",
+      "definition": "Preisstabilität im Euroraum"
+    },
+    {
+      "term": "Insurance principle",
+      "definition": "Benefits linked to insured risks and usually prior contributions"
+    },
+    {
+      "term": "Provision principle",
+      "definition": "Benefits granted because of a particular public responsibility"
+    },
+    {
+      "term": "Welfare principle",
+      "definition": "Needs-based assistance subject to eligibility conditions"
+    },
+    {
+      "term": "Gini coefficient",
+      "definition": "Measure of inequality or concentration in a distribution"
+    },
+    {
+      "term": "Income",
+      "definition": "Flow of earnings or transfers over a period"
+    },
+    {
+      "term": "Wealth",
+      "definition": "Accumulated assets minus liabilities at a point in time"
+    }
   ]
 }
