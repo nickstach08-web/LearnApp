@@ -143,6 +143,6 @@ Die Einheit hängt von der stöchiometrischen Reaktionsgleichung und der verwend
 4. Erläutere, weshalb ein Katalysator die Gleichgewichtslage nicht verändert. (4 Punkte)
 5. Unterscheide anhand von Aktivierungsenergie und ΔG, ob eine Reaktion schnell bzw. thermodynamisch begünstigt ist. (6 Punkte)
 
-**Kontrollergebnisse:** Kc = 0,40²/(0,20 · 0,60³) ≈ 3,70 (bei Konzentrationen in mol/L mit entsprechender Einheit nach Konvention). Höherer Druck begünstigt die Produktseite mit weniger Gasteilchen; höhere Temperatur verschiebt bei exothermer Hinreaktion nach links; zusätzliche H₂-Zugabe verschiebt zunächst nach rechts. Ein Katalysator beschleunigt Hin- und Rückreaktion.
+**Kontrollergebnisse:** Kc = 0,40²/(0,20 · 0,60³) ≈ 3,70 L²/mol² (bei Konzentrationen in mol/L). Höherer Druck begünstigt die Produktseite mit weniger Gasteilchen; höhere Temperatur verschiebt bei exothermer Hinreaktion nach links; zusätzliche H₂-Zugabe verschiebt zunächst nach rechts. Ein Katalysator beschleunigt Hin- und Rückreaktion.
 
 **Niveauorientierung:** [gA] MWG und Prinzip von Le Chatelier anwenden; [eA] kinetische und thermodynamische Aussagen unterscheiden und Modellannahmen erläutern.
