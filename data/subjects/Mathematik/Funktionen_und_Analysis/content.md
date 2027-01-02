@@ -206,3 +206,55 @@ Lösung: Schnittstellen 0 und 1, \( \int_0^1 (x-x^2)\,dx = \frac{1}{6} \).
 
 **Aufgabe 3:** Wendestelle von \( f(x)=x e^{-x} \).
 Lösung: \( f''(x)=(x-2)e^{-x} \), Vorzeichenwechsel bei \( x=2 \).
+## 12. Graphen lesen und darstellen
+
+Ein Graph bündelt Informationen über Funktionswerte, Änderungsraten und Eigenschaften. Beim Zeichnen sollte die Skala klar, die Achsenbeschriftung vollständig und die markanten Punkte beschriftet sein.
+
+### Zusammenhang von Funktion, erster und zweiter Ableitung
+
+    f(x)       steigt       Hochpunkt       fällt
+                /\             *
+               /  \           / \
+    ----------/----\---------/---\------ x
+                        
+
+    f'(x)        positiv       0       negativ
+    Vorzeichen      +          0          -
+
+    f''(x)      Krümmung / Änderung der Steigung
+               Vorzeichenwechsel kann Wendestelle anzeigen
+
+Die Skizze ist schematisch und nicht maßstabsgetreu. Ein Hochpunkt liegt bei einem Vorzeichenwechsel von f' von positiv zu negativ. f''(x0)=0 allein reicht nicht als Nachweis eines Wendepunkts; die Krümmung muss tatsächlich wechseln.
+
+### Flächen und Integrale
+
+    y
+    |        Graph f(x)
+    |       /------\
+    |      /        \
+    |_____/__________\________ x
+        a              b
+
+Das bestimmte Integral ist die orientierte Fläche. Für einen geometrischen Flächeninhalt muss an Nullstellen aufgeteilt und der Betrag berücksichtigt werden.
+
+### Prüffragen an einen Graphen
+
+- Wo liegen Nullstellen, Extrem- und Wendepunkte?
+- Auf welchen Intervallen ist die Funktion steigend oder fallend?
+- Was sagt die Steigung über die Änderungsrate aus?
+- Welche Bedeutung haben Einheiten und Achsenskalierung?
+- Sind die gezeichneten Werte exakt oder nur näherungsweise?
+
+## 13. Mehrteilige Abitur-Übungsaufgabe: Modell einer Messgröße
+
+**Material:** Eine Messgröße wird im vereinfachten Modell durch f(x) = -0,5x² + 4x + 1 für 0 ≤ x ≤ 8 beschrieben. x ist eine Zeitangabe in Minuten; f(x) ist eine normierte Messgröße.
+
+1. Bestimme f(0), f(8) und den Scheitelpunkt. Interpretiere die Ergebnisse im Sachzusammenhang. (5 Punkte)
+2. Bestimme die Änderungsrate f'(x) und erläutere, wann die Messgröße zunimmt und abnimmt. (6 Punkte)
+3. Bestimme die mittlere Änderungsrate im Intervall [0; 8] und vergleiche sie mit der momentanen Änderungsrate bei x = 4. (5 Punkte)
+4. Berechne die orientierte Fläche unter dem Graphen im Intervall [0; 8] und erläutere, was diese Größe im Modell bedeuten könnte. (6 Punkte)
+5. Beurteile, welche Annahmen des Modells überprüft werden müssten, bevor man es auf reale Daten überträgt. (4 Punkte)
+
+**Kontrollergebnisse:** f(0)=1, f(8)=1, f'(x)=-x+4, Hochpunkt (4|9), mittlere Änderungsrate 0, Integral von 0 bis 8 = 152/3. Die Modellbedeutung des Integrals hängt von der Einheit und der Definition der Messgröße ab.
+
+**Niveauorientierung:** [gA] Funktionswerte, Ableitung und Extrempunkt bestimmen; [eA] Modellannahmen, Änderungsraten und Integral im Kontext kritisch interpretieren.
