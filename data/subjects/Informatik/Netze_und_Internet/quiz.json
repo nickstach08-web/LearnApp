@@ -1,0 +1,167 @@
+[
+  {
+    "question": "Welche Aufgabe hat ein Router?",
+    "options": [
+      "Er verbindet unterschiedliche IP-Netze",
+      "Er speichert Webseiten",
+      "Er ersetzt DNS",
+      "Er verschlüsselt grundsätzlich alle Dateien"
+    ],
+    "answer": "Er verbindet unterschiedliche IP-Netze",
+    "explanation": "Router leiten IP-Pakete anhand von Routinginformationen weiter."
+  },
+  {
+    "question": "Welches Gerät leitet Ethernet-Frames im LAN anhand von MAC-Adressen weiter?",
+    "options": [
+      "Switch",
+      "Router",
+      "Modem",
+      "DNS-Server"
+    ],
+    "answer": "Switch",
+    "explanation": "Ein Switch verbindet Geräte innerhalb eines lokalen Netzes."
+  },
+  {
+    "question": "Wofür wird DNS verwendet?",
+    "options": [
+      "Domainnamen auflösen",
+      "Daten verschlüsseln",
+      "E-Mails schreiben",
+      "Pakete physisch übertragen"
+    ],
+    "answer": "Domainnamen auflösen",
+    "explanation": "DNS liefert unter anderem IP-Adressen zu Hostnamen."
+  },
+  {
+    "question": "Welche Aussage über TCP ist richtig?",
+    "options": [
+      "Es ermöglicht zuverlässige, geordnete Datenübertragung",
+      "Es garantiert niemals Paketverlust",
+      "Es ist ein Verschlüsselungsverfahren",
+      "Es ersetzt IP-Adressen"
+    ],
+    "answer": "Es ermöglicht zuverlässige, geordnete Datenübertragung",
+    "explanation": "TCP nutzt Bestätigungen und Wiederholungsübertragungen."
+  },
+  {
+    "question": "Welche Eigenschaft trifft auf UDP zu?",
+    "options": [
+      "Keine Garantie für Zustellung oder Reihenfolge",
+      "Immer zuverlässiger als TCP",
+      "Verbindungsaufbau mit Drei-Wege-Handshake",
+      "Nur für Webseiten"
+    ],
+    "answer": "Keine Garantie für Zustellung oder Reihenfolge",
+    "explanation": "UDP hat weniger Verwaltungsaufwand und kann bei zeitkritischen Anwendungen sinnvoll sein."
+  },
+  {
+    "question": "Was ist der Hauptzweck von HTTPS?",
+    "options": [
+      "HTTP-Kommunikation durch TLS schützen",
+      "DNS ersetzen",
+      "IP-Adressen vergeben",
+      "WLAN-Signale verstärken"
+    ],
+    "answer": "HTTP-Kommunikation durch TLS schützen",
+    "explanation": "TLS schützt Vertraulichkeit und Integrität und ermöglicht Serverauthentifizierung."
+  },
+  {
+    "question": "Welche Adresse wird für die lokale Zustellung von Ethernet-Frames verwendet?",
+    "options": [
+      "MAC-Adresse",
+      "Domainname",
+      "Portnummer",
+      "URL"
+    ],
+    "answer": "MAC-Adresse",
+    "explanation": "MAC-Adressen werden auf der Sicherungsschicht verwendet."
+  },
+  {
+    "question": "Was beschreibt ein Port?",
+    "options": [
+      "Einen Kommunikationsendpunkt bzw. Dienst auf einem Gerät",
+      "Die geografische Position eines Servers",
+      "Die Länge eines Netzwerkkabels",
+      "Die WLAN-Geschwindigkeit"
+    ],
+    "answer": "Einen Kommunikationsendpunkt bzw. Dienst auf einem Gerät",
+    "explanation": "Ports unterscheiden Anwendungen bzw. Dienste in der Transportkommunikation."
+  },
+  {
+    "question": "Was ist ein LAN?",
+    "options": [
+      "Ein lokales Netzwerk",
+      "Ein weltweiter Verbund aller Netze",
+      "Ein E-Mail-Protokoll",
+      "Ein Verschlüsselungsalgorithmus"
+    ],
+    "answer": "Ein lokales Netzwerk",
+    "explanation": "LAN steht für Local Area Network."
+  },
+  {
+    "question": "Welche Aussage über WLAN ist richtig?",
+    "options": [
+      "WLAN ist eine drahtlose Zugangstechnik für ein lokales Netzwerk",
+      "WLAN bedeutet automatisch Internetzugang",
+      "WLAN ist ein anderes Wort für DNS",
+      "WLAN ist ein Transportprotokoll"
+    ],
+    "answer": "WLAN ist eine drahtlose Zugangstechnik für ein lokales Netzwerk",
+    "explanation": "Ein WLAN kann auch ohne Internetverbindung existieren."
+  },
+  {
+    "question": "Welche drei Schutzziele gehören zur Informationssicherheit?",
+    "options": [
+      "Vertraulichkeit, Integrität, Verfügbarkeit",
+      "Geschwindigkeit, Reichweite, Bandbreite",
+      "Anonymität, Kompression, Redundanz",
+      "Routing, Switching, NAT"
+    ],
+    "answer": "Vertraulichkeit, Integrität, Verfügbarkeit",
+    "explanation": "Die CIA-Trias beschreibt zentrale Schutzziele."
+  },
+  {
+    "question": "Was bedeutet Latenz?",
+    "options": [
+      "Verzögerung bei der Datenübertragung",
+      "Maximale Datenmenge auf einer Festplatte",
+      "Anzahl der IP-Adressen",
+      "Verschlüsselungsstärke"
+    ],
+    "answer": "Verzögerung bei der Datenübertragung",
+    "explanation": "Latenz ist nicht dasselbe wie Bandbreite."
+  },
+  {
+    "question": "Was ist der Unterschied zwischen Internet und Web?",
+    "options": [
+      "Das Web ist ein Dienst, der auf dem Internet aufbaut",
+      "Das Internet ist ein Teil des Webs",
+      "Beide Begriffe sind identisch",
+      "Das Web ist ein Kabeltyp"
+    ],
+    "answer": "Das Web ist ein Dienst, der auf dem Internet aufbaut",
+    "explanation": "Das Internet ist die Infrastruktur; das Web nutzt sie."
+  },
+  {
+    "question": "Welche Aufgabe hat eine Firewall?",
+    "options": [
+      "Netzwerkverkehr anhand von Regeln kontrollieren",
+      "Alle Daten automatisch sichern",
+      "Domainnamen registrieren",
+      "Pakete immer schneller machen"
+    ],
+    "answer": "Netzwerkverkehr anhand von Regeln kontrollieren",
+    "explanation": "Firewalls erlauben oder blockieren Verbindungen anhand definierter Regeln."
+  },
+  {
+    "question": "Welches Protokoll wird typischerweise zum Versenden von E-Mails verwendet?",
+    "options": [
+      "SMTP",
+      "IMAP",
+      "DNS",
+      "DHCP"
+    ],
+    "answer": "SMTP",
+    "explanation": "SMTP dient zum Versenden/Weiterleiten; IMAP und POP3 dienen dem Abruf."
+  }
+]
