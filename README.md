@@ -143,7 +143,7 @@ See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 ### Philosophie themes
 - Erkenntnistheorie
 - Ethik
-- Wichtige Denker
+- Wichtige Denker (expanded political philosophy: Hobbes, Locke, Rousseau, Rawls and Habermas)
 
 ### Wirtschaft / Politik themes
 - Demokratie und Politiksystem
