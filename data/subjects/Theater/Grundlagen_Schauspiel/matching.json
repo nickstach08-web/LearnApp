@@ -1,13 +1,61 @@
 {
   "title": "Theater – Grundlagen Schauspiel",
   "pairs": [
-    {"term": "Subtext", "definition": "unausgesprochene Bedeutung"},
-    {"term": "Status", "definition": "Über- oder Unterlegenheit"},
-    {"term": "Mimik", "definition": "Gesichtsausdruck"},
-    {"term": "Gestik", "definition": "Bewegung von Händen und Armen"},
-    {"term": "Artikulation", "definition": "deutliche Lautbildung"},
-    {"term": "vierte Wand", "definition": "gedachte Grenze zum Publikum"},
-    {"term": "Improvisation", "definition": "Spiel ohne festen Text"},
-    {"term": "Ensemble", "definition": "spielende Gemeinschaft"}
+    {
+      "term": "Subtext",
+      "definition": "unausgesprochene Bedeutung"
+    },
+    {
+      "term": "Status",
+      "definition": "Über- oder Unterlegenheit"
+    },
+    {
+      "term": "Mimik",
+      "definition": "Gesichtsausdruck"
+    },
+    {
+      "term": "Gestik",
+      "definition": "Bewegung von Händen und Armen"
+    },
+    {
+      "term": "Artikulation",
+      "definition": "deutliche Lautbildung"
+    },
+    {
+      "term": "vierte Wand",
+      "definition": "gedachte Grenze zum Publikum"
+    },
+    {
+      "term": "Improvisation",
+      "definition": "Spiel ohne festen Text"
+    },
+    {
+      "term": "Ensemble",
+      "definition": "spielende Gemeinschaft"
+    },
+    {
+      "term": "Given circumstances",
+      "definition": "Facts about time, place, relationships and the situation of a scene"
+    },
+    {
+      "term": "Objective",
+      "definition": "What a character wants to achieve"
+    },
+    {
+      "term": "Obstacle",
+      "definition": "What stands in the way of the character's objective"
+    },
+    {
+      "term": "Gestus",
+      "definition": "Visible gesture or attitude revealing a social relation"
+    },
+    {
+      "term": "Verfremdungseffekt",
+      "definition": "Interruption of automatic identification to encourage critical distance"
+    },
+    {
+      "term": "Direct address",
+      "definition": "A performer speaks openly to the audience"
+    }
   ]
 }
