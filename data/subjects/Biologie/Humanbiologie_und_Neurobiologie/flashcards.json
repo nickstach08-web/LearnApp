@@ -1,0 +1,74 @@
+[
+  {
+    "front": "Was bedeutet Homöostase?",
+    "back": "Aufrechterhaltung eines relativ konstanten inneren Milieus trotz wechselnder Außenbedingungen."
+  },
+  {
+    "front": "Aus welchen Elementen besteht ein biologischer Regelkreis?",
+    "back": "Regelgröße, Messfühler/Rezeptor, Regler, Effektor/Stellglied und Rückmeldung."
+  },
+  {
+    "front": "Was ist der Unterschied zwischen ZNS und PNS?",
+    "back": "ZNS = Gehirn und Rückenmark. PNS = alle Nervenstrukturen außerhalb des ZNS."
+  },
+  {
+    "front": "Sympathikus vs. Parasympathikus?",
+    "back": "Sympathikus mobilisiert Energie und steigert Leistungsbereitschaft; Parasympathikus fördert Erholung und Verdauung."
+  },
+  {
+    "front": "Welche Funktion haben Dendriten und Axon?",
+    "back": "Dendriten nehmen Signale auf; das Axon leitet Aktionspotenziale vom Zellkörper weg."
+  },
+  {
+    "front": "Wie entsteht das Ruhepotenzial?",
+    "back": "Durch ungleiche Ionenverteilung, selektive Membranpermeabilität und die Na⁺/K⁺-Pumpe; typisch etwa −70 mV."
+  },
+  {
+    "front": "Was geschieht bei der Depolarisation?",
+    "back": "Spannungsabhängige Na⁺-Kanäle öffnen sich; Na⁺ strömt ein und das Membranpotenzial wird positiver."
+  },
+  {
+    "front": "Wie wird ein Aktionspotenzial weitergeleitet?",
+    "back": "Durch lokale Ströme; bei myelinisierten Axonen saltatorisch von Ranvier-Schnürring zu Schnürring."
+  },
+  {
+    "front": "Was ist ein EPSP bzw. IPSP?",
+    "back": "EPSP erhöht, IPSP verringert die Wahrscheinlichkeit, dass die postsynaptische Zelle ein Aktionspotenzial auslöst."
+  },
+  {
+    "front": "Welche Rolle spielt Ca²⁺ an einer chemischen Synapse?",
+    "back": "Ca²⁺-Einstrom in das Endknöpfchen löst die Fusion synaptischer Vesikel und die Transmitterfreisetzung aus."
+  },
+  {
+    "front": "Wie wirkt Insulin?",
+    "back": "Es senkt den Blutzuckerspiegel, indem es Glucoseaufnahme und -speicherung fördert."
+  },
+  {
+    "front": "Wie wirkt Glucagon?",
+    "back": "Es erhöht den Blutzuckerspiegel, unter anderem durch Glykogenabbau in der Leber."
+  },
+  {
+    "front": "Angeborene vs. adaptive Immunabwehr?",
+    "back": "Angeboren: schnell, unspezifisch, ohne spezifisches Gedächtnis. Adaptiv: antigen-spezifisch, mit B-/T-Zellen und Gedächtniszellen."
+  },
+  {
+    "front": "Welche Funktion haben B-Gedächtniszellen?",
+    "back": "Sie ermöglichen bei erneutem Kontakt mit demselben Antigen eine schnellere und stärkere Antikörperantwort."
+  },
+  {
+    "front": "Stäbchen vs. Zapfen?",
+    "back": "Stäbchen ermöglichen lichtempfindliches Hell-Dunkel-Sehen; Zapfen ermöglichen Farbsehen und hohe Sehschärfe."
+  },
+  {
+    "front": "Warum ist die Lungenarterie eine Ausnahme?",
+    "back": "Arterien werden durch den Blutfluss vom Herzen weg definiert. Die Lungenarterie transportiert sauerstoffarmes Blut zur Lunge."
+  },
+  {
+    "front": "Wo findet der Gasaustausch in der Lunge statt?",
+    "back": "In den Alveolen durch Diffusion entlang der Partialdruckgefälle."
+  },
+  {
+    "front": "Was ist negative Rückkopplung?",
+    "back": "Die Reaktion eines Regelkreises wirkt der ursprünglichen Abweichung entgegen und stabilisiert die Regelgröße."
+  }
+]
