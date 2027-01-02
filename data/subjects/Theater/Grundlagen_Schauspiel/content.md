@@ -92,3 +92,10 @@ Stanislavski often foregrounds coherent objectives, circumstances and believable
 Describe what the performer actually did before evaluating the effect. Use criteria such as clarity of objective, physical precision, vocal variation, spatial relationship, rhythm, audience address and coherence of interpretation.
 
 **Level orientation:** [gA] methods identify and apply in a short scene; [eA] compare aesthetic aims and justify how a chosen acting style shapes audience understanding.
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Szenische Mittel beschreiben, Grundbegriffe anwenden und eine klare Gestaltungsidee umsetzen. Nutze dieses Thema insbesondere für grundlagen schauspiel.
+- **[eA]** Ästhetische Konzepte vergleichen, Wirkung mit Beobachtungen belegen und den Produktionsprozess kritisch reflektieren. Übertrage die Inhalte aus grundlagen schauspiel auf ungewohnte Materialien und begründe deine Entscheidungen.
