@@ -81,3 +81,51 @@ Typische Konfliktfälle: Sterbehilfe, Schwangerschaftsabbruch, Tierversuche, Kli
 - Diskutieren Sie Stärken und Schwächen des Utilitarismus.
 - Wenden Sie tugendethische, deontologische und utilitaristische Argumente auf einen konkreten Fall an.
 - Was bedeutet Autonomie bei Kant und warum ist sie zentral?
+## 9. Vertiefung: Verantwortung, Gerechtigkeit und angewandte Ethik
+
+### Verantwortungsethik: Max Weber und Hans Jonas
+
+**Max Weber** unterscheidet Gesinnungsethik und Verantwortungsethik als zwei Orientierungspunkte politischen Handelns:
+- Gesinnungsethik bewertet besonders die Reinheit der Absicht und die Treue zu Prinzipien.
+- Verantwortungsethik verlangt, vorhersehbare Folgen des eigenen Handelns mitzudenken und Verantwortung für sie zu übernehmen.
+
+Das ist kein einfacher Gegensatz zwischen „Prinzipien“ und „Folgen“. Verantwortliches Handeln kann beides berücksichtigen. Bei politischen Entscheidungen müssen Akteure auch mit unbeabsichtigten Folgen rechnen.
+
+**Hans Jonas** entwickelt angesichts moderner Technik eine Verantwortungsethik mit Blick auf langfristige und möglicherweise irreversible Folgen. Sein Imperativ richtet die Aufmerksamkeit auf die Bedingungen dauerhaften menschlichen Lebens. Besonders relevant ist dies bei Klima, Umwelt, Technik und Eingriffen mit weitreichender Wirkung.
+
+### Gerechtigkeit: drei Betrachtungsebenen
+
+- **Verteilungsgerechtigkeit:** Wer erhält Güter, Chancen und Lasten? Nach Bedarf, Leistung, Gleichheit oder einem Mischprinzip?
+- **Verfahrensgerechtigkeit:** Waren Regeln und Entscheidungsverfahren fair und transparent?
+- **Chancen- und Befähigungsgerechtigkeit:** Können Menschen grundlegende Fähigkeiten entwickeln und reale Möglichkeiten nutzen?
+
+Gleichbehandlung ist nicht immer dasselbe wie gerechte Behandlung. Unterschiedliche Ausgangslagen können begründete Ausgleichsmaßnahmen erfordern. Zugleich müssen solche Maßnahmen nachvollziehbar und verhältnismäßig sein.
+
+### Fürsorgeethik
+
+Die Fürsorgeethik betont Abhängigkeit, Beziehungen, Aufmerksamkeit und konkrete Verantwortung. Sie kritisiert, dass abstrakte Prinzipien reale Beziehungskontexte manchmal zu wenig berücksichtigen. Ein Einwand lautet, dass Fürsorge ohne Rechte und allgemeine Regeln in Bevormundung oder ungleiche Behandlung umschlagen kann.
+
+### Angewandte Ethik: ein sauberes Prüfverfahren
+
+Bei einem Fall zu KI, Medizin, Tierhaltung, Umwelt oder Wirtschaft:
+1. Sachverhalt und gesicherte Fakten von Annahmen trennen.
+2. Betroffene Personen, Gruppen und mögliche Folgen bestimmen.
+3. Relevante Werte und Rechte benennen.
+4. Mindestens zwei ethische Theorien konsequent anwenden.
+5. Einwände und Zielkonflikte prüfen.
+6. Ein Urteil mit klaren Kriterien und Grenzen formulieren.
+
+Eine Theorie ist nicht schon angewendet, wenn ihr Name genannt wird. Zeige, welche Regel oder welches Prinzip auf welche konkrete Handlung führt.
+
+## 10. Abiturtraining: Verantwortung für eine technische Entscheidung
+
+**Material (fiktiv):** Eine Kommune erwägt, ein automatisiertes System zur Priorisierung von Reparaturen an Schulen einzusetzen. Es wertet Meldungen, Ausfallzeiten und geschätzte Kosten aus. Einige Schulen befürchten, dass schlecht dokumentierte Probleme dadurch dauerhaft zu wenig Gewicht erhalten.
+
+1. Stelle den Konflikt und die betroffenen Interessen dar. (4 Punkte)
+2. Prüfe die Entscheidung mit Kants Zweckformel. (5 Punkte)
+3. Untersuche die langfristigen Folgen mit Jonas' Verantwortungsethik. (5 Punkte)
+4. Entwickle ein begründetes Urteil mit mindestens zwei Schutzmaßnahmen und einem Einwand. (10 Punkte)
+
+**Erwartungshorizont:** Die Lösung berücksichtigt Effizienz und Gleichbehandlung, aber auch Transparenz, Datenqualität und reale Benachteiligung. Kant verlangt, Betroffene als Zweck zu achten und sie nicht bloß einer undurchsichtigen Entscheidung auszusetzen. Jonas lenkt den Blick auf langfristige Abhängigkeit vom System. Ein tragfähiges Urteil kann menschliche Kontrolle, Einspruchsmöglichkeiten, regelmäßige Prüfung und nachvollziehbare Kriterien verlangen.
+
+**Niveauorientierung:** [gA] bekannte Theorien auf den Fall anwenden; [eA] konkurrierende Gerechtigkeitsmaßstäbe abwägen und Grenzen der Theorien reflektieren.
