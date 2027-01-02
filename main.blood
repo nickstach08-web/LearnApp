@@ -300,17 +300,60 @@ fn draw(s: State, mut v: ui.View<Msg>) {
     }
 }
 
+fn subject_row(s: State, mut v: ui.View<Msg>, k: Look, i: u64, relevant: bool) {
+    v.row("subject-row-${i}", ui.Box { gap: 4.0 }) { mut v =>
+        v.button_styled("open", nice(s.subjects[i]), if i == s.subject { k.sub } else { k.item }, .Subject(i))
+        ui.kit.checkbox(
+            mut v,
+            "relevant",
+            "Main",
+            if relevant { ui.kit.CheckState.Checked } else { ui.kit.CheckState.Unchecked },
+            .ToggleRelevant(i),
+            .Dark,
+        )
+    }
+    if i != s.subject { return }
+    for j in 0..s.themes.len() {
+        if s.themes[j].subject != s.subjects[i] { continue }
+        let style = if j == s.theme { k.active } else { k.muted }
+        v.button_styled("t${j}", "   ${nice(s.themes[j].name)}${mark(s.themes[j].incomplete)}", style, .Open(j))
+    }
+}
+
 fn sidebar(s: State, mut v: ui.View<Msg>, k: Look) {
     v.col("side", ui.Box { w: .Fixed(270.0), h: .Fill, gap: 8.0, style: k.side }) { mut v =>
         v.field("search", "Search notes", s.search, ui.FieldSpec {}) { move q => .Search(move q) }
+        v.row("bulk-subject-actions", ui.Box { gap: 6.0 }) { mut v =>
+            v.button_styled("add-all", "Add all", k.item, .AddAllSubjects)
+            v.button_styled("remove-all", "Remove all", k.item, .RemoveAllSubjects)
+        }
+        let irrelevant_count: u64 = 0
+        let main_count: u64 = 0
+        for i in 0..s.subjects.len() {
+            if s.irrelevant.contains(s.subjects[i].clone()) {
+                irrelevant_count += 1
+            } else {
+                main_count += 1
+            }
+        }
+        let irrelevant_label = if s.show_irrelevant {
+            "Hide irrelevant subjects (${irrelevant_count})"
+        } else {
+            "Show irrelevant subjects (${irrelevant_count})"
+        }
         v.scroll("tree", ui.Box { h: .Fill, gap: 4.0 }) { mut v =>
+            v.text("main-heading", "Main subjects", k.muted)
+            if main_count == 0 { v.text("no-main", "No main subjects. Add subjects below or use Add all.", k.muted) }
             for i in 0..s.subjects.len() {
-                v.button_styled("s${i}", "${nice(s.subjects[i])}${mark(unfinished(s, s.subjects[i]))}", if i == s.subject { k.sub } else { k.item }, .Subject(i))
-                if i != s.subject { continue }
-                for j in 0..s.themes.len() {
-                    if s.themes[j].subject != s.subjects[i] { continue }
-                    let style = if j == s.theme { k.active } else { k.muted }
-                    v.button_styled("t${j}", "   ${nice(s.themes[j].name)}${mark(s.themes[j].incomplete)}", style, .Open(j))
+                if s.irrelevant.contains(s.subjects[i].clone()) { continue }
+                subject_row(s, mut v, k, i, true)
+            }
+            v.button_styled("irrelevant-toggle", irrelevant_label, k.item, .ToggleIrrelevantList)
+            if s.show_irrelevant {
+                v.text("irrelevant-heading", "Irrelevant subjects", k.muted)
+                for i in 0..s.subjects.len() {
+                    if !s.irrelevant.contains(s.subjects[i].clone()) { continue }
+                    subject_row(s, mut v, k, i, false)
                 }
             }
         }
@@ -464,14 +507,28 @@ fn practice_page(s: State, mut v: ui.View<Msg>, k: Look) {
 }
 
 fn save(mut s: State) needs { std.sys.Fs, std.sys.Stdio } {
-    if !s.changed { return }
-    let lines: Vec<str> = []
-    for key in s.known.items_view() { lines.push(key.clone()) }
-    try {
-        std.sys.write_text("progress.txt", std.text.join(lines, "\n"))?
-        s.changed = false
-    } catch {
-        std.sys.IoError { .. } => std.sys.Stdio.eprintln("could not save progress.txt")
+    if s.changed {
+        let lines: Vec<str> = []
+        for key in s.known.items_view() { lines.push(key.clone()) }
+        try {
+            std.sys.write_text("progress.txt", std.text.join(lines, "\n"))?
+            s.changed = false
+        } catch {
+            std.sys.IoError { .. } => std.sys.Stdio.eprintln("could not save progress.txt")
+        }
+    }
+    if s.config_changed {
+        let irrelevant_subjects: Vec<str> = []
+        for name in s.subjects {
+            if s.irrelevant.contains(name.clone()) { irrelevant_subjects.push(name.clone()) }
+        }
+        let config = SubjectConfig { irrelevant_subjects }
+        try {
+            std.sys.write_text("config.json", std.json.encode_pretty(config))?
+            s.config_changed = false
+        } catch {
+            std.sys.IoError { .. } => std.sys.Stdio.eprintln("could not save config.json")
+        }
     }
 }
 
