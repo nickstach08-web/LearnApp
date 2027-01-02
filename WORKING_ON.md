@@ -167,6 +167,19 @@ Themes cover the main epochs. Still needed:
 
 ---
 
+## Reliability, UX, and release quality
+
+These are project-quality tasks in addition to curriculum expansion. They apply to the 12 core subjects only.
+
+- [ ] **Persistence:** test that subject visibility and flashcard progress survive a full restart; handle malformed, outdated, and partially written local config/progress files without silently losing valid data.
+- [ ] **Data validation:** validate every theme's JSON structure, minimum item counts, non-empty fields, unique quiz options, and valid answer references. Report the exact subject/theme/file when data is invalid.
+- [ ] **Generated maths tasks:** test the mathematical correctness of generated questions and worked solutions across many random seeds, including edge cases. Current tests mainly verify that a task can be generated.
+- [ ] **Search quality:** verify case-insensitive search, German umlauts, matching across notes and theme names, and a clear no-results state.
+- [ ] **Learning progress:** add a per-theme overview of cards known / remaining and quiz performance, without mixing progress between themes.
+- [ ] **Interaction quality:** check keyboard navigation, visible focus, readable text at smaller window sizes, and long notes / tables that exceed the available space.
+- [ ] **Error handling:** show actionable messages for missing or invalid content files instead of silently skipping themes or showing an empty page.
+- [ ] **Windows release:** document and test a clean-clone setup, dependency installation, and a reproducible packaged build or release process.
+
 ## Priority order (suggested)
 
 1. Graphical diagram support (blocks many subjects)
@@ -180,4 +193,4 @@ Themes cover the main epochs. Still needed:
 
 ---
 
-Last reviewed against current Fachanforderungen, IQSH portal, and typical Abitur structures: 2027-01-02.
+Last reviewed against current Fachanforderungen, IQSH portal, repository tests, and project quality requirements: 2027-01-02.

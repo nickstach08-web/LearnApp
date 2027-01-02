@@ -101,12 +101,58 @@ test "every page draws in a window without a screen" {
     }
 }
 
+/// Detects LaTeX commands and delimiters, without treating ordinary backslashes
+/// in code or text schematics as a rendering error.
+fn has_raw_tex(text: str) -> bool {
+    text.contains("\\(") || text.contains("\\)") ||
+    text.contains("\\[") || text.contains("\\]") ||
+    text.contains("\\\\") ||
+    text.contains("\\frac") || text.contains("\\dfrac") || text.contains("\\tfrac") ||
+    text.contains("\\sqrt") || text.contains("\\begin") || text.contains("\\end") ||
+    text.contains("\\mathbb") || text.contains("\\cdot") || text.contains("\\times") ||
+    text.contains("\\left") || text.contains("\\right") || text.contains("\\overline") ||
+    text.contains("\\vec") || text.contains("\\binom") || text.contains("\\int") ||
+    text.contains("\\sum") || text.contains("\\alpha") || text.contains("\\beta") ||
+    text.contains("\\gamma") || text.contains("\\Delta") || text.contains("\\pm") ||
+    text.contains("\\neq") || text.contains("\\leq") || text.contains("\\geq") ||
+    text.contains("\\infty") || text.contains("\\quad") || text.contains("\\text") ||
+    text.contains("\\mathrm") || text.contains("\\operatorname") ||
+    text.contains("\\to") || text.contains("\\in") || text.contains("\\cap") ||
+    text.contains("\\cup")
+}
+
 test "maths and physics notes leave no raw TeX on screen" {
     provide { std.sys.Host } {
+        assert !has_raw_tex("A text schematic may contain /\\ without being LaTeX.")
         for t in all_themes() {
             if t.subject != "Mathematik" && t.subject != "Physik" { continue }
-            for b in blocks(t.content) { assert !b.text.contains("\\") && !b.text.contains("{pmatrix") }
-            for c in t.cards { assert !inline_text(c.front).contains("\\") && !inline_text(c.back).contains("\\") }
+            for b in blocks(t.content) { assert !has_raw_tex(b.text) }
+            for c in t.cards {
+                assert !has_raw_tex(inline_text(c.front))
+                assert !has_raw_tex(inline_text(c.back))
+            }
+        }
+    }
+}
+
+test "interactive content has complete non-empty data" {
+    provide { std.sys.Host } {
+        for t in all_themes() {
+            if t.incomplete { continue }
+            assert t.cards.len() >= 8
+            assert t.questions.len() >= 8
+            assert t.pairs.len() >= 8
+            for c in t.cards { assert !c.front.is_empty() && !c.back.is_empty() }
+            for q in t.questions {
+                assert !q.question.is_empty() && !q.explanation.is_empty()
+                assert q.options.len() >= 2
+                assert q.options.contains(q.answer)
+                for i in 0..q.options.len() {
+                    assert !q.options[i].is_empty()
+                    for j in i + 1..q.options.len() { assert q.options[i] != q.options[j] }
+                }
+            }
+            for p in t.pairs { assert !p.term.is_empty() && !p.definition.is_empty() }
         }
     }
 }
@@ -116,7 +162,6 @@ test "practice tasks and quiz rounds work for many seeds" {
         let themes = all_themes()
         for t in themes {
             if t.incomplete { continue }
-            assert t.questions.len() >= 8
             if t.subject != "Mathematik" { continue }
             let r = std.rand.seeded(1)
             for _i in 0..500 {
