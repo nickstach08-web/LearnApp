@@ -16,7 +16,7 @@ All foundation/shallow subjects are ignored for now.
 - [~] Analysis: stronger focus on Logarithmusfunktionen, Rotationskörper, Funktionenscharen with parameters, piecewise functions (continuity + differentiability)
 - [~] Analytische Geometrie: Lotfußpunktverfahren, Abstandsverfahren, systematic treatment of spheres/circles in space (eA)
 - [~] Stochastik: Normalverteilung + Hypothesentests fully on eA level (currently present but needs more exam-style multi-part tasks)
-- [~] Two original two-part practice papers added in MATHEMATIK_ABITUR_KLAUSUREN.md; still need alignment with current annual rules, complete worked solutions and local timing
+- [~] Two original two-part practice papers added in MATHEMATIK_ABITUR_KLAUSUREN.md; still need alignment with current annual rules, fuller step-by-step solutions and local timing
 - [~] Graph-to-derivative and antiderivative interpretation added to notes; add a larger set of graph-based tasks when graphical rendering is available
 - [~] Notes expanded; two-part papers now include a one-sided test task, but numerical solution and marking scheme still need validation
 - [ ] Clearer separation of gA vs eA content inside the notes (editorial labels exist, but depth difference still soft)
@@ -185,7 +185,7 @@ These are project-quality tasks in addition to curriculum expansion. They apply 
 1. Graphical diagram support (blocks many subjects)
 2. Mathematik eA depth + realistic two-part exam tasks
 3. Biologie Stoffwechsel + Neurobiologie + experimental analysis
-4. Physik quantitative depth + official alignment check
+4. Physik quantitative depth + practice for experiments and data interpretation
 5. Geschichte Quellenarbeit + judgement
 6. Informatik project-style + theory depth
 7. Deutsch / Englisch material-based + writing
