@@ -152,5 +152,126 @@
     ],
     "answer": "Sie wirkt einer Abweichung entgegen",
     "explanation": "Negative Rückkopplung stabilisiert die Regelgröße."
+  },
+  {
+    "question": "Was beschreibt neuronale Plastizität?",
+    "options": [
+      "Die Anpassungsfähigkeit neuronaler Verbindungen und Netzwerke",
+      "Die konstante Form aller Nervenzellen",
+      "Die Produktion von Hormonen in der Schilddrüse",
+      "Die Weiterleitung von Blut im Gehirn"
+    ],
+    "answer": "Die Anpassungsfähigkeit neuronaler Verbindungen und Netzwerke",
+    "explanation": "Erfahrung und Aktivität können die Stärke und Struktur neuronaler Verbindungen verändern."
+  },
+  {
+    "question": "Was ist Langzeitpotenzierung (LTP)?",
+    "options": [
+      "Eine länger anhaltende Verstärkung synaptischer Übertragung",
+      "Ein Abbau aller Synapsen",
+      "Eine kurzfristige Blockade des Axons",
+      "Die Bildung roter Blutkörperchen"
+    ],
+    "answer": "Eine länger anhaltende Verstärkung synaptischer Übertragung",
+    "explanation": "LTP ist ein wichtiges Modell für erfahrungsabhängige synaptische Plastizität."
+  },
+  {
+    "question": "Welche Rolle hat der Hippocampus?",
+    "options": [
+      "Bildung und Konsolidierung neuer deklarativer Erinnerungen",
+      "Steuerung sämtlicher Reflexe im Rückenmark",
+      "Produktion von Insulin",
+      "Direkte Steuerung des Herzschlags"
+    ],
+    "answer": "Bildung und Konsolidierung neuer deklarativer Erinnerungen",
+    "explanation": "Langfristige Speicherung ist über verschiedene Bereiche verteilt; der Hippocampus ist besonders für neue deklarative Erinnerungen wichtig."
+  },
+  {
+    "question": "Was gehört zum semantischen Gedächtnis?",
+    "options": [
+      "Wissen über Begriffe und Fakten",
+      "Erinnerung an den gestrigen Geburtstag",
+      "Eine eingeübte Fahrradbewegung",
+      "Ein unbewusster Reflex"
+    ],
+    "answer": "Wissen über Begriffe und Fakten",
+    "explanation": "Das semantische Gedächtnis speichert allgemeines Wissen; persönliche Ereignisse gehören zum episodischen Gedächtnis."
+  },
+  {
+    "question": "Welche Aussage zum Schlaf ist zutreffend?",
+    "options": [
+      "Schlaf kann die Konsolidierung von Gedächtnisinhalten unterstützen",
+      "Schlaf löscht grundsätzlich alle neuen Erinnerungen",
+      "Lernen findet ausschließlich im Schlaf statt",
+      "Schlaf ersetzt jede Wiederholung"
+    ],
+    "answer": "Schlaf kann die Konsolidierung von Gedächtnisinhalten unterstützen",
+    "explanation": "Schlaf unterstützt Gedächtnisprozesse, garantiert aber nicht automatisch dauerhaftes Behalten."
+  },
+  {
+    "question": "Was ist Habituation?",
+    "options": [
+      "Abnahme einer Reaktion auf einen wiederholten, bedeutungslosen Reiz",
+      "Zunahme einer Reaktion nach einem starken Reiz",
+      "Verknüpfung zweier Reize",
+      "Lernen durch Beobachtung"
+    ],
+    "answer": "Abnahme einer Reaktion auf einen wiederholten, bedeutungslosen Reiz",
+    "explanation": "Habituation ist eine Form des nicht-assoziativen Lernens."
+  },
+  {
+    "question": "Was geschieht bei klassischer Konditionierung?",
+    "options": [
+      "Ein neutraler Reiz wird mit einem biologisch bedeutsamen Reiz verknüpft",
+      "Ein Verhalten wird ausschließlich durch Belohnung gelernt",
+      "Eine Reaktion nimmt bei Wiederholung immer ab",
+      "Ein Tier lernt nur durch Nachahmung"
+    ],
+    "answer": "Ein neutraler Reiz wird mit einem biologisch bedeutsamen Reiz verknüpft",
+    "explanation": "Nach der Verknüpfung kann der zuvor neutrale Reiz allein eine konditionierte Reaktion auslösen."
+  },
+  {
+    "question": "Was bedeutet Extinktion bei klassischer Konditionierung?",
+    "options": [
+      "Die konditionierte Reaktion wird schwächer, wenn der CS ohne US auftritt",
+      "Der unkonditionierte Reiz wird immer stärker",
+      "Eine neue angeborene Reaktion entsteht",
+      "Das Gedächtnis wird vollständig gelöscht"
+    ],
+    "answer": "Die konditionierte Reaktion wird schwächer, wenn der CS ohne US auftritt",
+    "explanation": "Extinktion bedeutet nicht zwingend vollständiges Löschen; eine Reaktion kann später teilweise zurückkehren."
+  },
+  {
+    "question": "Welche Aussage zur negativen Verstärkung ist richtig?",
+    "options": [
+      "Ein unangenehmer Reiz wird entfernt und das Verhalten nimmt zu",
+      "Ein angenehmer Reiz wird entfernt und das Verhalten nimmt ab",
+      "Ein unangenehmer Reiz wird hinzugefügt und das Verhalten nimmt ab",
+      "Jede negative Verstärkung ist Bestrafung"
+    ],
+    "answer": "Ein unangenehmer Reiz wird entfernt und das Verhalten nimmt zu",
+    "explanation": "Verstärkung erhöht Verhalten; negativ bedeutet, dass ein Reiz weggenommen wird."
+  },
+  {
+    "question": "Was ist Beobachtungslernen?",
+    "options": [
+      "Lernen durch Beobachten anderer Individuen",
+      "Lernen ausschließlich durch Versuch und Irrtum",
+      "Eine angeborene Reflexantwort",
+      "Die Speicherung von Sinneseindrücken für Millisekunden"
+    ],
+    "answer": "Lernen durch Beobachten anderer Individuen",
+    "explanation": "Beobachtetes Verhalten kann übernommen werden; Aufmerksamkeit, Behalten, Ausführung und Motivation spielen eine Rolle."
+  },
+  {
+    "question": "Was unterscheidet proximale von ultimativen Ursachen?",
+    "options": [
+      "Proximale Ursachen erklären Mechanismen, ultimative Ursachen die evolutionsbiologische Funktion und Entstehung",
+      "Proximale Ursachen sind immer genetisch, ultimative immer zufällig",
+      "Beide Begriffe bezeichnen ausschließlich Hormone",
+      "Ultimative Ursachen beschreiben nur kurzfristige Reaktionen"
+    ],
+    "answer": "Proximale Ursachen erklären Mechanismen, ultimative Ursachen die evolutionsbiologische Funktion und Entstehung",
+    "explanation": "Die proximale Frage lautet Wie?, die ultimative Frage Warum im evolutionsbiologischen Sinn?"
   }
 ]
