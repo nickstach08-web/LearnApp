@@ -153,3 +153,64 @@ Der junge Michael hat eine Beziehung mit der älteren Hanna, die Analphabetin is
 - Deutungshypothesen nicht als fertige Wahrheit, sondern als **begründbare Lesarten** formulieren.
 - Epochenkenntnis und Werkkenntnis miteinander verknüpfen.
 - Offene Fragen und Ambivalenzen benennen (besonders bei Kafka, Büchner, Frisch, Schlink).
+## 12. Schreiben und Textproduktion im Abitur
+
+Eine gute Analyse ist nur eine mögliche Schreibform. In der Oberstufe musst du auch materialgestützt argumentieren, vergleichen, Stellung nehmen und adressatengerecht gestalten.
+
+### Eine tragfähige Schreibplanung
+
+1. **Operator und Produkt klären:** analysieren, interpretieren, vergleichen, erörtern, beurteilen oder gestalten verlangen unterschiedliche Leistungen.
+2. **Material erschließen:** Kernaussagen markieren, Positionen unterscheiden, Belege mit Fundstellen notieren.
+3. **Leitthese formulieren:** Sie beantwortet die Aufgabenfrage und gibt dem Text eine Richtung.
+4. **Argumentationsgang planen:** Jeder Absatz erfüllt eine erkennbare Funktion und führt die These weiter.
+5. **Belege integrieren:** Zitat oder Paraphrase einführen, präzise belegen und anschließend auswerten.
+6. **Überarbeiten:** Argumentationslogik, Übergänge, Sprache, Zitierweise und Rechtschreibung kontrollieren.
+
+### Argumentieren statt Behauptungen sammeln
+
+Ein vollständiger Argumentationsschritt enthält:
+- **Behauptung:** Was soll gelten?
+- **Begründung:** Warum ist die Behauptung plausibel?
+- **Beleg oder Beispiel:** Woran lässt sie sich zeigen?
+- **Rückbindung:** Wie beantwortet das die Leitfrage?
+
+Bei einer Erörterung muss ein Gegenargument fair wiedergegeben werden. Eine bloße Strohmann-Version der Gegenposition ist keine überzeugende Widerlegung. Unterscheide außerdem Tatsachenbehauptungen, Werturteile und Prognosen.
+
+### Materialgestütztes Schreiben
+
+Materialien werden nicht nacheinander referiert. Ordne sie nach ihrer Funktion: Definition, empirischer Befund, Gegenposition, Beispiel oder Kontext. Verwende nur Informationen, die für die eigene Argumentation relevant sind. Übernimm Formulierungen nicht unmarkiert.
+
+### Musterstruktur für einen Kommentar
+
+**Einleitung:** Problem und Relevanz knapp herstellen, eigene Leitthese klar formulieren.
+
+**Hauptteil:** Argumente in sinnvoller Reihenfolge entwickeln; Beispiele und Materialbelege einbauen; Gegenposition aufnehmen und prüfen.
+
+**Schluss:** Konsequenz oder begründete Forderung formulieren. Keine völlig neue Hauptthese einführen.
+
+### Musterstruktur für eine literarische Erörterung
+
+- Problemfrage aus dem Werk und der Aufgabenstellung ableiten.
+- Relevante Figuren, Konflikte und Erzähl- bzw. Dramengestaltung untersuchen.
+- Eine Deutung entwickeln und mit Textbelegen absichern.
+- Eine alternative Lesart oder Gegenposition prüfen.
+- Das Ergebnis auf die Leitfrage zurückführen.
+
+## 13. Abiturtraining: materialgestützte Stellungnahme
+
+**Aufgabenstellung (fiktiv):** Eine Schule diskutiert, ob klassische Ganzschriften im Deutschunterricht teilweise durch zeitgenössische Literatur ersetzt werden sollen.
+
+**Material A – Schülervertretung:** Zeitgenössische Texte könnten mehr Lernende erreichen, weil Themen und Sprache näher an ihrer Lebenswelt liegen.
+
+**Material B – Fachkonferenz:** Ältere Werke eröffnen historische Perspektiven und ermöglichen die Untersuchung langfristig wirksamer literarischer Formen.
+
+**Material C – Bibliothek:** Eine vielfältige Auswahl braucht verlässliche Unterrichtszeit, gute Ausgaben und begleitende Kontextarbeit.
+
+**Aufgaben**
+1. Arbeite die unterschiedlichen Interessen und Begründungen der Materialien heraus. (6 Punkte)
+2. Entwickle Kriterien, nach denen die Auswahl von Unterrichtslektüren beurteilt werden kann. (6 Punkte)
+3. Verfasse eine materialgestützte Stellungnahme mit abgewogenem Urteil und konkretem Vorschlag. (14 Punkte)
+
+**Bewertungshinweise:** Eine starke Lösung unterscheidet Nähe zur Lebenswelt von literarischer Qualität, behandelt historische Bildung als eigenständigen Wert und schlägt eine begründete Kombination oder Auswahlregel vor. Material wird funktional eingebunden, nicht bloß aufgezählt. Das Schlussurteil folgt nachvollziehbar aus den zuvor entwickelten Kriterien.
+
+**Niveauorientierung:** [gA] Materialien korrekt zusammenfassen und eine schlüssige Position entwickeln; [eA] konkurrierende Bildungsziele gewichten, Kriterien reflektieren und eine eigenständige Synthese begründen.
