@@ -1,0 +1,53 @@
+{
+  "title": "Strukturen und Funktionen in der Humanbiologie",
+  "pairs": [
+    {
+      "term": "Hypothalamus",
+      "definition": "Übergeordnete Regulation von Homöostase und Hormonsystem"
+    },
+    {
+      "term": "Sympathikus",
+      "definition": "Mobilisiert Energie und steigert Leistungsbereitschaft"
+    },
+    {
+      "term": "Parasympathikus",
+      "definition": "Fördert Erholung und Verdauung"
+    },
+    {
+      "term": "Dendrit",
+      "definition": "Nimmt Signale an einer Nervenzelle auf"
+    },
+    {
+      "term": "Axon",
+      "definition": "Leitet Aktionspotenziale vom Zellkörper weg"
+    },
+    {
+      "term": "Myelinscheide",
+      "definition": "Isoliert das Axon und beschleunigt die Erregungsleitung"
+    },
+    {
+      "term": "Synaptisches Vesikel",
+      "definition": "Speichert Neurotransmitter im Endknöpfchen"
+    },
+    {
+      "term": "Insulin",
+      "definition": "Senkt den Blutzuckerspiegel"
+    },
+    {
+      "term": "Glucagon",
+      "definition": "Erhöht den Blutzuckerspiegel"
+    },
+    {
+      "term": "Plasmazelle",
+      "definition": "Produziert spezifische Antikörper"
+    },
+    {
+      "term": "Gedächtniszelle",
+      "definition": "Ermöglicht eine schnellere sekundäre Immunantwort"
+    },
+    {
+      "term": "Alveole",
+      "definition": "Ort des Gasaustauschs in der Lunge"
+    }
+  ]
+}
