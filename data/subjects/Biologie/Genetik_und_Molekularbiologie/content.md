@@ -93,3 +93,43 @@ Anwendungen: Insulinproduktion, Gentherapie, grüne Gentechnik, Grundlagenforsch
 **Aufgabe 3:** Warum ist der genetische Code „degeneriert“? Welche Vorteile hat das?
 
 **Aufgabe 4:** Eine Frau ist Konduktorin für Hämophilie. Wie hoch ist die Wahrscheinlichkeit, dass ihr Sohn die Krankheit zeigt?
+## 8. Materialgestützte Molekulargenetik: PCR und Gelelektrophorese
+
+### PCR als Vervielfältigungsverfahren
+Die Polymerase-Kettenreaktion vervielfältigt einen ausgewählten DNA-Abschnitt in vitro. In jedem Zyklus wird die Doppelhelix getrennt, Primer lagern sich an komplementäre Stellen an und eine hitzestabile DNA-Polymerase verlängert die Primer. Die wiederholten Zyklen führen zu einer starken Zunahme des Zielabschnitts. Die PCR benötigt Vorlage-DNA, zwei Primer, Nukleotide, Polymerase und geeignete Pufferbedingungen.
+
+**Kontrollansätze** sind wichtig: Eine Negativkontrolle ohne Vorlage-DNA hilft, Kontamination zu erkennen; eine Positivkontrolle mit bekannter Vorlage zeigt, dass die Reaktion grundsätzlich funktioniert.
+
+### Gelelektrophorese
+DNA-Fragmente sind aufgrund ihrer Phosphatgruppen negativ geladen und wandern in einem elektrischen Feld zum Pluspol. Ein Gel wirkt als Molekularsieb: kleinere Fragmente bewegen sich unter gleichen Bedingungen in der Regel weiter als größere. Der Größenvergleich erfolgt über eine DNA-Leiter mit Fragmenten bekannter Länge.
+
+    Starttaschen
+    | Leiter | Probe A | Probe B |
+    |---------|---------|---------|
+    | 900 bp  |         |   ===   |
+    | 600 bp  |   ===   |         |
+    | 400 bp  |   ===   |   ===   |
+    | 200 bp  |         |   ===   |
+    --------------------------> Laufweg
+
+Das Schema ist fiktiv und nicht maßstabsgetreu. Ein Band zeigt Fragmente ähnlicher Länge an; Bandintensität kann Hinweise auf Menge geben, ist aber keine exakte Quantifizierung ohne kalibrierte Auswertung.
+
+### Versuchsplanung und Fehlerquellen
+- Negativ- und Positivkontrolle einsetzen.
+- Gleiche DNA-Mengen und vergleichbare Laufbedingungen verwenden.
+- Leiter und Proben eindeutig beschriften.
+- Kontamination, unvollständigen Verdau und unscharfe Banden als alternative Erklärungen bedenken.
+- Aus einem Bandenmuster nur Aussagen ableiten, die durch das Versuchsdesign gestützt sind.
+
+## 9. Abiturtraining: DNA-Analyse
+
+**Material (fiktiv):** Eine PCR erzeugt einen DNA-Abschnitt, der anschließend mit einem Restriktionsenzym behandelt wird. In der Kontrollprobe erscheinen zwei Fragmente bei 600 bp und 250 bp. Probe A zeigt dieselben Fragmente; Probe B zeigt nur ein Fragment bei 850 bp.
+
+1. Beschreibe die Bandenmuster und vergleiche die Proben mit der Kontrolle. (4 Punkte)
+2. Erkläre das Prinzip von PCR und Gelelektrophorese. (6 Punkte)
+3. Entwickle eine plausible Erklärung, weshalb Probe B nicht geschnitten wurde, und nenne eine alternative Ursache. (5 Punkte)
+4. Beurteile, welche genetische Aussage aus diesen Daten allein nicht getroffen werden kann. (5 Punkte)
+
+**Erwartung:** Die Antwort unterscheidet Beobachtung und Deutung. Ein ungeschnittenes Fragment kann auf eine veränderte Erkennungsstelle hindeuten, aber auch auf einen unvollständigen Restriktionsverdau. Ohne weitere Kontrollen ist keine sichere Genotyp- oder Krankheitsaussage möglich.
+
+**Niveauorientierung:** [gA] PCR, Gelelektrophorese und Bandenmuster beschreiben; [eA] Kontrollen, Alternativerklärungen und Aussagegrenzen bewerten.

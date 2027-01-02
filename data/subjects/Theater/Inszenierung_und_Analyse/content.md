@@ -101,3 +101,26 @@ Nicht jede Regieentscheidung ist eindeutig. Formuliere Deutungen als begründete
 **Bewertung:** Ein schlüssiges Konzept verbindet alle Gestaltungsmittel mit einer klaren Deutung. Die Lösung benennt nicht nur Mittel, sondern erklärt, warum sie an dieser Stelle eingesetzt werden und welche alternative Wirkung möglich wäre.
 
 **Niveauorientierung:** [gA] Szene beschreiben und Gestaltungsmittel begründet zuordnen; [eA] eigenständiges Konzept entwickeln, Alternativen vergleichen und die Wirkung differenziert reflektieren.
+
+
+## 11. Historical production case study: Berliner Ensemble, *Mutter Courage und ihre Kinder*
+
+A documented production provides a concrete basis for examining how a theatrical concept is realised. The Berliner Ensemble's archive describes a 1957 television recording of *Mutter Courage und ihre Kinder* from the Berliner Ensemble. The production is associated with Bertolt Brecht and Erich Engel; the archive lists Heinrich Kilger for stage design, Paul Dessau for music and Helene Weigel as Mother Courage. It states that this 1957 recording corresponds to the staging Brecht developed in 1949 and to the tradition of the *Couragemodell*.
+
+**What can be established from the archive:** the production team, principal performers, date of the recorded performance and its relationship to the 1949 staging. These facts are not a substitute for direct observation of the performance. The stream page currently records that the stream has ended; access to the actual recording may depend on school, archive or library provision.
+
+### Analytical questions for viewing the production
+1. How does the stage design organise space, distance and the relationship between performers and audience?
+2. Which gestures or repeated physical patterns communicate social relationships (Gestus)?
+3. How do songs, interruptions or visible theatrical devices affect the audience's distance from the action?
+4. How is Mother Courage presented as both an individual with immediate needs and a figure embedded in economic and social systems?
+5. Which observations support an interpretation, and which claims would require further evidence?
+
+### Production dossier task
+Prepare a two-column record: **observed feature** and **interpretation/effect**. Do not write an interpretation as though it were a visible fact. Compare one scene with Brecht's stated aim of encouraging critical judgement, then explain where the production supports or complicates that aim.
+
+Sources:
+- Berliner Ensemble production record: https://www.berliner-ensemble.de/stream-mutter-courage-und-ihre-kinder
+- Akademie der Künste / Bertolt-Brecht-Archiv background: https://adk.de/news/2020/05-11/die-couragefigur-hellis-jetzt-herrlich-von-grosser-kuhnheit
+
+**Niveauorientierung:** [gA] documented production facts and observable stage devices describe; [eA] the interplay of concept, performance, historical context and audience effect evaluate using direct evidence.

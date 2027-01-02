@@ -123,3 +123,34 @@ Wichtige Ereignisse:
 **Aufgabe 3:** Warum ist geografische Isolation allein noch keine Artbildung? Was muss zusätzlich passieren?
 
 **Aufgabe 4:** Nenne drei Belege dafür, dass Vögel von Dinosauriern abstammen.
+## 8. Daten aus Evolutionsversuchen und Populationen interpretieren
+
+Evolution lässt sich als Veränderung vererbbarer Merkmals- bzw. Allelhäufigkeiten in Populationen über Generationen beschreiben. Natürliche Selektion wirkt nicht zielgerichtet: Individuen mit bestimmten erblichen Merkmalen können unter gegebenen Umweltbedingungen unterschiedlichen Fortpflanzungserfolg haben.
+
+### Fiktive Datentabelle: Veränderung eines Merkmals
+In einer Modellpopulation wird ein erbliches Merkmal in zwei Zeitpunkten erfasst:
+
+| Merkmalvariante | Generation 1 | Generation 8 |
+|---|---:|---:|
+| A | 60 % | 25 % |
+| B | 40 % | 75 % |
+
+Eine Umweltveränderung begünstigt in diesem Modell Variante B. Die Daten zeigen eine Häufigkeitsänderung, beweisen für sich allein aber noch nicht, dass Selektion die einzige Ursache war. Mutation, Zu- und Abwanderung, Zufall und Stichprobenfehler müssen berücksichtigt werden.
+
+### Selektion und Gendrift unterscheiden
+- **Selektion:** Unterschiede im Fortpflanzungserfolg hängen mit erblichen Merkmalen und Umweltbedingungen zusammen.
+- **Gendrift:** Zufällige Veränderungen der Allelhäufigkeit, besonders wirksam in kleinen Populationen.
+- **Genfluss:** Austausch von Allelen zwischen Populationen durch Migration.
+- **Mutation:** neue genetische Varianten entstehen.
+
+### Stammbäume und Homologie
+Homologe Merkmale gehen auf einen gemeinsamen evolutionären Ursprung zurück, auch wenn ihre Funktion heute unterschiedlich sein kann. Analoge Merkmale können ähnliche Funktionen erfüllen, ohne auf denselben unmittelbaren Bauplan zurückzugehen. Stammbäume sind Hypothesen über Verwandtschaft und müssen anhand von Merkmalen bzw. genetischen Daten begründet werden.
+
+## 9. Abiturtraining: Evolutionsdaten
+
+1. Beschreibe die Veränderung der Variantenhäufigkeit. (3 Punkte)
+2. Erkläre, wie Selektion die Veränderung verursachen könnte. (5 Punkte)
+3. Nenne zwei Alternativerklärungen und erläutere, wie man sie prüfen könnte. (6 Punkte)
+4. Erkläre den Unterschied zwischen homologen und analogen Merkmalen anhand eines Beispiels. (6 Punkte)
+
+**Niveauorientierung:** [gA] Evolutionsfaktoren und Verwandtschaftsbegriffe erläutern; [eA] Daten, Kausalität und Modellannahmen kritisch bewerten.

@@ -120,3 +120,48 @@ Stabilität:
 **Aufgabe 3:** Eine Population wächst zunächst exponentiell und geht dann in logistisches Wachstum über. Erkläre die Ursache.
 
 **Aufgabe 4:** Nenne je zwei dichteabhängige und dichteunabhängige Regulationsfaktoren.
+## 10. Materialgestützte Untersuchung: Eutrophierung
+
+Eutrophierung bezeichnet eine übermäßige Nährstoffanreicherung in Gewässern. Besonders Stickstoff- und Phosphorverbindungen können starkes Algenwachstum fördern. Wenn abgestorbene Biomasse durch Mikroorganismen abgebaut wird, wird Sauerstoff verbraucht. Dadurch können Sauerstoffmangel und Veränderungen der Lebensgemeinschaft entstehen.
+
+### Hypothetische Messdaten
+
+| Nährstoffeintrag (rel. Stufe) | Algenbiomasse nach 7 Tagen (rel.) | Sauerstoff am Ende (mg/L) |
+|---:|---:|---:|
+| 0 | 2 | 8,4 |
+| 1 | 5 | 7,9 |
+| 2 | 11 | 6,8 |
+| 3 | 19 | 5,1 |
+| 4 | 27 | 3,6 |
+
+Die Daten sind ein vereinfachtes, fiktives Modell. In realen Gewässern wirken Temperatur, Licht, Durchmischung, Artenzusammensetzung und weitere Faktoren mit.
+
+### Auswertung
+1. Beschreibe die beiden Trends getrennt.
+2. Formuliere eine Hypothese zum Zusammenhang zwischen Nährstoffeintrag, Algenwachstum und Sauerstoff.
+3. Trenne direkte Beobachtung von kausaler Erklärung.
+4. Nenne Kontrollvariablen und mögliche Störgrößen.
+5. Leite eine Maßnahme ab und beurteile ihre räumliche Reichweite.
+
+### Textschema: Stoff- und Energiefluss
+
+    Nährstoffeintrag
+          |
+    Algenwachstum nimmt zu
+          |
+    Biomasse stirbt ab
+          |
+    Zersetzung durch Destruenten
+          |
+    Sauerstoffverbrauch steigt
+          |
+    Sauerstoffmangel kann entstehen
+
+## 11. Abiturtraining: Gewässerökologie
+
+1. Beschreibe die Entwicklung der Messwerte. (4 Punkte)
+2. Erkläre den Sauerstoffrückgang unter Einbezug von Produzenten und Destruenten. (6 Punkte)
+3. Beurteile, ob die Daten allein einen sicheren Kausalnachweis liefern. (5 Punkte)
+4. Entwickle zwei Maßnahmen auf unterschiedlichen räumlichen Ebenen. (5 Punkte)
+
+**Niveauorientierung:** [gA] Stoffkreislauf und Energiefluss beschreiben; [eA] Daten kritisch interpretieren, Störgrößen einbeziehen und Maßnahmen nach Wirksamkeit bewerten.

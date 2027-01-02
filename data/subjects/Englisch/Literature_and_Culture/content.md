@@ -81,3 +81,19 @@ Use a course text about success or social mobility and a second text or short ex
 **Assessment focus:** accurate understanding, well-selected textual evidence, analysis of form and effect, direct comparison, a differentiated judgement and clear written English.
 
 **Level orientation:** [gA] identify key themes and analyse explicit techniques; [eA] compare ambiguity, unreliable perspectives and competing historical or cultural assumptions.
+
+
+## 10. Current Schleswig-Holstein Abitur focus: 2027/2028
+
+For the 2027 and 2028 central Abitur, the current topic corridors are:
+
+1. **The Individual and Society** — for example identity, ambitions and obstacles, conformity and individualism, ethnic/cultural/social diversity and gender issues.
+2. **Politics, Culture, Society – between Tradition and Change: the UK** — political institutions and participation, historical traditions, social change, identity, migration, diversity and contemporary debates.
+
+The exact examination task and set texts are determined through the current examination arrangements and the school course. Titles sometimes used in classroom preparation (for example *Animal Farm*, *Death of a Salesman* or collections of Nigerian short stories) are possible teaching materials, **not automatically mandatory texts for every student**. Always check the official examination regulations and the texts actually taught in your course.
+
+The IQSH English portal reported in September 2026 that revised Fachanforderungen were in a consultation phase, with planned introduction from 2027/28, growing up by cohort. That draft status must not be confused with a final regulation. The portal also identifies Science and Technology as a new Abitur field from 2029 and World of Work plus India-related regional identity content from 2030.
+
+**Exam preparation workflow:** build a topic vocabulary bank; practise literary and non-literary analysis; compare perspectives; complete mediation for a defined recipient; and rehearse a spoken argument with evidence and follow-up responses.
+
+Official current information: https://fachportal.lernnetz.de/index.php/sh/faecher/englisch.html

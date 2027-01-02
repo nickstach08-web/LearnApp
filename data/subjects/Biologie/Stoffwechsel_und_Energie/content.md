@@ -114,3 +114,43 @@ Zweck: Regeneration von NAD⁺, damit die Glykolyse weiterlaufen kann. ATP-Gewin
 **Aufgabe 3:** Erkläre die Rolle des Protonengradienten in der Atmungskette.
 
 **Aufgabe 4:** Nenne die beiden Hauptprodukte der lichtabhängigen Reaktion und erkläre, wofür sie im Calvin-Zyklus benötigt werden.
+## 8. Experimente zur Enzymkinetik
+
+Enzyme senken die Aktivierungsenergie einer Reaktion, indem sie einen alternativen Reaktionsweg ermöglichen. Die Reaktionsgeschwindigkeit hängt unter anderem von Substratkonzentration, Temperatur, pH-Wert und Enzymkonzentration ab.
+
+### Hypothetische Messreihe: Substratkonzentration
+
+| Substratkonzentration (rel. Einheiten) | Anfangsgeschwindigkeit (rel. Einheiten) |
+|---:|---:|
+| 0,1 | 3 |
+| 0,2 | 5 |
+| 0,5 | 9 |
+| 1,0 | 13 |
+| 2,0 | 15 |
+
+Die Geschwindigkeit steigt zunächst deutlich und nähert sich dann einer Sättigung. Das lässt sich mit einer zunehmenden Besetzung der aktiven Zentren erklären. Die Messreihe ist fiktiv und dient der Methodik, nicht als universeller Zahlenwert.
+
+### Einfluss von Temperatur und pH
+Bei steigender Temperatur nimmt die Teilchenbewegung zunächst zu, wodurch mehr wirksame Zusammenstöße auftreten. Oberhalb eines temperaturabhängigen Bereichs kann die räumliche Proteinstruktur verändert werden; die Aktivität sinkt. Der pH-Wert beeinflusst Ladungen und Bindungen im aktiven Zentrum. Das Aktivitätsmaximum hängt vom jeweiligen Enzym und seinem physiologischen Milieu ab.
+
+### Experimentelle Variablen
+- **Unabhängige Variable:** gezielt veränderte Substratkonzentration, Temperatur oder pH-Wert.
+- **Abhängige Variable:** Anfangsgeschwindigkeit der Reaktion.
+- **Kontrollvariablen:** Enzymmenge, Reaktionszeit, Gesamtvolumen und Messmethode.
+- **Kontrolle:** Ansatz ohne Enzym oder mit inaktiviertem Enzym.
+
+    Substratkonzentration -> Anfangsgeschwindigkeit
+    niedrig  : langsam
+    mittel   : deutlich zunehmend
+    hoch     : Annäherung an ein Plateau (Sättigung)
+
+## 9. Abiturtraining: Enzymaktivität auswerten
+
+**Material:** Bei gleichbleibender Enzymmenge steigen die gemessenen Anfangsgeschwindigkeiten bei zunehmender Substratkonzentration zunächst stark und später nur noch geringfügig.
+
+1. Beschreibe den Verlauf, ohne bereits eine Ursache zu nennen. (3 Punkte)
+2. Erkläre die Annäherung an eine Sättigung mithilfe aktiver Zentren. (5 Punkte)
+3. Plane einen Versuch, der den Einfluss des pH-Wertes untersucht. (6 Punkte)
+4. Bewerte zwei mögliche Fehlerquellen und erkläre, wie sie kontrolliert werden können. (6 Punkte)
+
+**Niveauorientierung:** [gA] Einflussfaktoren und Enzymwirkung erklären; [eA] Messdesign, Kontrollvariablen und Modellgrenzen beurteilen.
