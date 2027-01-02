@@ -70,5 +70,81 @@
   {
     "front": "Was ist negative Rückkopplung?",
     "back": "Die Reaktion eines Regelkreises wirkt der ursprünglichen Abweichung entgegen und stabilisiert die Regelgröße."
+  },
+  {
+    "front": "Was ist neuronale Plastizität?",
+    "back": "Die Anpassungsfähigkeit des Nervensystems, bei der sich Aktivität und Verbindungen neuronaler Netzwerke durch Erfahrung verändern."
+  },
+  {
+    "front": "Was ist Langzeitpotenzierung (LTP)?",
+    "back": "Eine länger anhaltende Verstärkung der synaptischen Übertragung nach bestimmten Aktivitätsmustern."
+  },
+  {
+    "front": "Welche Rolle spielen NMDA-Rezeptoren bei einer Form der LTP?",
+    "back": "Ihre Aktivierung ermöglicht unter passenden Bedingungen Ca²⁺-Einstrom, der Signalwege zur Verstärkung der Synapse auslöst."
+  },
+  {
+    "front": "Welche Funktion hat das sensorische Gedächtnis?",
+    "back": "Es hält Sinneseindrücke für sehr kurze Zeit verfügbar."
+  },
+  {
+    "front": "Was kennzeichnet das Arbeitsgedächtnis?",
+    "back": "Es hält Informationen kurzfristig aktiv und verarbeitet sie; seine Kapazität ist begrenzt."
+  },
+  {
+    "front": "Semantisches vs. episodisches Gedächtnis?",
+    "back": "Semantisch speichert Fakten und Bedeutungen; episodisch persönliche Erlebnisse und Ereignisse."
+  },
+  {
+    "front": "Was ist prozedurales Gedächtnis?",
+    "back": "Ein Teil des nicht-deklarativen Gedächtnisses für Fertigkeiten und eingeübte Handlungsabläufe."
+  },
+  {
+    "front": "Welche Rolle spielt der Hippocampus beim Gedächtnis?",
+    "back": "Er ist besonders wichtig für die Bildung und Konsolidierung neuer deklarativer Erinnerungen."
+  },
+  {
+    "front": "Was bedeutet Gedächtniskonsolidierung?",
+    "back": "Die Stabilisierung neu erworbener Gedächtnisinhalte."
+  },
+  {
+    "front": "Wie kann Schlaf das Lernen unterstützen?",
+    "back": "Schlaf unterstützt die Konsolidierung, unter anderem durch erneute Aktivierung und Einordnung zuvor verarbeiteter Informationen."
+  },
+  {
+    "front": "Was ist Habituation?",
+    "back": "Eine Reaktion auf einen wiederholten, bedeutungslosen Reiz nimmt ab."
+  },
+  {
+    "front": "Was ist Sensitivierung?",
+    "back": "Eine Reaktion wird nach einem starken oder wiederholten Reiz stärker."
+  },
+  {
+    "front": "Was ist klassische Konditionierung?",
+    "back": "Ein ursprünglich neutraler Reiz wird mit einem biologisch bedeutsamen Reiz verknüpft und löst später eine gelernte Reaktion aus."
+  },
+  {
+    "front": "Was ist Extinktion?",
+    "back": "Die konditionierte Reaktion wird schwächer, wenn der konditionierte Reiz wiederholt ohne den unkonditionierten Reiz auftritt."
+  },
+  {
+    "front": "Was ist negative Verstärkung?",
+    "back": "Ein unangenehmer Reiz wird beendet oder vermieden; dadurch nimmt das Verhalten zu."
+  },
+  {
+    "front": "Positive Verstärkung vs. negative Verstärkung?",
+    "back": "Positive Verstärkung fügt einen angenehmen Reiz hinzu; negative Verstärkung entfernt einen unangenehmen Reiz. Beide erhöhen Verhalten."
+  },
+  {
+    "front": "Was ist Beobachtungslernen?",
+    "back": "Lernen durch Beobachten anderer Individuen und gegebenenfalls Übernehmen ihres Verhaltens."
+  },
+  {
+    "front": "Was ist Prägung?",
+    "back": "Eine besondere Lernform in einer sensiblen Entwicklungsphase, die langfristig stabile Folgen haben kann."
+  },
+  {
+    "front": "Proximale vs. ultimative Verhaltensursache?",
+    "back": "Proximal erklärt unmittelbare Mechanismen (Wie?); ultimativ erklärt evolutionsbiologische Funktion und Entstehung (Warum?)."
   }
 ]
