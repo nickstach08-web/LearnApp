@@ -172,11 +172,11 @@ Die Skizzen geben zentrale Rechenschritte und Ergebnisse an. Bei einer Abiturant
 - Die Exponentialfunktion ist für jeden endlichen t positiv und nähert sich null nur asymptotisch.
 
 **Aufgabe 3**
-- AB=(2|−1|2), AC=(−1|1|2).
-- Ein Normalenvektor ist AB×AC=(−4|−6|1).
-- Ebenengleichung: −4(x−2)−6(y−1)+(z−1)=0, also 4x+6y−z=7.
-- S(3|2|5) liegt nicht in der Ebene, da 12+12−5=19 ≠ 7.
-- Abstand des Ursprungs: 7/√(16+36+1)=7/√53.
+- PQ=(2|−1|−3), PR=(−1|2|−2).
+- Ein Normalenvektor ist PQ×PR=(8|7|3).
+- Ebenengleichung: 8(x−2)+7(y−1)+3(z−4)=0, also 8x+7y+3z=35.
+- S(3|2|5) liegt nicht in der Ebene, da 24+14+15=53 ≠ 35.
+- Abstand des Ursprungs: 35/√(64+49+9)=35/√122.
 - Der Lotfußpunkt ist der Punkt der Ebene, an dem die Senkrechte vom Ausgangspunkt auf die Ebene trifft.
 
 **Aufgabe 4**
