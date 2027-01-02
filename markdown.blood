@@ -45,7 +45,8 @@ pub fn blocks(source: str) -> Vec<Block> {
         else if line.contains("\\") { add(mut out, .Formula, math(line)) }
         else { add(mut out, .Text, inline_text(line)) }
     }
-    if out.contains("\\") { math(out) } else { out }
+    out
+}
 
 test "markdown splits into blocks" {
     let b = blocks("# T\n\n- **x** ist \\( x^2 \\)\n\\[\na^2\n\\]\n")
