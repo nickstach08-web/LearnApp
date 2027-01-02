@@ -26,14 +26,25 @@ test "subject visibility defaults to all and supports individual and bulk change
         assert s.irrelevant.len() == 1
         on(mut s, .AddAllSubjects)
         assert s.irrelevant.len() == 0
+        assert !s.show_irrelevant
         on(mut s, .RemoveAllSubjects)
         assert s.irrelevant.len() == total
+        assert s.show_irrelevant
         on(mut s, .ToggleRelevant(0))
         assert s.irrelevant.len() == total - 1
         on(mut s, .ToggleIrrelevantList)
-        assert s.show_irrelevant
-        on(mut s, .ToggleIrrelevantList)
         assert !s.show_irrelevant
+        on(mut s, .ToggleIrrelevantList)
+        assert s.show_irrelevant
+    }
+}
+
+test "subject visibility loads from config and ignores unknown subjects" {
+    provide { std.sys.Host } {
+        let config = r#"{ "irrelevant_subjects": ["Daenisch", "NotARealSubject"] }"#
+        let s = State.new(all_themes(), 7, "", config)
+        assert s.irrelevant.contains("Daenisch")
+        assert s.irrelevant.len() == 1
     }
 }
 
