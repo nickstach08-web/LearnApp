@@ -275,7 +275,7 @@ pub fn inline_text(line: str) -> str {
         out.push(math(inner[0].trim()))
         for k in 1..inner.len() { out.push(inner[k]) }
     }
-    if out.contains("\\\\") { math(out) } else { out }
+    if out.contains("\\") { math(out) } else { out }
 }
 
 test "formulas become readable" {
