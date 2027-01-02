@@ -163,17 +163,20 @@ fn on(mut s: State, move msg: Msg) {
                 let _ = s.irrelevant.remove(name)
             } else {
                 let _ = s.irrelevant.insert(name)
+                if i == s.subject { s.show_irrelevant = true }
             }
             s.config_changed = true
         }
         .ToggleIrrelevantList => s.show_irrelevant = !s.show_irrelevant
         .AddAllSubjects => {
             s.irrelevant = Set.new()
+            s.show_irrelevant = false
             s.config_changed = true
         }
         .RemoveAllSubjects => {
             s.irrelevant = Set.new()
             for name in s.subjects { let _ = s.irrelevant.insert(name.clone()) }
+            s.show_irrelevant = true
             s.config_changed = true
         }
         .Subject(i) => { s.subject = i; s.search = "" }
@@ -343,6 +346,7 @@ fn sidebar(s: State, mut v: ui.View<Msg>, k: Look) {
         }
         v.scroll("tree", ui.Box { h: .Fill, gap: 4.0 }) { mut v =>
             v.text("main-heading", "Main subjects", k.muted)
+            v.text("subject-help", "Tick Main to move a subject into or out of this list.", k.muted)
             if main_count == 0 { v.text("no-main", "No main subjects. Add subjects below or use Add all.", k.muted) }
             for i in 0..s.subjects.len() {
                 if s.irrelevant.contains(s.subjects[i].clone()) { continue }
