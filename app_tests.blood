@@ -7,7 +7,7 @@ test "every theme loads, and every tab can be used" {
         let themes = all_themes()
         assert themes.len() == 86
         for t in themes { assert t.problem.is_empty() }
-        let s = State.new(move themes, 7, "")
+        let s = State.new(move themes, 7, "", "")
         for i in 0..s.themes.len() {
             on(mut s, .Open(i))
             let _ = blocks(s.themes[i].content)
@@ -113,7 +113,7 @@ test "practice tasks and quiz rounds work for many seeds" {
                 assert made.is_some()
             }
         }
-        let s = State.new(move themes, 3, "")
+        let s = State.new(move themes, 3, "", "")
         assert s.order.len() == 10
     }
 }
