@@ -223,3 +223,10 @@ Official references:
 - [Sport](https://fachportal.lernnetz.de/sh/faecher/sport/fachanforderungen.html) · [Darstellendes Spiel](https://fachportal.lernnetz.de/sh/faecher/darstellendes-spiel-gestalten/fachanforderungen.html)
 
 
+
+
+## Curriculum audit and remaining gaps
+
+The dedicated `CURRICULUM_AUDIT.md` is the current scoped gap analysis for the 12 relevant subjects. It distinguishes broad topic coverage from full competency coverage and records the applicable IQSH document versions. Do not interpret the existence of notes and interactive files as proof that every official learning statement is fully covered.
+
+Official Abitur papers and annual rules are linked in `ABITUR_RESOURCES.md`. The app's own 12 practice packs remain original mock exams, not official past papers.

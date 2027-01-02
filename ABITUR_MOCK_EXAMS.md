@@ -2,6 +2,8 @@
 
 **Purpose:** Original practice papers for structured revision. These are not official examination papers and do not reproduce confidential examination material. Suggested durations are for independent practice, not binding official timings. Always check the current central examination regulations, the school course plan and the required aids.
 
+**Official past papers:** Schleswig-Holstein publishes the last five years of central examination tasks (currently 2022–2026) for centrally examined subjects. Some copyrighted source material is redacted in the official downloads. Annual subject-specific examination regulations are published for the latest three years (currently 2027–2029). See [ABITUR_RESOURCES.md](ABITUR_RESOURCES.md); the app does not reproduce copyrighted official papers.
+
 Each paper is worth 100 practice points. Use the operators precisely, show your reasoning, cite the supplied material and distinguish observation from interpretation. The labels [gA] and [eA] are practice guidance, not an official level assignment.
 
 ---

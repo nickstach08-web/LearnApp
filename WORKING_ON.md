@@ -65,3 +65,16 @@ https://fachportal.lernnetz.de/sh/fachanforderungen.html
 For Englisch, distinguish the existing central UK topic (Abitur 2027–2032) from the 2026 consultation draft for revised Fachanforderungen (planned introduction from 2027/28):
 https://fachportal.lernnetz.de/index.php/sh/faecher/englisch.html
 https://fachportal.lernnetz.de/sh/faecher/englisch/fortbildungen/abiturthema-uk-allgemeine-informationen.html
+
+
+## Curriculum audit update (2027-01-02)
+
+- [x] Created `CURRICULUM_AUDIT.md` for the user's 12 relevant subjects only; verified 62 theme notes and all four expected files per theme.
+- [x] Distinguished current subject-specific Fachanforderungen from historical curricula and draft revisions.
+- [x] Mapped Mathematics against the 2024 Fachanforderungen' E/Q1/Q2 progression.
+- [x] Expanded Mathematics with piecewise-function continuity/differentiability, graph-based differentiation, sketching antiderivatives, probability estimation and one-sided significance-test practice.
+- [x] Added official Schleswig-Holstein links for the last five years of central examination tasks and the latest three years of subject-specific examination regulations in `ABITUR_RESOURCES.md`.
+- [~] The other 11 subjects have a first topic-and-competency gap assessment in `CURRICULUM_AUDIT.md`; they are not yet certified line-by-line against every individual standard.
+- [~] Practical Sport/Theater performance, course-selected reading lists and school-specific Q-phase sequences require the actual school/course plan and cannot be inferred from the state-wide framework alone.
+- [ ] Continue the subject-by-subject expansion: experimental/data tasks in Biology/Chemistry/Physics; material and source analysis in German/English/History/Philosophy/WiPo; project-cycle tasks in Informatics; practical reflection in Sport/Theater.
+- [ ] Run `blood test` locally after pulling the commits. No local Blood runtime was available during this repository edit.

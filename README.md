@@ -6,6 +6,12 @@ Written in Blood. Fully offline — no browser, no server.
 **UI language:** English  
 **Learning content:** mostly German; English subject content is in English, and language subjects include target-language examples
 
+## Curriculum and exam references
+
+- `CURRICULUM_AUDIT.md` maps the 12 relevant subjects against the current Schleswig-Holstein framework and identifies remaining work.
+- `CURRICULUM_OVERVIEW.md` lists the available themes.
+- `ABITUR_MOCK_EXAMS.md` contains original practice papers; `ABITUR_RESOURCES.md` links to official past papers and annual examination rules.
+
 ## Features
 
 - Structured notes per theme (`content.md`)
