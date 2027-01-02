@@ -155,6 +155,27 @@ See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 - Textanalyse-Methoden
 - Wichtige Werke und Deutungen
 
+
+## Recent curriculum expansions
+
+The existing 61 themes have been deepened without changing the theme count:
+
+- **Deutsch:** grammar and syntax, communication models, register and language change, material-based writing and literary comparison.
+- **Philosophie:** anthropology and conceptions of human nature, responsibility and care ethics, epistemology and scientific reasoning.
+- **Wirtschaft / Politik:** EU institutions and subsidiarity, international relations, globalisation, social security, inequality and climate-policy trade-offs.
+- **Englisch:** literary periods and comparison, mediation workflows, exam writing models and more precise grammar.
+- **Sport:** biomechanics, movement analysis, tactics, Fair Play, sport and society, and training-plan evaluation.
+- **Theater:** practical Stanislavski and Brecht exercises, contrasting staging concepts and production analysis.
+- **Informatik:** cryptography, digital signatures, certificates and complexity.
+- **Biologie:** synaptic plasticity, LTP experiment evaluation and text-based diagrams.
+- **Mathematik, Physik, Chemie and Geschichte:** graph and force schematics, equilibrium/energy diagrams, worked examples and source-analysis practice.
+
+### Practice and scope limitations
+
+Newer sections include multi-part practice tasks, point allocations, expected results or assessment criteria, and explicit **[gA]** / **[eA]** orientation where appropriate. These are topic-level practice sets, **not complete timed Abitur examinations**. Existing material has not yet been audited line by line for gA/eA differentiation.
+
+The app's current content renderer is text-based. Diagrams added in this update are readable text schematics, not embedded graphical illustrations. The 12 subjects listed as incomplete below remain outline-only; they have not been presented as finished courses.
+
 ## Not carried over from the earlier Python/Streamlit version
 
 - AI content generation (Ollama)
