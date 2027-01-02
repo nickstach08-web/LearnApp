@@ -13,6 +13,7 @@ Your list, sorted by subject. Tick a box when it is done.
 - [x] **Informatik:** Netze, Internet, Client-Server und Protokolle
 - [x] **Informatik:** Theoretische Informatik (formale Sprachen, DFA/NFA, Grammatiken, Turingmaschinen, Berechenbarkeit)
 - [x] **Biologie:** Neurobiologie und Verhalten vertieft (synaptische Plastizität, LTP, Gedächtnissysteme, Schlaf, Konditionierung, Beobachtungslernen und Verhaltensbiologie)
+- [x] **Philosophie:** Politische Philosophie vertieft (Hobbes, Locke, Rousseau, Rawls, Habermas; Gesellschaftsvertrag, Naturrechte, Volkssouveränität, Gerechtigkeit und Diskurs)
 
 ## High priority (frequently relevant in the Abitur)
 
@@ -24,8 +25,8 @@ Your list, sorted by subject. Tick a box when it is done.
 - [ ] Writing and text production beyond analysis
 
 ### Philosophie
-- [ ] Politische Philosophie: Hobbes, Locke, Rousseau, Rawls, Habermas in more depth
 - [ ] Anthropologie / Menschenbild
+- [ ] Further depth in ethics and epistemology
 
 ### Wirtschaft / Politik
 - [ ] Internationale Beziehungen / Globalisierung
@@ -63,7 +64,7 @@ To finish one: add notes, cards, quiz and matching, then delete `incomplete.txt`
 
 ## Biggest remaining content holes
 
-1. Political philosophy and deeper social policy
+1. Political philosophy is now expanded; remaining social-policy depth is tracked under Wirtschaft / Politik
 2. More language production and grammar depth (Deutsch, Englisch)
 3. Diagrams, full-length Abitur tasks and clear differentiation of course levels
 4. Kryptographie and more advanced theoretical-informatics exercises
