@@ -17,7 +17,7 @@ Last reviewed: 2027-01-02
 | Englisch               | 3      | short outlines                 | all 3                                   | expandable |
 | Sport                  | 3      | short outlines                 | all 3                                   | expandable |
 | Theater                | 3      | short outlines                 | all 3                                   | expandable |
-| Philosophie            | 3      | overview                       | all 3                                   | expandable |
+| Philosophie            | 3      | expanded political philosophy; other themes remain overview-level | all 3 | improving |
 | Wirtschaft / Politik   | 3      | overview                       | all 3                                   | expandable |
 | Deutsch                | 3      | overview                       | all 3                                   | expandable |
 
@@ -154,7 +154,7 @@ The required content (Kinematik, Dynamik, Felder, Schwingungen und Wellen, Quant
 These themes are common in SH Abitur courses but not yet present or need deeper treatment:
 
 - **Biologie:** core learning, memory and behaviour coverage has been expanded; further additions can focus on material-based experiments and diagrams
-- **Philosophie:** Politische Philosophie, Anthropologie und Menschenbild
+- **Philosophie:** Anthropologie und Menschenbild; further depth in ethics and epistemology
 - **Wirtschaft/Politik:** Internationale Beziehungen, Soziale Sicherung und Gerechtigkeit, Europäische Integration
 - **Deutsch:** Grammatik und Rechtschreibung, Schreiben, Sprache und Kommunikation
 - **Informatik:** Kryptographie and deeper formal-language / complexity exercises
