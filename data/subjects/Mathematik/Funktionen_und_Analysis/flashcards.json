@@ -46,5 +46,25 @@
   {
     "front": "Ist jede stetige Funktion differenzierbar?",
     "back": "Nein, Beispiel |x| bei 0"
+  },
+  {
+    "front": "Wie prüfst du Stetigkeit an einer Übergangsstelle einer abschnittsweise definierten Funktion?",
+    "back": "Linker Grenzwert = rechter Grenzwert = Funktionswert."
+  },
+  {
+    "front": "Wann ist eine abschnittsweise definierte Funktion an einer Übergangsstelle differenzierbar?",
+    "back": "Wenn sie dort stetig ist und die links- und rechtsseitigen Ableitungen übereinstimmen."
+  },
+  {
+    "front": "Was bedeutet f'(x) grafisch?",
+    "back": "Die Steigung des Graphen von f an der Stelle x."
+  },
+  {
+    "front": "Wie erkennst du das Steigen einer Stammfunktion F am Graphen von f?",
+    "back": "F steigt, wo f positiv ist; F fällt, wo f negativ ist."
+  },
+  {
+    "front": "Wie unterscheiden sich zwei Stammfunktionen derselben Funktion?",
+    "back": "Nur durch eine additive Konstante; ihre Graphen sind vertikal verschoben."
   }
 ]

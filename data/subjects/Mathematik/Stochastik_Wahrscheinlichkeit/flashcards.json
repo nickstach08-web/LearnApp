@@ -34,5 +34,17 @@
   {
     "front": "Ziehen ohne Zurücklegen: welche Verteilung?",
     "back": "hypergeometrische Verteilung"
+  },
+  {
+    "front": "Was ist die relative Häufigkeit als Schätzwert?",
+    "back": "h = k/n; sie dient als Schätzwert für die unbekannte Wahrscheinlichkeit p."
+  },
+  {
+    "front": "Was bedeutet ein 95%-Konfidenzverfahren?",
+    "back": "Bei vielen Wiederholungen enthalten etwa 95 % der so gebildeten Intervalle den wahren Parameter."
+  },
+  {
+    "front": "Wann ist ein rechtsseitiger Signifikanztest passend?",
+    "back": "Wenn die Gegenhypothese einen größeren Parameterwert behauptet, z. B. H₁: p > p₀."
   }
 ]

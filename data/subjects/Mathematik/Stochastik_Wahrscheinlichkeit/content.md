@@ -163,7 +163,29 @@ h - 1{,}96\sqrt{\frac{h(1-h)}{n}} \le p \le h + 1{,}96\sqrt{\frac{h(1-h)}{n}}
 \]
 Vierfache Stichprobe halbiert die Breite.
 
-Deutung: Bei vielen Wiederholungen enthalten etwa 95 % der so gebildeten Intervalle den wahren Wert.
+Deutung: Bei vielen Wiederholungen enthalten etwa 95 % der so gebildeten Intervalle den wahren Wert. Das bedeutet **nicht**, dass ein bereits berechnetes einzelnes Intervall mit 95 % Wahrscheinlichkeit den festen Parameter enthält.
+
+### Schätzen von Wahrscheinlichkeiten und Grenzen der Näherung
+
+Die relative Häufigkeit \(h=\frac{k}{n}\) ist ein Schätzwert für die unbekannte Trefferwahrscheinlichkeit p. Ein Konfidenzintervall beschreibt die statistische Unsicherheit dieser Schätzung.
+
+- Größere Stichproben führen im Allgemeinen zu engeren Intervallen.
+- Ein Konfidenzniveau von 95 % beschreibt die langfristige Trefferquote des verwendeten Intervallverfahrens bei vielen gleichartigen Stichproben.
+- Das oben angegebene Wald-Intervall ist eine Näherung. Bei kleinen Stichproben oder h nahe 0 bzw. 1 kann es unzuverlässig sein; dann muss ein geeignetes alternatives Intervallverfahren verwendet werden.
+- Im Sachzusammenhang immer Stichprobe, Grundgesamtheit, Unabhängigkeit und mögliche Verzerrungen beurteilen. Ein großes n behebt keine systematische Auswahlverzerrung.
+
+### Einseitiger Signifikanztest – Vorgehen
+
+Beispiel: Ein Hersteller behauptet, höchstens 5 % seiner Produkte seien fehlerhaft. Eine Stichprobe soll prüfen, ob der Anteil tatsächlich größer ist.
+
+1. Hypothesen festlegen: \(H_0:p\leq 0{,}05\), \(H_1:p>0{,}05\).
+2. Rechtsseitigen Test wählen, weil die Gegenhypothese einen größeren Anteil behauptet.
+3. Stichprobenumfang n und Signifikanzniveau α festlegen.
+4. Einen kritischen Wert k so bestimmen, dass unter dem Randfall p=0,05 die Wahrscheinlichkeit für den Verwerfungsbereich höchstens α ist.
+5. Beobachtetes Ergebnis einordnen und H₀ verwerfen oder nicht verwerfen.
+6. Entscheidung im Kontext formulieren; „H₀ nicht verwerfen“ beweist H₀ nicht.
+
+Bei einem linksseitigen Test liegt die Gegenhypothese unter dem angenommenen Wert; bei einem zweiseitigen Test weicht p in beide Richtungen ab.
 
 ## 11. Prüfungsaufgaben mit Lösung
 

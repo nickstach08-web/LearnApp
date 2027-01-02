@@ -72,6 +72,31 @@ Bogenmaß: \( 180° = \pi \). Es gilt \( \sin^2 x + \cos^2 x = 1 \).
 
 > **Merke:** Differenzierbar ⇒ stetig. Umgekehrt nicht: \( |x| \) ist bei 0 stetig, aber nicht differenzierbar.
 
+### Abschnittsweise definierte Funktionen
+
+Eine abschnittsweise definierte Funktion verwendet je nach x-Bereich unterschiedliche Funktionsterme. An einer Übergangsstelle x₀ müssen Stetigkeit und Differenzierbarkeit getrennt geprüft werden.
+
+**Stetigkeit bei x₀:**
+1. Linken Grenzwert bestimmen: \(\lim_{x\to x_0^-}f(x)\).
+2. Rechten Grenzwert bestimmen: \(\lim_{x\to x_0^+}f(x)\).
+3. Beide Grenzwerte müssen gleich dem Funktionswert f(x₀) sein.
+
+**Differenzierbarkeit bei x₀:**
+- Zusätzlich müssen die links- und rechtsseitigen Ableitungen übereinstimmen.
+- Anschaulich: Der Graph ist dort nicht nur sprungfrei, sondern auch knickfrei.
+
+Beispiel:
+\[
+f(x)=
+\begin{cases}
+x^2,&x\leq 1\\
+2x-1,&x>1
+\end{cases}
+\]
+Bei x=1 stimmen beide Funktionswerte (1) und beide Steigungen (2) überein. Die Funktion ist dort stetig und differenzierbar.
+
+Gegenbeispiel: \(f(x)=|x|\) ist bei 0 stetig, hat dort aber unterschiedliche links- und rechtsseitige Steigungen.
+
 ## 4. Ableitung
 
 - Mittlere Änderungsrate (Sekantensteigung): \( \frac{f(b)-f(a)}{b-a} \)
@@ -258,3 +283,38 @@ Das bestimmte Integral ist die orientierte Fläche. Für einen geometrischen Fl�
 **Kontrollergebnisse:** f(0)=1, f(8)=1, f'(x)=-x+4, Hochpunkt (4|9), mittlere Änderungsrate 0, Integral von 0 bis 8 = 152/3. Die Modellbedeutung des Integrals hängt von der Einheit und der Definition der Messgröße ab.
 
 **Niveauorientierung:** [gA] Funktionswerte, Ableitung und Extrempunkt bestimmen; [eA] Modellannahmen, Änderungsraten und Integral im Kontext kritisch interpretieren.
+
+
+## 14. Grafisches Differenzieren und Stammfunktionen skizzieren
+
+Die Fachanforderungen verlangen, Ableitungsgraphen aus dem Graphen von f zu entwickeln und umgekehrt. Dafür braucht man nicht immer einen Funktionsterm.
+
+### Vom Graphen von f zum Graphen von f'
+
+- f steigt: f' ist positiv.
+- f fällt: f' ist negativ.
+- f hat eine waagerechte Tangente: f' ist dort 0.
+- Je steiler f steigt oder fällt, desto größer ist der Betrag von f'.
+- An einem lokalen Hochpunkt wechselt f' typischerweise von positiv zu negativ; an einem Tiefpunkt von negativ zu positiv.
+- Ein Wendepunkt von f kann einem Extrempunkt von f' entsprechen.
+
+Die Höhe von f' beschreibt die Steigung von f, nicht den Funktionswert von f.
+
+### Vom Graphen von f zum Graphen einer Stammfunktion F
+
+Es gilt F'=f:
+- f>0: F steigt.
+- f<0: F fällt.
+- f=0 mit Vorzeichenwechsel: F hat dort einen Extrempunkt.
+- Je größer |f|, desto steiler verläuft F.
+- Zwei Stammfunktionen derselben Funktion unterscheiden sich nur durch eine additive Konstante C; ihre Graphen sind daher vertikal verschoben.
+
+### Vorgehen in einer Prüfungsaufgabe
+
+1. Nullstellen und Vorzeichenbereiche von f markieren.
+2. Daraus Steigen/Fallen und mögliche Extrempunkte von F ableiten.
+3. Große Beträge von f als steile Abschnitte von F einzeichnen.
+4. Eine beliebige, aber durchgehend passende vertikale Lage wählen.
+5. Die Skizze durch Ableiten bzw. den Steigungszusammenhang kontrollieren.
+
+> **Merke:** Beim Skizzieren einer Stammfunktion ist f die Steigung von F. Beim grafischen Differenzieren ist f' die Steigung von f.

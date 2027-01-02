@@ -142,14 +142,147 @@
     "answer": "z = (x − μ)/σ",
     "explanation": "Abstand in σ."
   },
-  {"question": "Bedingte Wahrscheinlichkeit P_B(A), also A unter der Bedingung B:", "options": ["P(A∩B) / P(B)", "P(A) · P(B)", "P(A) + P(B)", "P(B) / P(A∩B)"], "answer": "P(A∩B) / P(B)", "explanation": "Für P(B) > 0."},
-  {"question": "A und B sind unabhängig, wenn:", "options": ["P(A∩B) = P(A) · P(B)", "P(A∩B) = 0", "P(A) = P(B)", "P(A∪B) = 1"], "answer": "P(A∩B) = P(A) · P(B)", "explanation": "Unvereinbar ist etwas anderes."},
-  {"question": "Binomialkoeffizient (6 über 2) =", "options": ["15", "12", "30", "8"], "answer": "15", "explanation": "6·5/2."},
-  {"question": "Varianz einer Binomialverteilung:", "options": ["n p (1 − p)", "n p", "p (1 − p)", "√(n p)"], "answer": "n p (1 − p)", "explanation": "σ ist die Wurzel daraus."},
-  {"question": "P(X = 0) bei n = 3, p = 0,5:", "options": ["1/8", "1/4", "1/2", "0"], "answer": "1/8", "explanation": "0,5³."},
-  {"question": "Wie viele Anordnungen haben 5 verschiedene Bücher?", "options": ["120", "25", "20", "60"], "answer": "120", "explanation": "5!."},
-  {"question": "P(A∪B) =", "options": ["P(A) + P(B) − P(A∩B)", "P(A) + P(B)", "P(A) · P(B)", "1 − P(A)"], "answer": "P(A) + P(B) − P(A∩B)", "explanation": "Additionssatz."},
-  {"question": "Mittelwert von 4, 6, 11:", "options": ["7", "6", "21", "8"], "answer": "7", "explanation": "21/3."},
-  {"question": "Ein Fehler 2. Art bedeutet:", "options": ["eine falsche Nullhypothese nicht zu verwerfen", "eine wahre Nullhypothese zu verwerfen", "falsch zu rechnen", "die Stichprobe zu vergessen"], "answer": "eine falsche Nullhypothese nicht zu verwerfen", "explanation": "β-Fehler."},
-  {"question": "Etwa wie viel liegt bei der Normalverteilung in μ ± σ?", "options": ["68 %", "95 %", "50 %", "99,7 %"], "answer": "68 %", "explanation": "Sigma-Regel."}
+  {
+    "question": "Bedingte Wahrscheinlichkeit P_B(A), also A unter der Bedingung B:",
+    "options": [
+      "P(A∩B) / P(B)",
+      "P(A) · P(B)",
+      "P(A) + P(B)",
+      "P(B) / P(A∩B)"
+    ],
+    "answer": "P(A∩B) / P(B)",
+    "explanation": "Für P(B) > 0."
+  },
+  {
+    "question": "A und B sind unabhängig, wenn:",
+    "options": [
+      "P(A∩B) = P(A) · P(B)",
+      "P(A∩B) = 0",
+      "P(A) = P(B)",
+      "P(A∪B) = 1"
+    ],
+    "answer": "P(A∩B) = P(A) · P(B)",
+    "explanation": "Unvereinbar ist etwas anderes."
+  },
+  {
+    "question": "Binomialkoeffizient (6 über 2) =",
+    "options": [
+      "15",
+      "12",
+      "30",
+      "8"
+    ],
+    "answer": "15",
+    "explanation": "6·5/2."
+  },
+  {
+    "question": "Varianz einer Binomialverteilung:",
+    "options": [
+      "n p (1 − p)",
+      "n p",
+      "p (1 − p)",
+      "√(n p)"
+    ],
+    "answer": "n p (1 − p)",
+    "explanation": "σ ist die Wurzel daraus."
+  },
+  {
+    "question": "P(X = 0) bei n = 3, p = 0,5:",
+    "options": [
+      "1/8",
+      "1/4",
+      "1/2",
+      "0"
+    ],
+    "answer": "1/8",
+    "explanation": "0,5³."
+  },
+  {
+    "question": "Wie viele Anordnungen haben 5 verschiedene Bücher?",
+    "options": [
+      "120",
+      "25",
+      "20",
+      "60"
+    ],
+    "answer": "120",
+    "explanation": "5!."
+  },
+  {
+    "question": "P(A∪B) =",
+    "options": [
+      "P(A) + P(B) − P(A∩B)",
+      "P(A) + P(B)",
+      "P(A) · P(B)",
+      "1 − P(A)"
+    ],
+    "answer": "P(A) + P(B) − P(A∩B)",
+    "explanation": "Additionssatz."
+  },
+  {
+    "question": "Mittelwert von 4, 6, 11:",
+    "options": [
+      "7",
+      "6",
+      "21",
+      "8"
+    ],
+    "answer": "7",
+    "explanation": "21/3."
+  },
+  {
+    "question": "Ein Fehler 2. Art bedeutet:",
+    "options": [
+      "eine falsche Nullhypothese nicht zu verwerfen",
+      "eine wahre Nullhypothese zu verwerfen",
+      "falsch zu rechnen",
+      "die Stichprobe zu vergessen"
+    ],
+    "answer": "eine falsche Nullhypothese nicht zu verwerfen",
+    "explanation": "β-Fehler."
+  },
+  {
+    "question": "Etwa wie viel liegt bei der Normalverteilung in μ ± σ?",
+    "options": [
+      "68 %",
+      "95 %",
+      "50 %",
+      "99,7 %"
+    ],
+    "answer": "68 %",
+    "explanation": "Sigma-Regel."
+  },
+  {
+    "question": "Eine Stichprobe liefert h = 0,08. Welche Größe schätzt h unmittelbar?",
+    "options": [
+      "Die unbekannte Trefferwahrscheinlichkeit p",
+      "Das Signifikanzniveau α",
+      "Die Stichprobengröße n",
+      "Den Fehler 2. Art"
+    ],
+    "answer": "Die unbekannte Trefferwahrscheinlichkeit p",
+    "explanation": "Die relative Häufigkeit ist ein Schätzwert für p."
+  },
+  {
+    "question": "Wann ist ein rechtsseitiger Test passend?",
+    "options": [
+      "H₁: p > p₀",
+      "H₁: p < p₀",
+      "H₁: p = p₀",
+      "Wenn es keine Gegenhypothese gibt"
+    ],
+    "answer": "H₁: p > p₀",
+    "explanation": "Die Gegenhypothese behauptet einen größeren Wert."
+  },
+  {
+    "question": "Was behebt eine größere Stichprobe nicht automatisch?",
+    "options": [
+      "Systematische Auswahlverzerrung",
+      "Zufällige Streuung",
+      "Eine breitere Unsicherheit",
+      "Den Stichprobenfehler"
+    ],
+    "answer": "Systematische Auswahlverzerrung",
+    "explanation": "Ein großes n beseitigt keine Verzerrung im Auswahlverfahren."
+  }
 ]
