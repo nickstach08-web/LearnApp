@@ -1,10 +1,58 @@
 [
-  {"front": "Intrinsisch vs. extrinsisch?", "back": "Aus der Sache selbst vs. durch äußere Anreize."},
-  {"front": "Yerkes-Dodson?", "back": "Umgekehrte U-Kurve: optimales Aktivierungsniveau, abhängig von der Aufgabe."},
-  {"front": "SMART?", "back": "spezifisch, messbar, attraktiv, realistisch, terminiert."},
-  {"front": "Attribution?", "back": "Ursachenzuschreibung: intern/extern, stabil/variabel."},
-  {"front": "Selbstbestimmungstheorie?", "back": "Autonomie, Kompetenz, soziale Eingebundenheit."},
-  {"front": "Coping-Arten?", "back": "Problemorientiert und emotionsorientiert."},
-  {"front": "Social Loafing?", "back": "Weniger Einsatz des Einzelnen in der Gruppe."},
-  {"front": "Imagery?", "back": "Bewegung intensiv vorstellen."}
+  {
+    "front": "Intrinsisch vs. extrinsisch?",
+    "back": "Aus der Sache selbst vs. durch äußere Anreize."
+  },
+  {
+    "front": "Yerkes-Dodson?",
+    "back": "Umgekehrte U-Kurve: optimales Aktivierungsniveau, abhängig von der Aufgabe."
+  },
+  {
+    "front": "SMART?",
+    "back": "spezifisch, messbar, attraktiv, realistisch, terminiert."
+  },
+  {
+    "front": "Attribution?",
+    "back": "Ursachenzuschreibung: intern/extern, stabil/variabel."
+  },
+  {
+    "front": "Selbstbestimmungstheorie?",
+    "back": "Autonomie, Kompetenz, soziale Eingebundenheit."
+  },
+  {
+    "front": "Coping-Arten?",
+    "back": "Problemorientiert und emotionsorientiert."
+  },
+  {
+    "front": "Social Loafing?",
+    "back": "Weniger Einsatz des Einzelnen in der Gruppe."
+  },
+  {
+    "front": "Imagery?",
+    "back": "Bewegung intensiv vorstellen."
+  },
+  {
+    "front": "What is the difference between formal and informal Fair Play?",
+    "back": "Formal Fair Play means following the rules. Informal Fair Play includes respect, consideration and responsible conduct beyond the minimum rules."
+  },
+  {
+    "front": "What is sport commercialisation?",
+    "back": "The increasing influence of sponsorship, advertising, media rights and financial interests on sport."
+  },
+  {
+    "front": "What is social facilitation?",
+    "back": "The presence of others can affect performance; it may improve well-learned tasks but can hinder difficult or unfamiliar tasks."
+  },
+  {
+    "front": "What is social loafing?",
+    "back": "People may reduce individual effort when working in a group if their contribution is less visible or responsibility is diffused."
+  },
+  {
+    "front": "What is the difference between technique and tactics?",
+    "back": "Technique concerns how a movement is executed. Tactics concern which action to choose in a changing situation."
+  },
+  {
+    "front": "What makes a sport-related judgement fair?",
+    "back": "It uses clear criteria, considers relevant perspectives and distinguishes observable facts from assumptions."
+  }
 ]
