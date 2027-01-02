@@ -328,5 +328,60 @@
     ],
     "answer": "Rawls formuliert Grundsätze gerechter Institutionen; Habermas betont faire demokratische Diskursverfahren",
     "explanation": "Beide befassen sich mit Gerechtigkeit und Legitimität, setzen aber unterschiedliche theoretische Schwerpunkte."
+  },
+  {
+    "question": "Welche Position passt zu Aristoteles' Begriff zoon politikon?",
+    "options": [
+      "Der Mensch ist auf Gemeinschaft und politisches Zusammenleben angelegt",
+      "Der Mensch kann nur allein ein gutes Leben führen",
+      "Politische Ordnung ist grundsätzlich widernatürlich",
+      "Der Mensch ist ausschließlich durch Triebe bestimmt"
+    ],
+    "answer": "Der Mensch ist auf Gemeinschaft und politisches Zusammenleben angelegt",
+    "explanation": "Aristoteles versteht den Menschen als Gemeinschaftswesen, das in der Polis urteilen und handeln kann."
+  },
+  {
+    "question": "Was ist mit Kants Autonomie gemeint?",
+    "options": [
+      "Selbstgesetzgebung der Vernunft",
+      "Gehorsam gegenüber jedem äußeren Befehl",
+      "Handeln nach spontanen Neigungen",
+      "Freiheit von jeder Verantwortung"
+    ],
+    "answer": "Selbstgesetzgebung der Vernunft",
+    "explanation": "Autonomie bedeutet, dass vernünftige Personen sich moralische Gesetze selbst geben."
+  },
+  {
+    "question": "Welche Aussage beschreibt Sartres Existenzphilosophie am besten?",
+    "options": [
+      "Menschen entwerfen sich durch Entscheidungen",
+      "Das Wesen eines Menschen ist vollständig vor der Geburt festgelegt",
+      "Moralische Verantwortung ist bedeutungslos",
+      "Gesellschaft bestimmt alle Entscheidungen vollständig"
+    ],
+    "answer": "Menschen entwerfen sich durch Entscheidungen",
+    "explanation": "Sartre betont Freiheit und Verantwortung, ohne konkrete Situationen zu leugnen."
+  },
+  {
+    "question": "Welche Unterscheidung gehört zu Hannah Arendts Vita activa?",
+    "options": [
+      "Arbeiten, Herstellen und Handeln",
+      "Vernunft, Gefühl und Trieb",
+      "Naturzustand, Vertrag und Souverän",
+      "These, Antithese und Synthese"
+    ],
+    "answer": "Arbeiten, Herstellen und Handeln",
+    "explanation": "Arendt unterscheidet drei grundlegende Tätigkeitsformen menschlichen Lebens."
+  },
+  {
+    "question": "Warum sollte man ein Menschenbild kritisch prüfen?",
+    "options": [
+      "Weil beschreibende Annahmen politische und moralische Folgen haben können",
+      "Weil alle Menschenbilder automatisch falsch sind",
+      "Weil biologische Bedingungen niemals eine Rolle spielen",
+      "Weil Menschenbilder keine Wertannahmen enthalten"
+    ],
+    "answer": "Weil beschreibende Annahmen politische und moralische Folgen haben können",
+    "explanation": "Menschenbilder beeinflussen unter anderem Rechte, Bildung, Verantwortung und Institutionen."
   }
 ]
