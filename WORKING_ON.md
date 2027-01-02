@@ -70,7 +70,7 @@ Your list, sorted by subject. Status is kept conservative:
 - [x] Stronger mediation practice and exam-style writing models
 
 ### Theater / Darstellendes Spiel
-- [x] Concrete methods: Stanislawski and Brecht techniques in practice
+- [x] Concrete methods: Stanislavski and Brecht techniques in practice
 - [~] Analysis of concrete productions and scenes (fictional scene and contrasting concepts supplied; add a real production when one is selected)
 
 ## Lower priority — still incomplete
