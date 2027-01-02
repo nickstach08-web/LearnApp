@@ -1,12 +1,66 @@
 [
-  {"front": "Unterschied auktorialer und personaler Erzähler?", "back": "Auktorial: allwissend, kommentierend. Personal: aus der begrenzten Sicht einer Figur."},
-  {"front": "Was ist ein lyrisches Ich?", "back": "Die Sprechinstanz im Gedicht – nicht automatisch mit dem Autor identisch."},
-  {"front": "Verfremdungseffekt (Brecht)?", "back": "Mittel, die den Zuschauer auf Distanz halten, damit er erkennt und urteilt statt einzufühlen."},
-  {"front": "Erzählzeit vs. erzählte Zeit?", "back": "Erzählzeit = Zeit des Erzählens. Erzählte Zeit = Zeit der Handlung."},
-  {"front": "Geschlossenes vs. offenes Drama?", "back": "Geschlossen: Einheit von Ort, Zeit, Handlung, klarer Bau. Offen: epische Züge, Sprünge, offenes Ende."},
-  {"front": "Was leistet eine Metapher?", "back": "Übertragung: etwas wird als etwas anderes dargestellt (ohne „wie“)."},
-  {"front": "Anapher?", "back": "Wiederholung eines Wortes oder einer Wortgruppe am Satz- oder Versanfang."},
-  {"front": "Wie formuliert man eine Deutungshypothese gut?", "back": "Als begründbare Lesart („Der Text legt nahe …“), immer mit Textbeleg und ggf. Gegenargument."},
-  {"front": "Fokalisierung (Genette)?", "back": "Perspektive: Null- (auktorial), interne (personal) oder externe Fokalisierung."},
-  {"front": "Peripetie?", "back": "Umschwung der Handlung im Drama (oft im dritten Akt)."}
+  {
+    "front": "Unterschied auktorialer und personaler Erzähler?",
+    "back": "Auktorial: allwissend, kommentierend. Personal: aus der begrenzten Sicht einer Figur."
+  },
+  {
+    "front": "Was ist ein lyrisches Ich?",
+    "back": "Die Sprechinstanz im Gedicht – nicht automatisch mit dem Autor identisch."
+  },
+  {
+    "front": "Verfremdungseffekt (Brecht)?",
+    "back": "Mittel, die den Zuschauer auf Distanz halten, damit er erkennt und urteilt statt einzufühlen."
+  },
+  {
+    "front": "Erzählzeit vs. erzählte Zeit?",
+    "back": "Erzählzeit = Zeit des Erzählens. Erzählte Zeit = Zeit der Handlung."
+  },
+  {
+    "front": "Geschlossenes vs. offenes Drama?",
+    "back": "Geschlossen: Einheit von Ort, Zeit, Handlung, klarer Bau. Offen: epische Züge, Sprünge, offenes Ende."
+  },
+  {
+    "front": "Was leistet eine Metapher?",
+    "back": "Übertragung: etwas wird als etwas anderes dargestellt (ohne „wie“)."
+  },
+  {
+    "front": "Anapher?",
+    "back": "Wiederholung eines Wortes oder einer Wortgruppe am Satz- oder Versanfang."
+  },
+  {
+    "front": "Wie formuliert man eine Deutungshypothese gut?",
+    "back": "Als begründbare Lesart („Der Text legt nahe …“), immer mit Textbeleg und ggf. Gegenargument."
+  },
+  {
+    "front": "Fokalisierung (Genette)?",
+    "back": "Perspektive: Null- (auktorial), interne (personal) oder externe Fokalisierung."
+  },
+  {
+    "front": "Peripetie?",
+    "back": "Umschwung der Handlung im Drama (oft im dritten Akt)."
+  },
+  {
+    "front": "Was unterscheidet Parataxe und Hypotaxe?",
+    "back": "Parataxe verbindet überwiegend gleichrangige Hauptsätze. Hypotaxe ordnet Nebensätze unter; sie kann komplexe logische Beziehungen ausdrücken."
+  },
+  {
+    "front": "Welche vier Ebenen unterscheidet Schulz von Thun?",
+    "back": "Sachinhalt, Selbstkundgabe, Beziehung und Appell. Eine Äußerung kann alle vier Ebenen zugleich enthalten."
+  },
+  {
+    "front": "Was ist der Unterschied zwischen Konjunktiv I und Indikativ in der indirekten Rede?",
+    "back": "Der Konjunktiv I kennzeichnet die Wiedergabe fremder Aussagen und schafft Distanz. Wenn er mit dem Indikativ identisch ist, kann eine Ersatzform zur Eindeutigkeit nötig sein."
+  },
+  {
+    "front": "Wie analysiert man ein sprachliches Mittel funktional?",
+    "back": "Mittel belegen, Bedeutung im Kontext beschreiben, Wirkung auf Adressaten erklären und mit Intention bzw. Gesamtaussage verbinden."
+  },
+  {
+    "front": "Was ist ein Register?",
+    "back": "Eine situations- und adressatenabhängige Sprachform, etwa formell, neutral oder informell."
+  },
+  {
+    "front": "Warum ist Sprachwandel nicht automatisch Sprachverfall?",
+    "back": "Sprachformen verändern sich durch Kontakt, Technik und soziale Gruppen. Entscheidend sind Verständlichkeit und Angemessenheit im jeweiligen Kontext."
+  }
 ]
