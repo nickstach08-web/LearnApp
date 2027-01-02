@@ -100,6 +100,30 @@
     {
       "term": "Ultimative Ursache",
       "definition": "Evolutionsbiologische Funktion und Entstehung eines Verhaltens"
+    },
+    {
+      "term": "LTP",
+      "definition": "Länger anhaltende Verstärkung synaptischer Übertragung"
+    },
+    {
+      "term": "NMDA-Rezeptor",
+      "definition": "Rezeptor, dessen Aktivierung im Modell Ca²⁺-Einstrom ermöglicht"
+    },
+    {
+      "term": "Unabhängige Variable",
+      "definition": "Gezielt veränderte Einflussgröße eines Experiments"
+    },
+    {
+      "term": "Kontrollbedingung",
+      "definition": "Vergleichsbedingung ohne die untersuchte Veränderung"
+    },
+    {
+      "term": "Negative Rückkopplung",
+      "definition": "Regelreaktion wirkt der ursprünglichen Abweichung entgegen"
+    },
+    {
+      "term": "Modellgrenze",
+      "definition": "Bezeichnet, welche Aspekte ein vereinfachtes Modell nicht abbildet"
     }
   ]
 }
