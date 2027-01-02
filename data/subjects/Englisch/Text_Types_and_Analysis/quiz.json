@@ -1,22 +1,277 @@
 [
-  {"question": "A thesis statement should:", "options": ["state the main claim clearly", "list every example", "repeat the title only", "appear only in the conclusion"], "answer": "state the main claim clearly", "explanation": "It guides the whole essay."},
-  {"question": "Register means:", "options": ["the level of formality appropriate to the situation", "the number of words", "the text's layout", "the author's name"], "answer": "the level of formality appropriate to the situation", "explanation": "Audience and purpose decide it."},
-  {"question": "Mediation requires you to:", "options": ["adapt relevant information to addressee and purpose", "translate word for word", "copy the whole source", "give only your own opinion"], "answer": "adapt relevant information to addressee and purpose", "explanation": "Select, explain and adapt."},
-  {"question": "A topic sentence:", "options": ["introduces the main idea of a paragraph", "ends the whole essay", "is always a quotation", "contains only statistics"], "answer": "introduces the main idea of a paragraph", "explanation": "Usually the first sentence of a paragraph."},
-  {"question": "Which opening suits a formal letter to an unknown person?", "options": ["Dear Sir or Madam,", "Hi there!", "Hey,", "Yo,"], "answer": "Dear Sir or Madam,", "explanation": "Close with \"Yours faithfully\"."},
-  {"question": "\"Yours sincerely\" is used when:", "options": ["you know the recipient's name", "you do not know the name", "you write a diary", "you write a report heading"], "answer": "you know the recipient's name", "explanation": "With \"Dear Sir or Madam\" use \"Yours faithfully\"."},
-  {"question": "A report is usually characterised by:", "options": ["headings, factual tone and recommendations", "rhymes and metaphors", "invented dialogue", "emotional appeals only"], "answer": "headings, factual tone and recommendations", "explanation": "It informs and advises."},
-  {"question": "A speech often uses:", "options": ["direct address and rhetorical devices", "footnotes", "tables only", "stage lighting notes"], "answer": "direct address and rhetorical devices", "explanation": "It must work when heard."},
-  {"question": "A summary should:", "options": ["give the main points in your own words without opinion", "quote as much as possible", "add your evaluation", "follow every example"], "answer": "give the main points in your own words without opinion", "explanation": "Concise and neutral, usually present tense."},
-  {"question": "A rhetorical question is:", "options": ["a question asked for effect, not for an answer", "a question in an exam", "a question without verbs", "a reported question"], "answer": "a question asked for effect, not for an answer", "explanation": "It involves the audience."},
-  {"question": "Emotive language aims to:", "options": ["provoke an emotional response", "state neutral data", "avoid any attitude", "shorten a text"], "answer": "provoke an emotional response", "explanation": "Word choice signals stance."},
-  {"question": "A counter-argument in an essay should be:", "options": ["presented fairly and then answered", "left out completely", "insulted", "placed in the title"], "answer": "presented fairly and then answered", "explanation": "It strengthens your own position."},
-  {"question": "Which connector expresses contrast?", "options": ["nevertheless", "moreover", "therefore", "for instance"], "answer": "nevertheless", "explanation": "Moreover adds, therefore concludes."},
-  {"question": "Which connector expresses a consequence?", "options": ["consequently", "although", "similarly", "whereas"], "answer": "consequently", "explanation": "It links cause and effect."},
-  {"question": "Irony means:", "options": ["saying something while meaning something different or opposite", "repeating a word three times", "giving exact figures", "comparing with \"like\""], "answer": "saying something while meaning something different or opposite", "explanation": "Context reveals the intended meaning."},
-  {"question": "Bias in an article is shown by:", "options": ["one-sided selection and loaded wording", "the use of paragraphs", "correct spelling", "a headline existing"], "answer": "one-sided selection and loaded wording", "explanation": "Check what is omitted."},
-  {"question": "A review should:", "options": ["describe the work and give a justified judgement", "retell the whole ending", "avoid any opinion", "use only slang"], "answer": "describe the work and give a justified judgement", "explanation": "Audience: potential readers or viewers."},
-  {"question": "An argumentative essay differs from a comment mainly in:", "options": ["a more balanced discussion of pros and cons", "having no structure", "being written as a dialogue", "avoiding any conclusion"], "answer": "a more balanced discussion of pros and cons", "explanation": "A comment argues more personally."},
-  {"question": "Anaphora is:", "options": ["repetition of words at the start of successive clauses", "a hidden comparison", "an exaggeration", "a sound imitation"], "answer": "repetition of words at the start of successive clauses", "explanation": "Common in speeches."},
-  {"question": "Before writing you should first:", "options": ["analyse the task for text type, purpose and audience", "write the conclusion", "count the adjectives", "choose a font"], "answer": "analyse the task for text type, purpose and audience", "explanation": "The operator decides what is required."}
+  {
+    "question": "A thesis statement should:",
+    "options": [
+      "state the main claim clearly",
+      "list every example",
+      "repeat the title only",
+      "appear only in the conclusion"
+    ],
+    "answer": "state the main claim clearly",
+    "explanation": "It guides the whole essay."
+  },
+  {
+    "question": "Register means:",
+    "options": [
+      "the level of formality appropriate to the situation",
+      "the number of words",
+      "the text's layout",
+      "the author's name"
+    ],
+    "answer": "the level of formality appropriate to the situation",
+    "explanation": "Audience and purpose decide it."
+  },
+  {
+    "question": "Mediation requires you to:",
+    "options": [
+      "adapt relevant information to addressee and purpose",
+      "translate word for word",
+      "copy the whole source",
+      "give only your own opinion"
+    ],
+    "answer": "adapt relevant information to addressee and purpose",
+    "explanation": "Select, explain and adapt."
+  },
+  {
+    "question": "A topic sentence:",
+    "options": [
+      "introduces the main idea of a paragraph",
+      "ends the whole essay",
+      "is always a quotation",
+      "contains only statistics"
+    ],
+    "answer": "introduces the main idea of a paragraph",
+    "explanation": "Usually the first sentence of a paragraph."
+  },
+  {
+    "question": "Which opening suits a formal letter to an unknown person?",
+    "options": [
+      "Dear Sir or Madam,",
+      "Hi there!",
+      "Hey,",
+      "Yo,"
+    ],
+    "answer": "Dear Sir or Madam,",
+    "explanation": "Close with \"Yours faithfully\"."
+  },
+  {
+    "question": "\"Yours sincerely\" is used when:",
+    "options": [
+      "you know the recipient's name",
+      "you do not know the name",
+      "you write a diary",
+      "you write a report heading"
+    ],
+    "answer": "you know the recipient's name",
+    "explanation": "With \"Dear Sir or Madam\" use \"Yours faithfully\"."
+  },
+  {
+    "question": "A report is usually characterised by:",
+    "options": [
+      "headings, factual tone and recommendations",
+      "rhymes and metaphors",
+      "invented dialogue",
+      "emotional appeals only"
+    ],
+    "answer": "headings, factual tone and recommendations",
+    "explanation": "It informs and advises."
+  },
+  {
+    "question": "A speech often uses:",
+    "options": [
+      "direct address and rhetorical devices",
+      "footnotes",
+      "tables only",
+      "stage lighting notes"
+    ],
+    "answer": "direct address and rhetorical devices",
+    "explanation": "It must work when heard."
+  },
+  {
+    "question": "A summary should:",
+    "options": [
+      "give the main points in your own words without opinion",
+      "quote as much as possible",
+      "add your evaluation",
+      "follow every example"
+    ],
+    "answer": "give the main points in your own words without opinion",
+    "explanation": "Concise and neutral, usually present tense."
+  },
+  {
+    "question": "A rhetorical question is:",
+    "options": [
+      "a question asked for effect, not for an answer",
+      "a question in an exam",
+      "a question without verbs",
+      "a reported question"
+    ],
+    "answer": "a question asked for effect, not for an answer",
+    "explanation": "It involves the audience."
+  },
+  {
+    "question": "Emotive language aims to:",
+    "options": [
+      "provoke an emotional response",
+      "state neutral data",
+      "avoid any attitude",
+      "shorten a text"
+    ],
+    "answer": "provoke an emotional response",
+    "explanation": "Word choice signals stance."
+  },
+  {
+    "question": "A counter-argument in an essay should be:",
+    "options": [
+      "presented fairly and then answered",
+      "left out completely",
+      "insulted",
+      "placed in the title"
+    ],
+    "answer": "presented fairly and then answered",
+    "explanation": "It strengthens your own position."
+  },
+  {
+    "question": "Which connector expresses contrast?",
+    "options": [
+      "nevertheless",
+      "moreover",
+      "therefore",
+      "for instance"
+    ],
+    "answer": "nevertheless",
+    "explanation": "Moreover adds, therefore concludes."
+  },
+  {
+    "question": "Which connector expresses a consequence?",
+    "options": [
+      "consequently",
+      "although",
+      "similarly",
+      "whereas"
+    ],
+    "answer": "consequently",
+    "explanation": "It links cause and effect."
+  },
+  {
+    "question": "Irony means:",
+    "options": [
+      "saying something while meaning something different or opposite",
+      "repeating a word three times",
+      "giving exact figures",
+      "comparing with \"like\""
+    ],
+    "answer": "saying something while meaning something different or opposite",
+    "explanation": "Context reveals the intended meaning."
+  },
+  {
+    "question": "Bias in an article is shown by:",
+    "options": [
+      "one-sided selection and loaded wording",
+      "the use of paragraphs",
+      "correct spelling",
+      "a headline existing"
+    ],
+    "answer": "one-sided selection and loaded wording",
+    "explanation": "Check what is omitted."
+  },
+  {
+    "question": "A review should:",
+    "options": [
+      "describe the work and give a justified judgement",
+      "retell the whole ending",
+      "avoid any opinion",
+      "use only slang"
+    ],
+    "answer": "describe the work and give a justified judgement",
+    "explanation": "Audience: potential readers or viewers."
+  },
+  {
+    "question": "An argumentative essay differs from a comment mainly in:",
+    "options": [
+      "a more balanced discussion of pros and cons",
+      "having no structure",
+      "being written as a dialogue",
+      "avoiding any conclusion"
+    ],
+    "answer": "a more balanced discussion of pros and cons",
+    "explanation": "A comment argues more personally."
+  },
+  {
+    "question": "Anaphora is:",
+    "options": [
+      "repetition of words at the start of successive clauses",
+      "a hidden comparison",
+      "an exaggeration",
+      "a sound imitation"
+    ],
+    "answer": "repetition of words at the start of successive clauses",
+    "explanation": "Common in speeches."
+  },
+  {
+    "question": "Before writing you should first:",
+    "options": [
+      "analyse the task for text type, purpose and audience",
+      "write the conclusion",
+      "count the adjectives",
+      "choose a font"
+    ],
+    "answer": "analyse the task for text type, purpose and audience",
+    "explanation": "The operator decides what is required."
+  },
+  {
+    "question": "What is the main purpose of mediation?",
+    "options": [
+      "To convey relevant information for a particular recipient and purpose",
+      "To translate every sentence literally",
+      "To add personal opinions to the source",
+      "To copy the source's structure exactly"
+    ],
+    "answer": "To convey relevant information for a particular recipient and purpose",
+    "explanation": "Mediation is selective and audience-oriented, not literal translation."
+  },
+  {
+    "question": "What should you do when a source presents a claim cautiously?",
+    "options": [
+      "Preserve the qualification and degree of certainty",
+      "Rewrite it as a proven fact",
+      "Remove the uncertainty without explanation",
+      "Add stronger statistics"
+    ],
+    "answer": "Preserve the qualification and degree of certainty",
+    "explanation": "An accurate mediation text must preserve nuance and not overstate the source."
+  },
+  {
+    "question": "Which structure best supports an argumentative paragraph?",
+    "options": [
+      "Claim, reasoning, evidence or example, link to the question",
+      "A list of unrelated quotations",
+      "An unsupported opinion followed by a new topic",
+      "A summary of every source in its original order"
+    ],
+    "answer": "Claim, reasoning, evidence or example, link to the question",
+    "explanation": "This structure makes the logic and relevance of an argument visible."
+  },
+  {
+    "question": "What is a key feature of a suitable review?",
+    "options": [
+      "Evaluation based on explicit criteria and examples",
+      "A plot summary with no judgement",
+      "Only positive statements",
+      "A recommendation unrelated to the audience"
+    ],
+    "answer": "Evaluation based on explicit criteria and examples",
+    "explanation": "A review gives a reasoned judgement based on criteria relevant to the intended audience."
+  },
+  {
+    "question": "What should an analysis do after identifying a rhetorical device?",
+    "options": [
+      "Explain its contextual effect and relation to purpose",
+      "Name as many other devices as possible",
+      "Assume the author's intention without evidence",
+      "Translate the sentence word for word"
+    ],
+    "answer": "Explain its contextual effect and relation to purpose",
+    "explanation": "Analysis connects textual observation to effect, meaning and communicative purpose."
+  }
 ]
