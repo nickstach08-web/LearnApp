@@ -77,3 +77,10 @@ Zersetzungsspannung und Überspannung beachten.
 **Aufgabe 3:** Erkläre den Aufbau und die Funktion einer Brennstoffzelle.
 
 **Aufgabe 4:** Warum rostet ein Weißblech (verzinntes Eisen) an einer Verletzung stärker als reines Eisen?
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Stoffeigenschaften, Reaktionsgleichungen, Grundmodelle und Standardberechnungen sicher anwenden. Nutze dieses Thema insbesondere für redox elektrochemie.
+- **[eA]** Kinetik, Thermodynamik, Gleichgewicht und Teilchenmodell vernetzen; Versuchsdaten und Modellgrenzen beurteilen. Übertrage die Inhalte aus redox elektrochemie auf ungewohnte Materialien und begründe deine Entscheidungen.

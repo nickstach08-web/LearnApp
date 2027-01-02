@@ -136,3 +136,10 @@ Außenelektronen (Valenzelektronen) bestimmen das chemische Verhalten.
 **Aufgabe 3:** Warum haben Isotope fast identische chemische Eigenschaften?
 
 **Aufgabe 4:** Erkläre den Trend der Elektronegativität im Periodensystem.
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Stoffeigenschaften, Reaktionsgleichungen, Grundmodelle und Standardberechnungen sicher anwenden. Nutze dieses Thema insbesondere für stoffe teilchen atombau.
+- **[eA]** Kinetik, Thermodynamik, Gleichgewicht und Teilchenmodell vernetzen; Versuchsdaten und Modellgrenzen beurteilen. Übertrage die Inhalte aus stoffe teilchen atombau auf ungewohnte Materialien und begründe deine Entscheidungen.

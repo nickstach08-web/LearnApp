@@ -88,3 +88,10 @@ Entstehen bei Neutralisation oder anderen Reaktionen.
 **Aufgabe 3:** Skizziere die Titrationskurve von starker Säure mit starker Base und markiere den Äquivalenzpunkt.
 
 **Aufgabe 4:** Warum reagiert eine Lösung von Na₂CO₃ basisch?
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Stoffeigenschaften, Reaktionsgleichungen, Grundmodelle und Standardberechnungen sicher anwenden. Nutze dieses Thema insbesondere für saeure basen salze.
+- **[eA]** Kinetik, Thermodynamik, Gleichgewicht und Teilchenmodell vernetzen; Versuchsdaten und Modellgrenzen beurteilen. Übertrage die Inhalte aus saeure basen salze auf ungewohnte Materialien und begründe deine Entscheidungen.
