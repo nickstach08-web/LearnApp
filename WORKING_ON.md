@@ -12,8 +12,8 @@ Status is kept conservative:
 - [x] Removed all 12 old `incomplete.txt` markers after the new modules were in place.
 - [x] Added **12 subject-specific Abitur mock-exam packs** for Deutsch, Mathematik, Englisch, Biologie, Chemie, Physik, Geschichte, Informatik, Philosophie, Wirtschaft/Politik, Sport and Theater / Darstellendes Spiel.
 - [x] Mock papers use original fictional materials, multiple tasks, 100 practice points per subject, assessment criteria and suggested study time.
-- [x] Audited all 62 original theme notes for explicit **[gA] / [eA]** learning guidance. All 62 contain a level-orientation section.
-- [x] All 24 newly added foundation themes also include [gA] / [eA] learning guidance.
+- [x] Added editorial **[gA] / [eA]** learning guidance to all 62 original theme notes. This is a study aid, not official IQSH mapping or proof of level-specific completeness.
+- [x] All 24 foundation themes outside the user's current scope also include [gA] / [eA] learning guidance; these labels are editorial study aids.
 - [x] **Biologie:** material-based experimental and data tasks expanded with LTP, PCR / gel electrophoresis, enzyme kinetics, eutrophication and evolutionary allele-frequency examples.
 - [x] **Englisch:** the current UK central Abitur topic and the separate consultation draft for revised Fachanforderungen are distinguished in the content.
 - [x] **Theater:** documented Berliner Ensemble production case study for *Mutter Courage und ihre Kinder* added, with archival facts separated from direct performance observations.
@@ -29,20 +29,24 @@ Status is kept conservative:
 
 The 12 newly added subjects have two foundation themes each. They now have real learning material, but they are not yet as broad as the original 12 subjects and should not be mistaken for exhaustive course coverage.
 
+## Current user scope
+
+The current development/audit priority is the user's 12 relevant subjects: Mathematik, Biologie, Chemie, Deutsch, Englisch, Geschichte, Informatik, Philosophie, Physik, Sport, Theater and Wirtschaft / Politik. The other 12 foundation subjects remain in the repository but are outside this user's requested development scope unless explicitly requested.
+
 ## Remaining work
 
 ### Curriculum depth and course-specific alignment
-- [~] Expand the 12 newly added subjects beyond their two foundation themes. The first modules cover core concepts, but more detailed course sequences, longer texts, tasks and subject-specific examples would improve depth.
-- [~] Map every theme line by line to the currently applicable Schleswig-Holstein subject standards and the actual school course. The gA/eA notes are editorial study guidance, not an official standards certification.
+- [~] For the 12 in-scope subjects, map every theme line by line to the currently applicable Schleswig-Holstein subject standards and, where available, the actual school course. The gA/eA notes are editorial study guidance, not official IQSH mapping.
 - [~] Verify language proficiency paths and exact target-language depth with the actual school course. Some language courses may be new or continued.
-- [~] **Englisch:** the UK is the central Abitur topic from 2027 through 2032 according to IQSH. Exact original reading selections remain course-dependent; the revised 2026 Fachanforderungen are still a consultation draft with planned introduction in 2027/28.
+- [~] **Englisch:** the UK is the central Abitur topic from 2027 through 2032 according to IQSH. Exact original reading selections and proficiency paths remain course-dependent; the revised 2026 Fachanforderungen are still a consultation draft with planned introduction in 2027/28.
+- [~] **Physik:** current theme selection was initially based on a secondary Klett planning summary. A line-by-line check against the official IQSH Fachanforderungen PDF remains open; treat required/optional labels as provisional until then.
 
 ### Examination preparation
-- [~] The 12 mock-exam packs provide multi-part 100-point practice for the 12 established core subjects. They are not official papers, do not guarantee official duration or permitted aids, and do not yet provide separate full mock papers for the 12 newly added subjects.
+- [~] The 12 mock-exam packs provide multi-part 100-point practice for the 12 established core subjects. They are original practice material, not official papers, and do not guarantee official duration or permitted aids.
 - [ ] Add teacher/course-specific source material, detailed operator rubrics and model solutions where the actual course and permitted materials are known.
 
 ### Diagrams and application support
-- [~] Text schematics and data tables have been added in Mathematics, Physics, Biology and Chemistry. The current renderer is text-based; embedded graphical figures still require app-level support.
+- [~] Text schematics and data tables have been added in Mathematics, Physics, Biology and Chemistry. There are currently no real graphical diagrams; the renderer is text-based.
 - [ ] Extend the renderer to display actual vector diagrams or image assets, then replace the text schematics where a true diagram adds value.
 - [ ] Run the app and its automated tests after the content changes. JSON structure was checked, but runtime behaviour has not been tested in this pass.
 

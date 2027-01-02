@@ -4,6 +4,8 @@
 
 Last reviewed: 2027-01-02
 
+> **Scope and reliability notice:** This overview describes repository content, not a certification of complete Abitur readiness. The detailed curriculum audit is a first-pass topic/competency review; it is not a line-by-line mapping of every binding learning outcome. The 12 two-theme foundation subjects are outside the user's current study scope and are not assessed for completeness here. For the 12 relevant subjects, depth varies by subject. Mathematics has the most detailed topic-level phase mapping, but that is not an official IQSH gA/eA allocation. Physics was initially based on a secondary planning summary and has **not** yet been checked line by line against the official Fachanforderungen PDF. The renderer currently displays text schematics only, not real graphical diagrams. Mock exams are original practice material, never official past papers.
+
 ## Status summary
 
 | Subject | Themes | Depth / notes | Interactive files |
@@ -40,7 +42,7 @@ The 12 subjects added as foundation modules now have two themes each. Their cont
 ## Mathematik – coverage of Fachanforderungen
 
 Source: Fachanforderungen Mathematik Sek I/II (Schleswig-Holstein).  
-The notes now include editorial [gA] / [eA] learning guidance across all 8 themes. These labels support study planning; they are not a line-by-line official assignment of every content point. Always check your course and current Fachanforderungen.
+The notes include editorial [gA] / [eA] learning guidance across all 8 themes. These labels are study aids only, not official IQSH mapping or confirmation that a topic belongs exclusively to one level. The phase table below is a topic-level orientation, not a verified line-by-line standards matrix. Check the current Fachanforderungen and your school course.
 
 | Phase | Requirement                                      | Theme in the app                          |
 |-------|--------------------------------------------------|-------------------------------------------|
@@ -178,7 +180,7 @@ These are learning modules and broad topic coverage, not a claim that every poin
 
 ## Physik – basis
 
-The required content (Kinematik, Dynamik, Felder, Schwingungen und Wellen, Quanten) was taken from a Klett planning document that summarises the Fachanforderungen Physik; it was not checked line by line against the official PDF. The optional topics are the ones it lists as possible additions.
+The current Physics theme selection was initially derived from a secondary Klett planning document that summarises the Fachanforderungen. It has **not** been checked line by line against the official IQSH Fachanforderungen PDF. Therefore, the labels 'required' and 'optional' are provisional topic orientation, not a verified official requirement mapping. A source-by-source review of the official PDF is still open.
 
 ## Work completed in this expansion
 
@@ -189,7 +191,7 @@ The required content (Kinematik, Dynamik, Felder, Schwingungen und Wellen, Quant
 - **English:** the content distinguishes the central UK Abitur theme from the separate 2026 consultation draft for revised Fachanforderungen.
 - **Theater:** a documented Berliner Ensemble *Mutter Courage* production case study is included, with the distinction between archive facts and observations that require direct viewing.
 
-**Repository inventory:** 24 subjects, 86 themes, 86 interactive themes and zero remaining incomplete markers.
+**Repository inventory:** 24 subjects, 86 themes, 86 interactive themes and zero remaining incomplete markers. This is a structural inventory only; it does not measure curriculum depth or exam readiness.
 
 ## Still open / technical limitations
 
@@ -214,7 +216,7 @@ The app is a learning aid, not a certified line-by-line transcription of every F
 - **Chemie:** the 2026 revision applies to Sekundarstufe I; the Sekundarstufe-II section was carried over unchanged from the 2022 Fachanforderungen.
 - **Wirtschaft / Politik:** the 2026 draft described by IQSH is a revision for Sekundarstufe I and was still in the hearing / preparation process in the latest portal material. Its planned phased start is 2027/28; do not treat that draft as the binding Abitur curriculum for Sekundarstufe II.
 - The currently listed subject documents include **Philosophie (2016)**, **Informatik (2021)**, **Sport (2015)** and **Darstellendes Spiel (2019)**. The IQSH portal also lists a 2026 English draft; a draft should not be mistaken for a final, effective Fachanforderung.
-- The detailed mapping for Mathematik is the most systematically mapped part of this overview. The Physics scope was originally cross-checked against a planning document rather than line by line against the official PDF. The other subject modules have been expanded but are not yet a full standards-to-content audit.
+- Mathematics has the most detailed phase/topic mapping in this overview, but it is not a line-by-line official IQSH mapping and its gA/eA labels remain editorial. Physics was based on a secondary planning document and has not been checked line by line against the official PDF. The other relevant subjects also remain short of a full standards-to-content audit.
 
 Official references:
 - [IQSH – Fachanforderungen overview and current documents](https://fachportal.lernnetz.de/sh/fachanforderungen.html)
