@@ -1,22 +1,277 @@
 [
-  {"question": "Das Ja-und-Prinzip in der Improvisation bedeutet:", "options": ["Angebote annehmen und weiterentwickeln", "alle Angebote ablehnen", "nur nach Skript spielen", "ohne Partner spielen"], "answer": "Angebote annehmen und weiterentwickeln", "explanation": "Blockieren stoppt die Szene."},
-  {"question": "Subtext ist:", "options": ["die unausgesprochene Bedeutung unter dem Text", "die gedruckte Fußnote", "der Titel des Stücks", "die Regieanweisung zum Licht"], "answer": "die unausgesprochene Bedeutung unter dem Text", "explanation": "Absichten und Gefühle."},
-  {"question": "Status zeigt sich besonders in:", "options": ["Körper, Stimme und Verhalten", "der Länge des Stücks", "der Anzahl der Akte", "dem Eintrittspreis"], "answer": "Körper, Stimme und Verhalten", "explanation": "Hoch- und Tiefstatus."},
-  {"question": "Präsenz auf der Bühne meint vor allem:", "options": ["wahrnehmbares Dasein und Ausstrahlung", "lautes Schreien", "teure Kostüme", "viele Requisiten"], "answer": "wahrnehmbares Dasein und Ausstrahlung", "explanation": "Wache Aufmerksamkeit im Moment."},
-  {"question": "Typisch für Hochstatus ist:", "options": ["ruhige Bewegung und fester Blick", "hektisches Zupfen an der Kleidung", "leises Entschuldigen", "eingezogene Schultern"], "answer": "ruhige Bewegung und fester Blick", "explanation": "Raum einnehmen, Zeit lassen."},
-  {"question": "Resonanz bei der Stimme meint:", "options": ["das Mitschwingen von Körperräumen, das den Klang verstärkt", "das Auswendiglernen", "die Lautstärke des Publikums", "die Beleuchtung"], "answer": "das Mitschwingen von Körperräumen, das den Klang verstärkt", "explanation": "Wichtig für tragfähiges Sprechen."},
-  {"question": "Artikulation ist:", "options": ["die deutliche Bildung der Laute", "die Körpergröße", "die Dauer einer Probe", "das Bühnenbild"], "answer": "die deutliche Bildung der Laute", "explanation": "Sorgt für Verständlichkeit."},
-  {"question": "Beim Raumlauf übt man vor allem:", "options": ["Raumgefühl, Wahrnehmung und Ensemble", "Textanalyse am Tisch", "Lichttechnik", "Kostümnähen"], "answer": "Raumgefühl, Wahrnehmung und Ensemble", "explanation": "Häufiges Aufwärmformat."},
-  {"question": "Im chorischen Spiel:", "options": ["sprechen oder handeln mehrere als Einheit", "spielt nur eine Person", "gibt es keine Bewegung", "wird nur gefilmt"], "answer": "sprechen oder handeln mehrere als Einheit", "explanation": "Gemeinsamer Atem und Impuls."},
-  {"question": "\"Einen Impuls annehmen\" bedeutet:", "options": ["auf ein Angebot der Partner spürbar reagieren", "den eigenen Plan durchziehen", "die Szene abbrechen", "ins Publikum winken"], "answer": "auf ein Angebot der Partner spürbar reagieren", "explanation": "Grundlage des Zusammenspiels."},
-  {"question": "Das identifikatorische Spiel zielt auf:", "options": ["Einfühlung in die Figur", "Distanz und Kommentar", "reine Akrobatik", "Verzicht auf Rollen"], "answer": "Einfühlung in die Figur", "explanation": "Gegenpol: episches Spiel."},
-  {"question": "Stanislawski ist bekannt für:", "options": ["ein System zur wahrhaftigen Rollenarbeit", "das epische Theater", "das Globe Theatre", "die Commedia dell'arte"], "answer": "ein System zur wahrhaftigen Rollenarbeit", "explanation": "Arbeit mit Erfahrung und Vorstellungskraft."},
-  {"question": "Das Ziel einer Figur ist:", "options": ["das, was sie in der Szene erreichen will", "der Schluss des Stücks laut Programmheft", "die Bühnenmitte", "der Applaus"], "answer": "das, was sie in der Szene erreichen will", "explanation": "Ziel, Hindernis, Strategie."},
-  {"question": "Gutes Feedback in der Probe beginnt mit:", "options": ["genauer Beschreibung des Beobachteten", "einem pauschalen Urteil", "Vorwürfen", "Vergleichen der Personen"], "answer": "genauer Beschreibung des Beobachteten", "explanation": "Erst beschreiben, dann deuten und werten."},
-  {"question": "Eine Geste ist:", "options": ["eine ausdrucksvolle Bewegung, meist der Hände oder Arme", "die Stimmlage", "ein Bühnenumbau", "der Text im Programmheft"], "answer": "eine ausdrucksvolle Bewegung, meist der Hände oder Arme", "explanation": "Mimik betrifft das Gesicht."},
-  {"question": "Mimik bezeichnet:", "options": ["den Gesichtsausdruck", "die Bewegung durch den Raum", "die Lautstärke", "das Kostüm"], "answer": "den Gesichtsausdruck", "explanation": "Gegenüber Gestik."},
-  {"question": "Timing bedeutet im Spiel:", "options": ["der passende Zeitpunkt und Rhythmus von Aktionen", "die Länge der Pause zwischen Vorstellungen", "die Uhr im Bühnenbild", "das Ende der Probe"], "answer": "der passende Zeitpunkt und Rhythmus von Aktionen", "explanation": "Besonders wichtig in der Komik."},
-  {"question": "Eine Biografiearbeit zur Figur:", "options": ["erfindet oder erschließt ihre Vorgeschichte", "listet Bühnenmaße auf", "bewertet das Publikum", "ersetzt die Proben"], "answer": "erfindet oder erschließt ihre Vorgeschichte", "explanation": "Hilft, Handeln zu motivieren."},
-  {"question": "Die \"vierte Wand\" ist:", "options": ["die gedachte Wand zwischen Bühne und Publikum", "die Rückwand der Bühne", "der eiserne Vorhang", "die Seitengasse"], "answer": "die gedachte Wand zwischen Bühne und Publikum", "explanation": "Episches Theater durchbricht sie oft."},
-  {"question": "Zwerchfellatmung unterstützt:", "options": ["eine tragfähige, entspannte Stimme", "die Beleuchtung", "das Auswendiglernen allein", "die Kostümwahl"], "answer": "eine tragfähige, entspannte Stimme", "explanation": "Tiefe Atmung gibt Halt."}
+  {
+    "question": "Das Ja-und-Prinzip in der Improvisation bedeutet:",
+    "options": [
+      "Angebote annehmen und weiterentwickeln",
+      "alle Angebote ablehnen",
+      "nur nach Skript spielen",
+      "ohne Partner spielen"
+    ],
+    "answer": "Angebote annehmen und weiterentwickeln",
+    "explanation": "Blockieren stoppt die Szene."
+  },
+  {
+    "question": "Subtext ist:",
+    "options": [
+      "die unausgesprochene Bedeutung unter dem Text",
+      "die gedruckte Fußnote",
+      "der Titel des Stücks",
+      "die Regieanweisung zum Licht"
+    ],
+    "answer": "die unausgesprochene Bedeutung unter dem Text",
+    "explanation": "Absichten und Gefühle."
+  },
+  {
+    "question": "Status zeigt sich besonders in:",
+    "options": [
+      "Körper, Stimme und Verhalten",
+      "der Länge des Stücks",
+      "der Anzahl der Akte",
+      "dem Eintrittspreis"
+    ],
+    "answer": "Körper, Stimme und Verhalten",
+    "explanation": "Hoch- und Tiefstatus."
+  },
+  {
+    "question": "Präsenz auf der Bühne meint vor allem:",
+    "options": [
+      "wahrnehmbares Dasein und Ausstrahlung",
+      "lautes Schreien",
+      "teure Kostüme",
+      "viele Requisiten"
+    ],
+    "answer": "wahrnehmbares Dasein und Ausstrahlung",
+    "explanation": "Wache Aufmerksamkeit im Moment."
+  },
+  {
+    "question": "Typisch für Hochstatus ist:",
+    "options": [
+      "ruhige Bewegung und fester Blick",
+      "hektisches Zupfen an der Kleidung",
+      "leises Entschuldigen",
+      "eingezogene Schultern"
+    ],
+    "answer": "ruhige Bewegung und fester Blick",
+    "explanation": "Raum einnehmen, Zeit lassen."
+  },
+  {
+    "question": "Resonanz bei der Stimme meint:",
+    "options": [
+      "das Mitschwingen von Körperräumen, das den Klang verstärkt",
+      "das Auswendiglernen",
+      "die Lautstärke des Publikums",
+      "die Beleuchtung"
+    ],
+    "answer": "das Mitschwingen von Körperräumen, das den Klang verstärkt",
+    "explanation": "Wichtig für tragfähiges Sprechen."
+  },
+  {
+    "question": "Artikulation ist:",
+    "options": [
+      "die deutliche Bildung der Laute",
+      "die Körpergröße",
+      "die Dauer einer Probe",
+      "das Bühnenbild"
+    ],
+    "answer": "die deutliche Bildung der Laute",
+    "explanation": "Sorgt für Verständlichkeit."
+  },
+  {
+    "question": "Beim Raumlauf übt man vor allem:",
+    "options": [
+      "Raumgefühl, Wahrnehmung und Ensemble",
+      "Textanalyse am Tisch",
+      "Lichttechnik",
+      "Kostümnähen"
+    ],
+    "answer": "Raumgefühl, Wahrnehmung und Ensemble",
+    "explanation": "Häufiges Aufwärmformat."
+  },
+  {
+    "question": "Im chorischen Spiel:",
+    "options": [
+      "sprechen oder handeln mehrere als Einheit",
+      "spielt nur eine Person",
+      "gibt es keine Bewegung",
+      "wird nur gefilmt"
+    ],
+    "answer": "sprechen oder handeln mehrere als Einheit",
+    "explanation": "Gemeinsamer Atem und Impuls."
+  },
+  {
+    "question": "\"Einen Impuls annehmen\" bedeutet:",
+    "options": [
+      "auf ein Angebot der Partner spürbar reagieren",
+      "den eigenen Plan durchziehen",
+      "die Szene abbrechen",
+      "ins Publikum winken"
+    ],
+    "answer": "auf ein Angebot der Partner spürbar reagieren",
+    "explanation": "Grundlage des Zusammenspiels."
+  },
+  {
+    "question": "Das identifikatorische Spiel zielt auf:",
+    "options": [
+      "Einfühlung in die Figur",
+      "Distanz und Kommentar",
+      "reine Akrobatik",
+      "Verzicht auf Rollen"
+    ],
+    "answer": "Einfühlung in die Figur",
+    "explanation": "Gegenpol: episches Spiel."
+  },
+  {
+    "question": "Stanislawski ist bekannt für:",
+    "options": [
+      "ein System zur wahrhaftigen Rollenarbeit",
+      "das epische Theater",
+      "das Globe Theatre",
+      "die Commedia dell'arte"
+    ],
+    "answer": "ein System zur wahrhaftigen Rollenarbeit",
+    "explanation": "Arbeit mit Erfahrung und Vorstellungskraft."
+  },
+  {
+    "question": "Das Ziel einer Figur ist:",
+    "options": [
+      "das, was sie in der Szene erreichen will",
+      "der Schluss des Stücks laut Programmheft",
+      "die Bühnenmitte",
+      "der Applaus"
+    ],
+    "answer": "das, was sie in der Szene erreichen will",
+    "explanation": "Ziel, Hindernis, Strategie."
+  },
+  {
+    "question": "Gutes Feedback in der Probe beginnt mit:",
+    "options": [
+      "genauer Beschreibung des Beobachteten",
+      "einem pauschalen Urteil",
+      "Vorwürfen",
+      "Vergleichen der Personen"
+    ],
+    "answer": "genauer Beschreibung des Beobachteten",
+    "explanation": "Erst beschreiben, dann deuten und werten."
+  },
+  {
+    "question": "Eine Geste ist:",
+    "options": [
+      "eine ausdrucksvolle Bewegung, meist der Hände oder Arme",
+      "die Stimmlage",
+      "ein Bühnenumbau",
+      "der Text im Programmheft"
+    ],
+    "answer": "eine ausdrucksvolle Bewegung, meist der Hände oder Arme",
+    "explanation": "Mimik betrifft das Gesicht."
+  },
+  {
+    "question": "Mimik bezeichnet:",
+    "options": [
+      "den Gesichtsausdruck",
+      "die Bewegung durch den Raum",
+      "die Lautstärke",
+      "das Kostüm"
+    ],
+    "answer": "den Gesichtsausdruck",
+    "explanation": "Gegenüber Gestik."
+  },
+  {
+    "question": "Timing bedeutet im Spiel:",
+    "options": [
+      "der passende Zeitpunkt und Rhythmus von Aktionen",
+      "die Länge der Pause zwischen Vorstellungen",
+      "die Uhr im Bühnenbild",
+      "das Ende der Probe"
+    ],
+    "answer": "der passende Zeitpunkt und Rhythmus von Aktionen",
+    "explanation": "Besonders wichtig in der Komik."
+  },
+  {
+    "question": "Eine Biografiearbeit zur Figur:",
+    "options": [
+      "erfindet oder erschließt ihre Vorgeschichte",
+      "listet Bühnenmaße auf",
+      "bewertet das Publikum",
+      "ersetzt die Proben"
+    ],
+    "answer": "erfindet oder erschließt ihre Vorgeschichte",
+    "explanation": "Hilft, Handeln zu motivieren."
+  },
+  {
+    "question": "Die \"vierte Wand\" ist:",
+    "options": [
+      "die gedachte Wand zwischen Bühne und Publikum",
+      "die Rückwand der Bühne",
+      "der eiserne Vorhang",
+      "die Seitengasse"
+    ],
+    "answer": "die gedachte Wand zwischen Bühne und Publikum",
+    "explanation": "Episches Theater durchbricht sie oft."
+  },
+  {
+    "question": "Zwerchfellatmung unterstützt:",
+    "options": [
+      "eine tragfähige, entspannte Stimme",
+      "die Beleuchtung",
+      "das Auswendiglernen allein",
+      "die Kostümwahl"
+    ],
+    "answer": "eine tragfähige, entspannte Stimme",
+    "explanation": "Tiefe Atmung gibt Halt."
+  },
+  {
+    "question": "Which question best identifies a character objective in Stanislavski's approach?",
+    "options": [
+      "What does the character want to achieve in this scene?",
+      "What does the audience know about the actor's private life?",
+      "Which costume is most expensive?",
+      "How many props are on stage?"
+    ],
+    "answer": "What does the character want to achieve in this scene?",
+    "explanation": "An objective describes the character's playable intention within the scene."
+  },
+  {
+    "question": "What is the purpose of identifying an obstacle?",
+    "options": [
+      "To understand what prevents the character from achieving the objective",
+      "To decide the final costume colour",
+      "To remove all conflict from the scene",
+      "To replace action with a plot summary"
+    ],
+    "answer": "To understand what prevents the character from achieving the objective",
+    "explanation": "Objectives become dramatically meaningful through obstacles and chosen actions."
+  },
+  {
+    "question": "Which is an example of Brechtian Verfremdung?",
+    "options": [
+      "An actor steps out of the role to address the audience about the social conflict",
+      "The actor hides every sign that a performance is taking place",
+      "The scene avoids all social questions",
+      "The lighting is realistic in every moment"
+    ],
+    "answer": "An actor steps out of the role to address the audience about the social conflict",
+    "explanation": "Direct address can interrupt identification and invite critical judgement."
+  },
+  {
+    "question": "What does Gestus reveal?",
+    "options": [
+      "A social relationship or power structure through visible behaviour",
+      "Only an actor's vocal range",
+      "The exact historical date of a play",
+      "The number of scenes in a drama"
+    ],
+    "answer": "A social relationship or power structure through visible behaviour",
+    "explanation": "Gestus makes a social attitude or relation visible in performance."
+  },
+  {
+    "question": "Which statement about the two approaches is most accurate?",
+    "options": [
+      "They have different emphases but can be combined in a production",
+      "They are identical in aim and method",
+      "Brecht rejects every form of character work",
+      "Stanislavski forbids all social interpretation"
+    ],
+    "answer": "They have different emphases but can be combined in a production",
+    "explanation": "They are useful contrasting approaches, not mutually exclusive boxes."
+  }
 ]
