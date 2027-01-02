@@ -1,0 +1,156 @@
+[
+  {
+    "question": "Was ist ein Beispiel für Homöostase?",
+    "options": [
+      "Regulation der Körpertemperatur",
+      "Verdopplung der DNA",
+      "Mutation eines Gens",
+      "Bildung einer neuen Art"
+    ],
+    "answer": "Regulation der Körpertemperatur",
+    "explanation": "Ein Regelkreis hält die Körpertemperatur trotz äußerer Schwankungen relativ konstant."
+  },
+  {
+    "question": "Welche Strukturen gehören zum ZNS?",
+    "options": [
+      "Gehirn und Rückenmark",
+      "Alle Muskeln",
+      "Nur die Hirnnerven",
+      "Haut und Sinnesorgane"
+    ],
+    "answer": "Gehirn und Rückenmark",
+    "explanation": "Das periphere Nervensystem umfasst Nerven außerhalb des ZNS."
+  },
+  {
+    "question": "Welche Wirkung hat der Sympathikus typischerweise?",
+    "options": [
+      "Steigerung der Herzfrequenz",
+      "Förderung der Verdauung",
+      "Senkung der Leistungsbereitschaft",
+      "Verengung der Pupillen"
+    ],
+    "answer": "Steigerung der Herzfrequenz",
+    "explanation": "Der Sympathikus mobilisiert den Körper für Belastung."
+  },
+  {
+    "question": "Was verursacht die Depolarisation beim Aktionspotenzial?",
+    "options": [
+      "Einstrom von Na⁺",
+      "Ausstrom von Na⁺",
+      "Einstrom von Proteinen",
+      "Ausstrom von DNA"
+    ],
+    "answer": "Einstrom von Na⁺",
+    "explanation": "Spannungsabhängige Natriumkanäle öffnen sich."
+  },
+  {
+    "question": "Wozu dienen Myelinscheiden?",
+    "options": [
+      "Elektrische Isolation und schnellere Erregungsleitung",
+      "Transmitterproduktion",
+      "Hormontransport",
+      "DNA-Synthese"
+    ],
+    "answer": "Elektrische Isolation und schnellere Erregungsleitung",
+    "explanation": "Bei saltatorischer Leitung wird das Aktionspotenzial an Schnürringen erneuert."
+  },
+  {
+    "question": "Was löst an einer chemischen Synapse die Transmitterfreisetzung aus?",
+    "options": [
+      "Ca²⁺-Einstrom",
+      "Na⁺-Ausstrom aus dem Zellkern",
+      "Glucoseabbau im Spalt",
+      "Öffnung der Pupille"
+    ],
+    "answer": "Ca²⁺-Einstrom",
+    "explanation": "Calcium bewirkt die Vesikelfusion mit der präsynaptischen Membran."
+  },
+  {
+    "question": "Was kennzeichnet ein IPSP?",
+    "options": [
+      "Es verringert die Wahrscheinlichkeit eines Aktionspotenzials",
+      "Es ist immer ein Aktionspotenzial",
+      "Es erhöht stets die Erregbarkeit",
+      "Es wird im Blut transportiert"
+    ],
+    "answer": "Es verringert die Wahrscheinlichkeit eines Aktionspotenzials",
+    "explanation": "IPSP steht für inhibitorisches postsynaptisches Potenzial."
+  },
+  {
+    "question": "Welches Hormon senkt den Blutzuckerspiegel?",
+    "options": [
+      "Insulin",
+      "Glucagon",
+      "Adrenalin",
+      "ADH"
+    ],
+    "answer": "Insulin",
+    "explanation": "Insulin fördert Glucoseaufnahme und Speicherung."
+  },
+  {
+    "question": "Welche Zellen produzieren Antikörper?",
+    "options": [
+      "Plasmazellen aus B-Lymphozyten",
+      "Erythrozyten",
+      "Thrombozyten",
+      "Motorische Nervenzellen"
+    ],
+    "answer": "Plasmazellen aus B-Lymphozyten",
+    "explanation": "Aktivierte B-Zellen differenzieren zu antikörperproduzierenden Plasmazellen."
+  },
+  {
+    "question": "Welche Zellen sind besonders wichtig für immunologisches Gedächtnis?",
+    "options": [
+      "Gedächtnis-B- und -T-Zellen",
+      "Erythrozyten",
+      "Haarzellen",
+      "Gliazellen"
+    ],
+    "answer": "Gedächtnis-B- und -T-Zellen",
+    "explanation": "Sie ermöglichen eine schnellere Reaktion bei erneutem Antigenkontakt."
+  },
+  {
+    "question": "Welche Photorezeptoren sind für Farbsehen wichtig?",
+    "options": [
+      "Zapfen",
+      "Stäbchen",
+      "Haarzellen",
+      "Mechanorezeptoren"
+    ],
+    "answer": "Zapfen",
+    "explanation": "Zapfen ermöglichen Farbsehen und hohe Sehschärfe."
+  },
+  {
+    "question": "Warum fließt Blut in Arterien nicht immer sauerstoffreich?",
+    "options": [
+      "Arterien sind durch die Flussrichtung vom Herzen weg definiert",
+      "Arterien enthalten grundsätzlich kein Hämoglobin",
+      "Arterien führen immer zur Leber",
+      "Sauerstoff wird in Arterien hergestellt"
+    ],
+    "answer": "Arterien sind durch die Flussrichtung vom Herzen weg definiert",
+    "explanation": "Die Lungenarterie führt sauerstoffarmes Blut vom Herzen zur Lunge."
+  },
+  {
+    "question": "Wo findet der Gasaustausch zwischen Luft und Blut statt?",
+    "options": [
+      "Alveolen",
+      "Luftröhre",
+      "Kehlkopf",
+      "Bronchien ohne Alveolen"
+    ],
+    "answer": "Alveolen",
+    "explanation": "Die dünne Alveolar-Kapillar-Membran ermöglicht Diffusion."
+  },
+  {
+    "question": "Was bewirkt negative Rückkopplung?",
+    "options": [
+      "Sie wirkt einer Abweichung entgegen",
+      "Sie verstärkt jede Abweichung",
+      "Sie verhindert jede Signalübertragung",
+      "Sie führt immer zur Zellteilung"
+    ],
+    "answer": "Sie wirkt einer Abweichung entgegen",
+    "explanation": "Negative Rückkopplung stabilisiert die Regelgröße."
+  }
+]
