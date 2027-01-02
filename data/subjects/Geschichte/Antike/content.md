@@ -47,3 +47,10 @@ Alexander der Große, Verbreitung griechischer Kultur, Großreiche.
 - Inwiefern war die athenische Demokratie ein Vorbild – und wo lagen ihre Grenzen?
 - Welche Leistungen und welche Gewaltgeschichte gehören zur römischen Expansion?
 - Warum blieb die Antike über Jahrhunderte ein Bezugspunkt europäischer Bildung?
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Quellen einordnen, zentrale Entwicklungen erklären und Ursachen/Folgen unterscheiden. Nutze dieses Thema insbesondere für antike.
+- **[eA]** Quellenperspektiven vergleichen, Kontinuität und Wandel verknüpfen und ein differenziertes historisches Urteil entwickeln. Übertrage die Inhalte aus antike auf ungewohnte Materialien und begründe deine Entscheidungen.

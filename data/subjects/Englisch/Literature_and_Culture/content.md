@@ -97,3 +97,10 @@ The IQSH English portal reported in September 2026 that revised Fachanforderunge
 **Exam preparation workflow:** build a topic vocabulary bank; practise literary and non-literary analysis; compare perspectives; complete mediation for a defined recipient; and rehearse a spoken argument with evidence and follow-up responses.
 
 Official current information: https://fachportal.lernnetz.de/index.php/sh/faecher/englisch.html
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Kernaussagen sicher erschließen, bekannte Textsorten verfassen und relevante Belege verwenden. Nutze dieses Thema insbesondere für literature and culture.
+- **[eA]** Stil, Perspektive und kulturellen Kontext differenziert analysieren, vergleichen und adressatengerecht argumentieren. Übertrage die Inhalte aus literature and culture auf ungewohnte Materialien und begründe deine Entscheidungen.

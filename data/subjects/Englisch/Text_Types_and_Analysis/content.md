@@ -92,3 +92,10 @@ Do not add facts that are absent from the source. When the source is uncertain o
 **Assessment focus:** relevance and accuracy of selected information, natural English, audience awareness, clear organisation, appropriate register and a reasoned evaluation.
 
 **Level orientation:** [gA] convey central information accurately and organise a clear text; [eA] adapt nuance to audience and purpose, synthesise information and evaluate limitations independently.
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Kernaussagen sicher erschließen, bekannte Textsorten verfassen und relevante Belege verwenden. Nutze dieses Thema insbesondere für text types and analysis.
+- **[eA]** Stil, Perspektive und kulturellen Kontext differenziert analysieren, vergleichen und adressatengerecht argumentieren. Übertrage die Inhalte aus text types and analysis auf ungewohnte Materialien und begründe deine Entscheidungen.

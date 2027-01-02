@@ -72,3 +72,10 @@ Correct and explain the error:
 5. “I am living here since 2020.” → “I have been living here since 2020.” Present perfect progressive for a situation continuing to the present.
 
 **Level orientation:** [gA] accurate common structures and editing; [eA] flexible syntax, precise register and nuanced argumentation without sacrificing clarity.
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Kernaussagen sicher erschließen, bekannte Textsorten verfassen und relevante Belege verwenden. Nutze dieses Thema insbesondere für grammar and structures.
+- **[eA]** Stil, Perspektive und kulturellen Kontext differenziert analysieren, vergleichen und adressatengerecht argumentieren. Übertrage die Inhalte aus grammar and structures auf ungewohnte Materialien und begründe deine Entscheidungen.
