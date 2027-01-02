@@ -47,3 +47,54 @@ Staatliche Eingriffe: Bereitstellung öffentlicher Güter, Regulierung, Wettbewe
 - Was unterscheidet die Soziale Marktwirtschaft von einer reinen Marktwirtschaft?
 - Wann versagt der Markt und welche staatlichen Reaktionen sind möglich?
 - Wie bildet sich der Preis und was passiert bei Angebots- oder Nachfrageänderungen?
+## 7. Sozialstaat und soziale Sicherung
+
+Die Soziale Marktwirtschaft verbindet wirtschaftliche Freiheit mit einem staatlichen Ordnungsrahmen und sozialem Ausgleich. Der Sozialstaat soll grundlegende Lebensrisiken absichern und faire Teilhabe ermöglichen. Er garantiert nicht, dass alle Ergebnisse gleich sind.
+
+### Prinzipien
+
+- **Versicherungsprinzip:** Leistungen beruhen auf vorherigen Beiträgen und versicherten Risiken.
+- **Versorgungsprinzip:** Leistungen werden aufgrund besonderer staatlicher Verantwortung gewährt.
+- **Fürsorgeprinzip:** Hilfe wird bei Bedürftigkeit und nach Prüfung der Voraussetzungen bereitgestellt.
+- **Solidaritätsprinzip:** Risiken werden gemeinschaftlich getragen.
+- **Subsidiaritätsprinzip:** Eigenverantwortung und kleinere soziale Einheiten sollen gestärkt werden; übergeordnete Unterstützung greift ergänzend ein.
+
+### Die fünf Zweige der Sozialversicherung in Deutschland
+
+| Zweig | Zentrale abgesicherte Risiken |
+|---|---|
+| Krankenversicherung | Krankheit, medizinische Behandlung |
+| Pflegeversicherung | Pflegebedürftigkeit |
+| Rentenversicherung | Alter, Erwerbsminderung, Hinterbliebenenversorgung |
+| Arbeitslosenversicherung | Arbeitslosigkeit und Förderung der Beschäftigungsfähigkeit |
+| Unfallversicherung | Arbeitsunfälle, Wegeunfälle und Berufskrankheiten |
+
+Die gesetzliche Unfallversicherung wird grundsätzlich von Arbeitgebern finanziert. Bei den übrigen Zweigen gelten unterschiedliche Finanzierungs- und Beitragsregeln. Es ist deshalb ungenau, alle Sicherungssysteme als identisch beitragsfinanziert darzustellen.
+
+### Herausforderungen
+
+Demografischer Wandel, veränderte Erwerbsbiografien, steigende Gesundheits- und Pflegekosten, prekäre Beschäftigung und ungleiche Vermögensverteilung setzen Sicherungssysteme unter Druck. Reformen können Beitragssätze, Steuerfinanzierung, Leistungsumfang, Renteneintritt, Prävention oder Zuwanderung betreffen. Jede Maßnahme hat Verteilungswirkungen zwischen Generationen und Einkommensgruppen.
+
+## 8. Soziale Ungleichheit und Gerechtigkeit
+
+Unterscheide:
+- **Einkommensverteilung:** laufende Einnahmen aus Arbeit, Kapital und Transfers.
+- **Vermögensverteilung:** angesammelte Werte abzüglich Schulden.
+- **Chancengleichheit:** reale Möglichkeiten, Bildung, Arbeit und gesellschaftliche Teilhabe zu erreichen.
+- **Bedarfsgerechtigkeit:** Orientierung an unterschiedlichen notwendigen Ressourcen.
+- **Leistungsgerechtigkeit:** Orientierung am Beitrag oder an der erbrachten Leistung.
+
+Der Gini-Koeffizient beschreibt Ungleichheit einer Verteilung zwischen 0 (vollständige Gleichverteilung) und 1 (maximale Konzentration, bei der ein Akteur alles besitzt). Er zeigt nicht, warum Ungleichheit entsteht oder ob eine Verteilung gerecht ist.
+
+Instrumente sind progressive Besteuerung, Transfers, Bildungszugang, Mindeststandards, Tarifautonomie, Mitbestimmung und eine verlässliche soziale Infrastruktur. Bei jeder Maßnahme sind Anreize, Finanzierung, Zielgenauigkeit, Verwaltungsaufwand und mögliche Nebenwirkungen zu prüfen.
+
+## 9. Abiturtraining: Sozialstaat im demografischen Wandel
+
+**Material (fiktiv):** Eine Modellrechnung zeigt, dass die Zahl älterer Menschen im Verhältnis zur Zahl der Erwerbstätigen steigt. Drei Vorschläge werden diskutiert: höhere Beiträge, stärkere Steuerfinanzierung oder eine veränderte Leistungs- und Altersstruktur.
+
+1. Erkläre die fünf Zweige der Sozialversicherung und ordne zwei Risiken zu. (5 Punkte)
+2. Unterscheide Versicherungs-, Versorgungs- und Fürsorgeprinzip. (5 Punkte)
+3. Analysiere die Verteilungswirkungen der drei Reformoptionen auf unterschiedliche Generationen und Einkommensgruppen. (8 Punkte)
+4. Entwickle ein begründetes Reformurteil und nenne einen Zielkonflikt. (8 Punkte)
+
+**Niveauorientierung:** [gA] Sicherungssysteme und Prinzipien erklären; [eA] Verteilungswirkungen und langfristige Finanzierungsoptionen eigenständig abwägen.
