@@ -24,6 +24,14 @@
     {
       "term": "kollinear",
       "definition": "Vielfache voneinander"
+    },
+    {
+      "term": "Parameterform einer Ebene",
+      "definition": "beschreibt eine Ebene mit einem Stützvektor und zwei Richtungsvektoren"
+    },
+    {
+      "term": "Abstandsvektor",
+      "definition": "Verbindungsvektor zwischen zwei Punkten, berechnet als Differenz ihrer Ortsvektoren"
     }
   ]
 }
