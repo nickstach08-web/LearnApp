@@ -14,6 +14,7 @@ Written in Blood. Fully offline — no browser, no server.
 - Matching exercises
 - Practice tab for Mathematik (generated tasks)
 - Individual unfinished themes can be marked "(incomplete)" when content is not ready
+- Subject relevance checkboxes, bulk Add all / Remove all actions, and a collapsible Irrelevant subjects section
 - LaTeX support for formulas
 - Highlighted “remember” boxes
 
@@ -43,7 +44,7 @@ Content format:
 - Lines starting with > become highlighted remember boxes
 
 Restart the app after changing any content files.  
-Learned flashcards are stored in progress.txt.
+Learned flashcards are stored in `progress.txt`. Subject visibility preferences are stored locally in `config.json`; the file is git-ignored and created when preferences change. A fresh clone starts with every subject in the main list. `config.example.json` documents the empty default structure.
 
 ## Subjects currently available
 
