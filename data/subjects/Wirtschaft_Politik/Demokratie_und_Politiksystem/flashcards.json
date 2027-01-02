@@ -1,10 +1,58 @@
 [
-  {"front": "Zentrale Merkmale von Demokratie?", "back": "Volkssouveränität, Gewaltenteilung, Grundrechte, freie Wahlen, Rechtsstaat, Pluralismus."},
-  {"front": "Parlamentarisches vs. präsidentielles System?", "back": "Parlamentarisch: Regierung hängt vom Vertrauen des Parlaments ab. Präsidentiell: klare Trennung, Präsident unabhängig gewählt."},
-  {"front": "Bundesstaat?", "back": "Staat mit mehreren Ebenen (Bund und Länder), die eigene Zuständigkeiten haben."},
-  {"front": "Rolle des Bundesverfassungsgerichts?", "back": "Hüter der Verfassung, prüft Gesetze und Akte auf Vereinbarkeit mit dem Grundgesetz."},
-  {"front": "Personalisiertes Verhältniswahlrecht?", "back": "Kombination aus Personenwahl (Direktmandat) und Verhältniswahl (Zweitstimme) – in Deutschland."},
-  {"front": "Gewaltenteilung?", "back": "Legislative, Exekutive, Judikative – gegenseitige Kontrolle und Hemmung."},
-  {"front": "Politikzyklus – Phasen?", "back": "Problem → Agenda → Entscheidung → Implementation → Evaluation …"},
-  {"front": "Herausforderungen der Demokratie heute?", "back": "Polarisierung, Desinformation, Populismus, Legitimitäts- und Beteiligungsfragen, globale Probleme."}
+  {
+    "front": "Zentrale Merkmale von Demokratie?",
+    "back": "Volkssouveränität, Gewaltenteilung, Grundrechte, freie Wahlen, Rechtsstaat, Pluralismus."
+  },
+  {
+    "front": "Parlamentarisches vs. präsidentielles System?",
+    "back": "Parlamentarisch: Regierung hängt vom Vertrauen des Parlaments ab. Präsidentiell: klare Trennung, Präsident unabhängig gewählt."
+  },
+  {
+    "front": "Bundesstaat?",
+    "back": "Staat mit mehreren Ebenen (Bund und Länder), die eigene Zuständigkeiten haben."
+  },
+  {
+    "front": "Rolle des Bundesverfassungsgerichts?",
+    "back": "Hüter der Verfassung, prüft Gesetze und Akte auf Vereinbarkeit mit dem Grundgesetz."
+  },
+  {
+    "front": "Personalisiertes Verhältniswahlrecht?",
+    "back": "Kombination aus Personenwahl (Direktmandat) und Verhältniswahl (Zweitstimme) – in Deutschland."
+  },
+  {
+    "front": "Gewaltenteilung?",
+    "back": "Legislative, Exekutive, Judikative – gegenseitige Kontrolle und Hemmung."
+  },
+  {
+    "front": "Politikzyklus – Phasen?",
+    "back": "Problem → Agenda → Entscheidung → Implementation → Evaluation …"
+  },
+  {
+    "front": "Herausforderungen der Demokratie heute?",
+    "back": "Polarisierung, Desinformation, Populismus, Legitimitäts- und Beteiligungsfragen, globale Probleme."
+  },
+  {
+    "front": "Welche Aufgabe hat die Europäische Kommission im EU-Gesetzgebungsverfahren?",
+    "back": "Sie legt in vielen Bereichen Gesetzesvorschläge vor, überwacht die Anwendung des EU-Rechts und führt beschlossene Politik aus."
+  },
+  {
+    "front": "Was unterscheidet den Europäischen Rat vom Rat der Europäischen Union?",
+    "back": "Der Europäische Rat vereint Staats- und Regierungschefs und gibt politische Leitlinien vor. Im Rat der EU treffen sich Fachminister und er beschließt Rechtsakte mit dem Parlament."
+  },
+  {
+    "front": "Was bedeutet das Subsidiaritätsprinzip?",
+    "back": "In Bereichen geteilter Zuständigkeit soll die EU nur tätig werden, wenn Ziele auf EU-Ebene besser erreicht werden können als allein auf nationaler, regionaler oder lokaler Ebene."
+  },
+  {
+    "front": "Was ist Realismus in den Internationalen Beziehungen?",
+    "back": "Eine Theorie, die Staaten unter Bedingungen fehlender Weltregierung vor allem als sicherheits- und machtpolitisch handelnde Akteure betrachtet."
+  },
+  {
+    "front": "Was untersucht der Konstruktivismus in den Internationalen Beziehungen?",
+    "back": "Wie Normen, Identitäten und geteilte Vorstellungen Interessen und als legitim geltendes Handeln prägen."
+  },
+  {
+    "front": "Was ist Globalisierung?",
+    "back": "Zunehmende grenzüberschreitende Verflechtung von Handel, Produktion, Kapital, Kommunikation, Migration, Kultur und Politik."
+  }
 ]
