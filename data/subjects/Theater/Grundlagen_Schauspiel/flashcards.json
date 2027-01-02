@@ -1,10 +1,58 @@
 [
-  {"front": "Ja-und-Prinzip?", "back": "Angebote annehmen und weiterentwickeln."},
-  {"front": "Subtext?", "back": "Unausgesprochene Bedeutung unter dem Text."},
-  {"front": "Status?", "back": "Über- oder Unterlegenheit, sichtbar in Körper und Stimme."},
-  {"front": "Präsenz?", "back": "Waches, wahrnehmbares Dasein auf der Bühne."},
-  {"front": "Gestik vs. Mimik?", "back": "Gestik: Hände und Arme. Mimik: Gesicht."},
-  {"front": "Vierte Wand?", "back": "Gedachte Wand zum Publikum."},
-  {"front": "Ziel – Hindernis – Strategie?", "back": "Was will die Figur, was steht im Weg, wie geht sie vor?"},
-  {"front": "Chorisches Spiel?", "back": "Mehrere sprechen oder handeln als Einheit."}
+  {
+    "front": "Ja-und-Prinzip?",
+    "back": "Angebote annehmen und weiterentwickeln."
+  },
+  {
+    "front": "Subtext?",
+    "back": "Unausgesprochene Bedeutung unter dem Text."
+  },
+  {
+    "front": "Status?",
+    "back": "Über- oder Unterlegenheit, sichtbar in Körper und Stimme."
+  },
+  {
+    "front": "Präsenz?",
+    "back": "Waches, wahrnehmbares Dasein auf der Bühne."
+  },
+  {
+    "front": "Gestik vs. Mimik?",
+    "back": "Gestik: Hände und Arme. Mimik: Gesicht."
+  },
+  {
+    "front": "Vierte Wand?",
+    "back": "Gedachte Wand zum Publikum."
+  },
+  {
+    "front": "Ziel – Hindernis – Strategie?",
+    "back": "Was will die Figur, was steht im Weg, wie geht sie vor?"
+  },
+  {
+    "front": "Chorisches Spiel?",
+    "back": "Mehrere sprechen oder handeln als Einheit."
+  },
+  {
+    "front": "What are 'given circumstances' in Stanislavski's approach?",
+    "back": "The established facts of the scene: time, place, relationships, situation and relevant context."
+  },
+  {
+    "front": "What is a character's objective?",
+    "back": "What the character wants to achieve in a scene; it should be playable and specific."
+  },
+  {
+    "front": "What is an obstacle?",
+    "back": "A person, condition or conflict that prevents the character from reaching the objective directly."
+  },
+  {
+    "front": "What is Gestus in Brechtian theatre?",
+    "back": "A visible gesture or attitude that reveals a social relationship or power structure."
+  },
+  {
+    "front": "What is the Verfremdungseffekt intended to do?",
+    "back": "Interrupt automatic identification and make social conditions visible for critical examination."
+  },
+  {
+    "front": "Why are Stanislavski and Brecht not absolute opposites?",
+    "back": "A production can combine detailed character objectives with moments of critical distance and visible theatrical construction."
+  }
 ]
