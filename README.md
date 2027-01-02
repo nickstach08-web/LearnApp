@@ -94,7 +94,7 @@ See `CURRICULUM_OVERVIEW.md` for the detailed mapping and theme lists.
 - Evolution
 - Ökologie
 - Stoffwechsel und Energie
-- Humanbiologie und Neurobiologie
+- Humanbiologie und Neurobiologie (including synaptic plasticity, learning, memory and behaviour)
 
 ### Geschichte themes
 - Antike
