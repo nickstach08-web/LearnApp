@@ -1,13 +1,85 @@
 {
   "title": "Wichtige Denker – Zuordnen",
   "pairs": [
-    {"term": "Descartes", "definition": "Cogito ergo sum, methodischer Zweifel"},
-    {"term": "Kant", "definition": "Kategorischer Imperativ, Transzendentalphilosophie"},
-    {"term": "Aristoteles", "definition": "Tugendethik, Eudaimonia"},
-    {"term": "Platon", "definition": "Ideenlehre, Höhlengleichnis"},
-    {"term": "Hume", "definition": "Kritik der Kausalität, Empirismus"},
-    {"term": "Locke", "definition": "tabula rasa"},
-    {"term": "Nietzsche", "definition": "Tod Gottes, Wille zur Macht"},
-    {"term": "Sartre", "definition": "Existenz geht der Essenz voraus"}
+    {
+      "term": "Descartes",
+      "definition": "Cogito ergo sum, methodischer Zweifel"
+    },
+    {
+      "term": "Kant",
+      "definition": "Kategorischer Imperativ, Transzendentalphilosophie"
+    },
+    {
+      "term": "Aristoteles",
+      "definition": "Tugendethik, Eudaimonia"
+    },
+    {
+      "term": "Platon",
+      "definition": "Ideenlehre, Höhlengleichnis"
+    },
+    {
+      "term": "Hume",
+      "definition": "Kritik der Kausalität, Empirismus"
+    },
+    {
+      "term": "Locke",
+      "definition": "tabula rasa"
+    },
+    {
+      "term": "Nietzsche",
+      "definition": "Tod Gottes, Wille zur Macht"
+    },
+    {
+      "term": "Sartre",
+      "definition": "Existenz geht der Essenz voraus"
+    },
+    {
+      "term": "Thomas Hobbes",
+      "definition": "Starker Souverän soll Frieden und Sicherheit im Konflikt gefährdeten Naturzustand sichern"
+    },
+    {
+      "term": "John Locke",
+      "definition": "Naturrechte: Leben, Freiheit und Eigentum; begrenzte Regierung und Widerstandsrecht"
+    },
+    {
+      "term": "Jean-Jacques Rousseau",
+      "definition": "Volkssouveränität und Gemeinwille als Orientierung am gemeinsamen Wohl"
+    },
+    {
+      "term": "John Rawls",
+      "definition": "Urzustand, Schleier des Nichtwissens und Differenzprinzip"
+    },
+    {
+      "term": "Jürgen Habermas",
+      "definition": "Diskursethik und deliberative Demokratie durch öffentliche Beratung"
+    },
+    {
+      "term": "Naturzustand (Hobbes)",
+      "definition": "Gedankenmodell ohne gemeinsame durchsetzungsfähige Staatsgewalt"
+    },
+    {
+      "term": "Naturrechte (Locke)",
+      "definition": "Ansprüche auf Leben, Freiheit und Eigentum"
+    },
+    {
+      "term": "Gemeinwille (Rousseau)",
+      "definition": "Auf das gemeinsame Wohl gerichteter Wille, nicht bloß Mehrheitsmeinung"
+    },
+    {
+      "term": "Schleier des Nichtwissens (Rawls)",
+      "definition": "Unkenntnis der eigenen späteren gesellschaftlichen Position bei der Wahl von Gerechtigkeitsgrundsätzen"
+    },
+    {
+      "term": "Differenzprinzip (Rawls)",
+      "definition": "Ungleichheiten müssen den am wenigsten Begünstigten größtmöglichen Vorteil bringen"
+    },
+    {
+      "term": "Deliberative Demokratie (Habermas)",
+      "definition": "Politische Legitimität durch öffentliche Diskussion und begründete Willensbildung"
+    },
+    {
+      "term": "Diskursprinzip (Habermas)",
+      "definition": "Normen sind legitim, wenn alle Betroffenen ihnen in einem fairen Diskurs zustimmen könnten"
+    }
   ]
 }
