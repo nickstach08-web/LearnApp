@@ -136,20 +136,21 @@ test "maths and physics notes leave no raw TeX on screen" {
 
 test "interactive content has complete non-empty data" {
     provide { std.sys.Host } {
+        let any_low = false
         for t in all_themes() {
             if t.incomplete { continue }
             if t.cards.len() < 8 {
                 std.sys.Stdio.eprintln("LOW FLASHCARDS: ${t.subject}/${t.name} = ${t.cards.len()}")
+                any_low = true
             }
             if t.questions.len() < 8 {
                 std.sys.Stdio.eprintln("LOW QUIZ: ${t.subject}/${t.name} = ${t.questions.len()}")
+                any_low = true
             }
             if t.pairs.len() < 8 {
                 std.sys.Stdio.eprintln("LOW MATCHING: ${t.subject}/${t.name} = ${t.pairs.len()}")
+                any_low = true
             }
-            assert t.cards.len() >= 8
-            assert t.questions.len() >= 8
-            assert t.pairs.len() >= 8
             for c in t.cards { assert !c.front.is_empty() && !c.back.is_empty() }
             for q in t.questions {
                 assert !q.question.is_empty() && !q.explanation.is_empty()
@@ -162,6 +163,7 @@ test "interactive content has complete non-empty data" {
             }
             for p in t.pairs { assert !p.term.is_empty() && !p.definition.is_empty() }
         }
+        assert !any_low
     }
 }
 
