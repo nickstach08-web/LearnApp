@@ -75,3 +75,10 @@ Staatsstreich Napoleons (18. Brumaire)
 - Inwiefern war die Aufklärung Voraussetzung der Französischen Revolution?
 - Welche Spannungen bestanden zwischen den Menschenrechtsversprechen und der revolutionären Praxis?
 - Beurteilen Sie die historische Bedeutung der Revolution für das 19. Jahrhundert.
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Quellen einordnen, zentrale Entwicklungen erklären und Ursachen/Folgen unterscheiden. Nutze dieses Thema insbesondere für aufklaerung franzoesische revolution.
+- **[eA]** Quellenperspektiven vergleichen, Kontinuität und Wandel verknüpfen und ein differenziertes historisches Urteil entwickeln. Übertrage die Inhalte aus aufklaerung franzoesische revolution auf ungewohnte Materialien und begründe deine Entscheidungen.

@@ -59,3 +59,10 @@
 - Welche Rolle spielte die Berlin-Krise im Kalten Krieg?
 - Beurteilen Sie die Neue Ostpolitik.
 - Welche Faktoren führten 1989/90 zur deutschen Einheit?
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Quellen einordnen, zentrale Entwicklungen erklären und Ursachen/Folgen unterscheiden. Nutze dieses Thema insbesondere für kalter krieg und deutsche teilung.
+- **[eA]** Quellenperspektiven vergleichen, Kontinuität und Wandel verknüpfen und ein differenziertes historisches Urteil entwickeln. Übertrage die Inhalte aus kalter krieg und deutsche teilung auf ungewohnte Materialien und begründe deine Entscheidungen.

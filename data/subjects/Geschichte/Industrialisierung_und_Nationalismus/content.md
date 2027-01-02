@@ -53,3 +53,10 @@ Risorgimento, Einigung unter piemontesischer Führung (Cavour, Garibaldi).
 - Welche Chancen und welche sozialen Kosten brachte die Industrialisierung?
 - Warum scheiterte die Revolution von 1848/49 in Deutschland?
 - Inwiefern war die Reichsgründung 1871 ein nationaler Erfolg und zugleich ein demokratisches Defizit?
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Quellen einordnen, zentrale Entwicklungen erklären und Ursachen/Folgen unterscheiden. Nutze dieses Thema insbesondere für industrialisierung und nationalismus.
+- **[eA]** Quellenperspektiven vergleichen, Kontinuität und Wandel verknüpfen und ein differenziertes historisches Urteil entwickeln. Übertrage die Inhalte aus industrialisierung und nationalismus auf ungewohnte Materialien und begründe deine Entscheidungen.

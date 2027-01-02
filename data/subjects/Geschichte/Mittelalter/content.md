@@ -47,3 +47,10 @@
 - Wie funktionierte Herrschaft im mittelalterlichen Lehnssystem?
 - Welche Rolle spielte die Kirche in Politik, Wirtschaft und Alltag?
 - Inwiefern war das Spätmittelalter eine Zeit der Krise und des Wandels?
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Quellen einordnen, zentrale Entwicklungen erklären und Ursachen/Folgen unterscheiden. Nutze dieses Thema insbesondere für mittelalter.
+- **[eA]** Quellenperspektiven vergleichen, Kontinuität und Wandel verknüpfen und ein differenziertes historisches Urteil entwickeln. Übertrage die Inhalte aus mittelalter auf ungewohnte Materialien und begründe deine Entscheidungen.

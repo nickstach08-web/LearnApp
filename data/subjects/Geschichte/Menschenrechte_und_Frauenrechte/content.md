@@ -118,3 +118,10 @@ Verabschiedet von der UN-Generalversammlung in Paris.
 - Vergleichen Sie die Forderungen der ersten und der zweiten Frauenbewegung.
 - Diskutieren Sie, inwiefern Menschenrechte universell sind.
 - Beurteilen Sie den Stand der Gleichberechtigung in der Bundesrepublik anhand ausgewählter Beispiele.
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Quellen einordnen, zentrale Entwicklungen erklären und Ursachen/Folgen unterscheiden. Nutze dieses Thema insbesondere für menschenrechte und frauenrechte.
+- **[eA]** Quellenperspektiven vergleichen, Kontinuität und Wandel verknüpfen und ein differenziertes historisches Urteil entwickeln. Übertrage die Inhalte aus menschenrechte und frauenrechte auf ungewohnte Materialien und begründe deine Entscheidungen.
