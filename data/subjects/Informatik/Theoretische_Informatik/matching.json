@@ -48,6 +48,30 @@
     {
       "term": "NP",
       "definition": "Entscheidungsprobleme mit in Polynomialzeit überprüfbaren Lösungsvorschlägen"
+    },
+    {
+      "term": "Symmetric encryption",
+      "definition": "Uses the same secret key to encrypt and decrypt"
+    },
+    {
+      "term": "Asymmetric encryption",
+      "definition": "Uses a related public and private key pair"
+    },
+    {
+      "term": "Cryptographic hash",
+      "definition": "Maps input data to a fixed-length digest"
+    },
+    {
+      "term": "Digital signature",
+      "definition": "Supports integrity and authenticity using a private/public key pair"
+    },
+    {
+      "term": "Certificate",
+      "definition": "Binds a public key to an identity through a trust system"
+    },
+    {
+      "term": "Polynomial reduction",
+      "definition": "Efficient transformation used to compare problem complexity"
     }
   ]
 }
