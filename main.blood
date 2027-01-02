@@ -4,6 +4,10 @@ namespace lernapp
 
 @derive(Eq) pub enum Msg {
     Subject(u64)
+    ToggleRelevant(u64)
+    ToggleIrrelevantList
+    AddAllSubjects
+    RemoveAllSubjects
     Open(u64)
     Show(Tab)
     Search(str)
@@ -18,9 +22,17 @@ namespace lernapp
     Reveal
 }
 
+@derive(std.Json)
+struct SubjectConfig {
+    irrelevant_subjects: Vec<str> = []
+}
+
 pub struct State {
     themes: Vec<Theme>
     subjects: Vec<str>
+    irrelevant: Set<str>
+    show_irrelevant: bool
+    config_changed: bool
     subject: u64
     theme: u64
     tab: Tab
@@ -50,13 +62,21 @@ const NONE: u64 = 999999
 /// A quiz round asks at most this many questions, drawn at random.
 const ROUND: u64 = 10
 
-fn State.new(move themes: Vec<Theme>, seed: u64, saved: str) -> State {
+fn State.new(move themes: Vec<Theme>, seed: u64, saved: str, saved_config: str) -> State {
     let subjects: Vec<str> = []
     for t in themes { if !subjects.contains(t.subject) { subjects.push(t.subject.clone()) } }
+    let config = std.json.decode<SubjectConfig>(saved_config) catch {
+        std.json.Bad { .. } => SubjectConfig {}
+    }
+    let irrelevant: Set<str> = Set.new()
+    for name in config.irrelevant_subjects {
+        if subjects.contains(name) { let _ = irrelevant.insert(name) }
+    }
     let known: Set<str> = Set.new()
     for line in saved.lines() { if !line.is_empty() { let _ = known.insert(line.clone()) } }
     let s = State {
-        themes, subjects, subject: 0, theme: 0, tab: .Notes, search: "",
+        themes, subjects, irrelevant, show_irrelevant: false, config_changed: false,
+        subject: 0, theme: 0, tab: .Notes, search: "",
         rng: std.rand.seeded(seed), deck: [], flipped: false, order: [], question: 0,
         options: [], picked: "", score: 0, terms: [], definitions: [], term: NONE,
         solved: [], wrong: 0, known, changed: false, task: .None, revealed: false,
@@ -136,6 +156,26 @@ fn open(mut s: State, theme: u64) {
 
 fn on(mut s: State, move msg: Msg) {
     match move msg {
+        .ToggleRelevant(i) => {
+            if i >= s.subjects.len() { return }
+            let name = s.subjects[i].clone()
+            if s.irrelevant.contains(name.clone()) {
+                let _ = s.irrelevant.remove(name)
+            } else {
+                let _ = s.irrelevant.insert(name)
+            }
+            s.config_changed = true
+        }
+        .ToggleIrrelevantList => s.show_irrelevant = !s.show_irrelevant
+        .AddAllSubjects => {
+            s.irrelevant = Set.new()
+            s.config_changed = true
+        }
+        .RemoveAllSubjects => {
+            s.irrelevant = Set.new()
+            for name in s.subjects { let _ = s.irrelevant.insert(name.clone()) }
+            s.config_changed = true
+        }
         .Subject(i) => { s.subject = i; s.search = "" }
         .Open(i) => { open(mut s, i); s.search = "" }
         .Show(tab) => s.tab = tab
@@ -438,7 +478,8 @@ fn save(mut s: State) needs { std.sys.Fs, std.sys.Stdio } {
 pub fn main() -> u8 needs { std.sys.Fs, std.sys.Random, std.sys.Stdio } fails { std.os.Errno } {
     let themes = load("data/subjects")
     let saved = read_optional("progress.txt")
-    let state = State.new(move themes, std.rand.below(1000000007)?, saved)
+    let saved_config = read_optional("config.json")
+    let state = State.new(move themes, std.rand.below(1000000007)?, saved, saved_config)
     provide { ui.WindowHost } {
         ui.app.run("LernApp", 1100.0, 760.0, move state, draw) { (mut s: State, move msg: Msg, mut _cmds: ui.Cmds<Msg>) -> () =>
             on(mut s, move msg)
