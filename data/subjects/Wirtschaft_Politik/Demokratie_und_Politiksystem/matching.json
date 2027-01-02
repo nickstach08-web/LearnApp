@@ -1,13 +1,61 @@
 {
   "title": "Demokratie und politisches System",
   "pairs": [
-    {"term": "Volkssouveränität", "definition": "Staatsgewalt geht vom Volke aus"},
-    {"term": "Gewaltenteilung", "definition": "Legislative, Exekutive, Judikative"},
-    {"term": "Bundesstaat", "definition": "Bund und Länder mit eigenen Zuständigkeiten"},
-    {"term": "Bundesverfassungsgericht", "definition": "Hüter der Verfassung"},
-    {"term": "parlamentarisches System", "definition": "Regierung hängt vom Parlament ab"},
-    {"term": "Zweitstimme", "definition": "entscheidend für Sitzverteilung"},
-    {"term": "Politikzyklus", "definition": "Problem → Entscheidung → Evaluation …"},
-    {"term": "Pluralismus", "definition": "Vielzahl von Interessen und Meinungen"}
+    {
+      "term": "Volkssouveränität",
+      "definition": "Staatsgewalt geht vom Volke aus"
+    },
+    {
+      "term": "Gewaltenteilung",
+      "definition": "Legislative, Exekutive, Judikative"
+    },
+    {
+      "term": "Bundesstaat",
+      "definition": "Bund und Länder mit eigenen Zuständigkeiten"
+    },
+    {
+      "term": "Bundesverfassungsgericht",
+      "definition": "Hüter der Verfassung"
+    },
+    {
+      "term": "parlamentarisches System",
+      "definition": "Regierung hängt vom Parlament ab"
+    },
+    {
+      "term": "Zweitstimme",
+      "definition": "entscheidend für Sitzverteilung"
+    },
+    {
+      "term": "Politikzyklus",
+      "definition": "Problem → Entscheidung → Evaluation …"
+    },
+    {
+      "term": "Pluralismus",
+      "definition": "Vielzahl von Interessen und Meinungen"
+    },
+    {
+      "term": "Europäische Kommission",
+      "definition": "Legt in vielen Bereichen Vorschläge vor und überwacht die Anwendung des EU-Rechts"
+    },
+    {
+      "term": "Europäischer Rat",
+      "definition": "Staats- und Regierungschefs; gibt politische Leitlinien vor"
+    },
+    {
+      "term": "Rat der Europäischen Union",
+      "definition": "Fachminister der Mitgliedstaaten; beschließt Rechtsakte mit dem Parlament"
+    },
+    {
+      "term": "Subsidiaritätsprinzip",
+      "definition": "EU-Handeln in geteilter Zuständigkeit nur, wenn Ziele auf EU-Ebene besser erreichbar sind"
+    },
+    {
+      "term": "Realismus",
+      "definition": "Theorie internationaler Beziehungen mit Fokus auf Macht und Sicherheit"
+    },
+    {
+      "term": "Konstruktivismus",
+      "definition": "Betont die Wirkung von Normen, Identitäten und geteilten Vorstellungen"
+    }
   ]
 }
