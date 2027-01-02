@@ -123,3 +123,10 @@ Bedrohungen:
 - IP ≠ MAC: IP ist logische Netzadressierung; MAC dient lokaler Zustellung.
 - TCP ≠ IP: TCP bietet zuverlässige geordnete Übertragung; IP adressiert und leitet Pakete weiter.
 - Bandbreite ≠ Latenz: Datenrate und Verzögerung sind unterschiedliche Merkmale.
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Begriffe, Datenstrukturen und bekannte Algorithmen erklären und anwenden. Nutze dieses Thema insbesondere für netze und internet.
+- **[eA]** Abstraktionen begründen, Komplexität analysieren, Modelle vergleichen und Sicherheits- bzw. Systemgrenzen beurteilen. Übertrage die Inhalte aus netze und internet auf ungewohnte Materialien und begründe deine Entscheidungen.

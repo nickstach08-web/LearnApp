@@ -61,3 +61,10 @@ Weitere Begriffe: this/self, Überladung (Overloading), Überschreiben (Overridi
 - Erklären Sie den Unterschied zwischen Vererbung und Komposition.
 - Analysieren Sie gegebenen Code und bestimmen Sie die Ausgabe oder die Laufzeit.
 - Modellieren Sie eine einfache Situation mit Klassen und Beziehungen.
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Begriffe, Datenstrukturen und bekannte Algorithmen erklären und anwenden. Nutze dieses Thema insbesondere für programmierung.
+- **[eA]** Abstraktionen begründen, Komplexität analysieren, Modelle vergleichen und Sicherheits- bzw. Systemgrenzen beurteilen. Übertrage die Inhalte aus programmierung auf ungewohnte Materialien und begründe deine Entscheidungen.

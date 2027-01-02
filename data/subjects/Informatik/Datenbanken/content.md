@@ -126,3 +126,10 @@ Wichtige Klauseln: WHERE, JOIN, GROUP BY, HAVING, ORDER BY
 - Überführe ein ER-Diagramm in relationale Tabellen.
 - Formuliere SQL-Abfragen zu einer gegebenen Datenbank.
 - Erkläre die Vorteile der Normalisierung und nenne mögliche Nachteile (z. B. mehr Joins).
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Begriffe, Datenstrukturen und bekannte Algorithmen erklären und anwenden. Nutze dieses Thema insbesondere für datenbanken.
+- **[eA]** Abstraktionen begründen, Komplexität analysieren, Modelle vergleichen und Sicherheits- bzw. Systemgrenzen beurteilen. Übertrage die Inhalte aus datenbanken auf ungewohnte Materialien und begründe deine Entscheidungen.

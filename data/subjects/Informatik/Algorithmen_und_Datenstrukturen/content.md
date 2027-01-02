@@ -92,3 +92,10 @@ Jede Rekursion lässt sich prinzipiell in Iteration mit explizitem Stack umwande
 - Beschreiben Sie, wie man in einem binären Suchbaum sucht, einfügt und löscht.
 - Warum ist die binäre Suche schneller als die lineare – und was setzt sie voraus?
 - Vergleichen Sie Array und verkettete Liste hinsichtlich Zugriff, Einfügen und Speicher.
+
+## Anforderungsniveau – Lernorientierung
+
+Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthemas.
+
+- **[gA]** Begriffe, Datenstrukturen und bekannte Algorithmen erklären und anwenden. Nutze dieses Thema insbesondere für algorithmen und datenstrukturen.
+- **[eA]** Abstraktionen begründen, Komplexität analysieren, Modelle vergleichen und Sicherheits- bzw. Systemgrenzen beurteilen. Übertrage die Inhalte aus algorithmen und datenstrukturen auf ungewohnte Materialien und begründe deine Entscheidungen.
