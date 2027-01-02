@@ -261,3 +261,81 @@ Eine Korrelation belegt nicht automatisch eine Ursache-Wirkungs-Beziehung. Wenn 
 - **Negative Verstärkung ≠ Bestrafung:** Negative Verstärkung entfernt etwas Unangenehmes und erhöht dadurch Verhalten.
 - **Extinktion ≠ zwingendes Löschen:** Eine konditionierte Reaktion kann nach einer Pause teilweise wieder auftreten.
 - **Proximale ≠ ultimative Erklärung:** Die eine beschreibt unmittelbare Mechanismen, die andere evolutionsbiologische Funktion und Entstehung.
+## 12. Materialgestützte Experimente: Lernen und Neurobiologie
+
+Biologische Abituraufgaben verlangen häufig, dass du aus Daten eine Erklärung entwickelst. Die zentrale Reihenfolge lautet: Beobachtung beschreiben, Ergebnis deuten, Hypothese prüfen und Grenzen der Untersuchung benennen.
+
+### Beispiel: synaptische Langzeitpotenzierung (LTP)
+
+LTP bezeichnet eine länger anhaltende Verstärkung der synaptischen Übertragung nach geeigneter Aktivierung. In einem vereinfachten Modell:
+1. Glutamat bindet an AMPA- und NMDA-Rezeptoren.
+2. Bei ausreichender postsynaptischer Depolarisation wird der Mg²⁺-Block des NMDA-Rezeptors entfernt.
+3. Ca²⁺ kann in die postsynaptische Zelle einströmen.
+4. Intrazelluläre Signalwege verändern die Wirksamkeit der Synapse, unter anderem durch zusätzliche oder stärker wirksame AMPA-Rezeptoren.
+5. Bei längerfristigen Veränderungen können Genexpression und strukturelle Anpassungen beteiligt sein.
+
+Das ist ein Modell ausgewählter Mechanismen. Lernen im Gehirn ist nicht auf einen einzelnen Rezeptor oder eine einzige Synapse reduzierbar.
+
+### Wie ein LTP-Versuch ausgewertet wird
+
+Ein mögliches Versuchsdesign misst die Stärke einer synaptischen Antwort vor und nach einer definierten Aktivierung.
+- **Unabhängige Variable:** Art oder Muster der Stimulation.
+- **Abhängige Variable:** Stärke der postsynaptischen Antwort.
+- **Kontrollbedingung:** vergleichbare Messung ohne das auslösende Aktivierungsmuster.
+- **Konstant zu halten:** Präparat, Messbedingungen, Temperatur, Elektrodenposition und Auswertungsmethode.
+
+Eine anhaltend größere Antwort in der Versuchsgruppe ist mit LTP vereinbar. Daraus allein folgt aber noch kein vollständiger Nachweis für menschliches Lernen oder Erinnern.
+
+### Experimentelle Qualität beurteilen
+
+- Gibt es eine geeignete Kontrollgruppe?
+- Ist die Stichprobe groß genug und sind Wiederholungen vorhanden?
+- Werden Messwerte, Streuung und Ausreißer angegeben?
+- Ist die unabhängige Variable tatsächlich isoliert?
+- Welche alternativen Erklärungen bleiben möglich?
+- Ist die Schlussfolgerung enger formuliert als die Datenbasis?
+
+## 13. Textschemata zum Lernen und Wiederholen
+
+### Nervenzelle und Signalweg
+
+    Dendriten
+       |
+    Zellkörper
+       |
+    Axonhügel
+       |
+    Axon ===== Myelinscheide ===== Axon
+                                  |
+                            Endknöpfchen
+                                  |
+                            Synaptischer Spalt
+                                  |
+                          Postsynaptische Zelle
+
+### Regelkreis der Homöostase
+
+    Abweichung vom Sollwert
+              |
+          Rezeptor
+              |
+            Regler
+              |
+           Effektor
+              |
+      Gegenwirkung zur Abweichung
+              |
+        Rückmeldung zum Regler
+
+Eine negative Rückkopplung wirkt der ursprünglichen Abweichung entgegen. In einer Abbildung musst du die Richtung der Pfeile und die Funktion jeder Komponente erklären können.
+
+## 14. Abiturtraining: Versuchsdaten zur synaptischen Plastizität
+
+**Material (fiktiv):** In einem Modellversuch wird die postsynaptische Antwort über 60 Minuten gemessen. In der Kontrollgruppe bleibt sie ungefähr auf dem Ausgangsniveau. In der Versuchsgruppe steigt sie nach einem bestimmten Aktivierungsmuster an und liegt am Ende noch deutlich über dem Ausgangswert. Die genaue Höhe variiert zwischen den Messreihen.
+
+1. Beschreibe den Unterschied zwischen Kontroll- und Versuchsgruppe ohne bereits eine Ursache zu behaupten. (4 Punkte)
+2. Erkläre den möglichen Zusammenhang zwischen NMDA-Rezeptoren, Ca²⁺-Einstrom und verstärkter synaptischer Übertragung. (7 Punkte)
+3. Beurteile, welche Aussage über LTP die Daten stützen und welche weitergehende Aussage sie nicht belegen. (5 Punkte)
+4. Nenne zwei Verbesserungen des Versuchsdesigns. (4 Punkte)
+
+**Niveauorientierung:** [gA] Signalübertragung und Versuchsaufbau erklären; [eA] Daten kritisch auswerten, Modellgrenzen reflektieren und alternative Einflussfaktoren berücksichtigen.
