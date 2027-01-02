@@ -18,6 +18,7 @@ Status is kept conservative:
 - [x] **Englisch:** the current UK central Abitur topic and the separate consultation draft for revised Fachanforderungen are distinguished in the content.
 - [x] **Theater:** documented Berliner Ensemble production case study for *Mutter Courage und ihre Kinder* added, with archival facts separated from direct performance observations.
 - [x] README, Curriculum Overview and this roadmap reconciled to the new repository inventory.
+- [x] Added per-subject relevance checkboxes, Add all / Remove all controls and a collapsible Irrelevant subjects section. Preferences are stored in a local, git-ignored `config.json`; the tracked example starts empty.
 
 ## Repository inventory
 
