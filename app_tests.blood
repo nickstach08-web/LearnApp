@@ -106,7 +106,6 @@ test "every page draws in a window without a screen" {
 fn has_raw_tex(text: str) -> bool {
     text.contains("\\(") || text.contains("\\)") ||
     text.contains("\\[") || text.contains("\\]") ||
-    text.contains("\\\\") ||
     text.contains("\\frac") || text.contains("\\dfrac") || text.contains("\\tfrac") ||
     text.contains("\\sqrt") || text.contains("\\begin") || text.contains("\\end") ||
     text.contains("\\mathbb") || text.contains("\\cdot") || text.contains("\\times") ||

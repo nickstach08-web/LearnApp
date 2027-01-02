@@ -172,7 +172,7 @@ Themes cover the main epochs. Still needed:
 These are project-quality tasks in addition to curriculum expansion. They apply to the 12 core subjects only.
 
 - [ ] **Persistence:** test that subject visibility and flashcard progress survive a full restart; handle malformed, outdated, and partially written local config/progress files without silently losing valid data.
-- [ ] **Data validation:** validate every theme's JSON structure, minimum item counts, non-empty fields, unique quiz options, and valid answer references. Report the exact subject/theme/file when data is invalid.
+- [~] **Data validation:** baseline tests now check minimum item counts, non-empty fields, unique quiz options, and valid answer references. Still add malformed-file tests and report the exact subject/theme/file when data is invalid.
 - [ ] **Generated maths tasks:** test the mathematical correctness of generated questions and worked solutions across many random seeds, including edge cases. Current tests mainly verify that a task can be generated.
 - [ ] **Search quality:** verify case-insensitive search, German umlauts, matching across notes and theme names, and a clear no-results state.
 - [ ] **Learning progress:** add a per-theme overview of cards known / remaining and quiz performance, without mixing progress between themes.
