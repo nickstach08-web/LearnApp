@@ -1,12 +1,90 @@
 [
-  {"front": "Sokrates – Methode?", "back": "Dialog, Ironie, Mäeutik; Wissen des Nichtwissens."},
-  {"front": "Platon – zentrale Lehre?", "back": "Ideenlehre; Höhlengleichnis; Idealstaat."},
-  {"front": "Aristoteles – Ethik?", "back": "Tugendethik, Eudaimonia, Mesotes-Lehre."},
-  {"front": "Descartes – berühmtester Satz?", "back": "Cogito, ergo sum."},
-  {"front": "Kant – drei Kritiken?", "back": "Kritik der reinen Vernunft, der praktischen Vernunft, der Urteilskraft."},
-  {"front": "Hume – skeptische Pointe?", "back": "Kausalität und Induktion sind nicht streng begründbar; Ich als Bündel von Perzeptionen."},
-  {"front": "Nietzsche – zentrale Motive?", "back": "Tod Gottes, Wille zur Macht, Umwertung der Werte, Nihilismus."},
-  {"front": "Sartre – Existenzphilosophie?", "back": "Existenz geht der Essenz voraus; radikale Freiheit und Verantwortung."},
-  {"front": "Hannah Arendt – bekanntes Konzept?", "back": "Banalität des Bösen; vita activa; politischer Raum."},
-  {"front": "Habermas – ethischer Ansatz?", "back": "Diskursethik; kommunikative Vernunft."}
+  {
+    "front": "Sokrates – Methode?",
+    "back": "Dialog, Ironie, Mäeutik; Wissen des Nichtwissens."
+  },
+  {
+    "front": "Platon – zentrale Lehre?",
+    "back": "Ideenlehre; Höhlengleichnis; Idealstaat."
+  },
+  {
+    "front": "Aristoteles – Ethik?",
+    "back": "Tugendethik, Eudaimonia, Mesotes-Lehre."
+  },
+  {
+    "front": "Descartes – berühmtester Satz?",
+    "back": "Cogito, ergo sum."
+  },
+  {
+    "front": "Kant – drei Kritiken?",
+    "back": "Kritik der reinen Vernunft, der praktischen Vernunft, der Urteilskraft."
+  },
+  {
+    "front": "Hume – skeptische Pointe?",
+    "back": "Kausalität und Induktion sind nicht streng begründbar; Ich als Bündel von Perzeptionen."
+  },
+  {
+    "front": "Nietzsche – zentrale Motive?",
+    "back": "Tod Gottes, Wille zur Macht, Umwertung der Werte, Nihilismus."
+  },
+  {
+    "front": "Sartre – Existenzphilosophie?",
+    "back": "Existenz geht der Essenz voraus; radikale Freiheit und Verantwortung."
+  },
+  {
+    "front": "Hannah Arendt – bekanntes Konzept?",
+    "back": "Banalität des Bösen; vita activa; politischer Raum."
+  },
+  {
+    "front": "Habermas – ethischer Ansatz?",
+    "back": "Diskursethik; kommunikative Vernunft."
+  },
+  {
+    "front": "Hobbes: Warum braucht es einen Staat?",
+    "back": "Der Naturzustand ist von Unsicherheit und Konfliktgefahr geprägt. Ein starker Souverän soll Frieden und Sicherheit gewährleisten."
+  },
+  {
+    "front": "Hobbes: Was ist der Gesellschaftsvertrag?",
+    "back": "Menschen übertragen ihre Macht auf einen gemeinsamen Souverän, damit dieser verbindlich Frieden und Sicherheit durchsetzen kann."
+  },
+  {
+    "front": "Locke: Welche Naturrechte sind zentral?",
+    "back": "Leben, Freiheit und Eigentum."
+  },
+  {
+    "front": "Locke: Wann ist Widerstand gegen die Regierung gerechtfertigt?",
+    "back": "Wenn die Regierung ihren Auftrag dauerhaft verletzt und Naturrechte willkürlich missachtet."
+  },
+  {
+    "front": "Rousseau: Was ist der Gemeinwille?",
+    "back": "Der auf das gemeinsame Wohl gerichtete Wille; er ist nicht einfach die Summe privater Einzelinteressen."
+  },
+  {
+    "front": "Rousseau: Was bedeutet Volkssouveränität?",
+    "back": "Die höchste legitime Gesetzgebungsgewalt liegt beim Volk und kann nicht dauerhaft an einen Herrscher abgegeben werden."
+  },
+  {
+    "front": "Rawls: Was ist der Schleier des Nichtwissens?",
+    "back": "Im Urzustand kennen die Beteiligten ihre spätere gesellschaftliche Position nicht und sollen dadurch faire Gerechtigkeitsgrundsätze wählen."
+  },
+  {
+    "front": "Rawls: Was besagt das Differenzprinzip?",
+    "back": "Soziale und wirtschaftliche Ungleichheiten müssen den am wenigsten Begünstigten den größtmöglichen Vorteil bringen und faire Chancengleichheit wahren."
+  },
+  {
+    "front": "Habermas: Was ist deliberative Demokratie?",
+    "back": "Demokratische Entscheidungen sollen durch öffentliche Beratung, Argumentation und faire Verfahren legitimiert werden."
+  },
+  {
+    "front": "Habermas: Was kennzeichnet einen fairen Diskurs?",
+    "back": "Betroffene können ohne Zwang teilnehmen, Behauptungen kritisieren und Gründe prüfen."
+  },
+  {
+    "front": "Hobbes vs. Locke: Naturzustand?",
+    "back": "Hobbes betont Unsicherheit und Konfliktgefahr; Locke sieht natürliche Rechte und das Naturgesetz, aber fehlende neutrale Durchsetzung."
+  },
+  {
+    "front": "Rawls vs. Habermas: Schwerpunkt?",
+    "back": "Rawls entwickelt Grundsätze gerechter Institutionen; Habermas betont demokratische Verfahren öffentlicher Rechtfertigung."
+  }
 ]
