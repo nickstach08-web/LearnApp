@@ -6,20 +6,20 @@ Last reviewed: 2027-01-02
 
 ## Status summary
 
-| Subject                | Themes | Depth / notes                  | Full interactive (FC + Quiz + Matching) | Notes |
-|------------------------|--------|--------------------------------|-----------------------------------------|-------|
-| Mathematik             | 8      | full (gA + eA + extensions)    | all 8 + Practice tab                    | strongest |
-| Chemie                 | 7      | good coverage                  | all 7                                   | solid |
-| Geschichte             | 7      | notes for all themes           | all 7                                   | |
-| Biologie               | 6      | core themes; expanded neurobiology, learning and memory | all 6                    | expanded |
-| Physik                 | 11     | required content + optional    | all 11                                  | solid |
-| Informatik             | 5      | core themes plus networks and theory | all 5                              | expanding |
-| Englisch               | 3      | short outlines                 | all 3                                   | expandable |
-| Sport                  | 3      | short outlines                 | all 3                                   | expandable |
-| Theater                | 3      | short outlines                 | all 3                                   | expandable |
-| Philosophie            | 3      | expanded political philosophy; other themes remain overview-level | all 3 | improving |
-| Wirtschaft / Politik   | 3      | overview                       | all 3                                   | expandable |
-| Deutsch                | 3      | overview                       | all 3                                   | expandable |
+| Subject                | Themes | Depth / notes | Full interactive (FC + Quiz + Matching) | Notes |
+|------------------------|--------|---------------|-----------------------------------------|-------|
+| Mathematik             | 8      | broad core + extensions; new graph interpretation and integrated task | all 8 + Practice tab | strongest |
+| Chemie                 | 7      | core coverage; equilibrium diagrams, worked calculation and multi-part task | all 7 | expanded |
+| Geschichte             | 7      | notes across themes; Weimar source criticism and judgement task expanded | all 7 | expanding |
+| Biologie               | 6      | core themes; neurobiology, LTP, experiment evaluation and text schematics | all 6 | expanded |
+| Physik                 | 11     | required content + optional topics; mechanics diagrams and integrated task | all 11 | expanded |
+| Informatik             | 5      | algorithms, databases, networks, theory, cryptography and complexity | all 5 | expanded |
+| Englisch               | 3      | literary periods, comparison, mediation, writing and grammar practice | all 3 | expanded |
+| Sport                  | 3      | biomechanics, tactics, fair play, social context and training plans | all 3 | expanded |
+| Theater                | 3      | Stanislavski/Brecht practice, staging concepts and production analysis | all 3 | expanded |
+| Philosophie            | 3      | political philosophy, anthropology, ethics and epistemology | all 3 | expanded |
+| Wirtschaft / Politik   | 3      | EU, international relations, globalisation, social security and justice | all 3 | expanded |
+| Deutsch                | 3      | grammar, language, communication, writing and literary comparison | all 3 | expanded |
 
 **Total: 12 subjects · 61 themes.**
 
@@ -149,24 +149,44 @@ These are learning modules and broad topic coverage, not a claim that every poin
 
 The required content (Kinematik, Dynamik, Felder, Schwingungen und Wellen, Quanten) was taken from a Klett planning document that summarises the Fachanforderungen Physik; it was not checked line by line against the official PDF. The optional topics are the ones it lists as possible additions.
 
-## Possible future expansions
+## Recent expansions completed in this pass
 
-These themes are common in SH Abitur courses but not yet present or need deeper treatment:
+- **Deutsch:** grammar and syntax, communication models, register and language change, material-based writing, and literary comparison.
+- **Philosophie:** anthropology / conceptions of human nature, responsibility and care ethics, induction, scientific reasoning and epistemology.
+- **Wirtschaft / Politik:** EU institutions and subsidiarity, international relations, globalisation, social security, inequality, Carbon Leakage and environmental-policy instruments.
+- **Englisch:** literary-period orientation, comparative analysis, mediation workflow, writing models and grammar in context.
+- **Sport:** biomechanics, movement analysis, tactics, Fair Play, social context and example training-plan structures.
+- **Theater:** Stanislavski and Brecht in practical exercises, production-analysis methods and contrasting staging concepts.
+- **Informatik:** cryptography, hashes, signatures, certificates and complexity.
+- **Biologie:** synaptic plasticity, LTP experiment evaluation and text schematics.
+- **Mathematik / Physik / Chemie / Geschichte:** graph, force and equilibrium schematics; multi-part calculations and source-analysis practice.
 
-- **Biologie:** core learning, memory and behaviour coverage has been expanded; further additions can focus on material-based experiments and diagrams
-- **Philosophie:** Anthropologie und Menschenbild; further depth in ethics and epistemology
-- **Wirtschaft/Politik:** Internationale Beziehungen, Soziale Sicherung und Gerechtigkeit, Europäische Integration
-- **Deutsch:** Grammatik und Rechtschreibung, Schreiben, Sprache und Kommunikation
-- **Informatik:** Kryptographie and deeper formal-language / complexity exercises
+These additions use existing theme folders. The total therefore remains **12 complete subjects and 61 themes**, plus 12 subjects still marked incomplete.
 
 ## Still open / technical limitations
 
-- Graphs and figures: the app currently shows text only
-- Full exam-length Abitur tasks (current notes contain shorter exercises)
-- Explicit marking of grundlegendes vs. erhöhtes Anforderungsniveau inside the notes
+- **12 outline-only subjects:** Chinesisch, Dänisch, Evangelische Religion, Französisch, Geographie, Griechisch, Katholische Religion, Kunst, Latein, Musik, Russisch and Spanisch still need complete course content and their own flashcards, quizzes and matching sets.
+- **Full-length Abitur examinations:** topic-level multi-part practice sets were added, but they are not yet full timed exam papers with complete source material, mark schemes and realistic overall duration.
+- **Course-level differentiation:** new practice sections carry [gA] and [eA] orientation where appropriate. Older material has not yet been audited and labelled line by line.
+- **Diagrams:** the additions are text schematics, not embedded graphical figures. The current renderer is text-oriented.
+- **Further subject-specific practice:** additional biology material analysis and experimental tasks, and broader coverage of less-developed themes, remain worthwhile.
 
-## Notes on accuracy
+## Official curriculum status and accuracy
 
-- The Mathematik mapping is the most reliable part of this document.
-- Other subjects have solid core coverage but have not been line-by-line verified against the latest Fachanforderungen.
-- Always cross-check with the current official PDFs from fachportal.lernnetz.de / IQSH, as examination rules are updated periodically.
+The app is a learning aid, not a certified line-by-line transcription of every Fachanforderung. The following distinctions matter when checking it against Schleswig-Holstein's current framework:
+
+- The IQSH states that the revised **general part** of the Fachanforderungen applies across subjects and school levels from school year 2024/25. Use the current general part rather than older PDFs' superseded general sections.
+- **Deutsch:** the IQSH lists revised Fachanforderungen (2024) for Sekundarstufe I/II, phased in from 2024/25. This supersedes the older 2014 document as the reference for the relevant year groups.
+- **Biologie:** the new 2026 Fachanforderungen are being phased in for Sekundarstufe I from 2026/27; the Sekundarstufe-II section was carried over unchanged from the 2023 Fachanforderungen.
+- **Chemie:** the 2026 revision applies to Sekundarstufe I; the Sekundarstufe-II section was carried over unchanged from the 2022 Fachanforderungen.
+- **Wirtschaft / Politik:** the 2026 draft described by IQSH is a revision for Sekundarstufe I and was still in the hearing / preparation process in the latest portal material. Its planned phased start is 2027/28; do not treat that draft as the binding Abitur curriculum for Sekundarstufe II.
+- The currently listed subject documents include **Philosophie (2016)**, **Informatik (2021)**, **Sport (2015)** and **Darstellendes Spiel (2019)**. The IQSH portal also lists a 2026 English draft; a draft should not be mistaken for a final, effective Fachanforderung.
+- The detailed mapping for Mathematik is the most systematically mapped part of this overview. The Physics scope was originally cross-checked against a planning document rather than line by line against the official PDF. The other subject modules have been expanded but are not yet a full standards-to-content audit.
+
+Official references:
+- [IQSH – Fachanforderungen overview and current documents](https://fachportal.lernnetz.de/sh/fachanforderungen.html)
+- [Deutsch](https://fachportal.lernnetz.de/index.php/sh/faecher/deutsch/fachanforderungen.html) · [Englisch](https://fachportal.lernnetz.de/sh/faecher/englisch/fachanforderungen.html) · [Philosophie](https://fachportal.lernnetz.de/sh/faecher/philosophie/fachanforderungen.html)
+- [Biologie](https://fachportal.lernnetz.de/sh/faecher/biologie/fachanforderungen.html) · [Chemie](https://fachportal.lernnetz.de/sh/faecher/chemie/fachanforderungen.html) · [Informatik](https://fachportal.lernnetz.de/sh/faecher/informatik/fachanforderungen.html)
+- [Sport](https://fachportal.lernnetz.de/sh/faecher/sport/fachanforderungen.html) · [Darstellendes Spiel](https://fachportal.lernnetz.de/sh/faecher/darstellendes-spiel-gestalten/fachanforderungen.html)
+
+
