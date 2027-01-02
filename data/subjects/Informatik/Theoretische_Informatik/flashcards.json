@@ -1,0 +1,70 @@
+[
+  {
+    "front": "Was ist ein Alphabet?",
+    "back": "Eine endliche, nichtleere Menge von Symbolen, z. B. Σ = {0,1}."
+  },
+  {
+    "front": "Was ist eine formale Sprache?",
+    "back": "Eine Menge von endlichen Wörtern über einem Alphabet; formal L ⊆ Σ*."
+  },
+  {
+    "front": "Was bezeichnet Σ*?",
+    "back": "Die Menge aller endlichen Wörter über Σ, einschließlich des leeren Wortes ε."
+  },
+  {
+    "front": "Was ist ein DFA?",
+    "back": "Ein deterministischer endlicher Automat mit genau einem Folgezustand je Zustand und Eingabesymbol."
+  },
+  {
+    "front": "Wann akzeptiert ein DFA ein Wort?",
+    "back": "Wenn er nach dem Lesen der gesamten Eingabe in einem akzeptierenden Endzustand steht."
+  },
+  {
+    "front": "Was ist ein NFA?",
+    "back": "Ein nichtdeterministischer endlicher Automat, der für ein Symbol mehrere mögliche Folgezustände haben kann."
+  },
+  {
+    "front": "Unterscheiden sich DFA und NFA in ihrer Ausdrucksstärke?",
+    "back": "Nein. Beide erkennen genau die regulären Sprachen."
+  },
+  {
+    "front": "Was ist eine reguläre Sprache?",
+    "back": "Eine Sprache, die von einem endlichen Automaten erkannt werden kann."
+  },
+  {
+    "front": "Was bedeutet der Kleene-Stern?",
+    "back": "Beliebig viele Wiederholungen, einschließlich null Wiederholungen."
+  },
+  {
+    "front": "Was ist eine kontextfreie Grammatik?",
+    "back": "Eine Grammatik, deren Produktionsregeln links jeweils genau ein Nichtterminal enthalten."
+  },
+  {
+    "front": "Wofür werden kontextfreie Grammatiken eingesetzt?",
+    "back": "Unter anderem zur Beschreibung der Syntax von Programmiersprachen."
+  },
+  {
+    "front": "Was ist eine Turingmaschine?",
+    "back": "Ein abstraktes Berechnungsmodell mit Steuerwerk und potenziell unbegrenztem Band zum Lesen und Schreiben."
+  },
+  {
+    "front": "Wann heißt ein Entscheidungsproblem entscheidbar?",
+    "back": "Wenn ein Algorithmus für jede Eingabe korrekt Ja oder Nein liefert und immer anhält."
+  },
+  {
+    "front": "Was besagt die Unentscheidbarkeit des Halteproblems?",
+    "back": "Es gibt keinen Algorithmus, der für jedes Programm und jede Eingabe korrekt entscheidet, ob es anhält."
+  },
+  {
+    "front": "Was beschreibt die Komplexitätsklasse P?",
+    "back": "Entscheidungsprobleme, die deterministisch in Polynomialzeit lösbar sind."
+  },
+  {
+    "front": "Was beschreibt die Komplexitätsklasse NP?",
+    "back": "Entscheidungsprobleme, deren vorgeschlagene Lösungen in Polynomialzeit überprüft werden können."
+  },
+  {
+    "front": "Ist P = NP bewiesen?",
+    "back": "Nein. Ob P = NP gilt, ist ein offenes Problem."
+  }
+]
