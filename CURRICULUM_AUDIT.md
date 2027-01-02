@@ -52,18 +52,19 @@ The 2024 Fachanforderungen explicitly show an introductory year, the first Quali
 | Q1 | Scalar product, planes, vector product, positions, distances | Analytische Geometrie und Vektoren | Covered |
 | Q1 | Random variables, expectation, spread, binomial, hypergeometric and normal distributions | Stochastik und Wahrscheinlichkeit | Covered |
 | Q2 | Function families | Funktionen und Analysis | Covered |
-| Q2 | Further differential/integral calculus | Funktionen und Analysis | Covered; add explicit graphical differentiation and sketching antiderivatives |
+| Q2 | Further differential/integral calculus | Funktionen und Analysis | Covered; graphical differentiation and sketching antiderivatives added in the latest Mathematics update |
 | Q2 | Further analytic geometry | Analytische Geometrie und Vektoren | Covered; circles and spheres are useful extensions in the notes |
 | Q2 | Significance tests | Stochastik und Wahrscheinlichkeit | Covered; one-sided decisions and interpretation should be practised more explicitly |
-| Q2 | Estimating probabilities | Stochastik und Wahrscheinlichkeit | Partially covered by confidence intervals; add assumptions and interpretation |
+| Q2 | Estimating probabilities | Stochastik und Wahrscheinlichkeit | Covered in notes; assumptions, sample bias and interval interpretation have been expanded |
 
 ### Mathematics details to strengthen
 
-- **Add explicit graph-to-derivative work:** infer the sign and approximate value of f' from a graph, then sketch f' from f and vice versa.
-- **Add sketching antiderivatives:** use the sign of f to determine where an antiderivative F rises/falls; identify stationary points of F where f crosses zero; explain the additive-constant ambiguity.
-- **Add piecewise/composite functions:** continuity and differentiability at joining points, using one-sided limits and one-sided slopes.
-- **Strengthen probability estimation:** interpret sample proportions and confidence intervals, state assumptions, and explain why a confidence interval is not a guarantee about one particular sample.
-- **Strengthen significance-test practice:** formulate H0/H1 in context, choose the correct tail, determine a rejection region, interpret alpha and both error types, and write a decision in context.
+- **Implemented:** explicit graph-to-derivative work, including sign/steepness interpretation and sketching f' from f.
+- **Implemented:** sketching antiderivatives from the sign and size of f, including the additive-constant ambiguity.
+- **Implemented:** piecewise-function continuity and differentiability using one-sided limits and one-sided slopes.
+- **Implemented:** expanded probability-estimation guidance, including assumptions, sample bias and confidence-interval interpretation.
+- **Implemented:** one-sided significance-test procedure, including hypothesis direction, rejection region and contextual decision.
+- **Still to verify locally:** exercise quality and renderer behaviour after running the full Blood test suite.
 
 Already present and therefore **not** to be marked missing: the current analysis notes include mean-value integrals and the x-axis rotation-volume formula. The 2024 Fachanforderungen explicitly allow rotation about the x-axis; this is already represented.
 
@@ -140,7 +141,7 @@ Do not copy copyrighted official source material into this repository. Add offic
 
 ## 8. Next development order
 
-1. Complete Mathematics' explicit graphical and piecewise-function gaps and strengthen Q2 probability estimation/significance-test tasks.
+1. Run the full local test suite for the Mathematics additions and review the new exercise questions.
 2. Expand Biology, Chemistry and Physics experimental/data-analysis tasks.
 3. Expand German and English operator, material-based writing, listening/speaking and course-specific practice.
 4. Expand History, Philosophy and WiPo source/text/data-based judgement tasks.
