@@ -499,7 +499,7 @@ fn draw_diagram(s: State, mut v: ui.View<Msg>, k: Look, key: str, kind: str) {
         else if kind == "synapse" { "Vesikel · Neurotransmitter · synaptischer Spalt · Rezeptoren" }
         else if kind == "chloroplast" { "Chloroplast: Thylakoidstapel (Grana) im Stroma" }
         else { "Abbildung" }
-    v.text("\${key}-caption", caption, k.muted)
+    v.text("${key}-caption", caption, k.muted)
 }
 
 fn cards_page(s: State, mut v: ui.View<Msg>, k: Look) {
