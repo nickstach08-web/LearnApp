@@ -148,7 +148,7 @@ test "interactive content has complete non-empty data" {
                 assert q.options.contains(q.answer)
                 for i in 0..q.options.len() {
                     assert !q.options[i].is_empty()
-                    for j in i + 1..q.options.len() { assert q.options[i] != q.options[j] }
+                    for j in 0..q.options.len() { if j > i { assert q.options[i] != q.options[j] } }
                 }
             }
             for p in t.pairs { assert !p.term.is_empty() && !p.definition.is_empty() }
