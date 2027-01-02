@@ -133,3 +133,24 @@ Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthem
 
 - **[gA]** Begriffe, Datenstrukturen und bekannte Algorithmen erklären und anwenden. Nutze dieses Thema insbesondere für datenbanken.
 - **[eA]** Abstraktionen begründen, Komplexität analysieren, Modelle vergleichen und Sicherheits- bzw. Systemgrenzen beurteilen. Übertrage die Inhalte aus datenbanken auf ungewohnte Materialien und begründe deine Entscheidungen.
+
+## Ergänzung: Datenbankentwurf und Abfragen im Projektkontext
+
+### Vom Sachverhalt zum relationalen Modell
+Für eine Kursverwaltung können die Entitäten **Kunde/Teilnehmer**, **Kurs** und die Zuordnung **Teilnahme** getrennt werden. Teilnahme ist eine Beziehung mit eigenen Attributen (z. B. Anmeldedatum, Status). Ein zusammengesetzter Primärschlüssel aus Teilnehmer-ID und Kurs-ID verhindert doppelte Anmeldungen; Fremdschlüssel sichern die referenzielle Integrität.
+
+### SQL-Kompetenzen
+- Selektion und Projektion mit SELECT und WHERE.
+- Verknüpfungen mit JOIN über passende Schlüssel.
+- Gruppierung mit GROUP BY und Filterung aggregierter Gruppen mit HAVING.
+- NULL ist kein gewöhnlicher Zahlen- oder Textwert; prüfe mit IS NULL.
+- COUNT(*) zählt Zeilen; COUNT(spalte) ignoriert NULL-Werte in dieser Spalte.
+- Datenintegrität: Primärschlüssel, Fremdschlüssel, NOT NULL, UNIQUE und passende Datentypen.
+
+### Abiturtraining: Modellieren und prüfen
+Eine Schule verwaltet Kurse und Anmeldungen. Ein Teilnehmer kann mehrere Kurse besuchen; ein Kurs hat mehrere Teilnehmer. Eine Person darf sich pro Kurs nur einmal anmelden.
+1. Begründe, weshalb eine n:m-Beziehung eine Zwischentabelle benötigt. (3 P)
+2. Entwirf die Tabellen mit Primär- und Fremdschlüsseln. (5 P)
+3. Formuliere eine SQL-Abfrage, die je Kurs die Zahl der Anmeldungen ausgibt. (4 P)
+4. Formuliere eine Abfrage, die Kurse ohne Anmeldung findet. (4 P)
+5. Erkläre, wie ein zusammengesetzter Schlüssel doppelte Anmeldungen verhindert und weshalb eine Transaktion bei konkurrierenden Anmeldungen sinnvoll ist. (4 P)

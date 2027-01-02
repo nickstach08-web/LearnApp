@@ -133,3 +133,20 @@ Das Schema ist fiktiv und nicht maßstabsgetreu. Ein Band zeigt Fragmente ähnli
 **Erwartung:** Die Antwort unterscheidet Beobachtung und Deutung. Ein ungeschnittenes Fragment kann auf eine veränderte Erkennungsstelle hindeuten, aber auch auf einen unvollständigen Restriktionsverdau. Ohne weitere Kontrollen ist keine sichere Genotyp- oder Krankheitsaussage möglich.
 
 **Niveauorientierung:** [gA] PCR, Gelelektrophorese und Bandenmuster beschreiben; [eA] Kontrollen, Alternativerklärungen und Aussagegrenzen bewerten.
+
+## Ergänzung: Genregulation und Epigenetik
+
+### Regulation der Genexpression
+- **Prokaryoten:** Operons ermöglichen eine koordinierte Regulation mehrerer Gene. Beim lac-Operon beeinflussen Lactose/Allolactose und Glucoseverfügbarkeit die Transkription der Enzyme für den Lactoseabbau.
+- **Eukaryoten:** Regulation kann auf mehreren Ebenen stattfinden: Chromatinzugänglichkeit, Transkriptionsfaktoren, RNA-Prozessierung, mRNA-Stabilität, Translation und Proteinmodifikation.
+- **Alternative Spleißvorgänge** ermöglichen, dass aus einer prä-mRNA unterschiedliche mRNA-Varianten entstehen.
+
+### Epigenetische Regulation
+Epigenetische Veränderungen beeinflussen die Genaktivität, ohne die Basensequenz der DNA zu verändern. Beispiele sind DNA-Methylierung und Histonmodifikationen. Ihre Wirkung hängt vom Ort und biologischen Kontext ab. Manche epigenetischen Muster können bei Zellteilungen erhalten bleiben; daraus folgt nicht, dass jede erworbene Veränderung dauerhaft oder über Generationen vererbbar ist.
+
+### Abiturtraining
+Eine Zelllinie wird in zwei Bedingungen kultiviert. In Bedingung A ist ein Promotor stark methyliert und die mRNA-Menge eines Gens niedrig. In Bedingung B ist die Methylierung geringer und die mRNA-Menge höher.
+1. Beschreibe den Zusammenhang, ohne bereits eine Ursache zu behaupten. (2 P)
+2. Erkläre einen möglichen Zusammenhang zwischen Promotormethylierung und Transkriptionsrate. (4 P)
+3. Nenne zwei weitere Messungen, die nötig wären, um den vermuteten Mechanismus zu prüfen. (4 P)
+4. Beurteile, weshalb der Vergleich allein keine allgemeine Kausalität beweist. (3 P)

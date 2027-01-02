@@ -125,3 +125,21 @@ Redaktionelle Lernhilfe, keine verbindliche amtliche Zuordnung dieses Einzelthem
 
 - **[gA]** Quellen einordnen, zentrale Entwicklungen erklären und Ursachen/Folgen unterscheiden. Nutze dieses Thema insbesondere für menschenrechte und frauenrechte.
 - **[eA]** Quellenperspektiven vergleichen, Kontinuität und Wandel verknüpfen und ein differenziertes historisches Urteil entwickeln. Übertrage die Inhalte aus menschenrechte und frauenrechte auf ungewohnte Materialien und begründe deine Entscheidungen.
+
+## Ergänzung: Menschenrechte und Frauenrechte nach 1945
+
+### Historische Entwicklungslinien
+- Die Allgemeine Erklärung der Menschenrechte (1948) formulierte einen universellen Anspruch, war aber zunächst keine unmittelbar bindende internationale Konvention.
+- Die Entkolonialisierung veränderte die Zusammensetzung der internationalen Staatengemeinschaft und stellte Fragen nach Selbstbestimmung, Souveränität und wirtschaftlicher Abhängigkeit neu.
+- Die Frauenrechtskonvention CEDAW (1979) verpflichtet Vertragsstaaten, Diskriminierung von Frauen zu bekämpfen. Formale Rechtsgleichheit und tatsächliche Gleichstellung sind historisch zu unterscheiden.
+- Bürgerrechtsbewegungen, Frauenbewegungen und weitere soziale Bewegungen nutzten unterschiedliche Strategien: Gerichtsverfahren, Protest, Organisation, Öffentlichkeitsarbeit und Gesetzesreformen.
+
+### Quellenkritische Leitfragen
+Bei einer Rede über Menschenrechte: Wer spricht, vor welchem Publikum, in welcher politischen Situation? Ist die Rede ein Programm, eine Rechtfertigung oder eine Reaktion? Welche Gruppen werden ausdrücklich genannt und welche bleiben unsichtbar?
+
+### Abiturtraining
+**Fiktiver Materialauszug:** Eine politische Rede aus dem Jahr 1975 bezeichnet gleiche Rechte als Voraussetzung demokratischer Teilhabe, erklärt aber, gesellschaftliche Veränderungen müssten schrittweise erfolgen.
+1. Ordne die Aussage in den Kontext der internationalen Frauenbewegung der 1970er-Jahre ein. (4 P)
+2. Arbeite das Verhältnis von Rechtsanspruch und gesellschaftlicher Wirklichkeit heraus. (4 P)
+3. Vergleiche mögliche Strategien einer sozialen Bewegung und beurteile ihre jeweiligen Chancen und Grenzen. (6 P)
+4. Formuliere ein historisches Sachurteil und trenne es von einem heutigen Werturteil. (4 P)

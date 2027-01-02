@@ -16,9 +16,9 @@ All foundation/shallow subjects are ignored for now.
 - [~] Analysis: stronger focus on Logarithmusfunktionen, Rotationskörper, Funktionenscharen with parameters, piecewise functions (continuity + differentiability)
 - [~] Analytische Geometrie: Lotfußpunktverfahren, Abstandsverfahren, systematic treatment of spheres/circles in space (eA)
 - [~] Stochastik: Normalverteilung + Hypothesentests fully on eA level (currently present but needs more exam-style multi-part tasks)
-- [ ] Full exam-length tasks that mirror the two-part structure (hilfsmittelfrei + with WTR/CAS + IQB-Formeldokument)
-- [ ] More graph-based differentiation / antiderivative sketching tasks
-- [ ] Probability estimation + one-sided significance tests practice
+- [~] Two original two-part practice papers added in MATHEMATIK_ABITUR_KLAUSUREN.md; still need alignment with current annual rules, complete worked solutions and local timing
+- [~] Graph-to-derivative and antiderivative interpretation added to notes; add a larger set of graph-based tasks when graphical rendering is available
+- [~] Notes expanded; two-part papers now include a one-sided test task, but numerical solution and marking scheme still need validation
 - [ ] Clearer separation of gA vs eA content inside the notes (editorial labels exist, but depth difference still soft)
 
 ### Practice / Abitur readiness
@@ -38,10 +38,10 @@ Four mandatory areas for Abitur:
 
 Current coverage is solid on core cell biology, genetics, evolution, ecology and the new Humanbiologie/Neurobiologie theme, but still needs:
 
-- [~] Stoffwechselphysiologie (aufbauender + abbauender Stoffwechsel) more deeply in Qualifikationsphase style
-- [~] Neurobiologie / Informationsverarbeitung: synaptic plasticity, LTP, sensory systems, memory – expand experimental analysis
-- [~] More material-based experimental tasks (PCR, gel electrophoresis, enzyme kinetics, eutrophication data, allele-frequency data already started → deepen)
-- [ ] Stronger treatment of Genregulation + Epigenetik
+- [~] Added a multi-part photosynthesis / respiration / enzyme-data task; still needs deeper pathway comparison and interactive practice
+- [~] Added LTP and sensory-coding data tasks; still needs more complete experimental design and memory models
+- [~] Added further enzyme and neurobiology data interpretation; PCR, gel electrophoresis and ecology tasks still need a consistent full experimental cycle
+- [~] Added gene regulation and epigenetics notes plus a material-based task; still needs broader prokaryotic/eukaryotic comparisons
 - [ ] Stammgeschichte des Menschen + Fortpflanzungsstrategien at Abitur depth
 - [ ] Consistent “3 of 3 tasks must be solved” exam style practice (no choice)
 
@@ -50,9 +50,9 @@ Current coverage is solid on core cell biology, genetics, evolution, ecology and
 ## Chemie
 
 ### Remaining gaps
-- [~] Gleichgewicht, Kinetik und Energetik – more multi-part calculation + diagram tasks
+- [~] Added data-based kinetics, equilibrium calculation and model-evaluation tasks; still needs interactive diagrams and additional varied calculations
 - [~] Redox + Elektrochemie – stronger quantitative and experimental analysis
-- [ ] Better coverage of typical Abitur operator sequences (Beschreiben, Erklären, Berechnen, Bewerten)
+- [~] Operator sequence is now practised in new tasks; needs subject-wide consistency and marking guidance
 - [ ] More equilibrium diagrams and energy diagrams that match current pool style
 - [ ] Clearer link between Sek I foundations and Q-phase depth
 
@@ -63,10 +63,10 @@ Current coverage is solid on core cell biology, genetics, evolution, ecology and
 ### Remaining gaps
 Required content is largely present (Mechanik, Felder, Schwingungen/Wellen, Quanten, Atom/Kern). Optional topics exist.
 Still open:
-- [~] Stronger mechanics diagrams + force / energy analysis at exam depth
+- [~] Added graph interpretation, iterative modelling, error analysis and a multi-part braking task; graphical diagrams remain open
 - [~] Bewegungen in Feldern – more quantitative multi-step tasks
 - [~] Quantenphysik + Atom/Kern – more typical Abitur-style interpretation tasks
-- [ ] Better alignment check against current official Fachanforderungen (currently based on secondary summary)
+- [~] Direct cross-check against official IQSH 2022 Sek-II PDF completed; see PHYSIK_CURRICULUM_CROSSWALK.md. Still validate task-by-task depth and practical coverage
 - [ ] Optional topics (Thermodynamik, Relativität, Astrophysik, Elementarteilchen) – mark more clearly as optional and reduce depth if needed
 
 ---
@@ -78,7 +78,7 @@ Themes cover the main epochs. Still needed:
 - [~] Source analysis (Quellenarbeit) at Abitur level across all themes
 - [~] Historical judgement / multiperspectivity training
 - [ ] Stronger focus on typical SH Abitur operators and structured argumentation
-- [ ] More material-based tasks (cartoons, posters, statistics, short primary sources)
+- [~] Added a source-analysis task and source-genre method; more authentic, diverse source materials still needed
 - [ ] Menschenrechte / Frauenrechte and post-1945 themes – deepen if they appear frequently in recent papers
 
 ---
@@ -88,9 +88,9 @@ Themes cover the main epochs. Still needed:
 ### Remaining gaps
 - [~] Netze und Internet + Theoretische Informatik are new → deepen to full course depth
 - [~] Cryptography, digital signatures, certificates, complexity (P/NP) – expand
-- [ ] More project-cycle style tasks (typical for Informatik Abitur)
+- [~] Added a complete requirements-to-evaluation project task; add implementation traces and project artefacts
 - [ ] Algorithms + data structures – more implementation-oriented and complexity analysis tasks
-- [ ] Databases – more query + modelling depth
+- [~] Added n:m modelling, SQL aggregation, anti-join and transaction tasks; still needs interactive SQL exercises
 
 ---
 
@@ -99,7 +99,7 @@ Themes cover the main epochs. Still needed:
 ### Remaining gaps
 - [~] Grammar / language / communication models / register / language change – expand beyond current notes
 - [~] Materialbasiertes Schreiben + literary comparison at full Abitur depth
-- [ ] More operator training (Erörtern, Interpretieren, Gestalten)
+- [~] Added material-based writing and a multi-part erörterung; expand literary comparison and creative transformation
 - [ ] Course-specific reading lists cannot be fully covered (school-dependent) – add guidance how to handle this
 
 ---
@@ -111,7 +111,7 @@ Themes cover the main epochs. Still needed:
 - [~] Literary periods + comparison
 - [ ] Clear distinction between current central UK topic (2027–2032) and the 2026 consultation draft
 - [ ] Exact required reading titles remain course-dependent → document this limitation clearly
-- [ ] More authentic text types + analysis practice matching current pool style
+- [~] Added a two-part analysis/writing task and listening/viewing method; authentic audio/video practice remains open
 
 ---
 
@@ -121,7 +121,7 @@ Themes cover the main epochs. Still needed:
 - [~] Political philosophy (Hobbes, Locke, Rousseau, Rawls, Habermas) – expand
 - [~] Anthropology / Menschenbild
 - [~] Responsibility / care ethics + epistemology / scientific reasoning
-- [ ] More argumentative / erörternde tasks typical for the subject
+- [~] Added a structured philosophical argumentation task with objection and judgement
 
 ---
 
@@ -131,7 +131,7 @@ Themes cover the main epochs. Still needed:
 - [~] EU institutions, subsidiarity, international relations
 - [~] Globalisation, social security, inequality, climate-policy trade-offs
 - [ ] More current-affairs linked analysis tasks
-- [ ] Stronger focus on judgement / evaluation operators
+- [~] Added a material-based economic policy judgement task; add more current and source-dated case studies
 
 ---
 
@@ -141,7 +141,7 @@ Themes cover the main epochs. Still needed:
 - [~] Biomechanics, movement analysis, tactics, Fair Play, sport & society
 - [~] Training-plan evaluation
 - [ ] Practical / performance reflection cannot be fully covered in text form – document limitation
-- [ ] More theory-to-practice transfer tasks
+- [~] Added training-plan design and evaluation task; practical transfer still requires a real course activity
 
 ---
 
@@ -152,7 +152,7 @@ Themes cover the main epochs. Still needed:
 - [~] Staging concepts + production analysis
 - [~] Berliner Ensemble *Mutter Courage* case study exists → expand with clearer archive vs. performance distinction
 - [ ] Direct viewing-based analysis remains limited by access to recordings/productions – document this
-- [ ] More practical reflection tasks
+- [~] Added a two-concept staging comparison and production-reflection framework; actual viewing/production evidence remains necessary
 
 ---
 
@@ -162,7 +162,7 @@ Themes cover the main epochs. Still needed:
 - [ ] Full exam-length multi-part tasks across all core subjects that match current IQB pool style and operator lists
 - [ ] Mock packs exist for the 12 core subjects → quality-check against recent real papers and expand where thin
 - [ ] Run full `blood test` after content changes and verify runtime behaviour
-- [ ] Line-by-line standards audit for the 11 non-Mathe core subjects (Mathe is furthest along)
+- [~] Physics now has a direct official-PDF crosswalk. The other 10 non-Mathematics core subjects still need line-by-line audits
 - [ ] Course-specific elements (exact reading lists, local sequence, practical Sport/Theater performance) cannot be fully covered – keep clear disclaimers
 
 ---
@@ -193,4 +193,4 @@ These are project-quality tasks in addition to curriculum expansion. They apply 
 
 ---
 
-Last reviewed against current Fachanforderungen, IQSH portal, repository tests, and project quality requirements: 2027-01-02.
+Last reviewed: 2027-01-02. This batch added curriculum practice modules; no local Blood test or app runtime test has been run.
